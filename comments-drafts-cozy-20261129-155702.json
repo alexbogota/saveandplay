@@ -1,0 +1,39 @@
+{
+  "account": "cozy",
+  "handle": "cozygame.bsky.social",
+  "platform": "bluesky",
+  "stamp": "20261129-155702",
+  "madeAt": "2026-11-29T16:00:12.128Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:wz3rtywedf4gpzf5t6fnetum/app.bsky.feed.post/3n3h4qgltd22x",
+      "url": "https://bsky.app/profile/sleepyzoop-art.bsky.social/post/3n3h4qgltd22x",
+      "author": "sleepyzoop-art.bsky.social",
+      "context": "Little question for my followers: What's your favourite comfort game? 👀 I have a lot of favourites but I would say Stardew Valley ❤️",
+      "text": "Stardew is a great comfort pick: you set the pace, and there's always one more small thing to do.",
+      "group": "stardew",
+      "heated": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:crto2wvvwfn7rkp2pw4xxusf/app.bsky.feed.post/3n3f5w4fka22s",
+      "url": "https://bsky.app/profile/cozyjuni.bsky.social/post/3n3f5w4fka22s",
+      "author": "cozyjuni.bsky.social",
+      "context": "I get that for sure. People assume that oh you're xyz so you must only play.. and it's funny tbh. Cos if you were to see my Steam Library I have many games that aren't cozy. For example: did you know i have Streets of Rage 4 & i find it as a great way to release stress i feel ? Lol🤭",
+      "text": "Streets of Rage 4 as stress relief makes total sense. A good brawl after a long day is its own kind of cozy.",
+      "group": "askCozy",
+      "heated": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:jrcirsicjmp4ymamcz22cpql/app.bsky.feed.post/3n3enzow32k2h",
+      "url": "https://bsky.app/profile/mmmlarte.bsky.social/post/3n3enzow32k2h",
+      "author": "mmmlarte.bsky.social",
+      "context": "🎮 Speaking of games, I finally bought this dressmaking one, I've been eyeing it for a while now!! I'm going to play it tomorrow coz I know I tend to get addicted & will play in one sitting ~ 🥴🧵👗 store.steampowered.com/app/4019220?...\nlink card: Save 20% on Dressmaker on Steam; quotes @mmmlarte.bsky.social: 🎮 Ah I just finished playing a cute game today, it's called Milki Delivery. Highly recommend it ~ 💯🐮🥛💗🥹 store.steampowered.com/app/42…",
+      "text": "Saving it for tomorrow so you can enjoy a whole session sounds like a good plan. Enjoy!",
+      "group": "askCozy",
+      "heated": false
+    }
+  ]
+}
