@@ -4098,6 +4098,58 @@
             "id": "e731baf41662b3f970bb8974afca5009707ea5634cac7ff91c44028c0f18dec0",
             "sig": "69cf6882f4beb5c06a18b8100cc335088371c9adf02d8f8d44155cbe662e6ba5c59ff1c3fb54db912b9a5cc314603d5f39487becd9c01bd863c9bbff6b9827ed"
           }
+        },
+        "article": {
+          "status": "done",
+          "kind": "article",
+          "id": "b50778f641adb40d095beccd557f71e8770be44ab4ac655c78f8131e4406cfca",
+          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
+          "article": "dlc-what-to-check-before-buying",
+          "postedAt": "2026-11-29T22:58:16.000Z",
+          "accepted": [
+            "wss://nos.lol",
+            "wss://relay.primal.net",
+            "wss://offchain.pub",
+            "wss://nostr.mom"
+          ],
+          "failed": [
+            {
+              "url": "wss://relay.damus.io",
+              "reason": "connection failed"
+            }
+          ],
+          "event": {
+            "kind": 1,
+            "created_at": 1795993096,
+            "tags": [
+              [
+                "t",
+                "saveandplay"
+              ],
+              [
+                "t",
+                "saveandplay-article"
+              ],
+              [
+                "t",
+                "pcgaming"
+              ],
+              [
+                "t",
+                "gamedeals"
+              ],
+              [
+                "imeta",
+                "url https://saveandplay.com/og/dlc-what-to-check-before-buying.png",
+                "m image/png",
+                "alt Diagram: two real examples read on November 28, 2026. A GOG page lists the Dead Age 2 soundtrack DLC at 0, free. A Steam page lists the Hollow Knight: Silksong soundtrack at $11.99. Steam refunds DLC within 14 days if unused."
+              ]
+            ],
+            "content": "Game DLC: what to check on the store page before you pay or claim\n\nDLC can be free or paid, and refunds follow their own rule. What Steam's pages say about DLC refunds, and a short check of the DLC list on a Steam or GOG game page.\n\n#pcgaming #gamedeals\n\nhttps://saveandplay.com/og/dlc-what-to-check-before-buying.png\n\nhttps://saveandplay.com/guides/dlc-what-to-check-before-buying/?utm_source=nostr-prices&utm_medium=social&utm_campaign=dlc-what-to-check-before-buying",
+            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
+            "id": "b50778f641adb40d095beccd557f71e8770be44ab4ac655c78f8131e4406cfca",
+            "sig": "2bbb4ecc8841f4144099c140c754b310ab597c11034835947ea1ffce34b08e123b29fb19f1116f44d6795c07d2f4b806d30e982531c8ee00062a49942412808e"
+          }
         }
       }
     }
@@ -4207,6 +4259,10 @@
       "sale-end-times-time-zones": {
         "day": "2026-11-27",
         "id": "845f1405d96614add12975a01f2c72fc13b9947940ac2bd3f1dbfbb199cfb10e"
+      },
+      "dlc-what-to-check-before-buying": {
+        "day": "2026-11-29",
+        "id": "b50778f641adb40d095beccd557f71e8770be44ab4ac655c78f8131e4406cfca"
       }
     }
   },
