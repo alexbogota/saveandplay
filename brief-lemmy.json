@@ -1,8 +1,8 @@
 {
   "account": "Honest prices",
-  "generatedAt": "2026-11-28T18:41:31.205Z",
-  "builtBy": "commit ebc817d, schedule, run #60 attempt 1",
-  "pricesCheckedAt": "2026-11-28T17:43:37.025Z",
+  "generatedAt": "2026-11-29T19:01:19.589Z",
+  "builtBy": "commit 234b205, schedule, run #61 attempt 1",
+  "pricesCheckedAt": "2026-11-29T18:07:15.373Z",
   "warnings": [],
   "candidates": [
     {
@@ -14,8 +14,8 @@
       "was": 19.99,
       "discount": 90,
       "endsAt": "2026-12-03T09:59:00+02:00",
-      "endsInHours": 109,
-      "priceCheckedAt": "2026-11-28T17:43:37.025Z",
+      "endsInHours": 85,
+      "priceCheckedAt": "2026-11-29T18:07:15.373Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/26fb8c9bb7b9e3a17469d8026ee3fa510ee7f8f5/header.jpg?t=1792057984",
       "drminfo": null,
       "coverAlt": "Cover art for This War of Mine",
@@ -53,15 +53,15 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 41,
+        "days": 42,
         "lowest": true,
         "since": "2026-10-19"
       },
-      "offeredOn": "2026-11-26",
-      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=lemmy-prices&utm_medium=social&utm_campaign=deals-2026-11-28",
+      "offeredOn": "2026-11-28",
+      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=lemmy-prices&utm_medium=social&utm_campaign=deals-2026-11-29",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (41 days of data)",
+        "lowest price we've tracked (42 days of data)",
         "deepest-discount rank 1 of 1"
       ]
     }
@@ -69,127 +69,63 @@
   "gogNews": [],
   "topical": [
     {
-      "title": "Warframe is ready to welcome you to its second solar system, as its big free Tau update gets an early December release date",
-      "source": "Rock Paper Shotgun",
-      "link": "https://www.rockpapershotgun.com/warframe-is-ready-to-welcome-you-to-its-second-solar-system-as-its-big-free-tau-update-gets-an-early-december-release-date",
-      "t": 1795888070000,
-      "keyword": "free",
-      "summary": "Warframe continues to be a game that whenever I hear it's getting a new anything I just think, \"wow, that thing's still going!\" Not in a \"why would anyone play…"
-    },
-    {
-      "title": "This RTX 5070 gaming laptop just dropped in price again for Cyber Monday – Ryzen 7, 1 TB SSD, and 16 GB of DDR5",
-      "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/hardware/gaming-laptops/forget-the-turkey-the-best-thing-on-your-plate-this-thanksgiving-is-this-rtx-5070-laptop-for-just-usd1-299/",
-      "t": 1795887420000,
-      "keyword": "price",
-      "summary": "Gaming A16 | RTX 5070 (85W) | 16 GB DDR5: was $1599.99 now $1234.99 Gigabyte's Gaming A16 laptop with the RTX 5070 and 16GB DDR5 RAM is one of the cheapest tha…"
-    },
-    {
-      "title": "Call of Duty movie will \"probably\" feature Captain Price",
-      "source": "Eurogamer",
-      "link": "https://www.eurogamer.net/call-of-duty-movie-captain-price-peter-berg",
-      "t": 1795883620000,
-      "keyword": "price",
-      "summary": "Captain Price will \"probably\" pop up in the upcoming Call of Duty film. Read more"
-    },
-    {
-      "title": "ArcheAge Chronicles developer XL Games faces major layoffs and possible closure after disappointing sales",
-      "source": "Eurogamer",
-      "link": "https://www.eurogamer.net/archeage-chronicles-xl-games-restructuring-layoffs-closure",
-      "t": 1795862690000,
-      "keyword": "sales",
-      "summary": "XL Games, the South Korean studio behind ArcheAge Chronicles, is planning a major restructuring and has not ruled out closing altogether after the game failed …"
+      "title": "50 Steam Black Friday deals under $10 that are worth checking out",
+      "source": "gg.deals News",
+      "link": "https://gg.deals/wallet-friendly/50-steam-black-friday-deals-under-10-that-are-worth-checking-out/",
+      "t": 1795954320000,
+      "keyword": "deals",
+      "summary": "Still got a few dollars left in your Black Friday budget? Let's put them to good use."
     }
   ],
   "topics": [
     {
-      "headline": "Dead Age 2 is FREE to keep on GOG as part of its Black Friday sale",
+      "headline": "I've found the 5 best Cyber Monday Nintendo Switch 2 deals live this weekend",
       "score": 10,
       "sites": [
-        "gamerpower.com",
-        "gg.deals"
+        "gamesradar.com",
+        "pcgamer.com"
       ],
       "keywords": [
-        "sale",
-        "free"
+        "discounts",
+        "deals"
       ],
       "games": [],
       "items": [
         {
-          "source": "GamerPower (PC)",
-          "title": "Dead Age 2 (GOG) Giveaway",
-          "link": "https://www.gamerpower.com/dead-age-2-gog-giveaway",
-          "published": "2026-11-27T11:30:38.000Z"
+          "source": "GamesRadar deals",
+          "title": "Cyber Monday board game deals live 2026",
+          "link": "https://www.gamesradar.com/live/news/cyber-monday-board-game-deals-2026-live/",
+          "published": "2026-11-29T14:54:42.000Z"
         },
         {
-          "source": "gg.deals Freebies",
-          "title": "Dead Age 2 is FREE to keep on GOG as part of its Black Friday sale",
-          "link": "https://gg.deals/freebie/dead-age-2-is-free-to-keep-on-gog-as-part-of-its-black-friday-sale/",
-          "published": "2026-11-27T11:49:33.000Z"
+          "source": "GamesRadar deals",
+          "title": "Cyber Monday GTA 6 deals LIVE: Here's how to save money on the game, controllers, headsets, and more",
+          "link": "https://www.gamesradar.com/live/news/cyber-monday-gta-6-deals-live/",
+          "published": "2026-11-29T12:47:55.000Z"
         },
         {
-          "source": "gg.deals News",
-          "title": "Dead Age 2 is FREE to keep on GOG as part of its Black Friday sale",
-          "link": "https://gg.deals/freebie/dead-age-2-is-free-to-keep-on-gog-as-part-of-its-black-friday-sale/",
-          "published": "2026-11-27T11:49:33.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "Hollow Knight: Silksong's FREE Sea of Sorrow expansion sets sail this December",
-      "score": 8,
-      "sites": [
-        "gg.deals",
-        "eurogamer.net"
-      ],
-      "keywords": [
-        "free"
-      ],
-      "games": [],
-      "items": [
-        {
-          "source": "gg.deals News",
-          "title": "Hollow Knight: Silksong's FREE Sea of Sorrow expansion sets sail this December",
-          "link": "https://gg.deals/gaming-news/hollow-knight-silksongs-free-sea-of-sorrow-expansion-sets-sail-this-december/",
-          "published": "2026-11-27T16:31:18.000Z"
+          "source": "GamesRadar deals",
+          "title": "I've found the 5 best Cyber Monday Nintendo Switch 2 deals live this weekend",
+          "link": "https://www.gamesradar.com/live/news/5-best-cyber-monday-nintendo-switch-2-deals-live-2026/",
+          "published": "2026-11-29T12:39:50.000Z"
         },
         {
-          "source": "Eurogamer",
-          "title": "Hollow Knight: Silksong's first big expansion, Sea of Sorrow, comes out in two weeks - and seems to include a fishing minigame",
-          "link": "https://www.eurogamer.net/hollow-knight-silksongs-first-big-expansion-sea-of-sorrows-comes-out-in-two-weeks-and-seems-to-include-a-fishing-minigame",
-          "published": "2026-11-27T15:16:10.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "Grab your FREE Steam key for Vertical Drop Heroes HD from Fanatical before codes run out!",
-      "score": 8,
-      "sites": [
-        "gamerpower.com",
-        "gg.deals"
-      ],
-      "keywords": [
-        "free"
-      ],
-      "games": [],
-      "items": [
-        {
-          "source": "GamerPower (PC)",
-          "title": "Vertical Drop Heroes HD Steam Key Giveaway",
-          "link": "https://www.gamerpower.com/vertical-drop-heroes-hd-steam-key-giveaway",
-          "published": "2026-11-27T11:19:05.000Z"
+          "source": "GamesRadar deals",
+          "title": "Cyber Monday PS5 deals LIVE: I've found 5 deals every PlayStation owner should know about",
+          "link": "https://www.gamesradar.com/live/news/the-best-cyber-monday-ps5-deals-live-2026/",
+          "published": "2026-11-29T11:45:42.000Z"
         },
         {
-          "source": "gg.deals Freebies",
-          "title": "Grab your FREE Steam key for Vertical Drop Heroes HD from Fanatical before codes run out!",
-          "link": "https://gg.deals/freebie/grab-your-free-steam-key-for-vertical-drop-heroes-hd-from-fanatical-before-codes-run-out/",
-          "published": "2026-11-27T12:51:00.000Z"
+          "source": "GamesRadar deals",
+          "title": "Cyber Monday retro deals are live: we're tracking the best discounts on retro gaming, vinyl, wired headphones and more",
+          "link": "https://www.gamesradar.com/live/news/cyber-monday-retro-deals-live-2026/",
+          "published": "2026-11-29T11:40:23.000Z"
         },
         {
-          "source": "gg.deals News",
-          "title": "Grab your FREE Steam key for Vertical Drop Heroes HD from Fanatical before codes run out!",
-          "link": "https://gg.deals/freebie/grab-your-free-steam-key-for-vertical-drop-heroes-hd-from-fanatical-before-codes-run-out/",
-          "published": "2026-11-27T12:51:00.000Z"
+          "source": "PC Gamer",
+          "title": "Cyber Monday gaming mouse deals 2026",
+          "link": "https://www.pcgamer.com/hardware/gaming-mice/cyber-monday-gaming-mouse-deals/",
+          "published": "2026-11-28T10:10:17.000Z"
         }
       ]
     },
@@ -232,6 +168,50 @@
           "published": "2026-11-27T20:57:32.000Z"
         }
       ]
+    },
+    {
+      "headline": "This Black Friday VPN deal gets you extra tools at no extra price",
+      "score": 7,
+      "sites": [
+        "gamesradar.com"
+      ],
+      "keywords": [
+        "price",
+        "deal"
+      ],
+      "games": [],
+      "items": [
+        {
+          "source": "GamesRadar deals",
+          "title": "This Black Friday VPN deal gets you extra tools at no extra price",
+          "link": "https://www.gamesradar.com/hardware/tech/surfsharks-black-friday-deal-makes-its-advanced-tier-as-cheap-as-its-standard-tier/",
+          "published": "2026-11-27T19:54:56.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "Leaked footage reportedly shows Orca, EA's cancelled open-world Star Wars game",
+      "score": 6,
+      "sites": [
+        "pcgamer.com",
+        "eurogamer.net"
+      ],
+      "keywords": [],
+      "games": [],
+      "items": [
+        {
+          "source": "PC Gamer",
+          "title": "Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled",
+          "link": "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/",
+          "published": "2026-11-29T03:38:38.000Z"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "Leaked footage reportedly shows Orca, EA's cancelled open-world Star Wars game",
+          "link": "https://www.eurogamer.net/star-wars-orca-leaked-footage-ea-cancelled-ragtag",
+          "published": "2026-11-29T15:32:00.000Z"
+        }
+      ]
     }
   ],
   "left": {
@@ -248,12 +228,7 @@
   },
   "sources": {
     "total": 11,
-    "failed": [
-      {
-        "name": "Indie Game Bundles",
-        "why": "HTTP 415"
-      }
-    ]
+    "failed": []
   },
   "posts": {}
 }
