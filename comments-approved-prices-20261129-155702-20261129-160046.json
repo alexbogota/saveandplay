@@ -1,0 +1,27 @@
+{
+  "account": "prices",
+  "handle": "saveandplay.com",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-prices-20261129-155702.json",
+  "approvedAt": "2026-11-29T16:00:46.986Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:ywyvapj2b6deswqz3fu2f7xs/app.bsky.feed.post/3n3fwumdqns2l",
+      "url": "https://bsky.app/profile/alyandthecats.bsky.social/post/3n3fwumdqns2l",
+      "author": "alyandthecats.bsky.social",
+      "context": "I have been desperately wanting to play modded Stardew Valley for weeks, but trying to save money. Saw it on sale in the play store while kids were looking for new things to play and decided to check steam. I BOUGHT IT MONTHS AGO AND FORGOT AHHHH",
+      "text": "The best kind of surprise: a game you already own! Enjoy the modded run.",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:odc36l52rpelyqg4ajctlkrv/app.bsky.feed.post/3n3fyt24wzs2f",
+      "url": "https://bsky.app/profile/critterisgrey.bsky.social/post/3n3fyt24wzs2f",
+      "author": "critterisgrey.bsky.social",
+      "context": "i guess we have a steam deck now??? brother- and sister-in-law gave us their old one",
+      "text": "What a nice hand-me-down! Every Steam store page shows a game's Deck status, so it's easy to see what will run well.",
+      "edited": false
+    }
+  ]
+}

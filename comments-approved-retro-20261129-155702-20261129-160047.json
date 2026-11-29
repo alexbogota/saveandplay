@@ -1,0 +1,27 @@
+{
+  "account": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-retro-20261129-155702.json",
+  "approvedAt": "2026-11-29T16:00:47.302Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:rmlrpy6m7ln7k3jo5vn2s6lc/app.bsky.feed.post/3n3gobbzxek2r",
+      "url": "https://bsky.app/profile/detah.bsky.social/post/3n3gobbzxek2r",
+      "author": "detah.bsky.social",
+      "context": "Replaying ps2 games from my childhood is giving me an existential crisis again. First I had to drop 50 bucks on a component cable as the composite hookup I had on my tv looked like blurry garbage. Now the games don't look as good as I remember. It's the ps2 so who cares about graphics anyway.",
+      "text": "The cable upgrade is a real step up, but memory does a lot of the heavy lifting. Hope the gameplay at least holds up.",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:x5yj543ytwud3sauvzs7twkx/app.bsky.feed.post/3n3fs3qqwdc26",
+      "url": "https://bsky.app/profile/3motion3ngin3.bsky.social/post/3n3fs3qqwdc26",
+      "author": "3motion3ngin3.bsky.social",
+      "context": "i play old games just cause they're good, man its not fucking \"omg i remember this from my childhood\" i just really like these games cause theyre just good",
+      "text": "Good games stay good, nostalgia or not.",
+      "edited": false
+    }
+  ]
+}
