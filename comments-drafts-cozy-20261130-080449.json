@@ -1,0 +1,19 @@
+{
+  "account": "cozy",
+  "handle": "cozygame.bsky.social",
+  "platform": "bluesky",
+  "stamp": "20261130-080449",
+  "madeAt": "2026-11-30T08:05:15.593Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:q522772nqrs7rygmuke26wtt/app.bsky.feed.post/3n3j6qnhk722t",
+      "url": "https://bsky.app/profile/friskecrisps.bsky.social/post/3n3j6qnhk722t",
+      "author": "friskecrisps.bsky.social",
+      "context": "As odd as this might sound, stormy or snowstorm like ideas are absolutely peak vibes for me but I love them even more when I’m playing a game that has them: Minecraft, Terraria, Stardew Valley. Like playing a character in that environment is so calming. Love to find more games like those",
+      "text": "Stormy weather makes the warm indoor parts feel even cozier. Stardew's winter is a good one for that.",
+      "group": "stardew",
+      "heated": false
+    }
+  ]
+}
