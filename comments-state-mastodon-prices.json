@@ -23,23 +23,23 @@
       }
     },
     "backlog": {
-      "runs": 767,
-      "posts": 19550,
+      "runs": 773,
+      "posts": 19704,
       "fit": 9,
       "last": {
         "posts": 24,
         "fit": 0,
-        "at": "2026-11-30T08:03:02.758Z"
+        "at": "2026-11-30T08:08:59.749Z"
       }
     },
     "deck": {
-      "runs": 643,
-      "posts": 30364,
-      "fit": 280,
+      "runs": 648,
+      "posts": 30565,
+      "fit": 283,
       "last": {
         "posts": 40,
         "fit": 0,
-        "at": "2026-11-30T08:03:02.758Z"
+        "at": "2026-11-30T08:08:59.749Z"
       }
     },
     "bundles": {
@@ -53,53 +53,53 @@
       }
     },
     "practical": {
-      "runs": 519,
-      "posts": 24520,
-      "fit": 736,
+      "runs": 523,
+      "posts": 24720,
+      "fit": 742,
       "last": {
         "posts": 40,
         "fit": 0,
-        "at": "2026-11-30T08:03:02.758Z"
+        "at": "2026-11-30T08:08:59.749Z"
       }
     },
     "genres": {
-      "runs": 1262,
-      "posts": 50480,
+      "runs": 1272,
+      "posts": 50880,
       "fit": 91,
       "last": {
         "posts": 40,
         "fit": 0,
-        "at": "2026-11-30T08:03:02.758Z"
+        "at": "2026-11-30T08:08:59.749Z"
       }
     },
     "seasonal": {
-      "runs": 395,
-      "posts": 16615,
+      "runs": 398,
+      "posts": 16735,
       "fit": 19,
       "last": {
         "posts": 40,
         "fit": 0,
-        "at": "2026-11-30T08:03:02.758Z"
+        "at": "2026-11-30T08:08:59.749Z"
       }
     },
     "broadPlaying": {
-      "runs": 1635,
-      "posts": 207280,
-      "fit": 4220,
+      "runs": 1648,
+      "posts": 208640,
+      "fit": 4234,
       "last": {
         "posts": 160,
         "fit": 2,
-        "at": "2026-11-30T08:03:02.758Z"
+        "at": "2026-11-30T08:08:59.749Z"
       }
     },
     "broadAsk": {
-      "runs": 1015,
-      "posts": 16130,
+      "runs": 1023,
+      "posts": 16282,
       "fit": 0,
       "last": {
         "posts": 16,
         "fit": 0,
-        "at": "2026-11-30T08:03:02.758Z"
+        "at": "2026-11-30T08:08:59.749Z"
       }
     }
   },
@@ -214,25 +214,6 @@
       "isReply": false,
       "origin": "https://social.vivaldi.net/@TorvaFirmus/117700400989322809",
       "media": "image, no description",
-      "firstSeen": "2026-11-29T15:57:57.729Z"
-    },
-    "https://mastodon.social/@FlashMobOfOne@mstdn.social/117700294536006526": {
-      "uri": "https://mastodon.social/@FlashMobOfOne@mstdn.social/117700294536006526",
-      "url": "https://mastodon.social/@FlashMobOfOne@mstdn.social/117700294536006526",
-      "handle": "FlashMobOfOne@mstdn.social",
-      "name": "Flash Mob Of One",
-      "text": "Ugh. One of the free games on Epic this week is, very clearly, AI Slop. Barf. I don't want it even if it's free. #Games #Gaming #VideoGames #AISlop",
-      "createdAt": "2026-11-29T14:52:46.000Z",
-      "likes": 3,
-      "replies": 0,
-      "group": "broadPlaying",
-      "query": "videogames",
-      "score": 5,
-      "question": false,
-      "heated": true,
-      "isReply": false,
-      "origin": "https://mstdn.social/@FlashMobOfOne/117700294499553580",
-      "media": null,
       "firstSeen": "2026-11-29T15:57:57.729Z"
     },
     "https://mastodon.social/@bycconnections/117700250463252701": {
@@ -362,43 +343,6 @@
       "media": null,
       "firstSeen": "2026-11-29T20:27:36.366Z"
     },
-    "https://mastodon.social/@mdc@mstdn.ca/117700572236232877": {
-      "uri": "https://mastodon.social/@mdc@mstdn.ca/117700572236232877",
-      "url": "https://mastodon.social/@mdc@mstdn.ca/117700572236232877",
-      "handle": "mdc@mstdn.ca",
-      "name": "Matt",
-      "text": "Any good video games that take place in space that aren't grindy bores like Eve or Elite? #videogames #pc",
-      "createdAt": "2026-11-29T16:03:23.000Z",
-      "likes": 0,
-      "replies": 1,
-      "group": "broadPlaying",
-      "query": "videogames",
-      "score": 7,
-      "question": true,
-      "heated": false,
-      "isReply": false,
-      "origin": "https://mstdn.ca/@mdc/117700572203252720",
-      "media": null,
-      "firstSeen": "2026-11-29T20:27:36.366Z"
-    },
-    "https://mastodon.social/@Azarilh/117700636595163472": {
-      "uri": "https://mastodon.social/@Azarilh/117700636595163472",
-      "url": "https://mastodon.social/@Azarilh/117700636595163472",
-      "handle": "Azarilh@mastodon.social",
-      "name": "Azarilhⓥ",
-      "text": "In a tribunal they claimed Steam is a monopoly, despite key resellers, GOG, and Epic Fails existing on PC. In a more recent tribunal, they claimed PlayStation is not a monopoly, despite them being the only sellers of games for PlayStation, and soon will remove physical discs. Why? Because you can buy an Xbox or PC. So how is Steam a monopoly if you can buy a PlayStation? .-. They turn the definition of monopoly depending on what suits them best... #gaming #playstation #sony #pc #pcgaming #law",
-      "createdAt": "2026-11-29T16:19:46.329Z",
-      "likes": 1,
-      "replies": 0,
-      "group": "broadPlaying",
-      "query": "pcgaming",
-      "score": 8,
-      "question": true,
-      "heated": false,
-      "isReply": false,
-      "media": null,
-      "firstSeen": "2026-11-29T20:27:36.366Z"
-    },
     "https://mastodon.social/@MrCopperpot/117701035555641266": {
       "uri": "https://mastodon.social/@MrCopperpot/117701035555641266",
       "url": "https://mastodon.social/@MrCopperpot/117701035555641266",
@@ -473,61 +417,6 @@
       "media": "image, no description",
       "firstSeen": "2026-11-30T08:03:02.758Z"
     },
-    "https://mastodon.social/@WSGF/117703960573836583": {
-      "uri": "https://mastodon.social/@WSGF/117703960573836583",
-      "url": "https://mastodon.social/@WSGF/117703960573836583",
-      "handle": "WSGF@mastodon.social",
-      "name": "",
-      "text": "During our migration to the new website framework, a very small percentage of outdated content revisions was not imported. One failed because the GOG URL slug exceeded our character limit set for the field. It turns out there is a GOG game title that is even worse. #GOG #WSGF #gaming",
-      "createdAt": "2026-11-30T06:25:06.220Z",
-      "likes": 0,
-      "replies": 0,
-      "group": "practical",
-      "query": "gog",
-      "score": 6,
-      "question": false,
-      "heated": false,
-      "isReply": false,
-      "media": "image: BRAZILIAN DRUG DEALER 3: I OPENED A PORTAL TO HELL IN THE FAVELA TRYING TO REVIVE MIT AIA I NEED TO CLOSE IT GAME OF THE YEAR SUPREMO EDITION",
-      "firstSeen": "2026-11-30T08:03:02.758Z"
-    },
-    "https://mastodon.social/@playmindfield/117702984852471558": {
-      "uri": "https://mastodon.social/@playmindfield/117702984852471558",
-      "url": "https://mastodon.social/@playmindfield/117702984852471558",
-      "handle": "playmindfield@mastodon.social",
-      "name": "Mind Field",
-      "text": "Can you repeat the frog song? 🐸🎶 Watch the order, then comment it below (like: A B C…) 👇 Answer drops tomorrow! #BrainTeaser #MemoryGame #PixelArt #CozyGames #MindField",
-      "createdAt": "2026-11-30T02:16:57.901Z",
-      "likes": 1,
-      "replies": 0,
-      "group": "genres",
-      "query": "cozygames",
-      "score": 9,
-      "question": true,
-      "heated": false,
-      "isReply": false,
-      "media": "video, no description",
-      "firstSeen": "2026-11-30T08:03:02.758Z"
-    },
-    "https://mastodon.social/@ami_angelwings@urusai.social/117702910536256319": {
-      "uri": "https://mastodon.social/@ami_angelwings@urusai.social/117702910536256319",
-      "url": "https://mastodon.social/@ami_angelwings@urusai.social/117702910536256319",
-      "handle": "ami_angelwings@urusai.social",
-      "name": "Ami Angelwings",
-      "text": "#QuestionOfTheDay in your opinion, what* are people too negative on in a hobby/interest/series/genre/etc you like? (please include what you're talking about, which series, genre, etc) *This can include creators, characters, concepts, etc #hobby #coding #gaming #ttrpg #ccgs #anime #manga #videogames #comics #superheroes #books #scifi #romance #fantasy #musicals #TV #television #music #movies #film #art #history #science",
-      "createdAt": "2026-11-30T01:57:56.000Z",
-      "likes": 4,
-      "replies": 3,
-      "group": "broadPlaying",
-      "query": "videogames",
-      "score": 7,
-      "question": true,
-      "heated": false,
-      "isReply": false,
-      "origin": "https://urusai.social/@ami_angelwings/117702910029380844",
-      "media": null,
-      "firstSeen": "2026-11-30T08:03:02.758Z"
-    },
     "https://mastodon.social/@lusogeek/117702434538157147": {
       "uri": "https://mastodon.social/@lusogeek/117702434538157147",
       "url": "https://mastodon.social/@lusogeek/117702434538157147",
@@ -543,25 +432,6 @@
       "question": false,
       "heated": false,
       "isReply": false,
-      "media": null,
-      "firstSeen": "2026-11-30T08:03:02.758Z"
-    },
-    "https://mastodon.social/@ombre@mastodon.art/117702100363763064": {
-      "uri": "https://mastodon.social/@ombre@mastodon.art/117702100363763064",
-      "url": "https://mastodon.social/@ombre@mastodon.art/117702100363763064",
-      "handle": "ombre@mastodon.art",
-      "name": "Ombre's Web Log",
-      "text": "Anyway, other than the blinding colour choice that I managed to stomach, I think the games weakness lay in the gamedesign mostly. First, it's going in every direction. Sure you have to transcribe a language, but you also have to solve puzzle (no biggie) and also to use stealth and not get caught by bad guys (??). But the main issue I had was with the notebook for the languages glyphs. #videogames #ChantsOfSenaar #review",
-      "createdAt": "2026-11-29T22:32:01.000Z",
-      "likes": 0,
-      "replies": 1,
-      "group": "broadPlaying",
-      "query": "videogames",
-      "score": 7,
-      "question": true,
-      "heated": false,
-      "isReply": true,
-      "origin": "https://mastodon.art/@ombre/117702100327446112",
       "media": null,
       "firstSeen": "2026-11-30T08:03:02.758Z"
     },
@@ -581,42 +451,6 @@
       "heated": false,
       "isReply": false,
       "media": "image: Screenshot of Persona 3 Reload for PlayStation 5. Platinum trophy.",
-      "firstSeen": "2026-11-30T08:03:02.758Z"
-    },
-    "https://mastodon.social/@pashfordmurano/117703860055003143": {
-      "uri": "https://mastodon.social/@pashfordmurano/117703860055003143",
-      "url": "https://mastodon.social/@pashfordmurano/117703860055003143",
-      "handle": "pashfordmurano@mastodon.social",
-      "name": "Pashford Murano",
-      "text": "GTA VI: Are Lucia And Jason's Relationship Dynamics The Modern Day Gaming Equivalent Of Regenerating Shields? (Video companion) #gaming #design #philosophy #gta #relationships",
-      "createdAt": "2026-11-30T05:59:32.432Z",
-      "likes": 0,
-      "replies": 0,
-      "group": "broadPlaying",
-      "query": "gaming",
-      "score": 6,
-      "question": true,
-      "heated": false,
-      "isReply": false,
-      "media": "video, no description",
-      "firstSeen": "2026-11-30T08:03:02.758Z"
-    },
-    "https://mastodon.social/@Aerialslayer/117703583556487308": {
-      "uri": "https://mastodon.social/@Aerialslayer/117703583556487308",
-      "url": "https://mastodon.social/@Aerialslayer/117703583556487308",
-      "handle": "Aerialslayer@mastodon.social",
-      "name": "Aerialslayer",
-      "text": "What game had the best first 10 minutes? #Gaming",
-      "createdAt": "2026-11-30T04:49:13.389Z",
-      "likes": 0,
-      "replies": 0,
-      "group": "broadPlaying",
-      "query": "gaming",
-      "score": 8,
-      "question": true,
-      "heated": false,
-      "isReply": false,
-      "media": null,
       "firstSeen": "2026-11-30T08:03:02.758Z"
     }
   }

@@ -1,12 +1,12 @@
 {
   "cursor": 0,
   "next": {
-    "childhood": 6,
-    "classicPC": 6,
+    "childhood": 4,
+    "classicPC": 4,
     "holdUp": 3,
     "gogOld": 3,
     "nostalgia": 3,
-    "askRetro": 3,
+    "askRetro": 2,
     "retroBuying": 5,
     "retroPlaying": 5,
     "retroAsk": 5,
@@ -14,113 +14,113 @@
   },
   "sources": {
     "childhood": {
-      "runs": 615,
-      "posts": 18204,
-      "fit": 5259,
+      "runs": 620,
+      "posts": 18318,
+      "fit": 5303,
       "last": {
-        "posts": 26,
+        "posts": 6,
         "fit": 2,
-        "at": "2026-11-30T08:04:27.996Z"
+        "at": "2026-11-30T08:10:19.861Z"
       }
     },
     "classicPC": {
-      "runs": 615,
-      "posts": 6964,
-      "fit": 2640,
+      "runs": 620,
+      "posts": 7001,
+      "fit": 2657,
       "last": {
-        "posts": 12,
-        "fit": 7,
-        "at": "2026-11-30T08:04:27.996Z"
+        "posts": 8,
+        "fit": 1,
+        "at": "2026-11-30T08:10:19.861Z"
       }
     },
     "holdUp": {
-      "runs": 369,
-      "posts": 521,
-      "fit": 93,
+      "runs": 372,
+      "posts": 523,
+      "fit": 94,
       "last": {
         "posts": 0,
         "fit": 0,
-        "at": "2026-11-30T08:04:27.996Z"
+        "at": "2026-11-30T08:10:19.861Z"
       }
     },
     "gogOld": {
-      "runs": 369,
-      "posts": 3725,
-      "fit": 1102,
+      "runs": 372,
+      "posts": 3743,
+      "fit": 1105,
       "last": {
         "posts": 1,
         "fit": 0,
-        "at": "2026-11-30T08:04:27.996Z"
+        "at": "2026-11-30T08:10:19.861Z"
       }
     },
     "nostalgia": {
-      "runs": 369,
-      "posts": 4273,
-      "fit": 908,
+      "runs": 372,
+      "posts": 4293,
+      "fit": 911,
       "last": {
         "posts": 5,
         "fit": 1,
-        "at": "2026-11-30T08:04:27.996Z"
+        "at": "2026-11-30T08:10:19.861Z"
       }
     },
     "askRetro": {
-      "runs": 615,
-      "posts": 2039,
-      "fit": 504,
+      "runs": 620,
+      "posts": 2050,
+      "fit": 507,
       "last": {
-        "posts": 7,
+        "posts": 5,
         "fit": 1,
-        "at": "2026-11-30T08:04:27.996Z"
+        "at": "2026-11-30T08:10:19.861Z"
       }
     },
     "retroBuying": {
-      "runs": 615,
-      "posts": 2439,
-      "fit": 913,
+      "runs": 620,
+      "posts": 2449,
+      "fit": 916,
       "last": {
         "posts": 0,
         "fit": 0,
-        "at": "2026-11-30T08:04:27.996Z"
+        "at": "2026-11-30T08:10:19.861Z"
       }
     },
     "retroPlaying": {
-      "runs": 615,
-      "posts": 5705,
-      "fit": 1107,
+      "runs": 620,
+      "posts": 5747,
+      "fit": 1110,
       "last": {
         "posts": 0,
         "fit": 0,
-        "at": "2026-11-30T08:04:27.996Z"
+        "at": "2026-11-30T08:10:19.861Z"
       }
     },
     "retroAsk": {
-      "runs": 615,
-      "posts": 436,
-      "fit": 120,
+      "runs": 620,
+      "posts": 438,
+      "fit": 121,
       "last": {
         "posts": 0,
         "fit": 0,
-        "at": "2026-11-30T08:04:27.996Z"
+        "at": "2026-11-30T08:10:19.861Z"
       }
     },
     "retroTalk": {
-      "runs": 615,
-      "posts": 3868,
-      "fit": 995,
+      "runs": 620,
+      "posts": 3902,
+      "fit": 1003,
       "last": {
         "posts": 24,
         "fit": 6,
-        "at": "2026-11-30T08:04:27.996Z"
+        "at": "2026-11-30T08:10:19.861Z"
       }
     },
     "retroFeed": {
-      "runs": 123,
-      "posts": 12106,
-      "fit": 502,
+      "runs": 124,
+      "posts": 12205,
+      "fit": 505,
       "last": {
         "posts": 99,
-        "fit": 4,
-        "at": "2026-11-30T08:04:27.996Z"
+        "fit": 3,
+        "at": "2026-11-30T08:10:19.861Z"
       }
     }
   },
@@ -159,24 +159,6 @@
       "heated": false,
       "isReply": false,
       "media": "image, no description",
-      "firstSeen": "2026-11-29T07:20:16.277Z"
-    },
-    "at://did:plc:aguuva4kn5jovl3hgqdvmswk/app.bsky.feed.post/3n3gd7pg7fk2v": {
-      "uri": "at://did:plc:aguuva4kn5jovl3hgqdvmswk/app.bsky.feed.post/3n3gd7pg7fk2v",
-      "url": "https://bsky.app/profile/andymboyle.bsky.social/post/3n3gd7pg7fk2v",
-      "handle": "andymboyle.bsky.social",
-      "name": "Andy Boyle",
-      "text": "“who could we get to play mario in the first live action film based on a video game?”",
-      "createdAt": "2026-11-29T03:57:38.885Z",
-      "likes": 2,
-      "replies": 0,
-      "group": "childhood",
-      "query": "first video game",
-      "score": 8,
-      "question": true,
-      "heated": false,
-      "isReply": false,
-      "media": "quotes @jacmacandsneeze.bsky.social: BOB HOSKINS????",
       "firstSeen": "2026-11-29T07:20:16.277Z"
     },
     "at://did:plc:2ygh4m6khjpp7s4lhu72jtr6/app.bsky.feed.post/3n3gd27wxvk26": {
@@ -278,9 +260,9 @@
       "createdAt": "2026-11-29T06:24:24.050Z",
       "likes": 0,
       "replies": 0,
-      "group": "childhood",
+      "group": "retroTalk",
       "query": "first pc game",
-      "score": 6,
+      "score": 4,
       "question": false,
       "heated": false,
       "isReply": true,
@@ -296,9 +278,9 @@
       "createdAt": "2026-11-29T03:51:21.497Z",
       "likes": 1,
       "replies": 0,
-      "group": "childhood",
+      "group": "retroTalk",
       "query": "first pc game",
-      "score": 7,
+      "score": 5,
       "question": false,
       "heated": false,
       "isReply": false,
@@ -330,7 +312,7 @@
       "name": "Photographotter",
       "text": "When I first started playing PC games (when I was like, six years old), I thought the graphics settings could just keep going up infinitely but the developers put a limit on it because they thought the computers couldn't run it past a certain point",
       "createdAt": "2026-11-29T02:54:32.146Z",
-      "likes": 5,
+      "likes": 6,
       "replies": 1,
       "group": "classicPC",
       "query": "old pc games",
@@ -818,9 +800,9 @@
       "createdAt": "2026-11-29T15:56:53.223Z",
       "likes": 0,
       "replies": 0,
-      "group": "childhood",
+      "group": "retroTalk",
       "query": "first pc game",
-      "score": 6,
+      "score": 4,
       "question": false,
       "heated": false,
       "isReply": false,
@@ -836,9 +818,9 @@
       "createdAt": "2026-11-29T10:06:57.000Z",
       "likes": 1,
       "replies": 0,
-      "group": "childhood",
+      "group": "retroTalk",
       "query": "first pc game",
-      "score": 7,
+      "score": 5,
       "question": false,
       "heated": false,
       "isReply": false,
@@ -926,9 +908,9 @@
       "createdAt": "2026-11-29T18:05:54.409Z",
       "likes": 3,
       "replies": 1,
-      "group": "childhood",
+      "group": "retroTalk",
       "query": "first pc game",
-      "score": 5,
+      "score": 3,
       "question": false,
       "heated": false,
       "isReply": false,
@@ -1169,24 +1151,6 @@
       "media": null,
       "firstSeen": "2026-11-29T20:29:11.336Z"
     },
-    "at://did:plc:7kxkjce2uzhbflvzwvlpc5nf/app.bsky.feed.post/3n3hp4ktyq22a": {
-      "uri": "at://did:plc:7kxkjce2uzhbflvzwvlpc5nf/app.bsky.feed.post/3n3hp4ktyq22a",
-      "url": "https://bsky.app/profile/retrocoucharcade.bsky.social/post/3n3hp4ktyq22a",
-      "handle": "retrocoucharcade.bsky.social",
-      "name": "Retro Couch Arcade",
-      "text": "Did you know Super Mario Bros. 3 wasn't a real adventure—it was actually a giant stage play? From the opening red curtain to the platforms bolted onto the painted sky, Nintendo hid theater clues in every level—and Shigeru Miyamoto officially confirmed it! #NES #MARIO #SUPERMARIOBROS3 #RETROGAMING",
-      "createdAt": "2026-11-29T17:03:18.073Z",
-      "likes": 1,
-      "replies": 0,
-      "group": "retroFeed",
-      "query": "feed",
-      "score": 8,
-      "question": true,
-      "heated": false,
-      "isReply": false,
-      "media": "video, no description",
-      "firstSeen": "2026-11-29T20:29:11.336Z"
-    },
     "at://did:plc:lgokl25hax3pvnewtezhsc55/app.bsky.feed.post/3n3hrg5dc3c2e": {
       "uri": "at://did:plc:lgokl25hax3pvnewtezhsc55/app.bsky.feed.post/3n3hrg5dc3c2e",
       "url": "https://bsky.app/profile/strikeraid.bsky.social/post/3n3hrg5dc3c2e",
@@ -1385,24 +1349,6 @@
       "media": null,
       "firstSeen": "2026-11-30T08:04:27.996Z"
     },
-    "at://did:plc:gvhdoufrb35lkdqq2d32ftbd/app.bsky.feed.post/3n3iqh5j7kk2b": {
-      "uri": "at://did:plc:gvhdoufrb35lkdqq2d32ftbd/app.bsky.feed.post/3n3iqh5j7kk2b",
-      "url": "https://bsky.app/profile/slye.bsky.social/post/3n3iqh5j7kk2b",
-      "handle": "slye.bsky.social",
-      "name": "Christopher Slye",
-      "text": "I remember playing this as a kid in the ’70s on what must have been one of the first Pong cabinets... at the Pizza Galley on Fremont Avenue in Sunnyvale (not far from Atari’s headquarters). It was the first video game I had ever seen in my life.",
-      "createdAt": "2026-11-30T02:59:46.665Z",
-      "likes": 1,
-      "replies": 0,
-      "group": "childhood",
-      "query": "first video game",
-      "score": 9,
-      "question": true,
-      "heated": false,
-      "isReply": false,
-      "media": "quotes @beatgrrrl.bsky.social: November 29, 1972: Atari releases PONG. The game was originally developed by Allan Alcorn.",
-      "firstSeen": "2026-11-30T08:04:27.996Z"
-    },
     "at://did:plc:kqeudc2c2xqfqurzkwbvyki5/app.bsky.feed.post/3n3iplgqkt222": {
       "uri": "at://did:plc:kqeudc2c2xqfqurzkwbvyki5/app.bsky.feed.post/3n3iplgqkt222",
       "url": "https://bsky.app/profile/tyketyke.bsky.social/post/3n3iplgqkt222",
@@ -1437,24 +1383,6 @@
       "heated": false,
       "isReply": false,
       "media": "3 images, no description",
-      "firstSeen": "2026-11-30T08:04:27.996Z"
-    },
-    "at://did:plc:wdihf4j6nvxvl4djzkegign4/app.bsky.feed.post/3n3incac5us24": {
-      "uri": "at://did:plc:wdihf4j6nvxvl4djzkegign4/app.bsky.feed.post/3n3incac5us24",
-      "url": "https://bsky.app/profile/sprkldogz.bsky.social/post/3n3incac5us24",
-      "handle": "sprkldogz.bsky.social",
-      "name": "JUNO ΘΔ🏳️‍⚧️🔜MFF",
-      "text": "was game crazy the video game branch attached to hollywood videos? I miss my local hollywood video dearly, and family video. if i recall, that game store was where I got my first ever Video Games",
-      "createdAt": "2026-11-30T02:03:20.584Z",
-      "likes": 4,
-      "replies": 0,
-      "group": "childhood",
-      "query": "first video game",
-      "score": 8,
-      "question": true,
-      "heated": false,
-      "isReply": true,
-      "media": null,
       "firstSeen": "2026-11-30T08:04:27.996Z"
     },
     "at://did:plc:nlhxlbcoipbiz5r7yenubgf5/app.bsky.feed.post/3n3in2guev226": {
@@ -1673,24 +1601,6 @@
       "media": "image: Spacewar!; quotes @atariarchive.org: Apparently 8 years ago @philsalv.bsky.social and I met up for the first time to check out the Spacewar! Reunion at the American History Mus…",
       "firstSeen": "2026-11-30T08:04:27.996Z"
     },
-    "at://did:plc:626o4zei76dflpkiytxmejvy/app.bsky.feed.post/3n3i3tj6jxk26": {
-      "uri": "at://did:plc:626o4zei76dflpkiytxmejvy/app.bsky.feed.post/3n3i3tj6jxk26",
-      "url": "https://bsky.app/profile/frankitheb.bsky.social/post/3n3i3tj6jxk26",
-      "handle": "frankitheb.bsky.social",
-      "name": "Franki Butler",
-      "text": "Single first person *and* present tense feels like a first-person shooter (kisser? banger?) video game. Which can work, but most folks just aren't working on a level of intensity that warrants that.",
-      "createdAt": "2026-11-29T20:50:52.974Z",
-      "likes": 1,
-      "replies": 1,
-      "group": "childhood",
-      "query": "first video game",
-      "score": 8,
-      "question": true,
-      "heated": false,
-      "isReply": true,
-      "media": null,
-      "firstSeen": "2026-11-30T08:04:27.996Z"
-    },
     "at://did:plc:qsysvwpwxtwf7ojr3kyeldnt/app.bsky.feed.post/3n3hzqat5bc26": {
       "uri": "at://did:plc:qsysvwpwxtwf7ojr3kyeldnt/app.bsky.feed.post/3n3hzqat5bc26",
       "url": "https://bsky.app/profile/ginpu.ing/post/3n3hzqat5bc26",
@@ -1862,9 +1772,9 @@
       "createdAt": "2026-11-29T22:35:29.695Z",
       "likes": 2,
       "replies": 0,
-      "group": "childhood",
+      "group": "retroTalk",
       "query": "first pc game",
-      "score": 7,
+      "score": 5,
       "question": false,
       "heated": false,
       "isReply": true,
@@ -1979,24 +1889,6 @@
       "media": "image: Final Fantasy VII logo in front of an overhead view of the city, Midgar. The Nintendo banner is placed on the bottom left.",
       "firstSeen": "2026-11-30T08:04:27.996Z"
     },
-    "at://did:plc:i2q5fbrufmh3ozm47fzsfons/app.bsky.feed.post/3n3iziljs722o": {
-      "uri": "at://did:plc:i2q5fbrufmh3ozm47fzsfons/app.bsky.feed.post/3n3iziljs722o",
-      "url": "https://bsky.app/profile/bugscuttle.bsky.social/post/3n3iziljs722o",
-      "handle": "bugscuttle.bsky.social",
-      "name": "Call me Joe, (or Joe Pasha if you please...)",
-      "text": "I know that struggle, amigo. For me it was old games and beloved books that had to go when I moved house. Worse, I had to sell them at 10 cents on the dollar to a militaria bookstore. The good thing? It taught me to not put so much of myself into what I had. But that's me, and it was 26 years ago.",
-      "createdAt": "2026-11-30T05:41:38.597Z",
-      "likes": 0,
-      "replies": 0,
-      "group": "gogOld",
-      "query": "good old games",
-      "score": 9,
-      "question": true,
-      "heated": false,
-      "isReply": true,
-      "media": null,
-      "firstSeen": "2026-11-30T08:04:27.996Z"
-    },
     "at://did:plc:43i4etn4gz3dxspeguq2f3g4/app.bsky.feed.post/3n3ido46rtc2a": {
       "uri": "at://did:plc:43i4etn4gz3dxspeguq2f3g4/app.bsky.feed.post/3n3ido46rtc2a",
       "url": "https://bsky.app/profile/dragonknightertv.bsky.social/post/3n3ido46rtc2a",
@@ -2009,24 +1901,6 @@
       "group": "gogOld",
       "query": "good old games",
       "score": 4,
-      "question": false,
-      "heated": false,
-      "isReply": true,
-      "media": null,
-      "firstSeen": "2026-11-30T08:04:27.996Z"
-    },
-    "at://did:plc:cxxf3kaudcz2kzyivgga3ib7/app.bsky.feed.post/3n3iu4mujok26": {
-      "uri": "at://did:plc:cxxf3kaudcz2kzyivgga3ib7/app.bsky.feed.post/3n3iu4mujok26",
-      "url": "https://bsky.app/profile/funybuny.bsky.social/post/3n3iu4mujok26",
-      "handle": "funybuny.bsky.social",
-      "name": "autumb",
-      "text": "i have a very singular nostalgia for this series. i knew basically nothing about the game except that i had heard lost painting before and that had become one of my favorite video game songs ever and getting to slowly discover the rest of the game was such a joy",
-      "createdAt": "2026-11-30T04:05:28.635Z",
-      "likes": 1,
-      "replies": 0,
-      "group": "nostalgia",
-      "query": "nostalgia video game",
-      "score": 7,
       "question": false,
       "heated": false,
       "isReply": true,
@@ -2213,24 +2087,6 @@
       "media": null,
       "firstSeen": "2026-11-30T08:04:27.996Z"
     },
-    "at://did:plc:h45npzawmwlb4xcqqxk6fiec/app.bsky.feed.post/3n3ixp5ukmw2c": {
-      "uri": "at://did:plc:h45npzawmwlb4xcqqxk6fiec/app.bsky.feed.post/3n3ixp5ukmw2c",
-      "url": "https://bsky.app/profile/acarsdrama.bsky.social/post/3n3ixp5ukmw2c",
-      "handle": "acarsdrama.bsky.social",
-      "name": "ACARS Drama",
-      "text": "Air to Ground Message: HELLLOOOO FAM, INBOUND AND EMPTY, WE WILL HAVE TO BE THE,NES TO DISARM THE DOORS, SO MIGHT NEED A MIN Area: Cleveland, OH, USA Type: Airbus A321 A: #a47e1bfab7f F: #fe6137ec77e",
-      "createdAt": "2026-11-30T05:09:31.000Z",
-      "likes": 11,
-      "replies": 1,
-      "group": "retroFeed",
-      "query": "feed",
-      "score": 7,
-      "question": true,
-      "heated": false,
-      "isReply": false,
-      "media": null,
-      "firstSeen": "2026-11-30T08:04:27.996Z"
-    },
     "at://did:plc:gs6n5fesis6kpgdssaby6jbw/app.bsky.feed.post/3n3iu3eak322o": {
       "uri": "at://did:plc:gs6n5fesis6kpgdssaby6jbw/app.bsky.feed.post/3n3iu3eak322o",
       "url": "https://bsky.app/profile/fiaura.bsky.social/post/3n3iu3eak322o",
@@ -2248,6 +2104,168 @@
       "isReply": false,
       "media": "image, no description",
       "firstSeen": "2026-11-30T08:04:27.996Z"
+    },
+    "at://did:plc:sx3d24yckutfkcvya26bh6si/app.bsky.feed.post/3n3jbaw7eq227": {
+      "uri": "at://did:plc:sx3d24yckutfkcvya26bh6si/app.bsky.feed.post/3n3jbaw7eq227",
+      "url": "https://bsky.app/profile/cellycharms.bsky.social/post/3n3jbaw7eq227",
+      "handle": "cellycharms.bsky.social",
+      "name": "🐮Celly☆Charms🧚‍♀️ || Slime Arc",
+      "text": "Gonna work on a new sprite sheet for a PC remake of a classic NES game keep an eye out, I wanna have it ready by the time OoT is done",
+      "createdAt": "2026-11-30T08:00:31.289Z",
+      "likes": 5,
+      "replies": 1,
+      "group": "classicPC",
+      "query": "classic pc game",
+      "score": 8,
+      "question": false,
+      "heated": false,
+      "isReply": false,
+      "media": null,
+      "firstSeen": "2026-11-30T08:10:19.861Z"
+    },
+    "at://did:plc:au3ljswyrfhucnfdjlaohb7o/app.bsky.feed.post/3n3j3ec5so22j": {
+      "uri": "at://did:plc:au3ljswyrfhucnfdjlaohb7o/app.bsky.feed.post/3n3j3ec5so22j",
+      "url": "https://bsky.app/profile/sharpie.zone/post/3n3j3ec5so22j",
+      "handle": "sharpie.zone",
+      "name": "Punished Sharpie - a skunk denied her Posts 🔜FWA",
+      "text": "107. DOOM (SNES) (1995) - B I can't be too mean to this version, even if I'm probably not gonna play it again for the forseeable future. It's kind of insane they got this much of Doom onto the SNES, WITHOUT access to the source code. no circlestrafing completely changes the feel of the game.",
+      "createdAt": "2026-11-30T06:15:02.029Z",
+      "likes": 0,
+      "replies": 0,
+      "group": "classicPC",
+      "query": "classic pc game",
+      "score": 5,
+      "question": false,
+      "heated": false,
+      "isReply": true,
+      "media": "2 images: the super nes box art for doom a somewhat awkward rearranging of the classic pc box art, featuring doomguy on the left and some of the various demons moved all… / a screenshot of doom on super nintendo. that splotchy mass of red and black pixels is a shotgunner. it only gets worse the further away they are.",
+      "firstSeen": "2026-11-30T08:10:19.861Z"
+    },
+    "at://did:plc:vghjbvegp4or76aywxhyipi7/app.bsky.feed.post/3n3j2op62mt25": {
+      "uri": "at://did:plc:vghjbvegp4or76aywxhyipi7/app.bsky.feed.post/3n3j2op62mt25",
+      "url": "https://bsky.app/profile/checkpointretro.bsky.social/post/3n3j2op62mt25",
+      "handle": "checkpointretro.bsky.social",
+      "name": "Checkpoint Retro",
+      "text": "ARKAN: After Hours Arcade takes classic paddle-and-ball play through 11 themed worlds, each with its own mechanics and boss. The PC/Steam game is planned to include 99 stages. #ARKAN #PC checkpointretro.org/en/news/arka...",
+      "createdAt": "2026-11-30T06:02:57.126Z",
+      "likes": 0,
+      "replies": 0,
+      "group": "classicPC",
+      "query": "classic pc game",
+      "score": 7,
+      "question": false,
+      "heated": false,
+      "isReply": false,
+      "media": "image: ARKAN: After Hours Arcade takes classic paddle-and-ball play through 11 themed worlds, each with its own mechanics and boss. The PC/Steam game is planned to in…",
+      "firstSeen": "2026-11-30T08:10:19.861Z"
+    },
+    "at://did:plc:m2yuqynl2cttvi4k5453yegh/app.bsky.feed.post/3n3i3bisz2hd2": {
+      "uri": "at://did:plc:m2yuqynl2cttvi4k5453yegh/app.bsky.feed.post/3n3i3bisz2hd2",
+      "url": "https://bsky.app/profile/feed.igeek.gamer-geek-news.com.ap.brid.gy/post/3n3i3bisz2hd2",
+      "handle": "feed.igeek.gamer-geek-news.com.ap.brid.gy",
+      "name": "input",
+      "text": "📰 **Command & Conquer - Westwood's hit strategy game for the Atari ST looks rather impressive in this 1.0 release!** Well this is incredible news, as indyjo has brought the classic real-time PC strategy game Command & Conquer over to the Atari ST home computer. This previously announced project […]",
+      "createdAt": "2026-11-29T20:40:44.000Z",
+      "likes": 0,
+      "replies": 0,
+      "group": "classicPC",
+      "query": "classic pc game",
+      "score": 6,
+      "question": false,
+      "heated": false,
+      "isReply": false,
+      "media": "link card: Original post on igeek.gamer-geek-news.com",
+      "firstSeen": "2026-11-30T08:10:19.861Z"
+    },
+    "at://did:plc:dbsemphlfror4bbpa22d2rkz/app.bsky.feed.post/3n3j57zrbxs2w": {
+      "uri": "at://did:plc:dbsemphlfror4bbpa22d2rkz/app.bsky.feed.post/3n3j57zrbxs2w",
+      "url": "https://bsky.app/profile/edrybicki.bsky.social/post/3n3j57zrbxs2w",
+      "handle": "edrybicki.bsky.social",
+      "name": "Ed Rybicki 🇿🇲🇿🇦🇬🇧🍷🚀",
+      "text": "SHOWING them?! We had the PC games! Really cool 😄 I recall looking for 5-yr-old son at a birthday party once, and finding him in a clump of parents, authoritatively saying “Of course, Pluto isn’t really a planet”, and asking “Do you know the difference between a rock and a mineral”? 😳",
+      "createdAt": "2026-11-30T06:48:26.500Z",
+      "likes": 3,
+      "replies": 1,
+      "group": "classicPC",
+      "query": "old pc games",
+      "score": 11,
+      "question": true,
+      "heated": false,
+      "isReply": true,
+      "media": null,
+      "firstSeen": "2026-11-30T08:10:19.861Z"
+    },
+    "at://did:plc:fpj2vmq63kpweqvtrwurvgef/app.bsky.feed.post/3n3igv7zbbc2d": {
+      "uri": "at://did:plc:fpj2vmq63kpweqvtrwurvgef/app.bsky.feed.post/3n3igv7zbbc2d",
+      "url": "https://bsky.app/profile/rebecca012.bsky.social/post/3n3igv7zbbc2d",
+      "handle": "rebecca012.bsky.social",
+      "name": "Rebecca Skinner",
+      "text": "Hey @sharkabytes.bsky.social, not sure if you know about this channel but they talk about video games and hardware from the 80's and 90's. They have a series on PC-98 games for example.",
+      "createdAt": "2026-11-30T00:08:41.634Z",
+      "likes": 4,
+      "replies": 2,
+      "group": "classicPC",
+      "query": "old pc games",
+      "score": 7,
+      "question": false,
+      "heated": false,
+      "isReply": false,
+      "media": "link card: Amaranth (PC-98 Paradise) The Hero Keeps Getting Reborn Into Different Worlds as an 18-Year-Old!",
+      "firstSeen": "2026-11-30T08:10:19.861Z"
+    },
+    "at://did:plc:qo2ki6mbp7mqt2h7neiilovh/app.bsky.feed.post/3n3igug3va22z": {
+      "uri": "at://did:plc:qo2ki6mbp7mqt2h7neiilovh/app.bsky.feed.post/3n3igug3va22z",
+      "url": "https://bsky.app/profile/sullivansims.bsky.social/post/3n3igug3va22z",
+      "handle": "sullivansims.bsky.social",
+      "name": "",
+      "text": "Getting my new PC set up! I have a 2TB SSD preinstalled and have been able to add my 4TB from my old computer. The 1TB is another story and I'll need my BIL's help with that. But Steam auto-detected the installed games from the 4TB, which was a nice surprise.",
+      "createdAt": "2026-11-30T00:08:14.456Z",
+      "likes": 0,
+      "replies": 1,
+      "group": "classicPC",
+      "query": "old pc games",
+      "score": 6,
+      "question": false,
+      "heated": false,
+      "isReply": false,
+      "media": null,
+      "firstSeen": "2026-11-30T08:10:19.861Z"
+    },
+    "at://did:plc:si3sukq4uwprneyf3ssr74lv/app.bsky.feed.post/3n3igpxcki22i": {
+      "uri": "at://did:plc:si3sukq4uwprneyf3ssr74lv/app.bsky.feed.post/3n3igpxcki22i",
+      "url": "https://bsky.app/profile/raiganburns.bsky.social/post/3n3igpxcki22i",
+      "handle": "raiganburns.bsky.social",
+      "name": "Raigan Burns",
+      "text": "I feel like this was the year where I started getting obsessed with freeware, and I definitely didn't play many AAA games (having no consoles and an old PC). I considered MGS, but I only played the demo disc (IIRC it was PS3 era before I really played it). Probably I've forgot something though! :/",
+      "createdAt": "2026-11-30T00:05:44.728Z",
+      "likes": 1,
+      "replies": 0,
+      "group": "classicPC",
+      "query": "old pc games",
+      "score": 7,
+      "question": false,
+      "heated": false,
+      "isReply": true,
+      "media": null,
+      "firstSeen": "2026-11-30T08:10:19.861Z"
+    },
+    "at://did:web:jheya.anaproto.xyz/app.bsky.feed.post/3n3i2zcufgs2z": {
+      "uri": "at://did:web:jheya.anaproto.xyz/app.bsky.feed.post/3n3i2zcufgs2z",
+      "url": "https://bsky.app/profile/boobs.goodgirls.onl/post/3n3i2zcufgs2z",
+      "handle": "boobs.goodgirls.onl",
+      "name": "Boobs™",
+      "text": "i've recently discovered all the devs that are making old console games run on pc; esp the games that studios have refused to remaster/re-release and i've been playing old favs lol",
+      "createdAt": "2026-11-29T20:36:13.935Z",
+      "likes": 1,
+      "replies": 0,
+      "group": "classicPC",
+      "query": "old pc games",
+      "score": 7,
+      "question": false,
+      "heated": false,
+      "isReply": true,
+      "media": null,
+      "firstSeen": "2026-11-30T08:10:19.861Z"
     }
   }
 }

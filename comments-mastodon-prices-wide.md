@@ -1,13 +1,13 @@
 # Comment candidates: mastodon-prices-wide (@saveandplay@mastodon.social)
-Made 2026-11-30T08:03Z. Searched: moreGaming: videogame | moreGaming: gamingcommunity | moreGaming: gamenight | moreGaming: fps | moreGaming: openworld | moreGaming: simulationgames | moreGaming: strategygame | moreGaming: mmorpg | moreAsk: gamehelp | moreAsk: gamingquestion | moreAsk: whatgameshouldiplay | moreAsk: gamingrecommendations | moreAsk: steamrecommendations | moreRetro: retrogaming | moreRetro: retrogames | moreRetro: dosgames | moreRetro: classicgames | moreRetro: oldgames | morePlaying: nowplayinggame | morePlaying: justfinishedgame | morePlaying: gamingtonight | morePlaying: currentlygaming | morePlaying: steamlibrary.
+Made 2026-11-30T08:09Z. Searched: moreGaming: videogame | moreGaming: gamingcommunity | moreGaming: gamenight | moreGaming: fps | moreGaming: openworld | moreGaming: simulationgames | moreGaming: strategygame | moreGaming: mmorpg | moreAsk: gamehelp | moreAsk: gamingquestion | moreAsk: whatgameshouldiplay | moreAsk: gamingrecommendations | moreAsk: steamrecommendations | moreRetro: retrogaming | moreRetro: retrogames | moreRetro: dosgames | moreRetro: classicgames | moreRetro: oldgames | morePlaying: nowplayinggame | morePlaying: justfinishedgame | morePlaying: gamingtonight | morePlaying: currentlygaming | morePlaying: steamlibrary.
 Posts below: 19 + 2 heated. Dropped in this run: bot, shop or studio 79, other language 44, promo (link and hashtags) 19, content warning 2, too old 473, already shown 2, skip word 28, other language (text) 6, not about games 8, console only 13, link post, not a question 1, many links 8, too long 1, profile says no bots or promo 1, low score 2.
 
 ## Posts
-1. @Gamrok@mastodon.social (Thomas Leroy 🍣🐈‍⬛) · 15h · likes 2 · replies 0 · question · moreRetro
+1. @Gamrok@mastodon.social (Thomas Leroy 🍣🐈‍⬛) · 16h · likes 2 · replies 0 · question · moreRetro
    https://mastodon.social/@Gamrok/117700702808972879
    I noticed that the first three issues had the same format as Zak McKracken's. Maybe it was after creating Zak McKracken's newspaper that Lucasfilm Games came up with the idea for The Adventurer magazine? 🧵 2/ #RetroGaming #TheAdventurer #LucasfilmGames #LucasArts #ZakMcKracken @
    [image: The newspaper The National Inquisitor, included in the box set for the game Zak McKracken and The Alien Mindbenders, shown here alongside copies of The Adventu…]
-2. @checkpointretro@mastodon.social (Checkpoint Retro) · 28m · likes 0 · replies 0 · moreRetro
+2. @checkpointretro@mastodon.social (Checkpoint Retro) · 34m · likes 0 · replies 0 · moreRetro
    https://mastodon.social/@checkpointretro/117704240181546976
    Ultracore AGA gameplay runs on the Commodore Amiga 1200 with AGA graphics. A fresh look at indie development for a classic 16-bit computer. Video: Saberman RetroNews / YouTube #Ultracore #Commodore #Amiga #RetroGaming
    [video: Ultracore AGA gameplay runs on the Commodore Amiga 1200 with AGA graphics. A fresh look at indie development for a classic 16-bit computer.]
@@ -48,7 +48,7 @@ Posts below: 19 + 2 heated. Dropped in this run: bot, shop or studio 79, other l
    https://mastodon.social/@vga256@tomodori.net/117697895835905307
    original: https://mastodon.tomodori.net/@vga256/117697893692404759
    every time i go to a local yeg nerd sale meetup, all i can think about is how badly edmonton needs a local playspace where people can hang out and play videogames and chat. #yeg #retrogaming
-12. @Oregon_Pacifist@retro-gaiden.com (Oregon Pacifist) · 5h · likes 3 · replies 1 · moreRetro
+12. @Oregon_Pacifist@retro-gaiden.com (Oregon Pacifist) · 6h · likes 3 · replies 1 · moreRetro
    https://mastodon.social/@Oregon_Pacifist@retro-gaiden.com/117703072794572621
    original: https://retro-gaiden.com/@Oregon_Pacifist/117703071224311550
    :sonicdance2: #RetroGaming #Sonic
