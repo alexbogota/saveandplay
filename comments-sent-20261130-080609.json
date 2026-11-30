@@ -1,0 +1,71 @@
+{
+  "madeAt": "2026-11-30T08:06:09.927Z",
+  "run": "46378809362",
+  "private": false,
+  "entries": [
+    {
+      "block": "prices",
+      "handle": "saveandplay.com",
+      "n": 1,
+      "uri": "at://did:plc:skrgyq7tuqt67oxyxsf3tequ/app.bsky.feed.post/3n3ipdkw2qs2w",
+      "url": "https://bsky.app/profile/ruleslite.bsky.social/post/3n3ipdkw2qs2w",
+      "author": "ruleslite.bsky.social",
+      "text": "Congrats! Hades, Stardew Valley and Vampire Survivors all suit the Deck and short sessions. Each Steam store page shows the game's Deck status too.",
+      "approvedFile": "comments-approved-prices-20261130-080449-20261130-080548.json",
+      "approvedAt": "2026-11-30T08:05:48.931Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-11-30T08:06:11.310Z",
+      "replyUri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n3jbl2gjv22s",
+      "replyUrl": "https://bsky.app/profile/saveandplay.com/post/3n3jbl2gjv22s"
+    },
+    {
+      "block": "cozy",
+      "handle": "cozygame.bsky.social",
+      "n": 1,
+      "uri": "at://did:plc:q522772nqrs7rygmuke26wtt/app.bsky.feed.post/3n3j6qnhk722t",
+      "url": "https://bsky.app/profile/friskecrisps.bsky.social/post/3n3j6qnhk722t",
+      "author": "friskecrisps.bsky.social",
+      "text": "Stormy weather makes the warm indoor parts feel even cozier. Stardew's winter is a good one for that.",
+      "approvedFile": "comments-approved-cozy-20261130-080449-20261130-080549.json",
+      "approvedAt": "2026-11-30T08:05:49.052Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-11-30T08:06:12.691Z",
+      "replyUri": "at://did:plc:hetuk3i3qgtst7ck7zzjszq5/app.bsky.feed.post/3n3jbl3r3zc2i",
+      "replyUrl": "https://bsky.app/profile/cozygame.bsky.social/post/3n3jbl3r3zc2i"
+    },
+    {
+      "block": "retro",
+      "handle": "retrogamedeals.bsky.social",
+      "n": 1,
+      "uri": "at://did:plc:wdihf4j6nvxvl4djzkegign4/app.bsky.feed.post/3n3incac5us24",
+      "url": "https://bsky.app/profile/sprkldogz.bsky.social/post/3n3incac5us24",
+      "author": "sprkldogz.bsky.social",
+      "text": "Yes, Game Crazy was Hollywood Video's game store branch. Great place to find a first game!",
+      "approvedFile": "comments-approved-retro-20261130-080449-20261130-080549.json",
+      "approvedAt": "2026-11-30T08:05:49.145Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-11-30T08:06:13.756Z",
+      "replyUri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n3jbl4rna62p",
+      "replyUrl": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n3jbl4rna62p"
+    },
+    {
+      "block": "retro",
+      "handle": "retrogamedeals.bsky.social",
+      "n": 2,
+      "uri": "at://did:plc:gvhdoufrb35lkdqq2d32ftbd/app.bsky.feed.post/3n3iqh5j7kk2b",
+      "url": "https://bsky.app/profile/slye.bsky.social/post/3n3iqh5j7kk2b",
+      "author": "slye.bsky.social",
+      "text": "What a memory, seeing your first video game in the wild so close to Atari's own headquarters.",
+      "approvedFile": "comments-approved-retro-20261130-080449-20261130-080549.json",
+      "approvedAt": "2026-11-30T08:05:49.145Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-11-30T08:07:59.405Z",
+      "replyUri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n3jbobjrbd2u",
+      "replyUrl": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n3jbobjrbd2u"
+    }
+  ]
+}
