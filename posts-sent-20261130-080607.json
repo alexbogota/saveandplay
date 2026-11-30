@@ -1,0 +1,23 @@
+{
+  "madeAt": "2026-11-30T08:06:07.817Z",
+  "run": "46378805279",
+  "private": false,
+  "entries": [
+    {
+      "key": "prices|2026-11-29|/deals/gog/this-war-of-mine/",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "n": 1,
+      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-11-29",
+      "text": "This War of Mine: -90% at GOG\n$1.99 (was $19.99)\nPrice checked Nov 29. Sale ends Dec 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-11-29\n\n#PCGaming #GameDeals #ThisWarOfMine #VideoGames #DRMFree\nAd",
+      "approvedFile": "posts-approved-20261130-080546.json",
+      "approvedAt": "2026-11-30T08:05:46.109Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-11-30T08:06:09.828Z",
+      "postUri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n3jbkyzmd52o",
+      "postUrl": "https://bsky.app/profile/saveandplay.com/post/3n3jbkyzmd52o",
+      "picture": true
+    }
+  ]
+}
