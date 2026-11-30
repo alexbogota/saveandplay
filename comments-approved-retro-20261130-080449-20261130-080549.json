@@ -1,0 +1,27 @@
+{
+  "account": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-retro-20261130-080449.json",
+  "approvedAt": "2026-11-30T08:05:49.145Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:wdihf4j6nvxvl4djzkegign4/app.bsky.feed.post/3n3incac5us24",
+      "url": "https://bsky.app/profile/sprkldogz.bsky.social/post/3n3incac5us24",
+      "author": "sprkldogz.bsky.social",
+      "context": "was game crazy the video game branch attached to hollywood videos? I miss my local hollywood video dearly, and family video. if i recall, that game store was where I got my first ever Video Games",
+      "text": "Yes, Game Crazy was Hollywood Video's game store branch. Great place to find a first game!",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:gvhdoufrb35lkdqq2d32ftbd/app.bsky.feed.post/3n3iqh5j7kk2b",
+      "url": "https://bsky.app/profile/slye.bsky.social/post/3n3iqh5j7kk2b",
+      "author": "slye.bsky.social",
+      "context": "I remember playing this as a kid in the ’70s on what must have been one of the first Pong cabinets... at the Pizza Galley on Fremont Avenue in Sunnyvale (not far from Atari’s headquarters). It was the first video game I had ever seen in my life.\nquotes @beatgrrrl.bsky.social: November 29, 1972: Atari releases PONG. The game was originally developed by Allan Alcorn.",
+      "text": "What a memory, seeing your first video game in the wild so close to Atari's own headquarters.",
+      "edited": false
+    }
+  ]
+}
