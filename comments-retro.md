@@ -1,46 +1,46 @@
 # Comment candidates: retro (@retrogamedeals.bsky.social)
-Made 2026-11-29T20:29Z. Searched: childhood: played this as a kid game | childhood: first pc game | childhood: childhood game | childhood: game from my childhood | classicPC: retro pc gaming | classicPC: dos game | classicPC: classic pc game | classicPC: old pc games | holdUp: old games hold up | holdUp: aged well game | holdUp: still worth playing old game | gogOld: good old games | gogOld: gog old games | gogOld: old games modern pc | nostalgia: nostalgia video game | nostalgia: nostalgic game | nostalgia: favorite retro game | askRetro: retro games recommend | askRetro: best retro games | askRetro: best old games | askRetro: old game recommend | retroFeed: feed.
-Posts below: 12. Dropped in this run: not about games 67, skip word 41, replies are limited 7, low score 4, already shown 3, too short 7, promo (link and hashtags) 3, bot, shop or studio 10, other language (text) 7, too many hashtags 5, already answered 1, other language 27, not a question 24, adult or graphic label 2, many links 1, earlier finds: low score 1.
+Made 2026-11-30T08:04Z. Searched: childhood: childhood favorite game | childhood: games from my childhood | childhood: first video game | childhood: played this as a kid game | classicPC: dos games | classicPC: classic pc games | classicPC: old pc game | classicPC: retro pc gaming | holdUp: old games hold up | holdUp: aged well game | holdUp: still worth playing old game | gogOld: good old games | gogOld: gog old games | gogOld: old games modern pc | nostalgia: nostalgia video game | nostalgia: nostalgic game | nostalgia: favorite retro game | askRetro: retro game recommendations | askRetro: old games recommend | askRetro: retro games recommend | askRetro: best retro games | retroFeed: feed.
+Posts below: 12. Dropped in this run: not about games 49, bot, shop or studio 17, already answered 1, skip word 52, replies are limited 11, low score 17, too short 5, promo (link and hashtags) 6, too many hashtags 6, already shown 4, empty 2, not a question 25, other language 22, other language (text) 14.
 
 ## Posts
-1. @retrocoucharcade.bsky.social (Retro Couch Arcade) · 3h · likes 1 · replies 0 · question · retroFeed
+1. @bugscuttle.bsky.social (Call me Joe, (or Joe Pasha if you please) · 2h · likes 0 · replies 0 · question · gogOld
+   https://bsky.app/profile/bugscuttle.bsky.social/post/3n3iziljs722o
+   I know that struggle, amigo. For me it was old games and beloved books that had to go when I moved house. Worse, I had to sell them at 10 cents on the dollar to a militaria bookstore. The good thing? It taught me to not put so much of myself into what I had. But that's me, and it
+2. @slye.bsky.social (Christopher Slye) · 5h · likes 1 · replies 0 · question · childhood
+   https://bsky.app/profile/slye.bsky.social/post/3n3iqh5j7kk2b
+   I remember playing this as a kid in the ’70s on what must have been one of the first Pong cabinets... at the Pizza Galley on Fremont Avenue in Sunnyvale (not far from Atari’s headquarters). It was the first video game I had ever seen in my life.
+   [quotes @beatgrrrl.bsky.social: November 29, 1972: Atari releases PONG. The game was originally developed by Allan Alcorn.]
+3. @sprkldogz.bsky.social (JUNO ΘΔ🏳️‍⚧️🔜MFF) · 6h · likes 4 · replies 0 · question · childhood
+   https://bsky.app/profile/sprkldogz.bsky.social/post/3n3incac5us24
+   was game crazy the video game branch attached to hollywood videos? I miss my local hollywood video dearly, and family video. if i recall, that game store was where I got my first ever Video Games
+4. @frankitheb.bsky.social (Franki Butler) · 11h · likes 1 · replies 1 · question · childhood
+   https://bsky.app/profile/frankitheb.bsky.social/post/3n3i3tj6jxk26
+   Single first person *and* present tense feels like a first-person shooter (kisser? banger?) video game. Which can work, but most folks just aren't working on a level of intensity that warrants that.
+5. @retrocoucharcade.bsky.social (Retro Couch Arcade) · 15h · likes 1 · replies 0 · question · retroFeed
    https://bsky.app/profile/retrocoucharcade.bsky.social/post/3n3hp4ktyq22a
    Did you know Super Mario Bros. 3 wasn't a real adventure—it was actually a giant stage play? From the opening red curtain to the platforms bolted onto the painted sky, Nintendo hid theater clues in every level—and Shigeru Miyamoto officially confirmed it! #NES #MARIO #SUPERMARIOB
    [video, no description]
-2. @honksnooze.moe.observer (aubey 🀄) · 1h · likes 3 · replies 1 · classicPC
-   https://bsky.app/profile/honksnooze.moe.observer/post/3n3hwver4t22k
-   sorry for posting more about monster hunter dos things almost no one here cares about but the way I see other people talk about the gunlance in this game is still insane to me
-3. @thundalarchsys.bsky.social (Thundal Archsys) · 3h · likes 0 · replies 2 · question · retroFeed
-   https://bsky.app/profile/thundalarchsys.bsky.social/post/3n3hqw2fous2n
-   Another question in the retrogaming field, and feel free to pass it on: What are some of the shortest tracks you can really dig? I can think of a ton of short clips that kill me (Castlequest, esp swimming), but there are a few I really fucking love (Ys {NES/fc} - Mountain).
-4. @kikoskia.bsky.social (Kikoskia) · 3h · likes 2 · replies 1 · classicPC
-   https://bsky.app/profile/kikoskia.bsky.social/post/3n3hpsyni6226
-   So people... we have a conumdrum. For the M&M 1 streams there are two versions of the game we can play: 1) The MS-DOS version is an 80s RPG with all the graphical fidelity of that and no music. It DOES, however, allow you to export your party from that game to the sequel.
-5. @maireadthepirate.bsky.social (Mai) · 4h · likes 1 · replies 0 · classicPC
-   https://bsky.app/profile/maireadthepirate.bsky.social/post/3n3hlursdvc2c
-   I've just noticed the Mario is Missing! game in the cabinet! I only played that and SimCity on MS-DOS
-6. @amazingchrisgodbey.bsky.social (The Amazing Chris Godbey!™) · 5h · likes 6 · replies 1 · classicPC
-   https://bsky.app/profile/amazingchrisgodbey.bsky.social/post/3n3hjmaztzk2d
-   The beginning of my favorite PC game series. It's not my favorite entry, but it's still top tier stuff. Absolute classic.
-   [quotes @90scompgamesboxart.bsky.social: The Secret of Monkey Island (1990)]
-7. @amazingchrisgodbey.bsky.social (The Amazing Chris Godbey!™) · 5h · likes 1 · replies 0 · classicPC
-   https://bsky.app/profile/amazingchrisgodbey.bsky.social/post/3n3hjk3ws4k2d
-   The start of my favorite PC game franchise! I prefer the second and third entries, myself, but there's no denying that the original is an absolute classic in every sense. (Actually, they're all good, aside from the fourth one)
-8. @andymboyle.bsky.social (Andy Boyle) · 17h · likes 2 · replies 0 · question · childhood
+6. @andymboyle.bsky.social (Andy Boyle) · 28h · likes 2 · replies 0 · question · childhood
    https://bsky.app/profile/andymboyle.bsky.social/post/3n3gd7pg7fk2v
    “who could we get to play mario in the first live action film based on a video game?”
    [quotes @jacmacandsneeze.bsky.social: BOB HOSKINS????]
-9. @eiliakins.bsky.social (Eiliakins) · 27h · likes 8 · replies 1 · question · childhood
-   https://bsky.app/profile/eiliakins.bsky.social/post/3n3faa7qrvk26
-   First one if my first DA upload... It was for an art contest that Nintendo of Finland hosted in 2008-ish. The theme was "Me as a video game character". Did I draw a lot of dragons? Nope. But I wanted to try anyways! Then that butterfly was my avatar for years, lol. So maybe I was
-   [image: A drawing of a blue dragon with a yellow mane and small, red wings drawn with coloured pencil. The dragon sticks out its tongue at a pink-and-blue butterfly. T…]
-10. @violettay.bsky.social (tay 🌈✨💖) · 29h · likes 1 · replies 1 · question · childhood
-   https://bsky.app/profile/violettay.bsky.social/post/3n3f2hajzgs26
-   that’s so cute 🥺 i got a tattoo of my first video game (spyro) and i remember asking my mom to help me with the harder levels and she couldn’t lol
-11. @nintendometro.bsky.social (Nintendo Metro) · 3h · likes 12 · replies 1 · question · retroFeed
-   https://bsky.app/profile/nintendometro.bsky.social/post/3n3hs3554pn2m
-   Were you on the ground floor with 'Dragon Quest' with the original 'Dragon Warrior' NES games?
-   [image: Were you on the ground floor with 'Dragon Quest' with the original 'Dragon Warrior' NES games?]
-12. @stupidgamer201.neocities.org (stupidgamer201 //COMMS PAUSED) · 3h · likes 2 · replies 1 · question · retroFeed
-   https://bsky.app/profile/stupidgamer201.neocities.org/post/3n3hqju6vq22l
-   since i'm indecisive, what sounds like a good video to make? - more Team Fortress 2 funny moments - same thing but for Saints Row 2 - playing something on the Sega Genesis/Mega Drive - random indie game demo
+7. @acarsdrama.bsky.social (ACARS Drama) · 3h · likes 11 · replies 1 · question · retroFeed
+   https://bsky.app/profile/acarsdrama.bsky.social/post/3n3ixp5ukmw2c
+   Air to Ground Message: HELLLOOOO FAM, INBOUND AND EMPTY, WE WILL HAVE TO BE THE,NES TO DISARM THE DOORS, SO MIGHT NEED A MIN Area: Cleveland, OH, USA Type: Airbus A321 A: #a47e1bfab7f F: #fe6137ec77e
+8. @funybuny.bsky.social (autumb) · 4h · likes 1 · replies 0 · nostalgia
+   https://bsky.app/profile/funybuny.bsky.social/post/3n3iu4mujok26
+   i have a very singular nostalgia for this series. i knew basically nothing about the game except that i had heard lost painting before and that had become one of my favorite video game songs ever and getting to slowly discover the rest of the game was such a joy
+9. @fiaura.bsky.social (Fiaura The Tank Girl) · 4h · likes 2 · replies 2 · question · retroFeed
+   https://bsky.app/profile/fiaura.bsky.social/post/3n3iu3eak322o
+   Chat: When did your egg crack? Fi: Remember the Little Mermaid Video Game on Sega Genesis? Then. PS: I didn't play it until 1995. That is all.
+   [image, no description]
+10. @djconvoy.bsky.social (DJ Convoy) · 7h · likes 1 · replies 1 · classicPC
+   https://bsky.app/profile/djconvoy.bsky.social/post/3n3ikvxygrs2d
+   I just found a site that has a ton of old DOS games and stuff you can run in a browser. I think it's ClassicReload.com
+11. @calder87.bsky.social (Calder @ DanDaDan Season 3 waiting room) · 9h · likes 2 · replies 1 · askRetro
+   https://bsky.app/profile/calder87.bsky.social/post/3n3idp3jiqk2k
+   Overall, I easily recommend the new Onimusha for people who enjoyed the horror/feudal Japan aesthetics of the old games, as well as fans of other games with fast, detailed combat systems (Devil May Cry, Nioh, Bloodborne, MGR Revengeance, Bayonetta).
+12. @doctorcdcs.bsky.social (doctorcdcs) · 11h · likes 6 · replies 0 · classicPC
+   https://bsky.app/profile/doctorcdcs.bsky.social/post/3n3i37ycc3c2b
+   I'll be starting DOSmas today, an at least a month long celebration of DOS gaming to end the year! These are the games I'll be playing for the first time: Monkey Island 2 Prince of Persia 2 Elder Scrolls: Arena #dosgaming
+   [image, no description]
