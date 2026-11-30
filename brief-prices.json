@@ -1,8 +1,8 @@
 {
   "account": "Honest prices",
-  "generatedAt": "2026-11-29T19:01:19.589Z",
-  "builtBy": "commit 234b205, schedule, run #61 attempt 1",
-  "pricesCheckedAt": "2026-11-29T18:07:15.373Z",
+  "generatedAt": "2026-11-30T23:55:46.286Z",
+  "builtBy": "commit bdf3f6e, schedule, run #62 attempt 1",
+  "pricesCheckedAt": "2026-11-30T22:50:45.436Z",
   "warnings": [],
   "candidates": [
     {
@@ -14,8 +14,8 @@
       "was": 19.99,
       "discount": 90,
       "endsAt": "2026-12-03T09:59:00+02:00",
-      "endsInHours": 85,
-      "priceCheckedAt": "2026-11-29T18:07:15.373Z",
+      "endsInHours": 56,
+      "priceCheckedAt": "2026-11-30T22:50:45.436Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/26fb8c9bb7b9e3a17469d8026ee3fa510ee7f8f5/header.jpg?t=1792057984",
       "drminfo": null,
       "coverAlt": "Cover art for This War of Mine",
@@ -53,15 +53,15 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 42,
+        "days": 43,
         "lowest": true,
         "since": "2026-10-19"
       },
-      "offeredOn": "2026-11-28",
-      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-11-29",
+      "offeredOn": "2026-11-29",
+      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-11-30",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (42 days of data)",
+        "lowest price we've tracked (43 days of data)",
         "deepest-discount rank 1 of 2"
       ]
     },
@@ -74,8 +74,8 @@
       "was": 19.99,
       "discount": 75,
       "endsAt": "2026-12-03T09:59:00+02:00",
-      "endsInHours": 85,
-      "priceCheckedAt": "2026-11-29T18:07:15.373Z",
+      "endsInHours": 56,
+      "priceCheckedAt": "2026-11-30T22:50:45.436Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24780/header.jpg?t=1777484586",
       "drminfo": null,
       "coverAlt": "Cover art for SimCity 4 Deluxe Edition",
@@ -107,44 +107,82 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 51,
+        "days": 52,
         "lowest": true,
         "since": "2026-10-07"
       },
       "offeredOn": "2026-11-27",
-      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-11-29",
+      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-11-30",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (51 days of data)",
+        "lowest price we've tracked (52 days of data)",
         "deepest-discount rank 2 of 2"
       ]
     }
   ],
-  "gogNews": [],
+  "gogNews": [
+    {
+      "title": "Release: Brány Skeldalu 2: Pátý učedník",
+      "game": "brany_skeldalu_2_paty_ucednik",
+      "url": "https://www.gog.com/en/game/brany_skeldalu_2_paty_ucednik",
+      "newsLink": "http://www.gog.com/news/release_brany_skeldalu_2_paty_ucednik",
+      "t": 1796007001000,
+      "link": "https://qwpeg.com/g/q2orumsnydc9990a3d590704a7278f/?subid=bluesky-prices&ulp=https%3A%2F%2Fwww.gog.com%2Fen%2Fgame%2Fbrany_skeldalu_2_paty_ucednik"
+    }
+  ],
   "topical": [
     {
-      "title": "50 Steam Black Friday deals under $10 that are worth checking out",
-      "source": "gg.deals News",
-      "link": "https://gg.deals/wallet-friendly/50-steam-black-friday-deals-under-10-that-are-worth-checking-out/",
-      "t": 1795954320000,
+      "title": "I was a Switch 2 hater, but snagging one for close to original MSRP is about as good as Cyber Monday handheld deals are gonna get these days",
+      "source": "PC Gamer",
+      "link": "https://www.pcgamer.com/hardware/gaming-laptops/i-was-a-switch-2-hater-but-snagging-one-for-close-to-original-msrp-is-about-as-good-as-cyber-monday-handheld-deals-are-gonna-get-these-days/",
+      "t": 1796071853000,
       "keyword": "deals",
-      "summary": "Still got a few dollars left in your Black Friday budget? Let's put them to good use."
+      "summary": "There was a time when the Switch 1 was the perfect handheld pairing to a desktop PC. The Steam Deck takes the crown for me these days, but you can get the newe…"
+    },
+    {
+      "title": "Phantom Blade Zero director confirms \"new gameplay content\" is on the way as studio celebrates first-month sales 'exceeding expectations'",
+      "source": "Eurogamer",
+      "link": "https://www.eurogamer.net/phantom-blade-zero-new-gameplay-content-stories",
+      "t": 1796069520000,
+      "keyword": "sales",
+      "summary": "Phantom Blade Zero game director Qiwei Liang has thanked players after first-month sales of the action-RPG \"exceeded\" developer S-Game's expectations, promisin…"
+    },
+    {
+      "title": "Several top-rated controllers are enjoying double Cyber Monday discounts",
+      "source": "GamesRadar deals",
+      "link": "https://www.gamesradar.com/hardware/gaming-controllers/this-last-minute-cyber-monday-deal-brings-the-razer-wolverine-v3-pro-and-other-8bitdo-powera-nacon-and-hori-controllers-to-their-lowest-ever-prices/",
+      "t": 1796069235000,
+      "keyword": "discounts",
+      "summary": "Usually, Cyber Monday deals don't vary much from those discounts Black Friday brings. That's not the case for some of the best controllers , though: Woot has l…"
     }
   ],
   "topics": [
     {
-      "headline": "I've found the 5 best Cyber Monday Nintendo Switch 2 deals live this weekend",
+      "headline": "I've found the 5 best Cyber Monday Zelda deals live right now, top savings on games, gadgets, and merch",
       "score": 10,
       "sites": [
         "gamesradar.com",
-        "pcgamer.com"
+        "gg.deals"
       ],
       "keywords": [
+        "discount",
         "discounts",
         "deals"
       ],
       "games": [],
       "items": [
+        {
+          "source": "GamesRadar deals",
+          "title": "I've found the 5 best Cyber Monday Zelda deals live right now, top savings on games, gadgets, and merch",
+          "link": "https://www.gamesradar.com/live/news/the-5-best-cyber-monday-zelda-deals-live-right-now-2026/",
+          "published": "2026-11-30T14:02:26.000Z"
+        },
+        {
+          "source": "GamesRadar deals",
+          "title": "Lego Cyber Monday deals 2026 live, with the best offers available now",
+          "link": "https://www.gamesradar.com/live/news/lego-cyber-monday-deals-2026-live/",
+          "published": "2026-11-30T12:39:31.000Z"
+        },
         {
           "source": "GamesRadar deals",
           "title": "Cyber Monday board game deals live 2026",
@@ -159,13 +197,13 @@
         },
         {
           "source": "GamesRadar deals",
-          "title": "I've found the 5 best Cyber Monday Nintendo Switch 2 deals live this weekend",
+          "title": "I've found the best Cyber Monday Nintendo Switch 2 deals currently live",
           "link": "https://www.gamesradar.com/live/news/5-best-cyber-monday-nintendo-switch-2-deals-live-2026/",
           "published": "2026-11-29T12:39:50.000Z"
         },
         {
           "source": "GamesRadar deals",
-          "title": "Cyber Monday PS5 deals LIVE: I've found 5 deals every PlayStation owner should know about",
+          "title": "Cyber Monday PS5 deals LIVE: I've found the best deals every PlayStation owner should know about",
           "link": "https://www.gamesradar.com/live/news/the-best-cyber-monday-ps5-deals-live-2026/",
           "published": "2026-11-29T11:45:42.000Z"
         },
@@ -176,18 +214,19 @@
           "published": "2026-11-29T11:40:23.000Z"
         },
         {
-          "source": "PC Gamer",
-          "title": "Cyber Monday gaming mouse deals 2026",
-          "link": "https://www.pcgamer.com/hardware/gaming-mice/cyber-monday-gaming-mouse-deals/",
-          "published": "2026-11-28T10:10:17.000Z"
+          "source": "gg.deals News",
+          "title": "G2A Cyber Monday 2026: Save an extra 25% on selected game deals with a discount code",
+          "link": "https://gg.deals/deal/g2a-cyber-monday-2026-save-an-extra-25-on-selected-game-deals-with-a-discount-code/",
+          "published": "2026-11-30T14:21:05.000Z"
         }
       ]
     },
     {
-      "headline": "This new Humble Encore 2026 Bundle is a must-have for Destiny 2 fans!",
-      "score": 7,
+      "headline": "Humble's Yuri in Luck Bundle returns with plenty of romance for just $12",
+      "score": 10,
       "sites": [
-        "gg.deals"
+        "gg.deals",
+        "indiegamebundles.com"
       ],
       "keywords": [
         "bundle",
@@ -197,73 +236,75 @@
       "items": [
         {
           "source": "gg.deals News",
-          "title": "This new Humble Encore 2026 Bundle is a must-have for Destiny 2 fans!",
-          "link": "https://gg.deals/bundle/this-new-humble-encore-2026-bundle-is-a-must-have-for-destiny-2-fans/",
-          "published": "2026-11-28T17:38:00.000Z"
+          "title": "Humble's Yuri in Luck Bundle returns with plenty of romance for just $12",
+          "link": "https://gg.deals/bundle/humbles-yuri-in-luck-bundle-returns-with-plenty-of-romance-for-just-12/",
+          "published": "2026-11-30T10:37:00.000Z"
+        },
+        {
+          "source": "Indie Game Bundles",
+          "title": "Humble Yuri in Luck Holiday Encore Bundle: 10 Visual Novels and 1 DLC for $12",
+          "link": "https://www.indiegamebundles.com/humble-yuri-in-luck-holiday-encore-bundle-10-visual-novels-and-1-dlc-for-12/",
+          "published": "2026-11-29T20:34:13.000Z"
         }
       ]
     },
     {
-      "headline": "I went completely cordless and for $185 you can get better prices on better products than I did with these Black Friday PC peripheral deals",
+      "headline": "Steam's Midwinter Spirits Sale 2026 returns to deliver deep discounts as we head towards Christmas",
       "score": 7,
       "sites": [
-        "pcgamer.com"
+        "gg.deals"
       ],
       "keywords": [
-        "prices",
+        "sale",
+        "discounts"
+      ],
+      "games": [],
+      "items": [
+        {
+          "source": "gg.deals News",
+          "title": "Steam's Midwinter Spirits Sale 2026 returns to deliver deep discounts as we head towards Christmas",
+          "link": "https://gg.deals/deal/steams-midwinter-spirits-sale-2026-returns-to-deliver-deep-discounts-as-we-head-towards-christmas/",
+          "published": "2026-11-30T20:24:38.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "Get Humble Choice November 2026 for $9.99 (instead of $14.99) with a Cyber Monday deal",
+      "score": 7,
+      "sites": [
+        "gg.deals"
+      ],
+      "keywords": [
+        "deal",
+        "humble"
+      ],
+      "games": [],
+      "items": [
+        {
+          "source": "gg.deals News",
+          "title": "Get Humble Choice November 2026 for $9.99 (instead of $14.99) with a Cyber Monday deal",
+          "link": "https://gg.deals/bundle/get-humble-choice-november-2026-for-999-instead-of-1499-with-a-cyber-monday-deal/",
+          "published": "2026-11-30T19:53:00.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "November's final Steam Weeklong Sale offers over 3,000 deals and up to 95% off",
+      "score": 7,
+      "sites": [
+        "gg.deals"
+      ],
+      "keywords": [
+        "sale",
         "deals"
       ],
       "games": [],
       "items": [
         {
-          "source": "PC Gamer",
-          "title": "I went completely cordless and for $185 you can get better prices on better products than I did with these Black Friday PC peripheral deals",
-          "link": "https://www.pcgamer.com/hardware/i-went-completely-cordless-and-for-usd185-you-can-get-better-prices-on-better-products-than-i-did-with-these-black-friday-pc-peripheral-deals/",
-          "published": "2026-11-27T20:57:32.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "This Black Friday VPN deal gets you extra tools at no extra price",
-      "score": 7,
-      "sites": [
-        "gamesradar.com"
-      ],
-      "keywords": [
-        "price",
-        "deal"
-      ],
-      "games": [],
-      "items": [
-        {
-          "source": "GamesRadar deals",
-          "title": "This Black Friday VPN deal gets you extra tools at no extra price",
-          "link": "https://www.gamesradar.com/hardware/tech/surfsharks-black-friday-deal-makes-its-advanced-tier-as-cheap-as-its-standard-tier/",
-          "published": "2026-11-27T19:54:56.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "Leaked footage reportedly shows Orca, EA's cancelled open-world Star Wars game",
-      "score": 6,
-      "sites": [
-        "pcgamer.com",
-        "eurogamer.net"
-      ],
-      "keywords": [],
-      "games": [],
-      "items": [
-        {
-          "source": "PC Gamer",
-          "title": "Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled",
-          "link": "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/",
-          "published": "2026-11-29T03:38:38.000Z"
-        },
-        {
-          "source": "Eurogamer",
-          "title": "Leaked footage reportedly shows Orca, EA's cancelled open-world Star Wars game",
-          "link": "https://www.eurogamer.net/star-wars-orca-leaked-footage-ea-cancelled-ragtag",
-          "published": "2026-11-29T15:32:00.000Z"
+          "source": "gg.deals News",
+          "title": "November's final Steam Weeklong Sale offers over 3,000 deals and up to 95% off",
+          "link": "https://gg.deals/deal/novembers-final-steam-weeklong-sale-offers-over-3000-deals-and-up-to-95-off/",
+          "published": "2026-11-30T18:45:36.000Z"
         }
       ]
     }
@@ -286,24 +327,24 @@
   },
   "posts": {
     "x": {
-      "text": "This War of Mine: -90% at GOG\n$1.99 (was $19.99)\nPrice checked Nov 29. Sale ends Dec 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-11-29\n\n#PCGaming #GameDeals\nAd",
-      "length": 165,
+      "text": "This War of Mine: -90% at GOG\n$1.99 (was $19.99)\nPrice checked Nov 30. Sale ends Dec 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-11-30\n\n#PCGaming #GOG\nAd",
+      "length": 159,
       "max": 270,
-      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-11-29",
+      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-11-30",
       "deal": "gog-this-war-of-mine"
     },
     "bluesky": {
-      "text": "This War of Mine: -90% at GOG\n$1.99 (was $19.99)\nPrice checked Nov 29. Sale ends Dec 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-11-29\n\n#PCGaming #GameDeals #ThisWarOfMine #VideoGames #DRMFree\nAd",
-      "length": 203,
+      "text": "This War of Mine: -90% at GOG\n$1.99 (was $19.99)\nPrice checked Nov 30. Sale ends Dec 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-11-30\n\n#PCGaming #GameDeals #Games #PCGames #GOG\nAd",
+      "length": 188,
       "max": 300,
-      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-11-29",
+      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-11-30",
       "deal": "gog-this-war-of-mine"
     },
     "mastodon": {
-      "text": "This War of Mine: -90% at GOG\n$1.99 (was $19.99)\nYou save $18.00\nDRM-free\nPrice checked Nov 29. Sale ends Dec 3. Lowest price we've tracked.\nWhy today: deepest-discount rank 1 of 2.\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-11-29\n\n#GameDeals #PCGaming #GOG #DRMFree #VideoGames\nAd",
-      "length": 257,
+      "text": "This War of Mine: -90% at GOG\n$1.99 (was $19.99)\nYou save $18.00\nDRM-free\nPrice checked Nov 30. Sale ends Dec 3. Lowest price we've tracked.\nWhy today: deepest-discount rank 1 of 2.\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-11-30\n\n#GameDeals #PCGaming #GOG #DRMFree #ThisWarOfMine\nAd",
+      "length": 260,
       "max": 500,
-      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-11-29",
+      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-11-30",
       "deal": "gog-this-war-of-mine"
     }
   }

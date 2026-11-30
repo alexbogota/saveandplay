@@ -1,8 +1,8 @@
 {
   "account": "Retro game deals",
-  "generatedAt": "2026-11-29T19:01:19.589Z",
-  "builtBy": "commit 234b205, schedule, run #61 attempt 1",
-  "pricesCheckedAt": "2026-11-29T18:07:15.373Z",
+  "generatedAt": "2026-11-30T23:55:46.286Z",
+  "builtBy": "commit bdf3f6e, schedule, run #62 attempt 1",
+  "pricesCheckedAt": "2026-11-30T22:50:45.436Z",
   "warnings": [
     "NOTHING TO OFFER today.",
     "No game fits the niche today (1 fit the rule, 1 do not, 0 have no facts yet, 1 were taken by another account today, 0 offered in the last 7 days, 0 under 30%, 0 prices older than 48 h, 0 sales over or ending soon)."
