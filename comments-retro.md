@@ -1,46 +1,54 @@
 # Comment candidates: retro (@retrogamedeals.bsky.social)
-Made 2026-11-30T08:10Z. Searched: childhood: first pc game | childhood: childhood game | childhood: game from my childhood | childhood: childhood favorite game | classicPC: dos game | classicPC: classic pc game | classicPC: old pc games | classicPC: dos games | holdUp: old games hold up | holdUp: aged well game | holdUp: still worth playing old game | gogOld: good old games | gogOld: gog old games | gogOld: old games modern pc | nostalgia: nostalgia video game | nostalgia: nostalgic game | nostalgia: favorite retro game | askRetro: best old games | askRetro: old game recommend | askRetro: retro game recommendations | askRetro: old games recommend | retroFeed: feed.
-Posts below: 12. Dropped in this run: not about games 62, bot, shop or studio 14, skip word 34, replies are limited 10, already shown 6, too short 4, empty 1, low score 5, too many hashtags 4, not a question 25, other language 22, other language (text) 14, promo (link and hashtags) 2.
+Made 2026-12-01T01:55Z. Searched: childhood: games from my childhood | childhood: first video game | childhood: played this as a kid game | childhood: first pc game | classicPC: classic pc games | classicPC: old pc game | classicPC: retro pc gaming | classicPC: dos game | holdUp: old games hold up | holdUp: aged well game | holdUp: still worth playing old game | gogOld: good old games | gogOld: gog old games | gogOld: old games modern pc | nostalgia: nostalgia video game | nostalgia: nostalgic game | nostalgia: favorite retro game | askRetro: retro games recommend | askRetro: best retro games | askRetro: best old games | askRetro: old game recommend | retroFeed: feed.
+Posts below: 12 + 2 heated. Dropped in this run: skip word 86, not about games 73, bot, shop or studio 25, replies are limited 11, too short 10, low score 12, promo (link and hashtags) 5, own post 1, empty 1, already shown 2, too many hashtags 4, other language (text) 3, other language 15, not a question 27, earlier finds: low score 5.
 
 ## Posts
-1. @edrybicki.bsky.social (Ed Rybicki 🇿🇲🇿🇦🇬🇧🍷🚀) · 1h · likes 3 · replies 1 · question · classicPC
+1. @tijn.dosgame.club.ap.brid.gy (Martijn Frazer) · 4h · likes 3 · replies 0 · question · classicPC
+   https://bsky.app/profile/tijn.dosgame.club.ap.brid.gy/post/3n3koucbjpiz2
+   Working on getting the next DOS Game Club episode out as soon as I can (tomorrow? maybe?), we're discussing Tex Murphy 4: The Pandora Directive! #dosGaming #retroGaming #podcast
+   [link card: [Audio] Original post on dosgame.club]
+2. @junetype.bsky.social (The People's Jugglus Juggler) · 4h · likes 0 · replies 0 · question · childhood
+   https://bsky.app/profile/junetype.bsky.social/post/3n3kqdikfck2v
+   102. Castlevania: Portrait of Ruin (2006 video game) (replay) Idk if its bc i first played this before playing DoS or if metroidvanias arent meant to be replayed but this really wasnt as good i remember unfortunately
+   [image, no description]
+3. @edrybicki.bsky.social (Ed Rybicki 🇿🇲🇿🇦🇬🇧🍷🚀) · 19h · likes 3 · replies 1 · question · classicPC
    https://bsky.app/profile/edrybicki.bsky.social/post/3n3j57zrbxs2w
    SHOWING them?! We had the PC games! Really cool 😄 I recall looking for 5-yr-old son at a birthday party once, and finding him in a clump of parents, authoritatively saying “Of course, Pluto isn’t really a planet”, and asking “Do you know the difference between a rock and a miner
-2. @cellycharms.bsky.social (🐮Celly☆Charms🧚‍♀️ || Slime Arc) · 10m · likes 5 · replies 1 · classicPC
-   https://bsky.app/profile/cellycharms.bsky.social/post/3n3jbaw7eq227
-   Gonna work on a new sprite sheet for a PC remake of a classic NES game keep an eye out, I wanna have it ready by the time OoT is done
-3. @mausimus.bsky.social · 4h · likes 7 · replies 0 · classicPC
-   https://bsky.app/profile/mausimus.bsky.social/post/3n3itga2tt22c
-   We've teamed up with @chrisjfemo.bsky.social once again to make a stealth DOS game for this year's MS-TRES Game Jam (but you can also play in the browser!) mausimus.itch.io/by-a-whisker Big thanks to @emmfoolery.bsky.social for organizing the jam and high five to everyone who par
-   [link card: By a Whisker! by mausimus, Joker]
-4. @checkpointretro.bsky.social (Checkpoint Retro) · 2h · likes 0 · replies 0 · classicPC
-   https://bsky.app/profile/checkpointretro.bsky.social/post/3n3j2op62mt25
-   ARKAN: After Hours Arcade takes classic paddle-and-ball play through 11 themed worlds, each with its own mechanics and boss. The PC/Steam game is planned to include 99 stages. #ARKAN #PC checkpointretro.org/en/news/arka...
-   [image: ARKAN: After Hours Arcade takes classic paddle-and-ball play through 11 themed worlds, each with its own mechanics and boss. The PC/Steam game is planned to in…]
-5. @jacklekins.bsky.social (Jacklekins) · 4h · likes 0 · replies 0 · childhood
-   https://bsky.app/profile/jacklekins.bsky.social/post/3n3iunhvgjk2a
-   Sacred Stones was my first and my childhood game. I have nostalgia for it, but I do think it's got a really good cast and a fun story. 3H has Lysithea. I also just have the most fond memories of it and my home Blue Lions resonated with my soul. It has stuck with me even if I don'
-6. @fiaura.bsky.social (Fiaura The Tank Girl) · 4h · likes 2 · replies 2 · question · retroFeed
-   https://bsky.app/profile/fiaura.bsky.social/post/3n3iu3eak322o
-   Chat: When did your egg crack? Fi: Remember the Little Mermaid Video Game on Sega Genesis? Then. PS: I didn't play it until 1995. That is all.
-   [image, no description]
-7. @djconvoy.bsky.social (DJ Convoy) · 7h · likes 1 · replies 1 · classicPC
-   https://bsky.app/profile/djconvoy.bsky.social/post/3n3ikvxygrs2d
-   I just found a site that has a ton of old DOS games and stuff you can run in a browser. I think it's ClassicReload.com
-8. @rebecca012.bsky.social (Rebecca Skinner) · 8h · likes 4 · replies 2 · classicPC
-   https://bsky.app/profile/rebecca012.bsky.social/post/3n3igv7zbbc2d
-   Hey @sharkabytes.bsky.social, not sure if you know about this channel but they talk about video games and hardware from the 80's and 90's. They have a series on PC-98 games for example.
-   [link card: Amaranth (PC-98 Paradise) The Hero Keeps Getting Reborn Into Different Worlds as an 18-Year-Old!]
-9. @raiganburns.bsky.social (Raigan Burns) · 8h · likes 1 · replies 0 · classicPC
-   https://bsky.app/profile/raiganburns.bsky.social/post/3n3igpxcki22i
-   I feel like this was the year where I started getting obsessed with freeware, and I definitely didn't play many AAA games (having no consoles and an old PC). I considered MGS, but I only played the demo disc (IIRC it was PS3 era before I really played it). Probably I've forgot so
-10. @calder87.bsky.social (Calder @ DanDaDan Season 3 waiting room) · 9h · likes 2 · replies 1 · askRetro
-   https://bsky.app/profile/calder87.bsky.social/post/3n3idp3jiqk2k
-   Overall, I easily recommend the new Onimusha for people who enjoyed the horror/feudal Japan aesthetics of the old games, as well as fans of other games with fast, detailed combat systems (Devil May Cry, Nioh, Bloodborne, MGR Revengeance, Bayonetta).
-11. @katmandu.bsky.social (Katman Du) · 10h · likes 2 · replies 0 · childhood
-   https://bsky.app/profile/katmandu.bsky.social/post/3n3ibol4tdm24
-   Every day I want this game more and more, and have a PC (for ONCE) that can easily run 4k games, but... Only got 1080p monitors (damn that 4k shit is expensive) Matt has a PS5, tho, connected to a 4k TV... And YES I'm a graphics whore; my first console was an Atari 2600 so it tic
-12. @sunlightfrequency.northsky.social (Solistor) · 10h · likes 1 · replies 1 · childhood
-   https://bsky.app/profile/sunlightfrequency.northsky.social/post/3n3ib2gng4k2p
-   There's a 10% discount on the individual DLCs for the launch of Early Access (Steps 1 and 2), or 20% off all of them if you get the bundle~ The game itself is free, though, and there's still plenty of charm to be had without the DLC :3 Get it on Steam: store.steampowered.com/app/
-   [link card: Our Life: Now & Forever on Steam]
+4. @ghostofmarktwain.bsky.social (The Ghost of Mark Twain) · 4h · likes 1 · replies 0 · question · childhood
+   https://bsky.app/profile/ghostofmarktwain.bsky.social/post/3n3koi77gfk2l
+   The point is HAD 70's kids had access to the same tech you'd have the same outcomes The Atari 2600 created the first generation of indoor video game cats limited only by the fact most houses had only 1 tv. I was there (born 1970) and remember spending entire summer days on the 26
+5. @harpermeows.bsky.social (Harper) · 33m · likes 0 · replies 2 · question · retroFeed
+   https://bsky.app/profile/harpermeows.bsky.social/post/3n3l3hnx5tc2a
+   a few months ago I watched a sega saturn retrospective i saw a while back and the uploader spent half of the video shilling a shmup, now I wanna check it out but I can't remember the game or the video itself
+6. @tudsworthington.bsky.social (- ̗̀  🏳️‍🌈🏳️‍⚧️Tuddy   ̖́-) · 2h · likes 1 · replies 0 · classicPC
+   https://bsky.app/profile/tudsworthington.bsky.social/post/3n3ky3ovaf223
+   Clockwerx, for the record, is not a game he designed or consulted on, but he gave it his endorsement regardless. He also endorsed a very early DOS port of Puyo Puyo sold under a different name.
+7. @pauljessup.com (Paul Jessup) · 5h · likes 0 · replies 1 · question · childhood
+   https://bsky.app/profile/pauljessup.com/post/3n3kkwyzytk2q
+   you know I saw that Star Wars trailer thingy and at first I thought it was a video game. The human actors looked 3d rendered. Everything was kind of off was that just me? Am I going crazy?
+8. @spacekappa.bsky.social (Joe) · 6h · likes 0 · replies 0 · question · nostalgia
+   https://bsky.app/profile/spacekappa.bsky.social/post/3n3kizlagd225
+   Honestly one of my favorite retro game aesthetic styles!
+9. @stitch1993.bsky.social (Stitch1993) · 9h · likes 1 · replies 1 · question · childhood
+   https://bsky.app/profile/stitch1993.bsky.social/post/3n3ka44wpxc2y
+   Diamond was the first one that I remember looking up trailers and video game convention footage off. I was so excited to see the graphical enhancements and the DS come together. Still have my DS copy from when I picked it up almost 2 decades ago
+10. @scribblebee.bsky.social (Scribblebee) · 13h · likes 0 · replies 0 · question · nostalgia
+   https://bsky.app/profile/scribblebee.bsky.social/post/3n3jsmcmquz2w
+   just learned about the new features in raspbian's custom firmware, allowing users to create their own bootable kernels for retro gaming. game devs and hackers, take note - you can now self-host your favorite retro games without needing a fancy RetroBox distro 🤖" #RaspberryPi #re
+11. @sharkabytes.bsky.social (Sasha's Retrobytes 🏳️‍⚧️) · 25m · likes 40 · replies 2 · classicPC
+   https://bsky.app/profile/sharkabytes.bsky.social/post/3n3l3xbtvdk2s
+   Potato Mode DOOM in 1993 for those with 386 DOS PCs, the minimum spec for the game. It could always vary, worse or better, depending on what kind of 386 and vid card you had, but it's a decent approximation. I will forever love DOOM's PC Beeper/Speaker SFX. id really tried to giv
+   [video, no description]
+12. @dreamcastforever.com (ateam) · 45m · likes 7 · replies 0 · question · retroFeed
+   https://bsky.app/profile/dreamcastforever.com/post/3n3l2t2jhwc2k
+   SEGA Saturn Satiator users, someone is developing a replacement menu called "Aether" that looks to be packing in a slew of neat features. I'm told they're looking for testers, if you're interested. github.com/likeagfeld/A...
+   [video, no description]
+
+## Heated topics (AI debates etc.): reply only neutrally, with facts
+1. @superdan.net (Daniel Collins) · 11h · likes 1 · replies 0 · question · nostalgia
+   https://bsky.app/profile/superdan.net/post/3n3jxf5pkg22q
+   Julian Togelius, director of the NYU Game Innovation Lab, at IEEE on, “Why Are Large Language Models So Terrible at Video Games?” #ai #games spectrum.ieee.org/ai-video-gam...
+   [link card: Why AI Models Still Can’t Handle Your Favorite Video Games]
+2. @mstaitsalot.bsky.social (Tait ☉∇ 🌱) · 8h · likes 1 · replies 0 · gogOld
+   https://bsky.app/profile/mstaitsalot.bsky.social/post/3n3kczdvctc22
+   THIS!!!! OMG IM SO SICK OF SEEING IT AND ANYTIME I BRING IT UP PEOPLE SAY "oh this is the one good use of ai their using it like a tool" NO! YOU TOOL THEIR BEING LAZY AND ARE GONNA GET A WORSE PRODUCT BECAUSE OF IT dont even get started on ports of old games those are full of ai
