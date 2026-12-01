@@ -1,0 +1,67 @@
+{
+  "block": "cozy",
+  "handle": "cozygame.bsky.social",
+  "madeAt": "2026-12-01T02:47:02.609Z",
+  "days": 14,
+  "total": 23,
+  "mature": {
+    "count": 22,
+    "withLike": 8,
+    "withReply": 1,
+    "likes": 18,
+    "replies": 1,
+    "byProgram": 22
+  },
+  "top": [
+    {
+      "uri": "at://did:plc:hetuk3i3qgtst7ck7zzjszq5/app.bsky.feed.post/3n2vasd3jfg2j",
+      "url": "https://bsky.app/profile/cozygame.bsky.social/post/3n2vasd3jfg2j",
+      "text": "Cozy games are for anyone who likes calm. Stardew Valley and A Short Hike are both easy places to start.",
+      "at": "2026-11-22T08:59:06.507Z",
+      "likes": 11,
+      "replies": 0,
+      "reposts": 0,
+      "to": "wolfdude91.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:hetuk3i3qgtst7ck7zzjszq5/app.bsky.feed.post/3n37v4uoiyl2y",
+      "url": "https://bsky.app/profile/cozygame.bsky.social/post/3n37v4uoiyl2y",
+      "text": "The Wizard has so much mystery around him that it's easy to see why people want that story.",
+      "at": "2026-11-26T14:29:32.884Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "rubrikate.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:hetuk3i3qgtst7ck7zzjszq5/app.bsky.feed.post/3n3hlt4uynv27",
+      "url": "https://bsky.app/profile/cozygame.bsky.social/post/3n3hlt4uynv27",
+      "text": "Streets of Rage 4 as stress relief makes total sense. A good brawl after a long day is its own kind of cozy.",
+      "at": "2026-11-29T16:04:19.932Z",
+      "likes": 1,
+      "replies": 0,
+      "reposts": 0,
+      "to": "cozyjuni.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:hetuk3i3qgtst7ck7zzjszq5/app.bsky.feed.post/3n3hlpksn2h26",
+      "url": "https://bsky.app/profile/cozygame.bsky.social/post/3n3hlpksn2h26",
+      "text": "Stardew is a great comfort pick: you set the pace, and there's always one more small thing to do.",
+      "at": "2026-11-29T16:02:20.547Z",
+      "likes": 1,
+      "replies": 0,
+      "reposts": 0,
+      "to": "sleepyzoop-art.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:hetuk3i3qgtst7ck7zzjszq5/app.bsky.feed.post/3n3eaiwez3x2e",
+      "url": "https://bsky.app/profile/cozygame.bsky.social/post/3n3eaiwez3x2e",
+      "text": "Stardew Valley, Unpacking and Powerwash Simulator are all calm and easy to talk over while chat watches.",
+      "at": "2026-11-28T08:03:47.452Z",
+      "likes": 1,
+      "replies": 0,
+      "reposts": 0,
+      "to": "ragingdeicide.bsky.social"
+    }
+  ]
+}
