@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#0D1117"/>
+<rect x="56" y="22" width="1088" height="586" rx="28" fill="#161B22" stroke="#262D38"/>
+<text x="100" y="105" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="44" font-weight="800" fill="#FFFFFF">Read the lines under the icons</text>
+<text x="100" y="155" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="28" fill="#9AA5B4">Notices in the Features section, five Steam pages</text>
+<g font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="30" fill="#E8ECF1">
+<text x="100" y="250">Apex Legends</text>
+<text x="100" y="330">PUBG</text>
+<text x="100" y="410">Thronebreaker</text>
+<text x="100" y="490">Civilization VI</text>
+<text x="100" y="570">Cities: Skylines</text>
+</g>
+<rect x="400" y="215" width="640" height="48" rx="8" fill="#FFB454"/>
+<rect x="400" y="295" width="320" height="48" rx="8" fill="#FFB454"/>
+<rect x="400" y="375" width="160" height="48" rx="8" fill="#FFB454"/>
+<rect x="400" y="455" width="160" height="48" rx="8" fill="#FFB454"/>
+<rect x="400" y="535" width="160" height="48" rx="8" fill="#FFB454"/>
+<g font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="30" font-weight="800" fill="#1B1203">
+<text x="418" y="250">4</text><text x="418" y="330">2</text><text x="418" y="410">1</text><text x="418" y="490">1</text><text x="418" y="570">1</text>
+</g>
+</svg>
