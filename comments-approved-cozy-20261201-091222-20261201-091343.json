@@ -1,0 +1,18 @@
+{
+  "account": "cozy",
+  "handle": "cozygame.bsky.social",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-cozy-20261201-091222.json",
+  "approvedAt": "2026-12-01T09:13:43.388Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:rkjwv3p3w3zzwbo3hm6txpjs/app.bsky.feed.post/3n3kxyldpuc2i",
+      "url": "https://bsky.app/profile/thetraderstan.bsky.social/post/3n3kxyldpuc2i",
+      "author": "thetraderstan.bsky.social",
+      "context": "I feel like cozy is pretty subjective and doesn't actually help me understand what a game is lol When I think cozy, I think of farm sims. But there are loads of games out there with the cozy tag that aren't farm sims",
+      "text": "Fair point, the tag covers a huge range. The store page's description and a few recent reviews tell you more about a game's pace than the cozy label does.",
+      "edited": false
+    }
+  ]
+}

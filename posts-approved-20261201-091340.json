@@ -1,0 +1,65 @@
+{
+  "approvedAt": "2026-12-01T09:13:40.959Z",
+  "items": [
+    {
+      "n": 1,
+      "kind": "deal",
+      "platform": "bluesky",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "text": "This War of Mine: -90% at GOG\n$1.99 (was $19.99)\nPrice checked Nov 30. Sale ends Dec 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-11-30\n\n#PCGaming #GameDeals #Games #PCGames #GOG\nAd",
+      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-11-30",
+      "day": "2026-11-30",
+      "key": "prices|2026-11-30|/deals/gog/this-war-of-mine/",
+      "notBefore": "2026-12-01T09:13:40.959Z"
+    },
+    {
+      "n": 2,
+      "kind": "deal",
+      "platform": "bluesky",
+      "account": "prices-2",
+      "handle": "saveandplay.com",
+      "text": "SimCity 4 Deluxe Edition: -75% at GOG\n$4.99 (was $19.99)\nPrice checked Nov 30. Sale ends Dec 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-11-30\n\n#PCGaming #GameDeals #Gaming #SimCity4DeluxeEdition #Games\nAd",
+      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-11-30",
+      "day": "2026-11-30",
+      "key": "prices-2|2026-11-30|/deals/gog/simcity-4-deluxe-edition/",
+      "notBefore": "2026-12-01T11:13:40.959Z"
+    },
+    {
+      "n": 6,
+      "kind": "article",
+      "platform": "bluesky",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "text": "Apex Legends' Steam page lists 4 notices under the feature icons, including a required EA account and kernel-level anti-cheat. We read 5 pages. What each line means:\nhttps://saveandplay.com/guides/steam-page-third-party-notices/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=guide-third-party-notices\n#PCGaming #GameDeals #Steam",
+      "link": "https://saveandplay.com/guides/steam-page-third-party-notices/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=guide-third-party-notices",
+      "day": null,
+      "key": "prices|article|/guides/steam-page-third-party-notices/",
+      "notBefore": "2026-12-01T13:13:40.959Z"
+    },
+    {
+      "n": 7,
+      "kind": "coop",
+      "platform": "bluesky",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "text": "7 Days to Die has online co-op on Steam.\nA rented server keeps your world online when the host logs off.\n\nhttps://saveandplay.com/servers/7-days-to-die/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=coop-2026-12-01\n\n#PCGaming #7DaysToDie\nAd",
+      "link": "https://saveandplay.com/servers/7-days-to-die/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=coop-2026-12-01",
+      "day": "2026-12-01",
+      "key": "prices|coop-2026-12-01|/servers/7-days-to-die/",
+      "notBefore": "2026-12-01T15:13:40.959Z"
+    },
+    {
+      "n": 8,
+      "kind": "coop",
+      "platform": "bluesky",
+      "account": "cozy",
+      "handle": "cozygame.bsky.social",
+      "text": "Stardew Valley is up to 8-player farming: the host invites 1 to 7 friends to the valley online.\nA rented server keeps the farm open when the host logs off.\n\nhttps://saveandplay.com/servers/stardew-valley/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=coop-2026-12-01\n\n#CozyGames #StardewValley\nAd",
+      "link": "https://saveandplay.com/servers/stardew-valley/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=coop-2026-12-01",
+      "day": "2026-12-01",
+      "key": "cozy|coop-2026-12-01|/servers/stardew-valley/",
+      "notBefore": "2026-12-01T09:13:40.959Z"
+    }
+  ]
+}
