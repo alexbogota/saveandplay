@@ -4151,6 +4151,64 @@
             "sig": "2bbb4ecc8841f4144099c140c754b310ab597c11034835947ea1ffce34b08e123b29fb19f1116f44d6795c07d2f4b806d30e982531c8ee00062a49942412808e"
           }
         }
+      },
+      "2026-11-30": {
+        "deal": {
+          "status": "done",
+          "kind": "deal",
+          "id": "3d4df38f27f251f1e587b22c8449317a9c89fa9373fd1cdf3df13d4cf14e34f7",
+          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
+          "deal": "gog-this-war-of-mine",
+          "title": "This War of Mine",
+          "postedAt": "2026-12-01T00:13:23.000Z",
+          "accepted": [
+            "wss://nos.lol",
+            "wss://offchain.pub",
+            "wss://nostr.mom"
+          ],
+          "failed": [
+            {
+              "url": "wss://relay.damus.io",
+              "reason": "connection failed"
+            },
+            {
+              "url": "wss://relay.primal.net",
+              "reason": "no answer (timeout)"
+            }
+          ],
+          "event": {
+            "kind": 1,
+            "created_at": 1796084003,
+            "tags": [
+              [
+                "t",
+                "saveandplay"
+              ],
+              [
+                "t",
+                "saveandplay-deal"
+              ],
+              [
+                "t",
+                "pcgaming"
+              ],
+              [
+                "t",
+                "gamedeals"
+              ],
+              [
+                "imeta",
+                "url https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/26fb8c9bb7b9e3a17469d8026ee3fa510ee7f8f5/header.jpg?t=1792057984",
+                "m image/jpeg",
+                "alt Cover art for This War of Mine"
+              ]
+            ],
+            "content": "This War of Mine: -90% at GOG\n$1.99 (was $19.99)\nPrice checked 2026-11-30 22:50 UTC. Sale ends 2026-12-03 07:59 UTC.\nWhy today: lowest price we've tracked (43 days of data); deepest-discount rank 1 of 1.\nAd: we may earn a commission if you buy.\n\n#pcgaming #gamedeals\n\nhttps://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/26fb8c9bb7b9e3a17469d8026ee3fa510ee7f8f5/header.jpg?t=1792057984\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-11-30",
+            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
+            "id": "3d4df38f27f251f1e587b22c8449317a9c89fa9373fd1cdf3df13d4cf14e34f7",
+            "sig": "b8b3989aeef8fc49c17f4b1714fc00154fd95f32ed8fb3364eef6bb97cd1248f1ddd6c2ab477a71a6278c4c84fb7d53111eb2a77ba1fc0e00ed14647a60111cf"
+          }
+        }
       }
     }
   },
