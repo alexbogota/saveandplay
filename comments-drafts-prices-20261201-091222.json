@@ -1,0 +1,39 @@
+{
+  "account": "prices",
+  "handle": "saveandplay.com",
+  "platform": "bluesky",
+  "stamp": "20261201-091222",
+  "madeAt": "2026-12-01T09:13:03.067Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:pbvdchux22p3dblf47xgtq3m/app.bsky.feed.post/3n3ko53h2ls2x",
+      "url": "https://bsky.app/profile/stephenjudkins.bsky.social/post/3n3ko53h2ls2x",
+      "author": "stephenjudkins.bsky.social",
+      "context": "Looking for game recommendations that meet the following criteria: * on Steam * controller-friendly * couch co-op * not outrageously violent, OK for kids",
+      "text": "Overcooked! 2 and Unravel Two both have couch co-op, work well with a controller and are fine for kids. Moving Out is another silly one for a family couch.",
+      "group": "backlog",
+      "heated": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:vtzy2tzvkmifahw5c7r5rrt6/app.bsky.feed.post/3n3kfhpn5ik2g",
+      "url": "https://bsky.app/profile/kaiokod.bsky.social/post/3n3kfhpn5ik2g",
+      "author": "kaiokod.bsky.social",
+      "context": "struggling a tad with video games atm where nothing is really holding my attention? feel i spend more time scrolling through my library than actually playing anything. anyway any recs for fun games to play on steam deck are very welcome!!",
+      "text": "That scrolling-the-library feeling is real. Short-session games can help, since a run of 20 minutes is easy to start. Hades and Vampire Survivors fit that, and each Steam page shows the Deck rating.",
+      "group": "deck",
+      "heated": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:hqblbnl7y4gqb5aowwbef55j/app.bsky.feed.post/3n3kaqxfe422t",
+      "url": "https://bsky.app/profile/stoveboy22.bsky.social/post/3n3kaqxfe422t",
+      "author": "stoveboy22.bsky.social",
+      "context": "So far for my surgery recovery game playlist I have Kotor 2 if it stops crashing, the new dragon quest monsters, PoE2 and maybe a yakuza game if it catches me. I could use more suggestions though! I think steam deck/laptop are the main vessels until I can do desk time",
+      "text": "Hope the recovery goes smoothly. For couch or bed days, Slay the Spire and Stardew Valley are easy to pick up and put down. Each Steam page shows how a game rates on Deck.",
+      "group": "deck",
+      "heated": false
+    }
+  ]
+}
