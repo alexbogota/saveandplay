@@ -1,1 +1,1 @@
-NO POST TODAY: Off day: this account posts every 2 days. Next post: Dec 1.
+NO POST TODAY: Off day: this account posts every 2 days. Next post: Dec 3.

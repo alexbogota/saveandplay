@@ -1,8 +1,8 @@
 {
   "account": "Honest prices",
-  "generatedAt": "2026-11-30T23:55:46.286Z",
-  "builtBy": "commit bdf3f6e, schedule, run #62 attempt 1",
-  "pricesCheckedAt": "2026-11-30T22:50:45.436Z",
+  "generatedAt": "2026-12-02T08:31:22.195Z",
+  "builtBy": "commit 53d484b, schedule, run #63 attempt 1",
+  "pricesCheckedAt": "2026-12-02T07:10:34.304Z",
   "warnings": [],
   "candidates": [
     {
@@ -14,8 +14,8 @@
       "was": 19.99,
       "discount": 90,
       "endsAt": "2026-12-03T09:59:00+02:00",
-      "endsInHours": 56,
-      "priceCheckedAt": "2026-11-30T22:50:45.436Z",
+      "endsInHours": 23,
+      "priceCheckedAt": "2026-12-02T07:10:34.304Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/26fb8c9bb7b9e3a17469d8026ee3fa510ee7f8f5/header.jpg?t=1792057984",
       "drminfo": null,
       "coverAlt": "Cover art for This War of Mine",
@@ -48,20 +48,21 @@
       },
       "marketplace": false,
       "compareTo": null,
-      "score": 3,
+      "score": 5,
       "discountRank": 1,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 43,
+        "days": 44,
         "lowest": true,
         "since": "2026-10-19"
       },
-      "offeredOn": "2026-11-29",
-      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-11-30",
+      "offeredOn": "2026-11-30",
+      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-02",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (43 days of data)",
+        "sale ends in 23 h",
+        "lowest price we've tracked (44 days of data)",
         "deepest-discount rank 1 of 1"
       ]
     }
@@ -69,97 +70,17 @@
   "gogNews": [],
   "topical": [
     {
-      "title": "I was a Switch 2 hater, but snagging one for close to original MSRP is about as good as Cyber Monday handheld deals are gonna get these days",
-      "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/hardware/gaming-laptops/i-was-a-switch-2-hater-but-snagging-one-for-close-to-original-msrp-is-about-as-good-as-cyber-monday-handheld-deals-are-gonna-get-these-days/",
-      "t": 1796071853000,
-      "keyword": "deals",
-      "summary": "There was a time when the Switch 1 was the perfect handheld pairing to a desktop PC. The Steam Deck takes the crown for me these days, but you can get the newe…"
-    },
-    {
-      "title": "Phantom Blade Zero director confirms \"new gameplay content\" is on the way as studio celebrates first-month sales 'exceeding expectations'",
-      "source": "Eurogamer",
-      "link": "https://www.eurogamer.net/phantom-blade-zero-new-gameplay-content-stories",
-      "t": 1796069520000,
-      "keyword": "sales",
-      "summary": "Phantom Blade Zero game director Qiwei Liang has thanked players after first-month sales of the action-RPG \"exceeded\" developer S-Game's expectations, promisin…"
-    },
-    {
-      "title": "Several top-rated controllers are enjoying double Cyber Monday discounts",
-      "source": "GamesRadar deals",
-      "link": "https://www.gamesradar.com/hardware/gaming-controllers/this-last-minute-cyber-monday-deal-brings-the-razer-wolverine-v3-pro-and-other-8bitdo-powera-nacon-and-hori-controllers-to-their-lowest-ever-prices/",
-      "t": 1796069235000,
-      "keyword": "discounts",
-      "summary": "Usually, Cyber Monday deals don't vary much from those discounts Black Friday brings. That's not the case for some of the best controllers , though: Woot has l…"
+      "title": "Arkane aren't out of the woods yet, and Ubisoft seemingly won't be the buyer, but a report suggests Xbox are closing in on a new deal for the Dishonored studio",
+      "source": "Rock Paper Shotgun",
+      "link": "https://www.rockpapershotgun.com/arkane-arent-out-of-the-woods-yet-and-ubisoft-seemingly-wont-be-the-buyer-but-a-report-suggests-xbox-are-closing-in-on-a-new-deal-for-the-dishonred-studio",
+      "t": 1796147740000,
+      "keyword": "deal",
+      "summary": "Last month it was reported that amongst the several potential buyers of what remains of Arkane included, regionally appropriately, Ubisoft . The deal being dis…"
     }
   ],
   "topics": [
     {
-      "headline": "I've found the 5 best Cyber Monday Zelda deals live right now, top savings on games, gadgets, and merch",
-      "score": 10,
-      "sites": [
-        "gamesradar.com",
-        "gg.deals"
-      ],
-      "keywords": [
-        "discount",
-        "discounts",
-        "deals"
-      ],
-      "games": [],
-      "items": [
-        {
-          "source": "GamesRadar deals",
-          "title": "I've found the 5 best Cyber Monday Zelda deals live right now, top savings on games, gadgets, and merch",
-          "link": "https://www.gamesradar.com/live/news/the-5-best-cyber-monday-zelda-deals-live-right-now-2026/",
-          "published": "2026-11-30T14:02:26.000Z"
-        },
-        {
-          "source": "GamesRadar deals",
-          "title": "Lego Cyber Monday deals 2026 live, with the best offers available now",
-          "link": "https://www.gamesradar.com/live/news/lego-cyber-monday-deals-2026-live/",
-          "published": "2026-11-30T12:39:31.000Z"
-        },
-        {
-          "source": "GamesRadar deals",
-          "title": "Cyber Monday board game deals live 2026",
-          "link": "https://www.gamesradar.com/live/news/cyber-monday-board-game-deals-2026-live/",
-          "published": "2026-11-29T14:54:42.000Z"
-        },
-        {
-          "source": "GamesRadar deals",
-          "title": "Cyber Monday GTA 6 deals LIVE: Here's how to save money on the game, controllers, headsets, and more",
-          "link": "https://www.gamesradar.com/live/news/cyber-monday-gta-6-deals-live/",
-          "published": "2026-11-29T12:47:55.000Z"
-        },
-        {
-          "source": "GamesRadar deals",
-          "title": "I've found the best Cyber Monday Nintendo Switch 2 deals currently live",
-          "link": "https://www.gamesradar.com/live/news/5-best-cyber-monday-nintendo-switch-2-deals-live-2026/",
-          "published": "2026-11-29T12:39:50.000Z"
-        },
-        {
-          "source": "GamesRadar deals",
-          "title": "Cyber Monday PS5 deals LIVE: I've found the best deals every PlayStation owner should know about",
-          "link": "https://www.gamesradar.com/live/news/the-best-cyber-monday-ps5-deals-live-2026/",
-          "published": "2026-11-29T11:45:42.000Z"
-        },
-        {
-          "source": "GamesRadar deals",
-          "title": "Cyber Monday retro deals are live: we're tracking the best discounts on retro gaming, vinyl, wired headphones and more",
-          "link": "https://www.gamesradar.com/live/news/cyber-monday-retro-deals-live-2026/",
-          "published": "2026-11-29T11:40:23.000Z"
-        },
-        {
-          "source": "gg.deals News",
-          "title": "G2A Cyber Monday 2026: Save an extra 25% on selected game deals with a discount code",
-          "link": "https://gg.deals/deal/g2a-cyber-monday-2026-save-an-extra-25-on-selected-game-deals-with-a-discount-code/",
-          "published": "2026-11-30T14:21:05.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "Humble's Yuri in Luck Bundle returns with plenty of romance for just $12",
+      "headline": "Humble Astragon: Cyber Monday SimFest Bundle lets you stock up on simulators from just $5!",
       "score": 10,
       "sites": [
         "gg.deals",
@@ -173,75 +94,118 @@
       "items": [
         {
           "source": "gg.deals News",
-          "title": "Humble's Yuri in Luck Bundle returns with plenty of romance for just $12",
-          "link": "https://gg.deals/bundle/humbles-yuri-in-luck-bundle-returns-with-plenty-of-romance-for-just-12/",
-          "published": "2026-11-30T10:37:00.000Z"
+          "title": "Humble Astragon: Cyber Monday SimFest Bundle lets you stock up on simulators from just $5!",
+          "link": "https://gg.deals/bundle/humble-astragon-cyber-monday-simfest-bundle/",
+          "published": "2026-12-01T10:35:10.000Z"
         },
         {
           "source": "Indie Game Bundles",
-          "title": "Humble Yuri in Luck Holiday Encore Bundle: 10 Visual Novels and 1 DLC for $12",
-          "link": "https://www.indiegamebundles.com/humble-yuri-in-luck-holiday-encore-bundle-10-visual-novels-and-1-dlc-for-12/",
-          "published": "2026-11-29T20:34:13.000Z"
+          "title": "Humble Astragon Cyber Monday SimFest Bundle: 18 Simulation Games and DLC for $24",
+          "link": "https://www.indiegamebundles.com/humble-astragon-cyber-monday-simfest-bundle-18-simulation-games-and-dlc-for-24/",
+          "published": "2026-12-01T06:13:00.000Z"
         }
       ]
     },
     {
-      "headline": "Steam's Midwinter Spirits Sale 2026 returns to deliver deep discounts as we head towards Christmas",
-      "score": 7,
+      "headline": "Warhammer 40,000: Dawn of War 4's advance access is so popular, it's already the RTS series' biggest Steam launch in history",
+      "score": 9,
       "sites": [
-        "gg.deals"
+        "pcgamer.com",
+        "rockpapershotgun.com",
+        "eurogamer.net"
+      ],
+      "keywords": [],
+      "games": [],
+      "items": [
+        {
+          "source": "PC Gamer",
+          "title": "Warhammer 40,000: Dawn of War 4 review – The best RTS since StarCraft 2",
+          "link": "https://www.pcgamer.com/games/rts/warhammer-40-000-dawn-of-war-4-review/",
+          "published": "2026-11-30T16:00:00.000Z"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "Warhammer 40,000: Dawn of War 4's campaign is a search for finesse in a strategy game of enveloping attrition",
+          "link": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4s-campaign-is-a-search-for-finesse-in-a-strategy-game-of-enveloping-attrition",
+          "published": "2026-11-30T17:30:00.000Z"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "Warhammer 40,000: Dawn of War 4's advance access is so popular, it's already the RTS series' biggest Steam launch in history",
+          "link": "https://www.eurogamer.net/warhammer-40000-dawn-of-war-4-steam-launch-biggest",
+          "published": "2026-12-01T11:56:50.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "Jingle Jam 2026 Charity Bundle: Get 19 Steam Games for a £35 Donation, Including Monster Train 2 and Neva",
+      "score": 8,
+      "sites": [
+        "gg.deals",
+        "indiegamebundles.com"
       ],
       "keywords": [
-        "sale",
-        "discounts"
+        "bundle"
       ],
       "games": [],
       "items": [
         {
           "source": "gg.deals News",
-          "title": "Steam's Midwinter Spirits Sale 2026 returns to deliver deep discounts as we head towards Christmas",
-          "link": "https://gg.deals/deal/steams-midwinter-spirits-sale-2026-returns-to-deliver-deep-discounts-as-we-head-towards-christmas/",
-          "published": "2026-11-30T20:24:38.000Z"
+          "title": "The Jingle Jam 2026 Bundle: Donate to charity and walk away with 19 Steam games!",
+          "link": "https://gg.deals/bundle/the-jingle-jam-2026-bundle-donate-to-charity-and-walk-away-with-19-steam-games/",
+          "published": "2026-12-01T17:39:32.000Z"
+        },
+        {
+          "source": "Indie Game Bundles",
+          "title": "Jingle Jam 2026 Charity Bundle: Get 19 Steam Games for a £35 Donation, Including Monster Train 2 and Neva",
+          "link": "https://www.indiegamebundles.com/jingle-jam-2026-charity-bundle-get-19-steam-games-for-a-35-donation-including-monster-train-2-and-neva/",
+          "published": "2026-12-01T20:52:39.000Z"
         }
       ]
     },
     {
-      "headline": "Get Humble Choice November 2026 for $9.99 (instead of $14.99) with a Cyber Monday deal",
-      "score": 7,
+      "headline": "Humble Choice December 2026 gets you DOOM: The Dark Ages, Neva, and 7 more games",
+      "score": 8,
       "sites": [
-        "gg.deals"
+        "gg.deals",
+        "indiegamebundles.com"
       ],
       "keywords": [
-        "deal",
         "humble"
       ],
       "games": [],
       "items": [
         {
           "source": "gg.deals News",
-          "title": "Get Humble Choice November 2026 for $9.99 (instead of $14.99) with a Cyber Monday deal",
-          "link": "https://gg.deals/bundle/get-humble-choice-november-2026-for-999-instead-of-1499-with-a-cyber-monday-deal/",
-          "published": "2026-11-30T19:53:00.000Z"
+          "title": "Humble Choice December 2026 gets you DOOM: The Dark Ages, Neva, and 7 more games",
+          "link": "https://gg.deals/bundle/humble-choice-december-2026/",
+          "published": "2026-12-01T18:13:00.000Z"
+        },
+        {
+          "source": "Indie Game Bundles",
+          "title": "Humble Choice December 2026: Get DOOM: The Dark Ages, Neva and 7 More PC Games for $14.99",
+          "link": "https://www.indiegamebundles.com/humble-choice-december-2026-get-doom-the-dark-ages-neva-and-7-more-pc-games-for-14-99/",
+          "published": "2026-12-01T18:07:29.000Z"
         }
       ]
     },
     {
-      "headline": "November's final Steam Weeklong Sale offers over 3,000 deals and up to 95% off",
+      "headline": "Today's Humble Holiday Encore Bundle resurrects the bloody Valentine collection",
       "score": 7,
       "sites": [
         "gg.deals"
       ],
       "keywords": [
-        "sale",
-        "deals"
+        "bundle",
+        "humble"
       ],
       "games": [],
       "items": [
         {
           "source": "gg.deals News",
-          "title": "November's final Steam Weeklong Sale offers over 3,000 deals and up to 95% off",
-          "link": "https://gg.deals/deal/novembers-final-steam-weeklong-sale-offers-over-3000-deals-and-up-to-95-off/",
-          "published": "2026-11-30T18:45:36.000Z"
+          "title": "Today's Humble Holiday Encore Bundle resurrects the bloody Valentine collection",
+          "link": "https://gg.deals/bundle/todays-humble-holiday-encore-bundle-resurrects-the-bloody-valentine-collection/",
+          "published": "2026-12-01T18:55:45.000Z"
         }
       ]
     }
