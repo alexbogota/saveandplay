@@ -1,0 +1,46 @@
+{
+  "madeAt": "2026-12-02T10:43:55.423Z",
+  "run": "46864090182",
+  "private": false,
+  "entries": [
+    {
+      "key": "prices-2|2026-11-30|/deals/gog/simcity-4-deluxe-edition/",
+      "account": "prices-2",
+      "handle": "saveandplay.com",
+      "n": 2,
+      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-11-30",
+      "text": "SimCity 4 Deluxe Edition: -75% at GOG\n$4.99 (was $19.99)\nPrice checked Nov 30. Sale ends Dec 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-11-30\n\n#PCGaming #GameDeals #Gaming #SimCity4DeluxeEdition #Games\nAd",
+      "approvedFile": "posts-approved-20261201-091340.json",
+      "approvedAt": "2026-12-01T09:13:40.959Z",
+      "status": "skipped",
+      "reason": "approval older than 20 h",
+      "at": "2026-12-02T10:43:56.339Z"
+    },
+    {
+      "key": "prices|article|/guides/steam-page-third-party-notices/",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "n": 6,
+      "link": "https://saveandplay.com/guides/steam-page-third-party-notices/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=guide-third-party-notices",
+      "text": "Apex Legends' Steam page lists 4 notices under the feature icons, including a required EA account and kernel-level anti-cheat. We read 5 pages. What each line means:\nhttps://saveandplay.com/guides/steam-page-third-party-notices/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=guide-third-party-notices\n#PCGaming #GameDeals #Steam",
+      "approvedFile": "posts-approved-20261201-091340.json",
+      "approvedAt": "2026-12-01T09:13:40.959Z",
+      "status": "skipped",
+      "reason": "approval older than 20 h",
+      "at": "2026-12-02T10:43:56.340Z"
+    },
+    {
+      "key": "prices|coop-2026-12-01|/servers/7-days-to-die/",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "n": 7,
+      "link": "https://saveandplay.com/servers/7-days-to-die/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=coop-2026-12-01",
+      "text": "7 Days to Die has online co-op on Steam.\nA rented server keeps your world online when the host logs off.\n\nhttps://saveandplay.com/servers/7-days-to-die/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=coop-2026-12-01\n\n#PCGaming #7DaysToDie\nAd",
+      "approvedFile": "posts-approved-20261201-091340.json",
+      "approvedAt": "2026-12-01T09:13:40.959Z",
+      "status": "skipped",
+      "reason": "approval older than 20 h",
+      "at": "2026-12-02T10:43:56.341Z"
+    }
+  ]
+}
