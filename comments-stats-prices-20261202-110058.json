@@ -1,0 +1,67 @@
+{
+  "block": "prices",
+  "handle": "saveandplay.com",
+  "madeAt": "2026-12-02T11:00:58.490Z",
+  "days": 14,
+  "total": 30,
+  "mature": {
+    "count": 30,
+    "withLike": 15,
+    "withReply": 6,
+    "likes": 17,
+    "replies": 7,
+    "byProgram": 30
+  },
+  "top": [
+    {
+      "uri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n332tdfgtn2a",
+      "url": "https://bsky.app/profile/saveandplay.com/post/3n332tdfgtn2a",
+      "text": "Moving Out is worth a look: chaotic co-op where you move furniture, no battles at all. The Steam page shows which co-op modes a game supports before you buy.",
+      "at": "2026-11-24T16:28:16.287Z",
+      "likes": 2,
+      "replies": 2,
+      "reposts": 0,
+      "to": "saryaart.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n3lw3brjz42k",
+      "url": "https://bsky.app/profile/saveandplay.com/post/3n3lw3brjz42k",
+      "text": "Hope the recovery goes smoothly. For couch or bed days, Slay the Spire and Stardew Valley are easy to pick up and put down. Each Steam page shows how a game rates on Deck.",
+      "at": "2026-12-01T09:18:29.941Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "stoveboy22.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n3eaiv4ekb2g",
+      "url": "https://bsky.app/profile/saveandplay.com/post/3n3eaiv4ekb2g",
+      "text": "Feel better soon! Your wishlist is the quick place to look, since Steam shows which of those games are on sale. Pick one and get back to resting.",
+      "at": "2026-11-28T08:03:46.129Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "keepercgc.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n2ycjlcj662i",
+      "url": "https://bsky.app/profile/saveandplay.com/post/3n2ycjlcj662i",
+      "text": "Crashing right at the end is the worst. If this Proton version doesn't hold, player reports for the game often say which version runs best on the Deck. Good luck!",
+      "at": "2026-11-23T14:07:59.807Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "kupo.blue"
+    },
+    {
+      "uri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n2wbzmnhbp2i",
+      "url": "https://bsky.app/profile/saveandplay.com/post/3n2wbzmnhbp2i",
+      "text": "A quick look at the sales is always how it starts 😅 Wishlisting a game helps: Steam notifies you when it drops, so you don't need to keep browsing.",
+      "at": "2026-11-22T18:53:44.825Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "gamersonarant.bsky.social"
+    }
+  ]
+}
