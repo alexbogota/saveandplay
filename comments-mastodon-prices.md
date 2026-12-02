@@ -1,55 +1,62 @@
 # Comment candidates: mastodon-prices (@saveandplay@mastodon.social)
-Made 2026-12-01T01:54Z. Searched: deck: handheldgaming | deck: steamdecklife | deck: steamdeckoled | deck: steamdeck | deck: steamos | practical: linuxgaming | practical: drmfree | practical: gog | practical: protondb | genres: coopgames | genres: citybuilder | genres: strategygames | genres: survivalgames | genres: horrorgaming | genres: cozygaming | genres: puzzlegames | genres: roguelike | genres: cozygames | genres: metroidvania | seasonal: halloweengames | seasonal: horrorgames | seasonal: spooktober | broadPlaying: videogames | broadPlaying: currentlyplaying | broadPlaying: indiegames | broadPlaying: indiegame | broadPlaying: pcgames | broadPlaying: steamgames | broadPlaying: gamer | broadPlaying: games | broadPlaying: rpg | broadPlaying: jrpg | broadPlaying: pcgaming | broadPlaying: gaming | broadPlaying: steam | broadAsk: recommendmeagame | broadAsk: gamerecommendation | broadAsk: recommendagame | broadAsk: whattoplay | broadAsk: gamesuggestion | broadAsk: hiddengem | broadAsk: underratedgames | broadAsk: gamesuggestions | backlog: gamingbacklog | backlog: backlog | backlog: pileofshame | backlog: whatshouldiplay | backlog: gamerecommendations | backlog: gamerecs.
-Posts below: 12. Dropped in this run: bot, shop or studio 836, too old 1241, other language 218, promo (link and hashtags) 132, other language (text) 113, skip word 178, low score 14, many links 4, too long 13, already shown 6, own post 6, link post, not a question 14, profile says no bots or promo 8, not about games 28, console only 8, content warning 4.
+Made 2026-12-02T02:12Z. Searched: deck: handheldgaming | deck: steamdecklife | deck: steamdeckoled | deck: steamdeck | deck: steamos | practical: linuxgaming | practical: drmfree | practical: gog | practical: protondb | genres: coopgames | genres: citybuilder | genres: strategygames | genres: survivalgames | genres: horrorgaming | genres: cozygaming | genres: puzzlegames | genres: roguelike | genres: cozygames | genres: metroidvania | seasonal: halloweengames | seasonal: horrorgames | seasonal: spooktober | broadPlaying: videogames | broadPlaying: currentlyplaying | broadPlaying: indiegames | broadPlaying: indiegame | broadPlaying: pcgames | broadPlaying: steamgames | broadPlaying: gamer | broadPlaying: games | broadPlaying: rpg | broadPlaying: jrpg | broadPlaying: pcgaming | broadPlaying: gaming | broadPlaying: steam | broadAsk: recommendmeagame | broadAsk: gamerecommendation | broadAsk: recommendagame | broadAsk: whattoplay | broadAsk: gamesuggestion | broadAsk: hiddengem | broadAsk: underratedgames | broadAsk: gamesuggestions | backlog: gamingbacklog | backlog: backlog | backlog: pileofshame | backlog: whatshouldiplay | backlog: gamerecommendations | backlog: gamerecs.
+Posts below: 12 + 1 heated. Dropped in this run: bot, shop or studio 980, promo (link and hashtags) 126, too old 1231, other language 212, too long 14, other language (text) 34, skip word 182, not about games 43, own post 5, already shown 5, link post, not a question 21, low score 13, console only 12, profile says no bots or promo 4, hidden from search 4, many links 7, content warning 7, earlier finds: low score 6.
 
 ## Posts
-1. @ety@ducks.world (glyphs) · 5h · likes 7 · replies 4 · question · broadPlaying
-   https://mastodon.social/@ety@ducks.world/117707406688888553
-   original: https://ducks.world/@ety/199c085c-fff3-451c-a410-acd2f335e901
-   Heyho Fedi, this is now officially my gaming instance! Looking for follow recommendations for #VideoGames #RetroGaming or #BoardGames. Bonus points for #NetRunner follows (there are dozens of us!) If you're that person, I'd like to follow you, too :-) Please #boost to help me fin
-2. @retro_brewz@mastodon.social (Retro Brewz) · 7h · likes 4 · replies 0 · question · broadPlaying
-   https://mastodon.social/@retro_brewz/117706829893893561
-   We need a modern remake of Mutant League Hockey or a sequel. That’s the post. 🏒 🥅 #RetroGames #SEGA #EA #VideoGames #RetroGaming
+1. @kekoakiki@vt.social (Kekoa Kiki 🎣 Mesugaki VTuber) · 5h · likes 1 · replies 2 · question · broadPlaying
+   https://mastodon.social/@kekoakiki@vt.social/117713071883720383
+   original: https://vt.social/@kekoakiki/117713071807907608
+   Best #PC98 Emulator? And is there a good list of translated games? Kiki would love to show off some of the (sfw) ones on stream some time! #emulation #gaming #vtuber #retrogaming #retrogames
+2. @Aerialslayer@mastodon.social (Aerialslayer) · 5h · likes 0 · replies 0 · question · broadPlaying
+   https://mastodon.social/@Aerialslayer/117713004969331323
+   What game has the best side characters? #Gaming
+3. @tamlyn@lemmy.zip (Tamlyn) · 2h · likes 0 · replies 5 · question · broadPlaying
+   https://mastodon.social/@tamlyn@lemmy.zip/117713767478592900
+   original: https://lemmy.zip/post/76018788
+   What JRPGs will you be playing in december? What games have you played in november? https://lemmy.zip/post/76018788
+   [link card: What JRPGs will you be playing in december? What games have you played in november? - Lemmy.zip]
+4. @pitcrewgg@mastodon.social (PitCrew) · 3h · likes 2 · replies 1 · practical
+   https://mastodon.social/@pitcrewgg/117713595553799422
+   🔄 War Thunder - Leopard A3A1 Work-in-Progress War Thunder’s next major update adds the stabilized German Leopard A3A1 and fixes issues affecting missiles, ATGMs, Z43 guns and Xbox overheating. 1/2 #WarThunder #Linux #LinuxGaming #PCGaming #FlightSim #FreeTrack #HeadTracking #Met
    [image, no description]
-3. @reallylazybear@pawb.fun (Eli the Solitary Lazy Bear) · 6h · likes 1 · replies 0 · practical
-   https://mastodon.social/@reallylazybear@pawb.fun/117707166763560521
-   original: https://pawb.fun/@reallylazybear/117707166713056513
-   I have an experiment I wanna see tho. Been wanting to do this in a veeeery long while. Just can't cos I always fall asleep. I wanna see how much sleep deprivation affects my reaction time. I'll have a short stream on twitch #twitch #osu #osugame #osulazer #gaming #linuxgaming #pc
-4. @donthatedontkill@nantes.social (donthatedontkill) · 8h · likes 0 · replies 1 · question · broadPlaying
-   https://mastodon.social/@donthatedontkill@nantes.social/117706748521122477
-   original: https://nantes.social/@donthatedontkill/117706748348904104
-   Did this photography guy just ask me to POSE WITH A CONVULSING ZOMBIE??? #ff7 #ff7Rebirth #games #gaming #videoGames
-5. @donthatedontkill@nantes.social (donthatedontkill) · 10h · likes 0 · replies 0 · question · broadPlaying
-   https://mastodon.social/@donthatedontkill@nantes.social/117706284587177595
-   original: https://nantes.social/@donthatedontkill/117706284360062632
-   Me playing Ff7 as a kid: "Wait, is Shinra a company and the government?? There must be something I'm not understanding." As an adult: "Shinra is a company and the government?? Checks out." #rpg #ff7 #ff7rebirth #videoGames #anticapitalism #leftism #gaming #gamers #finalFantasy #s
-6. @reallylazybear@pawb.fun (Eli the Solitary Lazy Bear) · 26h · likes 2 · replies 0 · practical
-   https://mastodon.social/@reallylazybear@pawb.fun/117702418304692810
-   original: https://pawb.fun/@reallylazybear/117702418265148339
-   But yeah, I'm kinda tired rn. I'm yawning like hell lol. Did some "bypassing" stuff earlier and also let my lil bro play Dead Space Remake on the telly through my fedora laptop steam streaming from my archlinux rig so yh. It's sorta become like console gaming setup. He liked play
-7. @TristanKrs@loops.video (TristanKrs) · 4h · likes 0 · replies 0 · broadPlaying
-   https://mastodon.social/@TristanKrs@loops.video/117707504255528388
-   original: https://loops.video/v/jGoTwL-v6T
-   Bossfights in Guild Wars 2 can be a lot of work :o) #guildwars2 #gaming #gameplay #bossfight #loops #fyp
-   [video: Bossfights in Guild Wars 2 can involve a lot ot movement.]
-8. @XLCChelt@mastodonapp.uk (Paul Morris) · 5h · likes 0 · replies 0 · broadPlaying
-   https://mastodon.social/@XLCChelt@mastodonapp.uk/117707486872327900
-   original: https://mastodonapp.uk/@XLCChelt/117707486845183144
-   What I am learning about this game right now especially is - "don't trust anyone". #GTAVI #GTA6 #RockstarGames #gaming
-9. @jamesjoelrussell@kolektiva.social (James Russell) · 5h · likes 0 · replies 0 · broadPlaying
-   https://mastodon.social/@jamesjoelrussell@kolektiva.social/117707461949452768
-   original: https://kolektiva.social/@jamesjoelrussell/117707459678603898
-   I wouldn't survive the dinosaur apocalypse #dinosaur #unknowntapes #unknowntapesvideogame #jurassicpark #gaming
-   [video, no description]
-10. @ItalianSkeletonGaming@mastodon.social (Italian Skeleton) · 5h · likes 0 · replies 0 · broadPlaying
-   https://mastodon.social/@ItalianSkeletonGaming/117707439693987340
-   Influenced by the GTA6 discourse from the rest of the web, I've decided to play something in a similar vein, so I've picked up #SaintsRow2 from my backlog as my next game As a first thing, I've tried to see if there are special cut-scenes in case of a failed mission ... there are
-   [video, no description]
-11. @Ypsilenna@mastodon.green (Ypsilenna Gloomvale) · 5h · likes 0 · replies 0 · broadPlaying
-   https://mastodon.social/@Ypsilenna@mastodon.green/117707420755817408
-   original: https://mastodon.green/@Ypsilenna/117707420704208738
-   I'm recently trying to do all the storylines in #GuildWars2 on my current main. I didn't do most of them, so it's going semi-blind. Today I finished replaying the story of Heart of Thorns, and it made me sad, but that's on me because I replayed it anyway, knowing full well how it
-12. @eMSequel@mastodon.social (eMSequel 🌐) · 5h · likes 0 · replies 0 · broadPlaying
-   https://mastodon.social/@eMSequel/117707354529954287
-   Level 91 #Fishing and #Cooking on #osrs #OldSchoolRuneScape #RuneScape #VideoGames #Games #VideoGame #Game #Mobile
+5. @pitcrewgg@mastodon.social (PitCrew) · 3h · likes 1 · replies 1 · practical
+   https://mastodon.social/@pitcrewgg/117713484064681468
+   🔄 SteamVR - Beta Updated to 2.19.6 SteamVR 2.19.6 improves Steam Link image quality on eye-tracked headsets, with broader streaming, stability, Linux and OpenXR updates. 1/2 #Linux #LinuxGaming #PCGaming #Steam #ValveSoftware #MetaQuest #OpenXR #PICO #Pimax #SteamFrame #SteamVR 
    [image, no description]
+6. @purple_mimosa@lemmy.world · 8h · likes 0 · replies 0 · question · broadPlaying
+   https://mastodon.social/@purple_mimosa@lemmy.world/117712399577482647
+   original: https://lemmy.world/post/55085892
+   It's been 2 years since I started developing my builder game. Is it only born when I release it? Happy birthday anyway. https://lemmy.world/post/55085892
+   [image, no description]
+7. @purple_mimosa@lemmy.world · 8h · likes 0 · replies 0 · question · broadPlaying
+   https://mastodon.social/@purple_mimosa@lemmy.world/117712373867987257
+   original: https://lemmy.world/post/55085741
+   It's been 2 years since I started developing my builder game. Is it only born when I release it? Happy birthday anyway. https://lemmy.world/post/55085741
+   [image, no description]
+8. @Fubarberry@sopuli.xyz (Fubarberry) · 12h · likes 0 · replies 11 · question · deck
+   https://mastodon.social/@Fubarberry@sopuli.xyz/117711550653558214
+   original: https://sopuli.xyz/post/55339238
+   [Discussion] What games are you playing on your Deck/Machine/Frame? - December 2026 https://sopuli.xyz/post/55339238
+   [link card: [Discussion] What games are you playing on your Deck/Machine/Frame? - December 2026 - Sopuli]
+9. @nomxd@mastodon.social (Nom__XD, 飲ん,诺穆 🐈‍⬛) · 15h · likes 0 · replies 1 · question · broadPlaying
+   https://mastodon.social/@nomxd/117710840024217061
+   New event in #raidshadowlegends! and do you know what my goal is, darlings? this new beautiful background. 😽🐾 #gamer #gaming
+   [image: new titan event has a background as a reward]
+10. @davidr@hachyderm.io (dr 🛠️🛰️📡🎧🎸🎨) · 22m · likes 1 · replies 0 · broadPlaying
+   https://mastodon.social/@davidr@hachyderm.io/117714204937509707
+   original: https://hachyderm.io/@davidr/117714204884510065
+   Only 210 hours in and I'm beginning to make a serious dent in #order_of_the_sinking_star #game! (But seriously, I am dumb and slow. Also, I sometimes leave the game running in #steam)
+11. @KazuShuSora@social.tchncs.de (Nico) · 3h · likes 1 · replies 1 · broadPlaying
+   https://mastodon.social/@KazuShuSora@social.tchncs.de/117713673218911228
+   original: https://social.tchncs.de/@KazuShuSora/117713673190002114
+   Paying via Wero is an option on Steam now. Nice 👀 #Wero #Steam #Gaming #VideoGames #ShareYourGames
+12. @pitcrewgg@mastodon.social (PitCrew) · 3h · likes 0 · replies 1 · practical
+   https://mastodon.social/@pitcrewgg/117713594575314896
+   🔄 War Thunder - USS Juneau: Anti-Air Avenger War Thunder’s next update adds USS Juneau, a Rank IV US light cruiser with rapid-fire guns, strong anti-air defenses and limited armor penetration. 1/2 #WarThunder #Linux #LinuxGaming #PCGaming #FlightSim #FreeTrack #HeadTracking #Met
+   [image, no description]
+
+## Heated topics (AI debates etc.): reply only neutrally, with facts
+1. @ChrisJagged@mastodon.social (Chris Jags) · 8h · likes 2 · replies 0 · broadPlaying
+   https://mastodon.social/@ChrisJagged/117712444925607961
+   Yep. Raise the standards. Or give out sarcastic participation trophies for genAI entries. Maybe depicting a face with crossed eyes and its tongue hanging out #ai #steam #gaming
+   [image: I Dream of Indie Games 4 hours ago Steam Next Fest February has been cancelled largely due to developers being able to fart out Al Slop games and overwhelm the…]
