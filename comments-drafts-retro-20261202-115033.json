@@ -1,0 +1,29 @@
+{
+  "account": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "platform": "bluesky",
+  "stamp": "20261202-115033",
+  "madeAt": "2026-12-02T11:54:43.897Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:sjetek6jdmeoswwuy5pj3psx/app.bsky.feed.post/3n3mk6ntlq22l",
+      "url": "https://bsky.app/profile/nenosronhir.bsky.social/post/3n3mk6ntlq22l",
+      "author": "nenosronhir.bsky.social",
+      "context": "I remember running down and repeatedly renting this game from my local dépanneur when I was a kid, def one of the genesis games that formed my childhood (along w sonic 2 and lionking lmao)\nquotes @nicodelort.bsky.social: i saw a reel about this game and it unlocked a memory i felt like i was rhe only person whod ever played this game lol",
+      "text": "Weekend rentals were how so many of us found games. Sonic 2 and The Lion King are great company for a childhood shelf.",
+      "group": "childhood",
+      "heated": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:gdqyp6lqs5o6waqo2gxuq4tw/app.bsky.feed.post/3n3onlobm5c26",
+      "url": "https://bsky.app/profile/coffantasy.bsky.social/post/3n3onlobm5c26",
+      "author": "coffantasy.bsky.social",
+      "context": "@battle-of-olympus.bsky.social THANK YOUUUUUUIU!!!!! I used to play this game with my dad on the NES and he used to play it with his grandpa. The NES is not doing too well so I’ve been looking for an alternative way to play it… AND NOW ITS ON PC?!?!?! This might be the best news ive ever heard…",
+      "text": "Three generations on the same game is lovely. Hope it feels just like you remember.",
+      "group": "retroFeed",
+      "heated": false
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "account": "cozy",
+  "handle": "cozygame.bsky.social",
+  "platform": "bluesky",
+  "stamp": "20261202-115033",
+  "madeAt": "2026-12-02T11:54:43.765Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:mx2nop2igt35uvg5ejv5fu2j/app.bsky.feed.post/3n3oiler53s2o",
+      "url": "https://bsky.app/profile/rain.nsfw.science/post/3n3oiler53s2o",
+      "author": "rain.nsfw.science",
+      "context": "should I continue to play persona 5 royal (I never beat royal) I feel like persona games are real cozy at this time of night",
+      "text": "If it feels cozy at night, that's a good reason to keep going. A long, slow game is easy to settle into one evening at a time.",
+      "group": "askCozy",
+      "heated": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:nmm26ltnxjx4oskwzdue4xvq/app.bsky.feed.post/3n3n7a4a3dk2u",
+      "url": "https://bsky.app/profile/cyaneyed.lol/post/3n3n7a4a3dk2u",
+      "author": "cyaneyed.lol",
+      "context": "Last week of the semester & then I'll have some time to game again. I've been sitting on Control Resonant for weeks, but who wants to bet I just restart Stardew Valley again?",
+      "text": "Restarting Stardew is a comfy tradition. A fresh farm layout each time is half the fun.",
+      "group": "stardew",
+      "heated": false
+    }
+  ]
+}

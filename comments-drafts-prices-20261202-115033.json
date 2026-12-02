@@ -1,0 +1,19 @@
+{
+  "account": "prices",
+  "handle": "saveandplay.com",
+  "platform": "bluesky",
+  "stamp": "20261202-115033",
+  "madeAt": "2026-12-02T11:54:43.621Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:sfo57rad6wjzzlcmsxvwybax/app.bsky.feed.post/3n3ogkcwhak2v",
+      "url": "https://bsky.app/profile/datagurl77.bsky.social/post/3n3ogkcwhak2v",
+      "author": "datagurl77.bsky.social",
+      "context": "why do games developers think the average consumer gives af how many thousands of how many thousands of shaders have been loaded can't you just put a loading bar like we use to?",
+      "text": "That screen is the game preparing its graphics code for your specific GPU. It's usually a one-time step until a driver update, so later launches are faster. A plain progress bar would still be nicer.",
+      "group": "backlog",
+      "heated": false
+    }
+  ]
+}
