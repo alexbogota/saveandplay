@@ -4259,6 +4259,54 @@
             "id": "e9dd909a651b5bcae2fbe135444d58f60ee28152e942e587e1fc5c0100f5ac27",
             "sig": "521dc99bd460590f24112f61023b3e7258f6000dae897560796e394a59d8d00f432abda0e3b3fc627aa7da8c36533c1fc7ea56cc8690e2eb7474fb3a820c0131"
           }
+        },
+        "article": {
+          "status": "done",
+          "kind": "article",
+          "id": "f0f7bdc58a369e1da874618e115085633ff4cfda7fd5bee1a3e7ad46ba1dd8d9",
+          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
+          "article": "steam-page-third-party-notices",
+          "postedAt": "2026-12-02T14:16:43.000Z",
+          "accepted": [
+            "wss://relay.damus.io",
+            "wss://nos.lol",
+            "wss://relay.primal.net",
+            "wss://offchain.pub",
+            "wss://nostr.mom"
+          ],
+          "failed": [],
+          "event": {
+            "kind": 1,
+            "created_at": 1796221003,
+            "tags": [
+              [
+                "t",
+                "saveandplay"
+              ],
+              [
+                "t",
+                "saveandplay-article"
+              ],
+              [
+                "t",
+                "pcgaming"
+              ],
+              [
+                "t",
+                "gamedeals"
+              ],
+              [
+                "imeta",
+                "url https://saveandplay.com/og/steam-page-third-party-notices.png",
+                "m image/png",
+                "alt Chart of the notices on five Steam pages read on December 1, 2026: Apex Legends has four (3rd-party account, kernel-level anti-cheat, manual anti-cheat removal, 3rd-party EULA); PUBG has two; Thronebreaker, Civilization VI and Cities: Skylines have one each."
+              ]
+            ],
+            "content": "Third-party notices on a Steam page: EULA, account and anti-cheat lines to read before you pay\n\nSome Steam pages say a game needs another company's agreement, account or anti-cheat. Here is where those lines sit and what they mean, on five real pages.\n\n#pcgaming #gamedeals\n\nhttps://saveandplay.com/og/steam-page-third-party-notices.png\n\nhttps://saveandplay.com/guides/steam-page-third-party-notices/?utm_source=nostr-prices&utm_medium=social&utm_campaign=steam-page-third-party-notices",
+            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
+            "id": "f0f7bdc58a369e1da874618e115085633ff4cfda7fd5bee1a3e7ad46ba1dd8d9",
+            "sig": "e7afaf30d34700d67d0530b95e52a150020411e6a8058696e51fb5eee01c0f0a7ec0b6bdf4c436f220fc1eace2d91f713ba456adad26682ddba5ca88b2ad2efa"
+          }
         }
       }
     }
@@ -4372,6 +4420,10 @@
       "dlc-what-to-check-before-buying": {
         "day": "2026-11-29",
         "id": "b50778f641adb40d095beccd557f71e8770be44ab4ac655c78f8131e4406cfca"
+      },
+      "steam-page-third-party-notices": {
+        "day": "2026-12-02",
+        "id": "f0f7bdc58a369e1da874618e115085633ff4cfda7fd5bee1a3e7ad46ba1dd8d9"
       }
     }
   },
