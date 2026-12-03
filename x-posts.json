@@ -1,5 +1,19 @@
 [
  {
+  "day": "2026-12-03",
+  "account": "prices",
+  "post": "This War of Mine: -85% at GOG | $2.99 (was $19.99) | Price checked Dec 3. Sale ends Dec 11. https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-03 #PCGaming #GOG Ad",
+  "chars": 133,
+  "order": 1
+ },
+ {
+  "day": "2026-12-03",
+  "account": "prices-2",
+  "post": "SimCity 4 Deluxe Edition: -75% at GOG | $4.99 (was $19.99) | Price checked Dec 3. Sale ends Dec 11. Lowest price we've tracked. https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-03 #PCGaming #GOG Ad",
+  "chars": 169,
+  "order": 2
+ },
+ {
   "day": "2026-12-02",
   "account": "prices",
   "post": "This War of Mine: -90% at GOG | $1.99 (was $19.99) | Price checked Dec 2. Sale ends Dec 3. Lowest price we've tracked. https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-02 #PCGaming #GameDeals Ad",
@@ -67,20 +81,6 @@
   "account": "prices-2",
   "post": "This War of Mine: -90% at GOG | $1.99 (was $19.99) | Price checked Nov 27. Sale ends Dec 3. Lowest price we've tracked. https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-11-27 #PCGaming #GOG Ad",
   "chars": 161,
-  "order": 2
- },
- {
-  "day": "2026-11-26",
-  "account": "prices",
-  "post": "This War of Mine: -90% at GOG | $1.99 (was $19.99) | Price checked Nov 26. Sale ends Dec 3. Lowest price we've tracked. https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-11-26 #PCGaming #GameDeals Ad",
-  "chars": 167,
-  "order": 1
- },
- {
-  "day": "2026-11-26",
-  "account": "prices-2",
-  "post": "SimCity 4 Deluxe Edition: -75% at GOG | $4.99 (was $19.99) | Price checked Nov 26. Sale ends Dec 3. Lowest price we've tracked. https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-11-26 #PCGaming #GameDeals Ad",
-  "chars": 175,
   "order": 2
  }
 ]

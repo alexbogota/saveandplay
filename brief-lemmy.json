@@ -1,8 +1,8 @@
 {
   "account": "Honest prices",
-  "generatedAt": "2026-12-02T08:31:22.195Z",
-  "builtBy": "commit 53d484b, schedule, run #63 attempt 1",
-  "pricesCheckedAt": "2026-12-02T07:10:34.304Z",
+  "generatedAt": "2026-12-03T13:07:56.252Z",
+  "builtBy": "commit dd3f3f3, schedule, run #64 attempt 1",
+  "pricesCheckedAt": "2026-12-03T11:56:32.918Z",
   "warnings": [],
   "candidates": [
     {
@@ -10,12 +10,12 @@
       "kind": "deal",
       "title": "This War of Mine",
       "store": "GOG",
-      "price": 1.99,
+      "price": 2.99,
       "was": 19.99,
-      "discount": 90,
-      "endsAt": "2026-12-03T09:59:00+02:00",
-      "endsInHours": 23,
-      "priceCheckedAt": "2026-12-02T07:10:34.304Z",
+      "discount": 85,
+      "endsAt": "2026-12-11T15:59:00+02:00",
+      "endsInHours": 193,
+      "priceCheckedAt": "2026-12-03T11:56:32.918Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/26fb8c9bb7b9e3a17469d8026ee3fa510ee7f8f5/header.jpg?t=1792057984",
       "drminfo": null,
       "coverAlt": "Cover art for This War of Mine",
@@ -48,21 +48,19 @@
       },
       "marketplace": false,
       "compareTo": null,
-      "score": 5,
+      "score": 1.5,
       "discountRank": 1,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 44,
-        "lowest": true,
+        "days": 45,
+        "lowest": false,
         "since": "2026-10-19"
       },
-      "offeredOn": "2026-11-30",
-      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=lemmy-prices&utm_medium=social&utm_campaign=deals-2026-12-02",
+      "offeredOn": "2026-12-02",
+      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=lemmy-prices&utm_medium=social&utm_campaign=deals-2026-12-03",
       "linkKind": "link to our site",
       "whyToday": [
-        "sale ends in 23 h",
-        "lowest price we've tracked (44 days of data)",
         "deepest-discount rank 1 of 1"
       ]
     }
@@ -70,17 +68,60 @@
   "gogNews": [],
   "topical": [
     {
-      "title": "Arkane aren't out of the woods yet, and Ubisoft seemingly won't be the buyer, but a report suggests Xbox are closing in on a new deal for the Dishonored studio",
-      "source": "Rock Paper Shotgun",
-      "link": "https://www.rockpapershotgun.com/arkane-arent-out-of-the-woods-yet-and-ubisoft-seemingly-wont-be-the-buyer-but-a-report-suggests-xbox-are-closing-in-on-a-new-deal-for-the-dishonred-studio",
-      "t": 1796147740000,
-      "keyword": "deal",
-      "summary": "Last month it was reported that amongst the several potential buyers of what remains of Arkane included, regionally appropriately, Ubisoft . The deal being dis…"
+      "title": "Ending soon! Green Man Gaming's Masterful Remasters Bundle Volume II offers tiers from $5 (updated)",
+      "source": "gg.deals News",
+      "link": "https://gg.deals/bundle/green-man-gaming-masterful-remasters-bundle-volume-ii-cheap-steam-keys/",
+      "t": 1796302740000,
+      "keyword": "bundle",
+      "summary": "Get your hands on 7 classic games, remastered, remade, and reborn for modern PC players."
+    },
+    {
+      "title": "GOG's post-Black Friday deals are here, featuring over 800 DRM-free games",
+      "source": "gg.deals News",
+      "link": "https://gg.deals/deal/gogs-post-black-friday-deals-are-here-featuring-over-800-drm-free-games/",
+      "t": 1796301880000,
+      "keyword": "deals",
+      "summary": "Time to do a little Christmas shopping, don't you think?"
+    },
+    {
+      "title": "Green Man Gaming Mountains of Mad Deals Bundle: 6 Horror Steam Games for $9, Plus a Free Bonus Game",
+      "source": "Indie Game Bundles",
+      "link": "https://www.indiegamebundles.com/green-man-gaming-mountains-of-mad-deals/",
+      "t": 1796299189000,
+      "keyword": "deals",
+      "summary": "This new game bundle focuses on Lovecraftian horror, retro first-person shooters, and dark RPGs. The post Green Man Gaming Mountains of Mad Deals Bundle: 6 Hor…"
     }
   ],
   "topics": [
     {
-      "headline": "Humble Astragon: Cyber Monday SimFest Bundle lets you stock up on simulators from just $5!",
+      "headline": "Fanatical Mega Bento Bundle: Choose 5 Steam Games for $5.99, Including Until Then and Undernauts",
+      "score": 10,
+      "sites": [
+        "gg.deals",
+        "indiegamebundles.com"
+      ],
+      "keywords": [
+        "prices",
+        "bundle"
+      ],
+      "games": [],
+      "items": [
+        {
+          "source": "gg.deals News",
+          "title": "Fanatical's Mega Bento Bundle has 30 titles on the menu, with prices starting at $5.99",
+          "link": "https://gg.deals/bundle/fanaticals-mega-bento-bundle-2026/",
+          "published": "2026-12-02T15:00:00.000Z"
+        },
+        {
+          "source": "Indie Game Bundles",
+          "title": "Fanatical Mega Bento Bundle: Choose 5 Steam Games for $5.99, Including Until Then and Undernauts",
+          "link": "https://www.indiegamebundles.com/fanatical-mega-bento-bundle/",
+          "published": "2026-12-03T11:56:20.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "Humble A Tactical Turn of Events Bundle: 7 Strategy Steam Games for $15, Including Gloomhaven and Metal Slug Tactics",
       "score": 10,
       "sites": [
         "gg.deals",
@@ -94,20 +135,47 @@
       "items": [
         {
           "source": "gg.deals News",
-          "title": "Humble Astragon: Cyber Monday SimFest Bundle lets you stock up on simulators from just $5!",
-          "link": "https://gg.deals/bundle/humble-astragon-cyber-monday-simfest-bundle/",
-          "published": "2026-12-01T10:35:10.000Z"
+          "title": "Humble's A Tactical Turn Events Bundle offers plenty of strategic fun for $15",
+          "link": "https://gg.deals/bundle/humbles-a-tactical-turn-events-bundle/",
+          "published": "2026-12-03T09:44:00.000Z"
         },
         {
           "source": "Indie Game Bundles",
-          "title": "Humble Astragon Cyber Monday SimFest Bundle: 18 Simulation Games and DLC for $24",
-          "link": "https://www.indiegamebundles.com/humble-astragon-cyber-monday-simfest-bundle-18-simulation-games-and-dlc-for-24/",
-          "published": "2026-12-01T06:13:00.000Z"
+          "title": "Humble A Tactical Turn of Events Bundle: 7 Strategy Steam Games for $15, Including Gloomhaven and Metal Slug Tactics",
+          "link": "https://www.indiegamebundles.com/humble-a-tactical-turn-of-events/",
+          "published": "2026-12-03T11:54:23.000Z"
         }
       ]
     },
     {
-      "headline": "Warhammer 40,000: Dawn of War 4's advance access is so popular, it's already the RTS series' biggest Steam launch in history",
+      "headline": "Humble Tower Defense 2 Holiday Encore Bundle: 9 Steam Games for $13, Including Thronefall and Orcs Must Die! 3",
+      "score": 10,
+      "sites": [
+        "gg.deals",
+        "indiegamebundles.com"
+      ],
+      "keywords": [
+        "bundle",
+        "humble"
+      ],
+      "games": [],
+      "items": [
+        {
+          "source": "gg.deals News",
+          "title": "The latest Humble Holiday Encore Bundle gets you 9 tower defense games for $13",
+          "link": "https://gg.deals/bundle/the-latest-humble-holiday-encore-bundle-gets-you-9-tower-defense-games-for-13/",
+          "published": "2026-12-02T17:35:04.000Z"
+        },
+        {
+          "source": "Indie Game Bundles",
+          "title": "Humble Tower Defense 2 Holiday Encore Bundle: 9 Steam Games for $13, Including Thronefall and Orcs Must Die! 3",
+          "link": "https://www.indiegamebundles.com/humble-tower-defense-2-holiday-encore/",
+          "published": "2026-12-03T11:50:46.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "Thief: The Dark Project Remastered is an elaborate stealth revival, but what makes it essential is the new Tarnished Mirror campaign",
       "score": 9,
       "sites": [
         "pcgamer.com",
@@ -119,93 +187,47 @@
       "items": [
         {
           "source": "PC Gamer",
-          "title": "Warhammer 40,000: Dawn of War 4 review – The best RTS since StarCraft 2",
-          "link": "https://www.pcgamer.com/games/rts/warhammer-40-000-dawn-of-war-4-review/",
-          "published": "2026-11-30T16:00:00.000Z"
+          "title": "Thief: The Dark Project Remastered review: A new standard for remasters, and what this classic deserved",
+          "link": "https://www.pcgamer.com/games/third-person-shooter/thief-the-dark-project-remastered-review/",
+          "published": "2026-12-02T16:28:38.000Z"
         },
         {
           "source": "Rock Paper Shotgun",
-          "title": "Warhammer 40,000: Dawn of War 4's campaign is a search for finesse in a strategy game of enveloping attrition",
-          "link": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4s-campaign-is-a-search-for-finesse-in-a-strategy-game-of-enveloping-attrition",
-          "published": "2026-11-30T17:30:00.000Z"
+          "title": "Thief: The Dark Project Remastered is an elaborate stealth revival, but what makes it essential is the new Tarnished Mirror campaign",
+          "link": "https://www.rockpapershotgun.com/thief-the-dark-project-remastered-is-an-elaborate-stealth-revival-but-what-makes-it-essential-is-the-new-tarnished-mirror-campaign",
+          "published": "2026-12-02T17:27:10.000Z"
         },
         {
           "source": "Eurogamer",
-          "title": "Warhammer 40,000: Dawn of War 4's advance access is so popular, it's already the RTS series' biggest Steam launch in history",
-          "link": "https://www.eurogamer.net/warhammer-40000-dawn-of-war-4-steam-launch-biggest",
-          "published": "2026-12-01T11:56:50.000Z"
+          "title": "Thief: The Dark Project Remastered review",
+          "link": "https://www.eurogamer.net/thief-the-dark-project-remastered-review",
+          "published": "2026-12-02T14:00:00.000Z"
         }
       ]
     },
     {
-      "headline": "Jingle Jam 2026 Charity Bundle: Get 19 Steam Games for a £35 Donation, Including Monster Train 2 and Neva",
+      "headline": "Overclocked: A History of Violence is free on GOG — a psychological thriller with six playable characters",
       "score": 8,
       "sites": [
-        "gg.deals",
+        "gamerpower.com",
         "indiegamebundles.com"
       ],
       "keywords": [
-        "bundle"
+        "free"
       ],
       "games": [],
       "items": [
         {
-          "source": "gg.deals News",
-          "title": "The Jingle Jam 2026 Bundle: Donate to charity and walk away with 19 Steam games!",
-          "link": "https://gg.deals/bundle/the-jingle-jam-2026-bundle-donate-to-charity-and-walk-away-with-19-steam-games/",
-          "published": "2026-12-01T17:39:32.000Z"
+          "source": "GamerPower (PC)",
+          "title": "Overclocked: A History of Violence (GOG) Giveaway",
+          "link": "https://www.gamerpower.com/overclocked-a-history-of-violence-gog-giveaway",
+          "published": "2026-12-02T14:06:34.000Z"
         },
         {
           "source": "Indie Game Bundles",
-          "title": "Jingle Jam 2026 Charity Bundle: Get 19 Steam Games for a £35 Donation, Including Monster Train 2 and Neva",
-          "link": "https://www.indiegamebundles.com/jingle-jam-2026-charity-bundle-get-19-steam-games-for-a-35-donation-including-monster-train-2-and-neva/",
-          "published": "2026-12-01T20:52:39.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "Humble Choice December 2026 gets you DOOM: The Dark Ages, Neva, and 7 more games",
-      "score": 8,
-      "sites": [
-        "gg.deals",
-        "indiegamebundles.com"
-      ],
-      "keywords": [
-        "humble"
-      ],
-      "games": [],
-      "items": [
-        {
-          "source": "gg.deals News",
-          "title": "Humble Choice December 2026 gets you DOOM: The Dark Ages, Neva, and 7 more games",
-          "link": "https://gg.deals/bundle/humble-choice-december-2026/",
-          "published": "2026-12-01T18:13:00.000Z"
-        },
-        {
-          "source": "Indie Game Bundles",
-          "title": "Humble Choice December 2026: Get DOOM: The Dark Ages, Neva and 7 More PC Games for $14.99",
-          "link": "https://www.indiegamebundles.com/humble-choice-december-2026-get-doom-the-dark-ages-neva-and-7-more-pc-games-for-14-99/",
-          "published": "2026-12-01T18:07:29.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "Today's Humble Holiday Encore Bundle resurrects the bloody Valentine collection",
-      "score": 7,
-      "sites": [
-        "gg.deals"
-      ],
-      "keywords": [
-        "bundle",
-        "humble"
-      ],
-      "games": [],
-      "items": [
-        {
-          "source": "gg.deals News",
-          "title": "Today's Humble Holiday Encore Bundle resurrects the bloody Valentine collection",
-          "link": "https://gg.deals/bundle/todays-humble-holiday-encore-bundle-resurrects-the-bloody-valentine-collection/",
-          "published": "2026-12-01T18:55:45.000Z"
+          "title": "Overclocked: A History of Violence is free on GOG — a psychological thriller with six playable characters",
+          "link": "https://www.indiegamebundles.com/overclocked-a-history-of-violence-is-free-on-gog/",
+          "published": "2026-12-02T21:52:08.000Z"
         }
       ]
     }
