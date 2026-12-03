@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#0D1117"/>
+<rect x="56" y="22" width="1088" height="586" rx="28" fill="#161B22" stroke="#262D38"/>
+<g font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<text x="100" y="110" font-size="56" font-weight="800" fill="#FFFFFF">Steam Free Weekends</text>
+<text x="100" y="160" font-size="30" fill="#9AA5B4">What you get, and what ends on Monday</text>
+<rect x="100" y="230" width="640" height="90" rx="14" fill="#FFB454"/>
+<text x="420" y="287" font-size="34" font-weight="700" text-anchor="middle" fill="#1B1203">Full game, free package</text>
+<rect x="740" y="230" width="360" height="90" rx="14" fill="none" stroke="#3DDC97" stroke-width="4"/>
+<text x="920" y="287" font-size="30" font-weight="700" text-anchor="middle" fill="#E8ECF1">Buy to keep playing</text>
+<text x="100" y="380" font-size="30" fill="#E8ECF1">Thu 10 AM Pacific</text>
+<text x="740" y="380" font-size="30" fill="#E8ECF1">Mon 10 AM Pacific</text>
+<text x="100" y="470" font-size="32" fill="#FFFFFF">After it ends: the game stays in your library,</text>
+<text x="100" y="515" font-size="32" fill="#FFFFFF">but you can only uninstall it.</text>
+<text x="100" y="570" font-size="26" fill="#9AA5B4">Typical times, per Steamworks documentation</text>
+</g>
+</svg>
