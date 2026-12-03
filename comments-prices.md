@@ -1,153 +1,157 @@
 # Comment candidates: prices (@saveandplay.com)
-Made 2026-12-02T11:50Z. Searched: seasonal: horror games recommend | seasonal: halloween games pc | seasonal: horror games pc | seasonal: scary games steam | ai: generative AI games steam | ai: steam AI disclosure | broadPlaying: currently playing steam | broadPlaying: playing on pc | broadPlaying: started game steam | broadPlaying: "just finished" game | broadAsk: game recommendation | broadAsk: looking for game | broadAsk: any good games | broadAsk: "recommend me" game | waitForSale: should i buy steam | waitForSale: worth buying game | waitForSale: waiting for a sale | waitForSale: game on sale steam | backlog: what should i play | backlog: game recommendations | backlog: pc game recommendations | backlog: games like | deck: steam deck game | deck: steam deck recommendations | deck: steam deck games | deck: "steam deck" recommendations | bundles: indiegala | bundles: fanatical | bundles: "Humble Bundle" | bundles: "bundle" worth it games | practical: steam refund | practical: "game pass" vs buying | practical: DRM-free games | practical: "physical vs digital" games | genres: rpg recommendations | genres: strategy games pc | genres: indie games pc | genres: puzzle games recommend | pcGaming: feed | gamingLiked: feed.
-Posts below: 40 + 3 heated. Dropped in this run: low score 59, replies are limited 26, skip word 143, bot, shop or studio 112, not about games 135, console only 33, too short 12, adult or graphic label 3, many links 4, promo (link and hashtags) 20, empty 2, other language (text) 7, own post 2, earlier finds: low score 15.
+Made 2026-12-03T07:04Z. Searched: seasonal: halloween steam | seasonal: spooky games steam | seasonal: horror games recommend | seasonal: halloween games pc | ai: generative AI games steam | ai: steam AI disclosure | broadPlaying: "currently playing" game | broadPlaying: "what are you playing" this week | broadPlaying: "best game" "this year" played | broadPlaying: "finally played" game | broadAsk: "best indie games" | broadAsk: "hidden gem" games | broadAsk: "games like" recommend | broadAsk: "underrated" games pc | waitForSale: is it worth it game | waitForSale: steam sale | waitForSale: "wait for a sale" | waitForSale: "should I buy" steam | backlog: what to play next | backlog: need game recommendations | backlog: steam backlog | backlog: "what should I play" steam | deck: handheld PC games | deck: steam deck | deck: best steam deck games | deck: steam deck game | bundles: Fanatical bundle | bundles: itch.io bundle | bundles: pay what you want games | bundles: humble bundle | practical: gog games | practical: steam library | practical: steam price | practical: game price | genres: survival games recommend | genres: simulation games pc | genres: roguelike recommendations | genres: cozy games pc | pcGaming: feed | gamingLiked: feed.
+Posts below: 40 + 3 heated. Dropped in this run: low score 26, replies are limited 28, skip word 156, bot, shop or studio 135, adult or graphic label 3, console only 32, not about games 91, already shown 2, promo (link and hashtags) 14, other language (text) 5, many links 6, empty 2, too short 8, own post 1, earlier finds: low score 9.
 
 ## Posts
-1. @7rottenteeth.bsky.social (🦷𝚂𝚎𝚟𝚎𝚗🦷 | COMMS OPEN) · 1h · likes 4 · replies 1 · question · backlog
-   https://bsky.app/profile/7rottenteeth.bsky.social/post/3n3ol3twpmc2v
-   Yknow, something really weird happened at some point where I don't like... want? Anything anymore? I see people really excited about drawing their OCs or looking forward to playing games they like, wanting to go places and do stuff but I just. My brain goes blank when anyone asks
-2. @kingfitch1990.bsky.social (KingFitch Channel 1🤴🏿🏀💙🗽🌁🇺🇸🦺) · 2h · likes 1 · replies 1 · question · backlog
-   https://bsky.app/profile/kingfitch1990.bsky.social/post/3n3oj4lwud22x
-   "AGAIN 😒 up by 17 pts… SEVENTEEN and you lose that big of a lead??? Nah the Knicks need to be sat and given some type of tough love speech because what gives?? 😓 that’s two games they let a mid shooter look like prime Kobe □...." #Knicks
-3. @thevelcrostrap.bsky.social (The Sevateem 🏳️‍⚧️) · 2h · likes 1 · replies 1 · question · backlog
-   https://bsky.app/profile/thevelcrostrap.bsky.social/post/3n3oj3yfrfc2i
-   Oh? How do you feel about Streets of Rage 2’s score? I like to listen while walking down the streets, but I have to make sure I am not too in to it, or else I might start beating up punks playing arcade games out in the rain. I always eat the turkeys I find in mail boxes & trash 
-4. @joostvervoort.bsky.social (Joost Vervoort) · 2h · likes 5 · replies 2 · question · backlog
-   https://bsky.app/profile/joostvervoort.bsky.social/post/3n3oj3rrzys2h
-   I think we need more games to be wild, bold, woke and funny as fuck. Obviously GTA gets to be very confident about all of this, as the biggest franchise out there. It's still a choice though. What does this energy look like in smaller (which means, all other) AAA titles, and indi
-   [quotes @joostvervoort.bsky.social: Wrote a piece with @carienatplay.bsky.social about GTA VI, the self-owning right wing outrage about it, and how having a 'permissive frame'…]
-5. @jordanpfot.bsky.social (Jordan) · 2h · likes 10 · replies 1 · question · backlog
-   https://bsky.app/profile/jordanpfot.bsky.social/post/3n3oiojq2qk27
-   Is this a movie star thing or is A Christmas Carol just valuable IP, like Spiderman or The Hunger Games?
-6. @rain.nsfw.science (rain 🏳️‍⚧️) · 2h · likes 7 · replies 1 · question · backlog
-   https://bsky.app/profile/rain.nsfw.science/post/3n3oiler53s2o
-   should I continue to play persona 5 royal (I never beat royal) I feel like persona games are real cozy at this time of night
-7. @datagurl77.bsky.social ([pǝʇɔɐ p ǝ ɹ ] makes no mistakes) · 3h · likes 2 · replies 0 · question · backlog
-   https://bsky.app/profile/datagurl77.bsky.social/post/3n3ogkcwhak2v
-   why do games developers think the average consumer gives af how many thousands of how many thousands of shaders have been loaded can't you just put a loading bar like we use to?
-8. @stillicides.bsky.social (go loud) · 3h · likes 5 · replies 0 · question · backlog
-   https://bsky.app/profile/stillicides.bsky.social/post/3n3ogimou6k2f
-   there's not a lot I can recommend about agoraphobia tbh but one of the upsides is staying up all night playing video games like where do I have to be today? same place I always am
-9. @rystorm.com (Robin-Yann Storm) · 4h · likes 0 · replies 1 · question · waitForSale
-   https://bsky.app/profile/rystorm.com/post/3n3oatdce5s22
-   Yeah, just companies thinking “Whoa what if we get 30% of every game sale???” without ever wondering why people use Steam. And I can assure you it’s not because the rest of their games are on there. Local languages, local payments, refunds, good support, it’s genuinely a good ser
-10. @dieselee.bsky.social (Lee) · 5h · likes 1 · replies 1 · question · practical
-   https://bsky.app/profile/dieselee.bsky.social/post/3n3o6nsdppk2t
-   I'm so confused, doesn't Steam already take $200 deposit and refund once the game has earned that much for each title? I seemed to remember that from some of the old Sterling coverage of evolving standards.
-11. @kaptajnen.bsky.social (Kaptajnen) · 13h · likes 1 · replies 1 · question · waitForSale
-   https://bsky.app/profile/kaptajnen.bsky.social/post/3n3ndhohosk2x
-   But are people actually buying these key cards? Or are they just going for the digital version? I know I'm in the minority here, but I have not, nor do I plan on ever picking up a Game-Key Card Game. If a publisher doesn't feel their game is worth a proper release, Then it's not 
-12. @pizzapachulia.bsky.social (Garbonzo Journalism) · 21h · likes 10 · replies 1 · question · waitForSale
-   https://bsky.app/profile/pizzapachulia.bsky.social/post/3n3milim3fs2j
-   This is on mega sale and there's nothing like it in anyway. 1 of 1 as a game, narrative, soundtrack. I really really like it. It is pretty hard but also what if trials was a metroidvania and antifascist? Did I mention the music is very very good?
-   [link card: Save 85% on Laika: Aged Through Blood on Steam]
-13. @jensmyth.myatproto.social (Jennifer Smyth) · 17m · likes 0 · replies 1 · question · backlog
-   https://bsky.app/profile/jensmyth.myatproto.social/post/3n3oo3lblxk2p
-   So what replaces that leisure time? I feel like my parents and grandparents were a lot more serious, disciplined, even, about leisure because of their tv habits. The internet? Games?
-14. @coffantasy.bsky.social (Coffantasy) · 26m · likes 1 · replies 0 · question · broadAsk
-   https://bsky.app/profile/coffantasy.bsky.social/post/3n3onlobm5c26
-   @battle-of-olympus.bsky.social THANK YOUUUUUUIU!!!!! I used to play this game with my dad on the NES and he used to play it with his grandpa. The NES is not doing too well so I’ve been looking for an alternative way to play it… AND NOW ITS ON PC?!?!?! This might be the best news 
-15. @agirlintheshed.bsky.social (agirlintheshed) · 51m · likes 1 · replies 1 · question · broadAsk
-   https://bsky.app/profile/agirlintheshed.bsky.social/post/3n3omacq4ic2c
-   You genuinely won’t need any other games on there for years, which is good because it is ginormous!
-16. @dialoguetree.cc (dialogue tree) · 59m · likes 0 · replies 2 · question · backlog
-   https://bsky.app/profile/dialoguetree.cc/post/3n3olsad5nc2d
-   I think you’ll really like it. Have you played any Nama Takahashi games (ElecHead or Öoo)? He helped on Motion Rec, and I think it’s as inventive as both, but slightly less abstract and a bit more approachable than the latter. And there’s so many additional puzzles off the golden
-17. @boardgameaddictuk.bsky.social (Board Game Addict UK) · 1h · likes 1 · replies 0 · question · broadAsk
-   https://bsky.app/profile/boardgameaddictuk.bsky.social/post/3n3olbws3tk2n
-   Looking for a game of bluffing, deceit, deception and high sea battles??? Then ‘Lying Pirates’ may well be the game for you #boardgames #play #games
+1. @fenic.moe (fen [flame mothist] fox) · 3h · likes 1 · replies 1 · question · waitForSale
+   https://bsky.app/profile/fenic.moe/post/3n3qgycjr7c2a
+   crymelight is a pleasant surprise (a cry game that’s fun to play) that also, unfortunately(?!), justifies playing crystar a game that’s anything but fun to play. but i promise the narrative ties between the two are so galaxy brain it’s worth it
+2. @churapereviews.bsky.social (Churape Reviews) · 2h · likes 2 · replies 0 · question · pcGaming
+   https://bsky.app/profile/churapereviews.bsky.social/post/3n3qi6xrg5s2r
+   Is Pool of Radiance: Ruins of Myth Drannor a classic cRPG reborn—or simply too dated for modern adventurers? I take a look at its retro D&D charm, updated visuals, Steam Deck support, turn-based combat, and the grind that may test your patience. #Gaming #CRPG #DnD #SteamDeck #Gam
+   [link card: Pool of Radiance: Classic cRPG Reborn or Too Dated?]
+3. @emeflores.bsky.social (Eme Flores) · 5h · likes 0 · replies 0 · question · waitForSale
+   https://bsky.app/profile/emeflores.bsky.social/post/3n3q75gaocs2i
+   Colin Spacetwinks’ Steam Sale recs always rule. bsky.app/profile/spac...
+   [quotes @spacetwinks.bsky.social: you already know (after some delay) what's up (steam sale rec thread is what's up) as always, i focus primarily on older, obscure, or just …]
+4. @chronicpainkiller.bsky.social (Lossy) · 5h · likes 1 · replies 0 · question · pcGaming
+   https://bsky.app/profile/chronicpainkiller.bsky.social/post/3n3q5clmdxc25
+   Almost 29 hours in without a single walkthrough consulted. This is the first time I've fully immersed myself in a game in a long time. Where should I go next? I don't have enough money to buy the Gerudo armor yet. #zelda #ToTK #tearsofthekingdom #pcgaming #gaming #pcmasterrace
+   [3 images, no description]
+5. @miss-maryanne87.bsky.social (🌻Maryanne Ilana Fabling-Angell 🎮 Tales) · 8h · likes 2 · replies 1 · question · waitForSale
+   https://bsky.app/profile/miss-maryanne87.bsky.social/post/3n3pushfuqc2r
+   Scored some cool games from the Black Friday Steam sale this year including the first 2 parts of Final Fantasy VII Remaster that I bought a couple of days earlier :) (looking forward to Chrono Trigger coz I’ve never played before)
    [image, no description]
-18. @benbartlett.bsky.social (Ben) · 1h · likes 2 · replies 0 · question · broadAsk
-   https://bsky.app/profile/benbartlett.bsky.social/post/3n3ol2ggup22g
-   If you have ANY interest in TTRPGs, you must watch Quinns Quest. Sure, he's good at saying smart stuff about games and that, but the production value? The season-by-season journey through different aesthetics that target British elder millennials with the force and accuracy of a 
-   [quotes @itsquinns.bsky.social: Oh SHIT Quinns Quest Season 3 has BEGUN We kick off with my first *double review*, with Outcast Silver Raiders in high-stakes combat agains…]
-19. @swuibby.bsky.social (🌻Swuibby🍳eggy cat vtuber) · 1h · likes 1 · replies 0 · question · broadAsk
-   https://bsky.app/profile/swuibby.bsky.social/post/3n3okzzkldk2p
-   awawa we met meowzaki!!!! this game never fails to amaze me and how the items i am looking for are literally there.... under my eggy nose 🥸🥸🥸 take care of yourselves and have a great sunny side up day!!! 🌻🌻🌻
-   [image, no description; quotes @swuibby.bsky.social: 🔍decompress egg hunting🔍 awa goonoons we do lost & found co today! chill with the eggycat at twitch.tv/swuibby 🌻🌻🌻 #EggybasketOpen #vt…]
-20. @goddessblaqdiamond.bsky.social (Goddess BLAQ-DIAMOND🇿🇦 Reparations Col) · 2h · likes 2 · replies 0 · question · broadAsk
-   https://bsky.app/profile/goddessblaqdiamond.bsky.social/post/3n3ojguspyk22
-   Let’s play a lil game… You send to my PayPal with your username in the note, and if you catch my eye, I’ll come looking for you. Think you can get my attention? #findom #paypig #finsub
-21. @readek.mastodon.social.ap.brid.gy (Readek) · 2h · likes 1 · replies 1 · question · broadAsk
-   https://bsky.app/profile/readek.mastodon.social.ap.brid.gy/post/3n3oifbjllqg2
-   I just randomly casually watched a video about Rumbleverse and wwwhat whERE has this game been all my life it (mechanically) has so much I've always been looking for oh my god I'm only 4 years too late :(
-22. @nekai-art.bsky.social (Dani Aurora) · 2h · likes 0 · replies 0 · question · backlog
-   https://bsky.app/profile/nekai-art.bsky.social/post/3n3ohshoj6k2f
-   And did I mention the art is stunning? It's very versatile, but feels like a whole all the same. @ho-games-studio.bsky.social , my sincerest compliments! What a MASTERFUL debut game! Can't wait to see what else you'll make. (3/3)
-23. @soggycardboardbox.bsky.social (Ellen) · 5h · likes 1 · replies 0 · question · broadAsk
-   https://bsky.app/profile/soggycardboardbox.bsky.social/post/3n3o5jijfns22
-   Doodle comic of our latest game cliffhanger. Somewhere nearby Vee is passed out and unaware that they’re got some unwanted callers looking for them. #veethemonk
-   [image: A three panel comic. In the first panel, a male tiefling is holding a rolled up piece of parchment and saying, ‘We’re looking for someone.’ In the second panel…]
-24. @maddyangel.bsky.social · 5h · likes 2 · replies 0 · question · broadAsk
-   https://bsky.app/profile/maddyangel.bsky.social/post/3n3o5fuhrna25
-   Mesh Saver sounds like a handy tool for Blender users looking to streamline their game dev workflow. Anyone tried it out yet? 🚀
-25. @eelangill.bsky.social (Elizabeth | Skywater Ranch) · 6h · likes 5 · replies 1 · question · broadAsk
-   https://bsky.app/profile/eelangill.bsky.social/post/3n3o3xc6sts23
-   This is a lovely Advent calendar. The first game from @almostbedtime.bsky.social is a charming read. Thank you to @rpgtrader.com and all the participating creators for sharing these games. Looking forward to exploring today's game about merchants at the dungeon entrance.
-   [quotes @rpgtrader.com: Our Advent Calendar is here! 🎄 DAY 1 Today's surprise comes from @almostbedtime.bsky.social, who are all about welcoming everyone into the…]
-26. @candieandfriends.bsky.social (Candie and Friends) · 10h · likes 7 · replies 0 · question · deck
+6. @wittywebhandle.bsky.social (Blaise Ulysse Bernard Collins) · 9h · likes 6 · replies 1 · question · waitForSale
+   https://bsky.app/profile/wittywebhandle.bsky.social/post/3n3pr4tkk7k2s
+   A comfortable rich white dude making X% more net worth in a market that otherwise can't support it is going to continue to lean on 'conservative' options which literally just means "What got me to X last year?" The whole game is now monopolizing so you can set the prices and not 
+7. @gingerkink1.bsky.social (Broseidon 🔱) · 18h · likes 8 · replies 1 · question · waitForSale
+   https://bsky.app/profile/gingerkink1.bsky.social/post/3n3ot5czrls24
+   2/2 It’s just disheartening. It’s like if you don’t pass all the secret tests, you’re not worth anyone’s time. My head game should be the only thing you worry about! (Don’t worry, it’s impeccable 💅) Is it like this a lot of other places??
+8. @rahkshi.bsky.social (Rahkshi) · 26h · likes 1 · replies 0 · question · waitForSale
+   https://bsky.app/profile/rahkshi.bsky.social/post/3n3nxxcicts2j
+   when games were $50 i was like that's a lot i'll wait for a sale. when games were $60 i was like that's a lot i'll wait for a sale. when games were $70 i said that's too much i'm never buying that at launch. now they want 80? they want 80 dollars??? we're already like 40 dollars 
+9. @sc00pdawh00p.bsky.social (Jesse) · 2h · likes 0 · replies 0 · question · pcGaming
+   https://bsky.app/profile/sc00pdawh00p.bsky.social/post/3n3qkd3ymm22x
+   Sure, why not I'll give it a shot, can't be that hard... Right? #lanoire #Rockstargames #gamer #nerd #steam 🎮
+   [link card: Press X to doubt - LA Noire]
+10. @earlskrubb.bsky.social (EarlSkrubb) · 2h · likes 0 · replies 0 · question · practical
+   https://bsky.app/profile/earlskrubb.bsky.social/post/3n3qip5gqnc2r
+   The barotrauma community are a bunch of babies, how are you surprised that you need to buy the dlc to be able to play it with friends??? And no, 20$ is not a lot either, even less so considering that it's half the price of the base game??? Am I crazy??
+11. @daxelman.bsky.social (Daxel) · 3h · likes 0 · replies 1 · question · practical
+   https://bsky.app/profile/daxelman.bsky.social/post/3n3qge7fbz42j
+   And like I love me some PvE experience braindead turn off chill have fun games but i like, have literally 450 of those in my steam library. I don't need another one. I don't need a hardcore game to cater to my PvE baby wants, I have games that fulfil that purpose! EVERYONE DOES!
+12. @lazuriteangel.bsky.social (💀Laz💀) · 3h · likes 0 · replies 1 · question · deck
+   https://bsky.app/profile/lazuriteangel.bsky.social/post/3n3qenjmbnc2e
+   hm would a steam deck be too expensive to ask for christmas? <checks price> 😱 ok nvm ill just get one myself at some point....
+13. @goemar.bsky.social (Goemar) · 5h · likes 0 · replies 1 · question · practical
+   https://bsky.app/profile/goemar.bsky.social/post/3n3q7wr42ps2f
+   While I understand this is, apparently, the groundwork for a new game - I have the sense it'll probably flop because it's pretty much the same game as 13 years ago and just looks different rather than better. Sure - it has a few new bits, but man - as a full price purchase? Nah.
+14. @rikdraws.com (RiK Mack!) · 9h · likes 6 · replies 0 · question · practical
+   https://bsky.app/profile/rikdraws.com/post/3n3psr5ihlk22
+   Hey can we all agree to take it down a notch in 2027? To knock off any wars, data center building, chip hoarding, price gouging, interest rate hiking, fee charging game key card-ing and general ruining of everything ever? By which I mean the 20 or so people that are the cause of 
+15. @elliface.com (elliface) · 13h · likes 1 · replies 0 · question · bundles
+   https://bsky.app/profile/elliface.com/post/3n3pclbh7z22o
+   Dungeon ingredients + restaurant sim? Cuisineer is in December Humble Choice: 9 PC games, advertised at $14.99 USD/month. (I may earn a commission if you buy through my link, this message will not self-destruct, it contains no explosive elements, etc): humblebundleinc.sjv.io/c/59
+   [link card: Humble Choice | Humble Bundle]
+16. @jumbojelly.com (Jumbo Jelly) · 15h · likes 0 · replies 0 · question · waitForSale
+   https://bsky.app/profile/jumbojelly.com/post/3n3p6vrfay623
+   Answer: 42 on Christmas Day. The quietest days were 2 to 4 January, with 23, 10 and 6 releases. Next on the blog: Windows 10 in a Steam launch test matrix. Would you take a quiet day or a busy one?
+   [link card: Steam Winter Sale 2026 launch: 34 releases a day in 2025]
+17. @camenwolf.bsky.social (Camenwolf) · 15h · likes 1 · replies 0 · question · backlog
+   https://bsky.app/profile/camenwolf.bsky.social/post/3n3p6k3nxzr2k
+   The Outer Worlds 2, Crashout Crew, and inKonbini join Game Pass Premium Dec. 2. Schedule I comes to Xbox Series X|S, PC, and cloud Dec. 10. Which one’s getting your next free evening? #Xbox #GamePass #TheOuterWorlds2 #ScheduleI
+   [link card: Coming to XBOX Game Pass: There Are No Ghosts at the Grand, Schedule I, Doki Doki Literature Club P…]
+18. @kuliz.bsky.social (Kuliz) · 15h · likes 1 · replies 0 · question · deck
+   https://bsky.app/profile/kuliz.bsky.social/post/3n3p666zrfs2u
+   Fair point from Epic, since the Steam Deck is Valve's platform and anti-cheat needs a vendor to sign off. Do you think Valve ends up adding its own, or does tournament play just stay on Windows?
+19. @developersoup.net (Developer Soup) · 16h · likes 4 · replies 1 · question · practical
+   https://bsky.app/profile/developersoup.net/post/3n3p3coloqs22
+   I see it may become essentially impossible to import small packages from Japan, so I ordered an expansion to my Japanese Game of Armored Combat... Honestly cheapest price I think I've seen it (thanks, exchange rates?). If it has the map, I may use it as the basis for a diorama li
+   [image: A picture of a Japanese copy of CITYTECH with a SOLD banner on the top left corner.]
+20. @driveuptogether.com (Drive UP: Together) · 16h · likes 0 · replies 0 · question · waitForSale
+   https://bsky.app/profile/driveuptogether.com/post/3n3p3ayym4ndf
+   Tomorrow: our December sale on Steam. Round up your crew, Drive UP: Together is part of it. https://driveuptogether.com/go/steam?c=sale-wave1-december driveuptogether.com/go/steam?c=sale-wave1-december
+   [link card: Steam sale]
+21. @nerdzap.com (NerdZap) · 16h · likes 1 · replies 0 · question · deck
+   https://bsky.app/profile/nerdzap.com/post/3n3p25zdsg52b
+   Updated: Decky Loader adds plugins to your Steam Deck. Here's how to install it, and how to undo it. Do you run Decky Loader on your Steam Deck, and which plugin would you say is non-negotiable? #SteamDeck
+   [link card: How to Install Decky Loader on Steam Deck, SteamOS and Steam Machine]
+22. @wbbe.bsky.social (Webuybackelectronics) · 16h · likes 0 · replies 0 · question · waitForSale
+   https://bsky.app/profile/wbbe.bsky.social/post/3n3oznygcz22v
+   Got a used Steam Deck to sell? Give the sticks a quick drift test, check the screen and battery life, and sign out of your Steam account before handing it over. Small prep, smoother sale — and we at We Buy Back Electronics buy used handhelds like this.
+23. @catkraft.bsky.social (CatKraft) · 18h · likes 1 · replies 0 · question · practical
+   https://bsky.app/profile/catkraft.bsky.social/post/3jbrkyq2ztz47
+   Want a pixel cat game for two on one screen? CATO: Buttered Cat is the only one on our list with local co-op. You control both the cat and a piece of toast, through 200+ levels. Windows, Mac and Linux. https://catkraft.heartofalion.games/guides/pixel-cat-games-pc/
+   [link card: Pixel cat games on PC: cozy picks, and a farm for four cats]
+24. @audlaith.bsky.social (Ardor🔥) · 19h · likes 0 · replies 2 · question · waitForSale
+   https://bsky.app/profile/audlaith.bsky.social/post/3n3oqtdet3c2l
+   this is my last free day before game time - i guess i have all day on the day of - and i'm like. oh god i only have like an hour's worth of content.... everyone's going to be like "that's it?" and then i'll hang my head with shame bc even though i thought about what-
+25. @jumbojelly.com (Jumbo Jelly) · 19h · likes 0 · replies 0 · question · waitForSale
+   https://bsky.app/profile/jumbojelly.com/post/3n3opyx5xwd2w
+   On 18 December 2025, the first day of the Steam Winter Sale, 82 games were released. How many came out on Christmas Day? Answer tonight.
+   [link card: Steam Winter Sale 2026 launch: 34 releases a day in 2025]
+26. @neverseemecoming.bsky.social · 20h · likes 0 · replies 0 · question · waitForSale
+   https://bsky.app/profile/neverseemecoming.bsky.social/post/3n3onn762nc2w
+   hasnt this game already been played on the public, where is the media to call this out. Subpoena, so what, if there's no consequences for defying it, whats that worth? a show to fool the public
+27. @jumbojelly.com (Jumbo Jelly) · 22h · likes 0 · replies 0 · question · waitForSale
+   https://bsky.app/profile/jumbojelly.com/post/3n3ogunhy3x2w
+   Small Steam games released inside the 2025 Winter Sale posted a patch within 72 hours in 22.1% of cases. Two weeks earlier: 32.5%. Larger games kept pace. Who is on call for your December launch? https://jumbojelly.com/steam-winter-sale-december-launch-2026/?utm_source=bluesky
+   [image, no description]
+28. @paralysingpunch.bsky.social (Paralysing Punch) · 23h · likes 1 · replies 1 · question · practical
+   https://bsky.app/profile/paralysingpunch.bsky.social/post/3n3ocpaqf6s2u
+   I don’t 100% disagree either your main point (it doesn’t *have* to be on Steam), but making it harder for lower income people isn’t the way imo. I don’t know the best solution (maybe link accounts to credit cards so it’s harder to make multiple accounts to circumvent subsequent p
+29. @puttingforpar.bsky.social · 24h · likes 0 · replies 1 · question · waitForSale
+   https://bsky.app/profile/puttingforpar.bsky.social/post/3n3o7jxmciv2x
+   Next up: Potty Putter Toilet Time Golf Game Review: Is It Worth It? • Golf Bags with Putter Holder (2026): Pros, Cons & Verdict #GolfLife
+   [link card: Potty Putter Toilet Time Golf Game Review: Is It Worth It?]
+30. @candieandfriends.bsky.social (Candie and Friends) · 29h · likes 7 · replies 0 · question · deck
    https://bsky.app/profile/candieandfriends.bsky.social/post/3n3no366ry22t
    Allie: Shade, lad, want to break out the Steam deck and play some- Trainer: (at desk) Uh, why do I have a bunch of extra soccer games on my steam account? Allie: ... *gulp* 😥 Darkshade: Allie... You got some explaining to do-
    [4 images, no description; quotes @candieandfriends.bsky.social: Allie: Hmm, let's see what games are on sale-]
-27. @pearspinon.bsky.social (Pear) · 10h · likes 1 · replies 1 · question · practical
+31. @pearspinon.bsky.social (Pear) · 29h · likes 1 · replies 1 · question · practical
    https://bsky.app/profile/pearspinon.bsky.social/post/3n3no2q3vbc23
    why didn't they just bring their drawing tablets and steam library with them in that movie, are they stupid?
-28. @steamplaytests.com · 11h · likes 3 · replies 0 · question · pcGaming
+32. @steamplaytests.com · 30h · likes 3 · replies 0 · question · pcGaming
    https://bsky.app/profile/steamplaytests.com/post/3n3nlda2ijd2d
    New Steam playtest: The Lost Froglins Request access, for free. What if Vampire Survivors was a platformer? 100 lost baby froglins are trapped in a cave. Every one you save joins your swarm and fights for you. One is cute. Ten is trouble. A hundred is… #playtest #pcgaming #Action
    [link card: The Lost Froglins playtest]
-29. @valcrist.bsky.social (Valcrist) · 12h · likes 3 · replies 1 · question · practical
-   https://bsky.app/profile/valcrist.bsky.social/post/3n3ngsbev7s2l
-   A bunch of firsts this year for me - I've never played a Rayman game before aside from Raving Rabbids. I'll be giving this a shot in a few days. I think it's the last new game I'm getting this year? Two for the price of one. 🫠
-   [image, no description]
-30. @squigglydot.itch.io (Roxy 3: The Gun) · 14h · likes 11 · replies 0 · question · backlog
-   https://bsky.app/profile/squigglydot.itch.io/post/3n3nbo5uq7c2c
-   hi! it's a new month, so you know what you should do...? you should play the game i provided music for. you should do it NOW. it's written by one of the greatest writers i know. it's spooky... a little intimidating... frightening... with tunes and bops aplenty... newmillennium.it
-   [link card: Record of '99 by New Millennium Circle, lakespirit, Roxy S., Soraora, VioletBooks]
-31. @vgafanatic.bsky.social (VGAfanatic) · 14h · likes 7 · replies 1 · question · practical
-   https://bsky.app/profile/vgafanatic.bsky.social/post/3n3n7nyupql2b
-   The crazy thing is, the game being $80 actually isn't that much of a stipulation for me. An open world with unfettered exploration and so much to do? Of course it would be that much. It's the fact that it's not fully on cart that's baffling to me. On top of 10GB for that price, n
-   [quotes @audiitcf.bsky.social: Literally the same price as GTA 6 physically, crazy.]
-32. @fraserirl.com (Fraser) · 14h · likes 1 · replies 0 · question · bundles
-   https://bsky.app/profile/fraserirl.com/post/3n3n6qkmgp22s
-   £811 raised ALREADY for CALM on day ONE?! Holy moly. Thank you so much for your incredible support so far on our @jinglejam.co.uk fundraiser!! See you tomorrow for Day 2 - Marbles on Stream!! Don't forget, you can still donate and get a game bundle @ irl.yt/give 💙
-   [link card: Tiltify - Made for Fundraisers]
-33. @midtown-solutions.bsky.social (Midtown Solutions) · 17h · likes 3 · replies 0 · question · pcGaming
-   https://bsky.app/profile/midtown-solutions.bsky.social/post/3n3mwpcbvnk2p
-   “Does MidBooster overclock?” It can raise the GPU's clocks a little per game, only as far as that game has proven stable, and backs off when it gets warm. #PCGaming #Gaming
-34. @mimicyoot.bsky.social (mimicyoot) · 17h · likes 1 · replies 1 · question · practical
-   https://bsky.app/profile/mimicyoot.bsky.social/post/3n3mwlofkgk2b
-   Meanwhile Steam is just like, "You're not running a game on another computer right now yeah? Okay cool" and if you're offline they literally could not care less. Do what you want it's your library.
-35. @cyberdenizen115.bsky.social (Abel | The Circle) · 17h · likes 1 · replies 1 · question · deck
-   https://bsky.app/profile/cyberdenizen115.bsky.social/post/3n3muy6afti22
-   The Steam Deck testing grind is real. Which character is the new unbalanced one?
-36. @lainwithtea.bsky.social (Lainwithtea) · 17h · likes 5 · replies 0 · question · backlog
-   https://bsky.app/profile/lainwithtea.bsky.social/post/3n3mukzy5v22x
-   @barleybap.bsky.social Do you have any other good simple game recommendations for beginners? I started Dragon Quest 2 last night and that ones definitely a way bigger step up in difficulty so it'll take me longer
-37. @pawmenbreak.bsky.social (Ofi iskitini nakfish 🪶 🫁🌌) · 18h · likes 1 · replies 1 · question · practical
-   https://bsky.app/profile/pawmenbreak.bsky.social/post/3n3mtvmiv6c2w
-   Or maybe Repentance??? Idk I'm mooching it off my GFz steam library
-38. @voyagersofnera.com (Voyagers of Nera ⛵) · 18h · likes 4 · replies 0 · question · pcGaming
-   https://bsky.app/profile/voyagersofnera.com/post/3n3mtgmmrqi23
-   Who are they shooting? 🏹 Just 2 days until our next Voyagers of Nera update! We've got more adventures waiting for you. Who's coming back to explore? December 3. See you there! #gaming #gamers #core #multiplayer #steam
-   [image, no description]
-39. @wendelius.bsky.social (Wendelius) · 18h · likes 1 · replies 0 · question · practical
-   https://bsky.app/profile/wendelius.bsky.social/post/3n3mspthvd22o
-   Oooh. Doomsong was at Dragonmeet of course, but I missed out on talking to them about the game. It looks great though. Looking forward to hearing your thoughts. I haven't heard about Outcast Silver Raiders, so it's awesome to discover 2 games for the price of 1! "You spoil us Mr 
-   [image, no description]
-40. @mikolylatfoxyeah.bsky.social (🦊🏳️‍⚧️🇨🇦MikoLylat The Loona Fangirl�) · 18h · likes 0 · replies 0 · question · waitForSale
-   https://bsky.app/profile/mikolylatfoxyeah.bsky.social/post/3n3mrwm5dbc26
-   Why couldn't the console come with one terabyte of built-in storage? And for that matter, why should I buy a game if it is locked to this shady format?
-   [quotes @nintendeal.com: Kirby and the World Beyond physical release is Game-Key Card $69.99 digital $79.99 physical 9.7 GB download size Releases March 4, 2027]
+33. @imcoffeecats.bsky.social (elise 🔪 TYVNJ2 (comms open!)) · 20m · likes 1 · replies 0 · waitForSale
+   https://bsky.app/profile/imcoffeecats.bsky.social/post/3n3qofkwra22j
+   with 3.0 infinity nikki we are so effing back. this update is so good, literally sticking with this game since launch has been worth it holllyyy shit
+34. @saramontourlewis.com (Sara Montour Lewis) · 2h · likes 3 · replies 0 · waitForSale
+   https://bsky.app/profile/saramontourlewis.com/post/3n3qkfmhg5s2i
+   If this game is the Free Throws Back game it would have all been worth it.
+35. @sopy.itch.io (sopy) · 2h · likes 7 · replies 1 · waitForSale
+   https://bsky.app/profile/sopy.itch.io/post/3n3qini76xs2f
+   the sale is live on steam now! it's all 50% off until episode 3 comes out on december 16 store.steampowered.com/bundle/21085...
+   [link card: Save 50% on Spare Parts: Episode 1 on Steam; quotes @sopy.itch.io: it's so funny any time i put something on sale like 50% of people just add a tip to make it the regular price anyway. i appreciate it anywa…]
+36. @ironjoebro.bsky.social (Iron Joe) · 3h · likes 1 · replies 0 · waitForSale
+   https://bsky.app/profile/ironjoebro.bsky.social/post/3n3qgdzqsmk2r
+   ngl I was thinking of picking up Ms. Splosion Man but my Steam needed me to log in to my Paypal and I just couldn't be bothered and now the sale is over. probably should anyway
+37. @chiburbs.bsky.social (Michael Kell) · 4h · likes 1 · replies 0 · waitForSale
+   https://bsky.app/profile/chiburbs.bsky.social/post/3n3qbwkreqc26
+   erik being demolished during tribal would be more satisfying is here were worth it he hasn't played the game for 20 whatever days and he's absolutely pathetic #survivor51
+38. @tedturtle21.bsky.social (Ted Turtle [The Gremlin Squad]) · 4h · likes 1 · replies 0 · waitForSale
+   https://bsky.app/profile/tedturtle21.bsky.social/post/3n3qbw4ydhc2z
+   Oh I don't want to spoil the ending of Apple Crumble so please go play it on Steam! It was a great short game though and worth every penny! Thanks for the donation @asesinatheorca.bsky.social and naming the Solar System where the Gremlin Squad base is in NMS! Tonight we raided @f
+   [link card: Apple Crumble With Vanilla Ice Cream: A Rustic Apple Crumble With Cinnamon Apples And Vanilla Ice]
+39. @berrycanary.bsky.social (BerryCanary) · 5h · likes 1 · replies 0 · waitForSale
+   https://bsky.app/profile/berrycanary.bsky.social/post/3n3q77n7he22z
+   It's really not worth the trouble of thinking about it. Chances are they're going to disregard the timeline in the next game and someone is going to have to awkwardly fit it in somehow.
+40. @indiescent.blacksky.app (Living Dead Girl) · 5h · likes 2 · replies 2 · waitForSale
+   https://bsky.app/profile/indiescent.blacksky.app/post/3n3q65jb7yc2i
+   Warren Buffet is basically famous for being rich but looking at how he started, I actually respect it. Bro basically started a street hustle then learned game. The whole system is fucked but his is a story worth studying because he was really that smart.
 
 ## Heated topics (AI debates etc.): reply only neutrally, with facts
-1. @niadiva.bsky.social (💀♉️Nia’d’🏳️‍⚧️💀) · 2h · likes 0 · replies 0 · question · backlog
-   https://bsky.app/profile/niadiva.bsky.social/post/3n3ojosjxgc2x
-   Is it possible they don’t wanna filter out GenAI content because of games like Expedition 33 that “accidentally” used only a little bit of ai? Not saying this because of that game in particular, but like you know some company’s try to hide it and do little bullshit like that
-2. @frog1-00.bsky.social (Face Your Fate | Jumping Frog) · 17h · likes 1 · replies 0 · question · practical
-   https://bsky.app/profile/frog1-00.bsky.social/post/3n3muxoekns22
-   Pay 6 coins to draw again, or take 450 now? I chose Play All: five 90 hits, 30 coins kept. Would you? Nov29 preset dev capture; AI-assisted. Later boss outside demo. Free Windows Ch1 demo, playable now: store.steampowered.com/app/5384210/...
-   [2 images: Image 1 of 2. A decision in Face Your Fate: four Fire Knuckle Crack cards and one Ice Knuckle Crack forecast 450 damage, 0 shield and 0 healing. The wallet sho… / Image 2 of 2. After Play All in the same preset fight, five original card hits of 90 leave the enemy at 34750/35200 HP. Player HP is 1000/1000, shield is 0 and…]
-3. @ravbyte.bsky.social (Rävbyte) · 21h · likes 5 · replies 0 · question · practical
-   https://bsky.app/profile/ravbyte.bsky.social/post/3n3mjd5f4ps2q
-   "in order to prevent AI slop on Steam we must price out poor people" No i think there is a better solution???
+1. @bean525.bsky.social (Josh Mayfield) · 24h · likes 2 · replies 1 · question · practical
+   https://bsky.app/profile/bean525.bsky.social/post/3n3o6b7db6s2s
+   I have had this game in my Steam library for years. Now it's remastered with AI bullshit and automatically in my library. Yes, you can opt to only have the original version, which is good, but... why do this? Archon is a classic. store.steampowered.com/app/65400/Ar...
+   [link card: Archon Classic on Steam]
+2. @demodisc.zone (Addie / EposVox) · 29h · likes 1 · replies 0 · question · broadAsk
+   https://bsky.app/profile/demodisc.zone/post/3n3nnqiyp322c
+   As someone with zero skin in the game, may I inquire as to why? From the outside, them nuking terabytes of slop and looking for tangible feedback about how to do their own Next Fest style event seems like big wins
+3. @disputeindex.bsky.social (The Dispute Index) · 10h · likes 0 · replies 0 · question · ai
+   https://bsky.app/profile/disputeindex.bsky.social/post/3n3polqsmpt2f
+   Nov 20: Slotbound's developer reports $1.33m in first-week sales. Its AI disclosure's effect is unknown. https://disputeindex.com/cases/steam-ai-disclosure-labels-tim-sweeney-valve?utm_source=bluesky&utm_medium=social&utm_campaign=steam-ai-sales&utm_content=dec2-1615-bluesky
+   [link card: https://disputeindex.com/cases/steam-ai-disclosure-labels-tim-sweeney-valve?utm_source=bluesky&utm_…]

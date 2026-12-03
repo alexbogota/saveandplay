@@ -1,56 +1,51 @@
 # Comment candidates: retro (@retrogamedeals.bsky.social)
-Made 2026-12-02T11:53Z. Searched: childhood: first video game | childhood: played this as a kid game | childhood: first pc game | childhood: childhood game | classicPC: old pc game | classicPC: retro pc gaming | classicPC: dos game | classicPC: classic pc game | holdUp: old games hold up | holdUp: aged well game | holdUp: still worth playing old game | gogOld: good old games | gogOld: gog old games | gogOld: old games modern pc | nostalgia: nostalgia video game | nostalgia: nostalgic game | nostalgia: favorite retro game | askRetro: best old games | askRetro: old game recommend | askRetro: retro game recommendations | askRetro: old games recommend | retroFeed: feed.
-Posts below: 12 + 2 heated. Dropped in this run: not about games 81, bot, shop or studio 25, skip word 75, low score 20, replies are limited 6, empty 1, promo (link and hashtags) 2, too short 7, other language (text) 13, other language 50, not a question 12, earlier finds: low score 1.
+Made 2026-12-03T07:06Z. Searched: childhood: game from my childhood | childhood: childhood favorite game | childhood: games from my childhood | childhood: first video game | classicPC: old pc games | classicPC: dos games | classicPC: classic pc games | classicPC: old pc game | holdUp: old games hold up | holdUp: aged well game | holdUp: still worth playing old game | gogOld: good old games | gogOld: gog old games | gogOld: old games modern pc | nostalgia: nostalgia video game | nostalgia: nostalgic game | nostalgia: favorite retro game | askRetro: retro games recommend | askRetro: best retro games | askRetro: best old games | askRetro: old game recommend | retroFeed: feed.
+Posts below: 12 + 1 heated. Dropped in this run: not about games 67, skip word 77, bot, shop or studio 19, promo (link and hashtags) 3, too short 15, low score 12, replies are limited 7, already shown 2, other language (text) 9, too many hashtags 3, empty 1, adult or graphic label 1, not a question 30, other language 17, earlier finds: low score 1.
 
 ## Posts
-1. @nenosronhir.bsky.social (neno🪄i cast aura of existential dread🪄) · 21h · likes 1 · replies 0 · question · childhood
-   https://bsky.app/profile/nenosronhir.bsky.social/post/3n3mk6ntlq22l
-   I remember running down and repeatedly renting this game from my local dépanneur when I was a kid, def one of the genesis games that formed my childhood (along w sonic 2 and lionking lmao)
-   [quotes @nicodelort.bsky.social: i saw a reel about this game and it unlocked a memory i felt like i was rhe only person whod ever played this game lol]
-2. @cometthestaar.bsky.social (✨Comet✨) · 21h · likes 2 · replies 0 · question · childhood
-   https://bsky.app/profile/cometthestaar.bsky.social/post/3n3mhgqfsm22f
-   Sometimes I despise this fanbase what do you mean ppl were spamming a high heels emote in the chat of the most recent stream to reference KJH’s abuse from childhood??? Y’all realize this is a FREE video game and an OPTIONAL alt mode still in BETA you’re doing this shit over right
-3. @coffantasy.bsky.social (Coffantasy) · 29m · likes 1 · replies 0 · question · retroFeed
-   https://bsky.app/profile/coffantasy.bsky.social/post/3n3onlobm5c26
-   @battle-of-olympus.bsky.social THANK YOUUUUUUIU!!!!! I used to play this game with my dad on the NES and he used to play it with his grandpa. The NES is not doing too well so I’ve been looking for an alternative way to play it… AND NOW ITS ON PC?!?!?! This might be the best news 
-4. @midnightsnackclub.bsky.social (midnight snack club games) · 12h · likes 0 · replies 0 · question · childhood
-   https://bsky.app/profile/midnightsnackclub.bsky.social/post/3n3ngwh4x522d
-   We’re looking forward to sharing more meals: store.steampowered.com/app/4735210/...
-   [link card: The Supper Club on Steam]
-5. @phk982bluskiis.bsky.social (Rareware Rcade Rchive) · 2h · likes 0 · replies 0 · question · retroFeed
-   https://bsky.app/profile/phk982bluskiis.bsky.social/post/3n3ohvizzhs2j
-   @jennamonroll.bsky.social Hi I am looking for Ghost Trick fans and Pokemon fans to chat with! 🤝 Do you draw? I am working on a comic and wanted to share with anybody who might know about the Capcom Nintendo DS game lol. 😄 You can follow me for updates with my comics! look forwa
-6. @bobinator.bsky.social (Bobinator) · 3h · likes 1 · replies 1 · classicPC
-   https://bsky.app/profile/bobinator.bsky.social/post/3n3ofzjcoqc2n
-   This is something @mercurycdx.bsky.social might want to check out next time we dig up an old PC game, I'm surprised a lot of these were doing nearly as well as they look.
-   [quotes @sharkabytes.bsky.social: Head into the SCUMM Bar and warm yourself by the VGA fire while supping a few flagons of Grog. Do it quickly, though; it's known to eat thr…]
-7. @ratalaikagames.com (Ratalaika Games) · 3h · likes 0 · replies 1 · question · retroFeed
-   https://bsky.app/profile/ratalaikagames.com/post/3n3oexggt3l2u
-   Are you looking forward to Justice Ninja Casey? This 16-bit SNES classic comes to the West for the very first time and in English! Find out more: https://ratalaika.games/u/r0BFk
-   [image, no description]
-8. @crosstownpubliclibrary.neocities.org (Jon the Red) · 7h · likes 3 · replies 0 · question · childhood
-   https://bsky.app/profile/crosstownpubliclibrary.neocities.org/post/3n3nza77njc2t
-   me, opening my wallet: I will buy anything Kirby Nintendo/HAL: what about if you had to buy a different console first and the game itself costs $80 and it's on a godawful 'Game Key-Card' and it's one of your least favorite genres of video game? me, closing my wallet: [unhappy Mar
-   [quotes @crosstownpubliclibrary.neocities.org: ah, good, it looks like the next Kirby game might be of the full 3D open world variety, one of my least favorite ways to make a video game …]
-9. @cureyuusha.bsky.social (Cure Yuusha) · 7h · likes 1 · replies 1 · question · childhood
+1. @dsanskrit.bsky.social (Derrick Sanskrit) · 18h · likes 1 · replies 0 · question · nostalgia
+   https://bsky.app/profile/dsanskrit.bsky.social/post/3n3ot5rpksc2s
+   Hey, I have a piece in this Game Boy art jam! Download the Game Boy ROM to enjoy the full exhibition on your favorite retro gaming device. phil-bad-dad-games.itch.io/gb-pixel-art...
+   [link card: GB Pixel Art Jam 2025 - ROM gallery by Bad_Dad, GB Studio Central]
+2. @reconnect.quest (Reconnect, The games writing discovery p) · 2h · likes 1 · replies 0 · classicPC
+   https://bsky.app/profile/reconnect.quest/post/3n3qipmdwkk2n
+   Reconnect Recommends: Tehkan World Cup, the 1986 Arcade Game That Inspired a Commodore 64 Classic, Arrives on Consoles & PC This Week #gaming #videogames
+   [link card: Tehkan World Cup, the 1986 Arcade Game That Inspired a Commodore 64 Classic, Arrives on Consoles & …]
+3. @lazygecko.bsky.social (Savaged Regime) · 5h · likes 2 · replies 0 · classicPC
+   https://bsky.app/profile/lazygecko.bsky.social/post/3n3qadebyzk2m
+   Always associated Finland more with a boom of MS-DOS development. When you casually browse through the DOS games category on archive.org it's staggering what the ratio is for Finnish-made games.
+4. @chimerror.blacksky.app (Ya Girl, Chimerelda E. Error) · 10h · likes 1 · replies 0 · question · childhood
+   https://bsky.app/profile/chimerror.blacksky.app/post/3n3ppnzinjc2q
+   And even more than that, y'all didn't watch your siblings play games if it was only one player? I knew video games had arrived when my parents and I were watching my brother finish up Metal Gear Solid and they said "wow, that's the first time I've wanted to watch a video game".
+5. @momo.is-super.moe (hi im momo) · 10h · likes 1 · replies 1 · question · childhood
+   https://bsky.app/profile/momo.is-super.moe/post/3n3pnzs3oxk2m
+   Completely forgot this one, and at first read of the title thought "the SCORPION KING SONG!? Wasn't that Godsmack!?" But I think that was I Stand Alone This is the sorta song I'd enjoy in an ATV video game or on the radio but would never seek out.
+6. @fatedmates.net (Fated Mates) · 15h · likes 3 · replies 1 · question · childhood
+   https://bsky.app/profile/fatedmates.net/post/3n3p6bnp7lc2b
+   At least, according to the internet it is—neither of us are playing it, but we’re really enjoying the screenshots, and here to offer our recommendations for some of the never-ending supply of memes gamers are providing us from their first few weeks of the biggest video game relea
+7. @vfxapprentice.bsky.social (VFX Apprentice) · 16h · likes 1 · replies 1 · question · childhood
+   https://bsky.app/profile/vfxapprentice.bsky.social/post/3n3p2wdqnhk2j
+   6/ Try this simple exercise: 1. Grab a screenshot of a painting, a video game, or an animated movie that you like. 2. Spot a color you think you recognize, and color-pick it. Were you right in your first assumption, or did it turn out to be something else? Drop your results below
+   [video, no description]
+8. @cureyuusha.bsky.social (Cure Yuusha) · 26h · likes 1 · replies 1 · question · childhood
    https://bsky.app/profile/cureyuusha.bsky.social/post/3n3nz76kj6k2e
    So what's with live-action adaptations of cartoons and anime not being able to capture the spirit of the original works? The only movies with a worse track record are video game movies, and even that's been changing since the first Sonic movie.
-10. @teskzero.bsky.social (TeganZero) · 15h · likes 5 · replies 1 · question · askRetro
-   https://bsky.app/profile/teskzero.bsky.social/post/3n3n4tmmjt22s
-   can anyone tell me which CD I need to beat the game? these old NES games are always so confusing 🙄
-   [image: A screenshot from the newgrounds video titled "Link's Quest for Ass," a parody video about the original Zelda. Its admittedly awful and I dont actually recomme…]
-11. @eldensage.bsky.social (Scream, Queen!) · 15h · likes 1 · replies 1 · question · childhood
-   https://bsky.app/profile/eldensage.bsky.social/post/3n3n3onvbjc2w
-   Oh my god??? This reminds me of the first time I saw balls in a video game. (Soul Calibur 2, Link)
-12. @emmfoolery.bsky.social (Emmy) · 23h · likes 133 · replies 6 · question · classicPC
-   https://bsky.app/profile/emmfoolery.bsky.social/post/3n3mcutppds22
-   30 new DOS games and demos!? In 2026?! It's more likely than you think... itch.io/jam/ms-tres/... #DOSGaming #MSTRES
-   [link card: Submissions to MS-TRES]
+9. @corbin.io (Corbin Davenport) · 1h · likes 5 · replies 0 · question · retroFeed
+   https://bsky.app/profile/corbin.io/post/3n3qlyn33y224
+   But will my Nintendo 3DS support post-quantum encryption?
+10. @greatmatrix.bsky.social (GlobalMatrix) · 2h · likes 0 · replies 1 · childhood
+   https://bsky.app/profile/greatmatrix.bsky.social/post/3n3qivahrgv2v
+   A first-person potato peeler called Potato Please is wedged between Marvel Rivals and PUBG in Steam's top 25, at 91% positive.
+   [image: Potato Please Steam game | potato peeling video game | Steam top sellers chart]
+11. @retrowildlands.bsky.social (The Retro Wildlands) · 5h · likes 1 · replies 0 · question · retroFeed
+   https://bsky.app/profile/retrowildlands.bsky.social/post/3n3q7udlmp22k
+   Every now and then I think about a game because the soundtrack just pops into my head. Batman on the NES is one of those games... Do you have a game like that?
+   [image, no description]
+12. @tzsphinxsckh.bsky.social (TZSphinxSCKH) · 5h · likes 1 · replies 0 · gogOld
+   https://bsky.app/profile/tzsphinxsckh.bsky.social/post/3n3q6snfp6c26
+   My youngest brother is someone that feels a game must be 60fps or he refunds it. I said it before and I will say it again. Not every game needs to be 60fps. 30fps is good enough. Fun fact when an old game with slower frames gets the 60fps upgrade it makes some games unplayable as
 
 ## Heated topics (AI debates etc.): reply only neutrally, with facts
-1. @dps2004.bsky.social (DPS (scary)) · 4h · likes 1 · replies 1 · childhood
-   https://bsky.app/profile/dps2004.bsky.social/post/3n3obo7falc2c
-   It's hard to think about but also true. I think regardless of ai, there are people putting their very first video games on steam and then not even making the $100 back. I was doing free games on itch for 9 years before I put a game on steam, and I feel like if more did the same, 
-2. @wattnaught.bsky.social (Cheese Maxxxing) · 11h · likes 8 · replies 0 · question · childhood
-   https://bsky.app/profile/wattnaught.bsky.social/post/3n3nls3sttk2v
-   Make video game for Nintendo the never gonna go out of business company? No must put Ai first
+1. @zattachbridget.bsky.social (Poinpy Addict) · 10h · likes 0 · replies 0 · classicPC
+   https://bsky.app/profile/zattachbridget.bsky.social/post/3n3pmnsajbc2y
+   Like technically speaking every single game that runs on windows no matter how old it is needs an ai disclosure but any dev who wants to be honest about that despite not using ai themselves will be punished for trying to sell to the biggest market in pc gaming
