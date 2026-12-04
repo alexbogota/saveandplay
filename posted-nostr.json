@@ -4413,6 +4413,58 @@
             "id": "6ef30bd8802d10770d5d2fe98be8ad2d4784dbffbe05c1a4d74d508f38e27347",
             "sig": "3d8c039a395660b30ca9f7379b9e21a11211bbf374142c8c18f6f51ba0cccf096cadaf2323c7a1bf34637e97b5fd1ca67d33cf447f92ba62f8603cd649d0ebab"
           }
+        },
+        "article": {
+          "status": "done",
+          "kind": "article",
+          "id": "6524c66fd32ce3ecdb92dff2d3dc1cbc1ea233e57ad77b470cc8c1d5120f9dd8",
+          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
+          "article": "steam-free-weekends-what-to-know",
+          "postedAt": "2026-12-04T23:38:09.000Z",
+          "accepted": [
+            "wss://nos.lol",
+            "wss://relay.primal.net",
+            "wss://offchain.pub",
+            "wss://nostr.mom"
+          ],
+          "failed": [
+            {
+              "url": "wss://relay.damus.io",
+              "reason": "connection failed"
+            }
+          ],
+          "event": {
+            "kind": 1,
+            "created_at": 1796427489,
+            "tags": [
+              [
+                "t",
+                "saveandplay"
+              ],
+              [
+                "t",
+                "saveandplay-article"
+              ],
+              [
+                "t",
+                "pcgaming"
+              ],
+              [
+                "t",
+                "gamedeals"
+              ],
+              [
+                "imeta",
+                "url https://saveandplay.com/og/steam-free-weekends-what-to-know.png",
+                "m image/png",
+                "alt Timeline: a typical Steam Free Weekend runs from Thursday 10 AM Pacific to Monday 10 AM Pacific, at least four days suggested; after it ends the game stays in the library but can only be uninstalled until you buy it."
+              ]
+            ],
+            "content": "Steam Free Weekends: what you get, what ends on Monday, and what to check\n\nA Steam Free Weekend gives full access to a game for a few days. Here is what Valve's own pages say about timing, what happens after, and how to use it.\n\n#pcgaming #gamedeals\n\nhttps://saveandplay.com/og/steam-free-weekends-what-to-know.png\n\nhttps://saveandplay.com/guides/steam-free-weekends-what-to-know/?utm_source=nostr-prices&utm_medium=social&utm_campaign=steam-free-weekends-what-to-know",
+            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
+            "id": "6524c66fd32ce3ecdb92dff2d3dc1cbc1ea233e57ad77b470cc8c1d5120f9dd8",
+            "sig": "22955e84ea58b3b052430606aad9d233c2a870e5ef8fc7384614f447a2c0b09e4e1d221b117a8e1e0c018e5fa5a13331d1127c14189835079e0b5e2b44cb78e9"
+          }
         }
       }
     }
@@ -4530,6 +4582,10 @@
       "steam-page-third-party-notices": {
         "day": "2026-12-02",
         "id": "f0f7bdc58a369e1da874618e115085633ff4cfda7fd5bee1a3e7ad46ba1dd8d9"
+      },
+      "steam-free-weekends-what-to-know": {
+        "day": "2026-12-04",
+        "id": "6524c66fd32ce3ecdb92dff2d3dc1cbc1ea233e57ad77b470cc8c1d5120f9dd8"
       }
     }
   },
