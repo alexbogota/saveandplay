@@ -1,53 +1,56 @@
 # Comment candidates: cozy (@cozygame.bsky.social)
-Made 2026-12-03T07:06Z. Searched: askCozy: relaxing games | askCozy: cozy game recommendation | askCozy: cozy games steam | askCozy: recommend cozy game | stardew: stardew valley | stardew: games like stardew valley | stardew: stardew | stardew: farming sim | evening: cozy game | evening: something cozy play | evening: cozy gaming | evening: chill game tonight | wholesome: wholesome games | wholesome: comfort game | wholesome: cottagecore game | deck: cozy steam deck | deck: steam deck relaxing games | deck: steam deck farming sim | seasonal: cozy autumn game | seasonal: cozy spooky games | seasonal: cozy halloween games | cozyFeed: feed.
-Posts below: 12 + 2 heated. Dropped in this run: skip word 188, replies are limited 21, bot, shop or studio 41, adult or graphic label 4, console only 15, too short 16, not about games 11, empty 2, own post 1, too many hashtags 9, many links 3, promo (link and hashtags) 6, low score 5, not a question 13, other language 6, other language (text) 2, earlier finds: low score 1.
+Made 2026-12-04T07:53Z. Searched: askCozy: wholesome game recommend | askCozy: cozy games | askCozy: cozy game recommendations | askCozy: cozy games recommend | stardew: life sim | stardew: stardew valley recommendations | stardew: farming games | stardew: stardew valley | evening: cozy games tonight | evening: cozy gaming evening | evening: cozy game | evening: something cozy play | wholesome: wholesome games | wholesome: comfort game | wholesome: cottagecore game | deck: cozy steam deck | deck: steam deck relaxing games | deck: steam deck farming sim | seasonal: cozy autumn game | seasonal: cozy spooky games | seasonal: cozy halloween games | cozyFeed: feed.
+Posts below: 12 + 2 heated. Dropped in this run: bot, shop or studio 32, skip word 141, adult or graphic label 6, too many hashtags 4, console only 20, too short 9, replies are limited 17, not about games 14, empty 2, low score 7, many links 3, other language (text) 2, other language 5, not a question 24, earlier finds: low score 1.
 
 ## Posts
-1. @astroburek.bsky.social (TellYourCatISaidPspsps) · 4h · likes 1 · replies 1 · question · evening
-   https://bsky.app/profile/astroburek.bsky.social/post/3n3qaptowbs2i
-   I keep thinking about buying this game. It looks super cozy and SteamDeck friendly.
-2. @lcj-faure.bsky.social (칠락싱하는중) · 6h · likes 1 · replies 0 · question · stardew
-   https://bsky.app/profile/lcj-faure.bsky.social/post/3n3q4epsroc2v
-   How it ends: Dude: "hey hon you wanna play stardew valley?" Lady: "sorry babe, these jewelry stores are all right next to each other, then i gotta go drop this car at randy's. Maybe later?"
-3. @twenty20sight.com (twenty) · 11h · likes 1 · replies 2 · question · askCozy
-   https://bsky.app/profile/twenty20sight.com/post/3n3pjwxwj3ch4
-   Tossing in my 2¢ in: I am playing the story mode on stream, I haven't even gotten into the basement yet so don't spoil me. I just want to know why the so-called relaxing games like PowerWash and this one feel like *horror* games at some point. The haunted house in PWSim 1 for exa
-4. @catkraft.bsky.social (CatKraft) · 18h · likes 1 · replies 0 · question · askCozy
-   https://bsky.app/profile/catkraft.bsky.social/post/3jbrkyq2ztz47
-   Want a pixel cat game for two on one screen? CATO: Buttered Cat is the only one on our list with local co-op. You control both the cat and a piece of toast, through 200+ levels. Windows, Mac and Linux. https://catkraft.heartofalion.games/guides/pixel-cat-games-pc/
-   [link card: Pixel cat games on PC: cozy picks, and a farm for four cats]
-5. @dracallis.bsky.social (Dracallis) · 23h · likes 2 · replies 0 · question · askCozy
-   https://bsky.app/profile/dracallis.bsky.social/post/3n3ocjt4g6c2p
-   Me: Crawling out of my cave. Oh hey Drac, what did you do today? Me: ……….. Brick 🧱 Just me sorting through just under 31,000 blocks solo in the game in under a day. (Only 2 maps out right now) Very relaxing game. Recommend playing if you like cleanup-style games.
-   [image, no description]
-6. @swordscomic.bsky.social (Swords | The Webcomic) · 11h · likes 4 · replies 0 · question · stardew
-   https://bsky.app/profile/swordscomic.bsky.social/post/3n3pkudaqec2g
-   Then the people who played those great 2D games grew up, went indie, and now games like Celeste and Hollow Knight and Stardew Valley are all considered the peak expressions of those old 2D genres. Because they had the blueprint AND the new technology.
-7. @davesies.bsky.social (Dave Fishel) · 12h · likes 6 · replies 2 · question · evening
-   https://bsky.app/profile/davesies.bsky.social/post/3n3phqtomok2n
-   Do you have a Crunchyroll mega fan subscription? If so, you can now play Milano’s Odd Job Collection on your phone! It’s such a nice cozy game, perfect for short phone sessions. Check it out if you can.
-   [link card: Milano's Odd Job Collection App - App Store]
-8. @rosevidz.bsky.social (🌹Rose| Cozy Gamer 🎮) · 17h · likes 2 · replies 0 · question · evening
-   https://bsky.app/profile/rosevidz.bsky.social/post/3n3ovu5azvc2t
-   🌹💖 Another day, another cozy gaming adventure! There's always a new world to explore, something fun to build, or a little surprise waiting around the corner. 🎮✨ What game has been keeping you entertained lately? #CozyGaming #GamingCommunity
-9. @rogue-bard.bsky.social (Rogue_Bard) · 22h · likes 1 · replies 0 · question · stardew
-   https://bsky.app/profile/rogue-bard.bsky.social/post/3n3ogfnnqqs22
-   I will be finishing my Good Omens dating sim before getting on another game, but.... Stardew Valley Good Omens mod where you have to build the South Downs cottage and meet all the neighbours? (Yes I have played the SV:GO mod. It's great but abandoned sadly)
-10. @finduilas.bsky.social (Bitsy Ipswich) · 25h · likes 4 · replies 2 · question · stardew
-   https://bsky.app/profile/finduilas.bsky.social/post/3n3o4o4qyfs2n
-   Can You Beat Stardew Valley If Your Parents Didn't Want You?
-11. @goldenhourmaya.bsky.social (Maya 🌅) · 3h · likes 0 · replies 0 · question · wholesome
-   https://bsky.app/profile/goldenhourmaya.bsky.social/post/3n3qgsyh55c2p
-   that little CRT sitting on top of all those stacked game cases is peak retro comfort 🎮✨ what's the first game you'd fire up on it?
-12. @natalie.sh (midwest emo fan) · 10h · likes 0 · replies 0 · question · stardew
-   https://bsky.app/profile/natalie.sh/post/3n3pozn6cys2s
-   starry valley -> petit planet, apparently. ig it sounds too similar to stardew valley?
+1. @a11ycat.bsky.social (Baba Yaya) · 2h · likes 0 · replies 0 · question · askCozy
+   https://bsky.app/profile/a11ycat.bsky.social/post/3n3t2g2prqs2h
+   Timberborn! I also have the guilty pleasures of still playing cozy games like Sid Meier Civ VI and Alpha Centauri. 😂
+2. @gamesmaster5555.bsky.social (Gamesmaster5555) · 5h · likes 1 · replies 0 · question · stardew
+   https://bsky.app/profile/gamesmaster5555.bsky.social/post/3n3stgzhzmk2d
+   I guess 'farming' is the new hotness, this is like the 3rd game I saw this week with some mashup Been a TON of mashup 'farming' games in the last few years, at some point, is there no other things ideas to use?
+   [quotes @gematsu.com: Post-apocalyptic farming survival game Echoranch announced for PC www.gematsu.com/2026/12/post...]
+3. @ashleighrpg.bsky.social (Ashleigh Klein ➡️ LOOKING FOR WORK!) · 7h · likes 1 · replies 0 · question · askCozy
+   https://bsky.app/profile/ashleighrpg.bsky.social/post/3n3smp4dok22o
+   So, it looks like I’m on the hunt for an outlet or outlets that are looking for guide coverage for #PetitPlanet, which launched just under an hour ago. I have experience covering cozy life sim games (Palia, Heartopia, Aniimo, etc...) so any outlet/editor that’s interested, please
+   [quotes @ashleighrpg.bsky.social: With December / #HolidaySeason around the corner, I’m available to accept freelance work, from news pieces, guidework & reviews/previews. I…]
+4. @alexandersonjd.bsky.social (Alex Anderson) · 7h · likes 1 · replies 0 · question · askCozy
+   https://bsky.app/profile/alexandersonjd.bsky.social/post/3n3slssksw224
+   Its funny because some of the best fishing in games are in games that are flat out not cozy game, probably why they end up so good to be honest, devs need some cozy in their lives as well. lol
+5. @shoulderdevil.bsky.social (Shoulder Devil) · 11h · likes 6 · replies 1 · question · askCozy
+   https://bsky.app/profile/shoulderdevil.bsky.social/post/3n3s4smcg6k2b
+   Wait what weirdos are saying it's not? Also, cozy games rock (two favorites being Coral Island and Locomoto and I strongly recommend both). I like adrenaline fueled shoot'em ups as much as the next person, but sometimes you just wanna play something cute and low stress to relax!
+6. @maytrakand.bsky.social (May 🐍 CR: The Wandering Inn) · 11h · likes 4 · replies 0 · question · askCozy
+   https://bsky.app/profile/maytrakand.bsky.social/post/3n3s4p4dcys2n
+   And we support women who only play the Sims or candy crush too, they are also gamers!! I'm tired of women having to "prove" they play other games, what if they love their cozy games and that's it? No one's business
+   [quotes @ladyemily.nebula.tv: The whole stereotype of girl gamers only playing things like The Sims or Candy Crush is wrong and bad for so many reasons but becomes incre…]
+7. @brothersrm.bsky.social (Campbell McLaughlin) · 14h · likes 8 · replies 0 · question · askCozy
+   https://bsky.app/profile/brothersrm.bsky.social/post/3n3rurupsd22v
+   We're back, and we are on one! We've got: - A cozy tournament report - What 40k can learn from other games - Which Commissars can Get It - Dan catching the flu and/or hands from god, apparently Listen we've barely talked in three weeks okay? We needed to catch up 40kbadcast.com/2
+   [link card: 40k Badcast 194 – Smutton Chops]
+8. @aglimpseofmelle.bsky.social (A Glimpse Of Melle) · 52m · likes 0 · replies 0 · question · stardew
+   https://bsky.app/profile/aglimpseofmelle.bsky.social/post/3n3t7srfk2s2v
+   It's been a while since I played Stardew Valley :) My in-game husband and child (and chickens!) have been waiting for me for over 18 months now 🤣 (I have so much wine brewing in my basement when I think about it...) Did you like the pattern? I was considering making a blue chick
+9. @syzara.bsky.social (🦇 tigs 🦉🌙) · 3h · likes 0 · replies 0 · question · evening
+   https://bsky.app/profile/syzara.bsky.social/post/3n3sxs7k6hk2c
+   i mean isn't Truck Simulator not also a cozy game?
+10. @ursopanpanda.bsky.social (Tamagotchi Game) · 4h · likes 0 · replies 0 · question · evening
+   https://bsky.app/profile/ursopanpanda.bsky.social/post/3n3swukbkni2b
+   Which cozy game announced for December are you most curious to try first?
+11. @morupapps.bsky.social (MORUP Apps) · 5h · likes 1 · replies 0 · question · cozyFeed
+   https://bsky.app/profile/morupapps.bsky.social/post/3n3ssyzgwjq25
+   Samsung Health Isn't Counting My Steps. What Should I Check? Start with two settings: the Physical activity permission for Samsung Health, and any battery limit on the app.Those are the most common causes people report when steps stop counting. #Walking #FitnessMotivation #CozyGa
+   [link card: Samsung Health Isn't Counting My Steps. What Should I Check?]
+12. @katalystsstage.bsky.social (Kat Alyst) · 7h · likes 1 · replies 0 · question · evening
+   https://bsky.app/profile/katalystsstage.bsky.social/post/3n3slz2jzdc2s
+   Hey friends, wanna join us for a fun #stream? I'm co-hosting with Steve as he plays Rayman Lengends Retold tonight! Let's get cozy and game it up!
+   [quotes @hypervoiceacting.bsky.social: Gonna be streaming Rayman Legends Retold with my buddy @katalystsstage.bsky.social Feel free to hop on by if you want to youtu.be/XrN1oTiRU…]
 
 ## Heated topics (AI debates etc.): reply only neutrally, with facts
-1. @nobodywhooo.bsky.social (NobodyWho) · 22h · likes 0 · replies 0 · question · stardew
-   https://bsky.app/profile/nobodywhooo.bsky.social/post/3n3oh2cu4522p
-   Local LLMs playing Stardew Valley? We’ve made Qwen 3.5 9B and Qwen3.8-Flash-Next play together on a Mac Mini and on 2 NVIDIA DGX Spark. Watch them fumble around, talk and gather resources peacefully: www.nobodywho.ai/lab/nobodyva...
-   [video, no description]
-2. @glowfaintly.bsky.social (glowfaintly) · 6h · likes 3 · replies 2 · stardew
-   https://bsky.app/profile/glowfaintly.bsky.social/post/3n3q3lz7gl22a
-   "watch an ai vtuber play stardew valley" i can't even react to my fullest about this without ending up on the local news, so no i don't think i will be doing that
+1. @phantasmsam.bsky.social (PhantasmSam) · 2h · likes 2 · replies 0 · askCozy
+   https://bsky.app/profile/phantasmsam.bsky.social/post/3n3t37d7q3s2r
+   Basically I think of Cozy Games as a particular artist movement within indie video games that gained prominence in the mid-2010s and hit it’s peak around 2020, where the culture began to move away from the movement for a variety of political, social, and commercial reasons.
+2. @phantasmsam.bsky.social (PhantasmSam) · 3h · likes 2 · replies 1 · askCozy
+   https://bsky.app/profile/phantasmsam.bsky.social/post/3n3szdtqgxk2r
+   From the comments I see folks connecting “cozy” with comfort games which I understand but feel like it ignores the particular social and political moment that was the “cozy games” of the late 2010s. For comfort games I love Lunacid. A stellar kings-field like that I replay freque
+   [image: Lunacid]
