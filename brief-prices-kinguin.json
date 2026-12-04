@@ -1,38 +1,8 @@
 {
   "account": "Honest prices (Kinguin keys)",
-  "generatedAt": "2026-12-03T13:07:56.252Z",
-  "builtBy": "commit dd3f3f3, schedule, run #64 attempt 1",
-  "pricesCheckedAt": "2026-12-03T11:56:32.918Z",
-  "warnings": [
-    "NOTHING TO OFFER today.",
-    "No deal passes the rules (0 prices older than 48 h, 0 sales over or ending within 6 h, 0 under 30%). The prices in data/deals.json probably need a refresh; then run the brief again."
-  ],
+  "generatedAt": "2026-12-04T19:37:09.285Z",
+  "offDay": true,
+  "nextPostDay": "2026-12-05",
   "candidates": [],
-  "gogNews": [],
-  "topical": [],
-  "topics": [],
-  "left": {
-    "otherStore": 2,
-    "hidden": 0,
-    "notNiche": 0,
-    "noFacts": 0,
-    "taken": 0,
-    "repeat": 0,
-    "smallDiscount": 0,
-    "ended": 0,
-    "endsTooSoon": 0,
-    "oldPrice": 0
-  },
-  "sources": {
-    "total": 11,
-    "failed": []
-  },
-  "posts": {
-    "bluesky": {
-      "none": "No deal passes the rules today. NOTHING TO OFFER today. No deal passes the rules (0 prices older than 48 h, 0 sales over or ending within 6 h, 0 under 30%). The prices in data/deals.json probably need a refresh; then run the brief again."
-    },
-    "mastodon": {
-      "none": "No deal passes the rules today. NOTHING TO OFFER today. No deal passes the rules (0 prices older than 48 h, 0 sales over or ending within 6 h, 0 under 30%). The prices in data/deals.json probably need a refresh; then run the brief again."
-    }
-  }
+  "posts": {}
 }

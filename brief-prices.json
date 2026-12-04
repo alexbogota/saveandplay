@@ -1,10 +1,64 @@
 {
   "account": "Honest prices",
-  "generatedAt": "2026-12-03T13:07:56.252Z",
-  "builtBy": "commit dd3f3f3, schedule, run #64 attempt 1",
-  "pricesCheckedAt": "2026-12-03T11:56:32.918Z",
+  "generatedAt": "2026-12-04T19:37:09.285Z",
+  "builtBy": "commit 862e419, schedule, run #65 attempt 1",
+  "pricesCheckedAt": "2026-12-04T18:16:23.671Z",
   "warnings": [],
   "candidates": [
+    {
+      "id": "gog-simcity-4-deluxe-edition",
+      "kind": "deal",
+      "title": "SimCity 4 Deluxe Edition",
+      "store": "GOG",
+      "price": 4.99,
+      "was": 19.99,
+      "discount": 75,
+      "endsAt": "2026-12-11T15:59:00+02:00",
+      "endsInHours": 162,
+      "priceCheckedAt": "2026-12-04T18:16:23.671Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24780/header.jpg?t=1777484586",
+      "drminfo": null,
+      "coverAlt": "Cover art for SimCity 4 Deluxe Edition",
+      "facts": {
+        "year": 2003,
+        "genres": [
+          "Simulation",
+          "Building",
+          "Managerial"
+        ],
+        "tags": [
+          "Atmospheric",
+          "Simulation",
+          "Classic",
+          "Great Soundtrack",
+          "Management",
+          "Sandbox",
+          "Real-Time",
+          "Isometric",
+          "Building",
+          "Managerial",
+          "City builder"
+        ]
+      },
+      "marketplace": false,
+      "compareTo": null,
+      "score": 9.5,
+      "discountRank": 2,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 55,
+        "lowest": true,
+        "since": "2026-10-07"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-04",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "lowest price we've tracked (55 days of data)",
+        "deepest-discount rank 2 of 2"
+      ]
+    },
     {
       "id": "gog-this-war-of-mine",
       "kind": "deal",
@@ -14,8 +68,8 @@
       "was": 19.99,
       "discount": 85,
       "endsAt": "2026-12-11T15:59:00+02:00",
-      "endsInHours": 193,
-      "priceCheckedAt": "2026-12-03T11:56:32.918Z",
+      "endsInHours": 162,
+      "priceCheckedAt": "2026-12-04T18:16:23.671Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/26fb8c9bb7b9e3a17469d8026ee3fa510ee7f8f5/header.jpg?t=1792057984",
       "drminfo": null,
       "coverAlt": "Cover art for This War of Mine",
@@ -53,239 +107,113 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 45,
+        "days": 46,
         "lowest": false,
         "since": "2026-10-19"
       },
-      "offeredOn": "2026-12-02",
-      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-03",
+      "offeredOn": "2026-12-03",
+      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-04",
       "linkKind": "link to our site",
       "whyToday": [
         "deepest-discount rank 1 of 2"
-      ]
-    },
-    {
-      "id": "gog-simcity-4-deluxe-edition",
-      "kind": "deal",
-      "title": "SimCity 4 Deluxe Edition",
-      "store": "GOG",
-      "price": 4.99,
-      "was": 19.99,
-      "discount": 75,
-      "endsAt": "2026-12-11T15:59:00+02:00",
-      "endsInHours": 193,
-      "priceCheckedAt": "2026-12-03T11:56:32.918Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24780/header.jpg?t=1777484586",
-      "drminfo": null,
-      "coverAlt": "Cover art for SimCity 4 Deluxe Edition",
-      "facts": {
-        "year": 2003,
-        "genres": [
-          "Simulation",
-          "Building",
-          "Managerial"
-        ],
-        "tags": [
-          "Atmospheric",
-          "Simulation",
-          "Classic",
-          "Great Soundtrack",
-          "Management",
-          "Sandbox",
-          "Real-Time",
-          "Isometric",
-          "Building",
-          "Managerial",
-          "City builder"
-        ]
-      },
-      "marketplace": false,
-      "compareTo": null,
-      "score": 1.5,
-      "discountRank": 2,
-      "sites": 0,
-      "mentions": [],
-      "history": {
-        "days": 54,
-        "lowest": true,
-        "since": "2026-10-07"
-      },
-      "offeredOn": "2026-11-27",
-      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-03",
-      "linkKind": "link to our site",
-      "whyToday": [
-        "lowest price we've tracked (54 days of data)",
-        "deepest-discount rank 2 of 2"
       ]
     }
   ],
   "gogNews": [
     {
-      "title": "HORSES celebrates its first anniversary with a new Anniversary Edition and joins the GOG Preservation Program!",
-      "game": "horses",
-      "url": "https://www.gog.com/en/game/horses",
-      "newsLink": "http://www.gog.com/news/horses_celebrates_its_first_anniversary_with_a_new_anniversary_edition_and_joins_the_gog_preservation_program",
-      "t": 1796177219000,
-      "link": "https://qwpeg.com/g/q2orumsnydc9990a3d590704a7278f/?subid=bluesky-prices&ulp=https%3A%2F%2Fwww.gog.com%2Fen%2Fgame%2Fhorses"
+      "title": "Release: Digital Chicken Hunt HD",
+      "game": "digital_chicken_hunt",
+      "url": "https://www.gog.com/en/game/digital_chicken_hunt",
+      "newsLink": "http://www.gog.com/news/release_digital_chicken_hunt_hd",
+      "t": 1796346248000,
+      "link": "https://qwpeg.com/g/q2orumsnydc9990a3d590704a7278f/?subid=bluesky-prices&ulp=https%3A%2F%2Fwww.gog.com%2Fen%2Fgame%2Fdigital_chicken_hunt"
     },
     {
-      "title": "Release: Moomintroll: Winter's Warmth and Snufkin: Melody of Moominvalley",
-      "game": "moomintroll_winters_warmth",
-      "url": "https://www.gog.com/en/game/moomintroll_winters_warmth",
-      "newsLink": "http://www.gog.com/news/release_moomintroll_winter_s_warmth_and_snufkin_melody_of_moominvalley",
-      "t": 1796175742000,
-      "link": "https://qwpeg.com/g/q2orumsnydc9990a3d590704a7278f/?subid=bluesky-prices&ulp=https%3A%2F%2Fwww.gog.com%2Fen%2Fgame%2Fmoomintroll_winters_warmth"
+      "title": "Coming soon: Heart of Mycelium",
+      "game": "heart_of_mycelium",
+      "url": "https://www.gog.com/en/game/heart_of_mycelium",
+      "newsLink": "http://www.gog.com/news/coming_soon_heart_of_mycelium",
+      "t": 1796344125000,
+      "link": "https://qwpeg.com/g/q2orumsnydc9990a3d590704a7278f/?subid=bluesky-prices&ulp=https%3A%2F%2Fwww.gog.com%2Fen%2Fgame%2Fheart_of_mycelium"
     },
     {
-      "title": "Release: Vultures - Scavengers of Death",
-      "game": "vultures_scavengers_of_death",
-      "url": "https://www.gog.com/en/game/vultures_scavengers_of_death",
-      "newsLink": "http://www.gog.com/news/release_vultures_scavengers_of_death",
-      "t": 1796172375000,
-      "link": "https://qwpeg.com/g/q2orumsnydc9990a3d590704a7278f/?subid=bluesky-prices&ulp=https%3A%2F%2Fwww.gog.com%2Fen%2Fgame%2Fvultures_scavengers_of_death"
+      "title": "Release: I See Red",
+      "game": "i_see_red",
+      "url": "https://www.gog.com/en/game/i_see_red",
+      "newsLink": "http://www.gog.com/news/release_i_see_red",
+      "t": 1796343752000,
+      "link": "https://qwpeg.com/g/q2orumsnydc9990a3d590704a7278f/?subid=bluesky-prices&ulp=https%3A%2F%2Fwww.gog.com%2Fen%2Fgame%2Fi_see_red"
     }
   ],
   "topical": [
     {
-      "title": "Ending soon! Green Man Gaming's Masterful Remasters Bundle Volume II offers tiers from $5 (updated)",
+      "title": "Steam’s Rogue Duck Interactive Sale offers a bunch of casual indies at up to 80% off",
       "source": "gg.deals News",
-      "link": "https://gg.deals/bundle/green-man-gaming-masterful-remasters-bundle-volume-ii-cheap-steam-keys/",
-      "t": 1796302740000,
-      "keyword": "bundle",
-      "summary": "Get your hands on 7 classic games, remastered, remade, and reborn for modern PC players."
+      "link": "https://gg.deals/deal/steams-rogue-duck-interactive-sale-offers-a-bunch-of-casual-indies-at-up-to-80-off/",
+      "t": 1796410667000,
+      "keyword": "sale",
+      "summary": "From Kingdom&rsquo;s Deck to Dice & Fold."
     },
     {
-      "title": "GOG's post-Black Friday deals are here, featuring over 800 DRM-free games",
-      "source": "gg.deals News",
-      "link": "https://gg.deals/deal/gogs-post-black-friday-deals-are-here-featuring-over-800-drm-free-games/",
-      "t": 1796301880000,
-      "keyword": "deals",
-      "summary": "Time to do a little Christmas shopping, don't you think?"
+      "title": "Neon Abyss 2's new FREE DLC adds two fresh game modes to the run-and-gun roguelite!",
+      "source": "gg.deals Freebies",
+      "link": "https://gg.deals/freebie/neon-abyss-2s-new-free-dlc-adds-two-fresh-game-modes-to-the-run-and-gun-roguelite/",
+      "t": 1796403060000,
+      "keyword": "free",
+      "summary": "Called Sakura Discipline, it's completely free to bag on Steam, XBOX and PlayStation."
     },
     {
-      "title": "Green Man Gaming Mountains of Mad Deals Bundle: 6 Horror Steam Games for $9, Plus a Free Bonus Game",
-      "source": "Indie Game Bundles",
-      "link": "https://www.indiegamebundles.com/green-man-gaming-mountains-of-mad-deals/",
-      "t": 1796299189000,
-      "keyword": "deals",
-      "summary": "This new game bundle focuses on Lovecraftian horror, retro first-person shooters, and dark RPGs. The post Green Man Gaming Mountains of Mad Deals Bundle: 6 Hor…"
+      "title": "Steam's Drinkbox Sale offers Guacamelee and Nobody Saves the World at 75% off",
+      "source": "gg.deals News",
+      "link": "https://gg.deals/deal/steams-drinkbox-sale-offers-guacamelee-and-nobody-saves-the-world-at-75-off/",
+      "t": 1796402240000,
+      "keyword": "sale",
+      "summary": "The offer ends on December 10."
+    },
+    {
+      "title": "Steam's GSC Game World Publisher Sale kicks off with S.T.A.L.K.E.R. 2 at 40% off & more",
+      "source": "gg.deals News",
+      "link": "https://gg.deals/deal/steams-gsc-game-world-publisher-sale-2026/",
+      "t": 1796400000000,
+      "keyword": "sale",
+      "summary": "Now's the perfect moment to grow your collection of games developed and published by GSC Game World."
     }
   ],
   "topics": [
     {
-      "headline": "Fanatical Mega Bento Bundle: Choose 5 Steam Games for $5.99, Including Until Then and Undernauts",
-      "score": 10,
+      "headline": "The $24 World of Warships Ishizuchi Starter Pack is FREE on Steam for a limited time!",
+      "score": 8,
       "sites": [
-        "gg.deals",
-        "indiegamebundles.com"
+        "gamerpower.com",
+        "gg.deals"
       ],
       "keywords": [
-        "prices",
-        "bundle"
+        "free"
       ],
       "games": [],
       "items": [
+        {
+          "source": "GamerPower (PC)",
+          "title": "World of Warships: Holiday Pack Giveaway",
+          "link": "https://www.gamerpower.com/world-of-warships-holiday-pack-giveaway",
+          "published": "2026-12-03T16:36:51.000Z"
+        },
+        {
+          "source": "gg.deals Freebies",
+          "title": "The $24 World of Warships Ishizuchi Starter Pack is FREE on Steam for a limited time!",
+          "link": "https://gg.deals/freebie/the-24-world-of-warships-ishizuchi-starter-pack-is-free-on-steam-for-a-limited-time/",
+          "published": "2026-12-03T20:45:00.000Z"
+        },
         {
           "source": "gg.deals News",
-          "title": "Fanatical's Mega Bento Bundle has 30 titles on the menu, with prices starting at $5.99",
-          "link": "https://gg.deals/bundle/fanaticals-mega-bento-bundle-2026/",
-          "published": "2026-12-02T15:00:00.000Z"
-        },
-        {
-          "source": "Indie Game Bundles",
-          "title": "Fanatical Mega Bento Bundle: Choose 5 Steam Games for $5.99, Including Until Then and Undernauts",
-          "link": "https://www.indiegamebundles.com/fanatical-mega-bento-bundle/",
-          "published": "2026-12-03T11:56:20.000Z"
+          "title": "The $24 World of Warships Ishizuchi Starter Pack is FREE on Steam for a limited time!",
+          "link": "https://gg.deals/freebie/the-24-world-of-warships-ishizuchi-starter-pack-is-free-on-steam-for-a-limited-time/",
+          "published": "2026-12-03T20:45:00.000Z"
         }
       ]
     },
     {
-      "headline": "Humble A Tactical Turn of Events Bundle: 7 Strategy Steam Games for $15, Including Gloomhaven and Metal Slug Tactics",
-      "score": 10,
-      "sites": [
-        "gg.deals",
-        "indiegamebundles.com"
-      ],
-      "keywords": [
-        "bundle",
-        "humble"
-      ],
-      "games": [],
-      "items": [
-        {
-          "source": "gg.deals News",
-          "title": "Humble's A Tactical Turn Events Bundle offers plenty of strategic fun for $15",
-          "link": "https://gg.deals/bundle/humbles-a-tactical-turn-events-bundle/",
-          "published": "2026-12-03T09:44:00.000Z"
-        },
-        {
-          "source": "Indie Game Bundles",
-          "title": "Humble A Tactical Turn of Events Bundle: 7 Strategy Steam Games for $15, Including Gloomhaven and Metal Slug Tactics",
-          "link": "https://www.indiegamebundles.com/humble-a-tactical-turn-of-events/",
-          "published": "2026-12-03T11:54:23.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "Humble Tower Defense 2 Holiday Encore Bundle: 9 Steam Games for $13, Including Thronefall and Orcs Must Die! 3",
-      "score": 10,
-      "sites": [
-        "gg.deals",
-        "indiegamebundles.com"
-      ],
-      "keywords": [
-        "bundle",
-        "humble"
-      ],
-      "games": [],
-      "items": [
-        {
-          "source": "gg.deals News",
-          "title": "The latest Humble Holiday Encore Bundle gets you 9 tower defense games for $13",
-          "link": "https://gg.deals/bundle/the-latest-humble-holiday-encore-bundle-gets-you-9-tower-defense-games-for-13/",
-          "published": "2026-12-02T17:35:04.000Z"
-        },
-        {
-          "source": "Indie Game Bundles",
-          "title": "Humble Tower Defense 2 Holiday Encore Bundle: 9 Steam Games for $13, Including Thronefall and Orcs Must Die! 3",
-          "link": "https://www.indiegamebundles.com/humble-tower-defense-2-holiday-encore/",
-          "published": "2026-12-03T11:50:46.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "Thief: The Dark Project Remastered is an elaborate stealth revival, but what makes it essential is the new Tarnished Mirror campaign",
-      "score": 9,
-      "sites": [
-        "pcgamer.com",
-        "rockpapershotgun.com",
-        "eurogamer.net"
-      ],
-      "keywords": [],
-      "games": [],
-      "items": [
-        {
-          "source": "PC Gamer",
-          "title": "Thief: The Dark Project Remastered review: A new standard for remasters, and what this classic deserved",
-          "link": "https://www.pcgamer.com/games/third-person-shooter/thief-the-dark-project-remastered-review/",
-          "published": "2026-12-02T16:28:38.000Z"
-        },
-        {
-          "source": "Rock Paper Shotgun",
-          "title": "Thief: The Dark Project Remastered is an elaborate stealth revival, but what makes it essential is the new Tarnished Mirror campaign",
-          "link": "https://www.rockpapershotgun.com/thief-the-dark-project-remastered-is-an-elaborate-stealth-revival-but-what-makes-it-essential-is-the-new-tarnished-mirror-campaign",
-          "published": "2026-12-02T17:27:10.000Z"
-        },
-        {
-          "source": "Eurogamer",
-          "title": "Thief: The Dark Project Remastered review",
-          "link": "https://www.eurogamer.net/thief-the-dark-project-remastered-review",
-          "published": "2026-12-02T14:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "Overclocked: A History of Violence is free on GOG — a psychological thriller with six playable characters",
+      "headline": "Die Young is FREE on IndieGala again",
       "score": 8,
       "sites": [
         "gamerpower.com",
@@ -298,15 +226,87 @@
       "items": [
         {
           "source": "GamerPower (PC)",
-          "title": "Overclocked: A History of Violence (GOG) Giveaway",
-          "link": "https://www.gamerpower.com/overclocked-a-history-of-violence-gog-giveaway",
-          "published": "2026-12-02T14:06:34.000Z"
+          "title": "Die Young (IndieGala) Giveaway",
+          "link": "https://www.gamerpower.com/die-young",
+          "published": "2026-12-03T18:09:24.000Z"
         },
         {
           "source": "Indie Game Bundles",
-          "title": "Overclocked: A History of Violence is free on GOG — a psychological thriller with six playable characters",
-          "link": "https://www.indiegamebundles.com/overclocked-a-history-of-violence-is-free-on-gog/",
-          "published": "2026-12-02T21:52:08.000Z"
+          "title": "Die Young is FREE on IndieGala again",
+          "link": "https://www.indiegamebundles.com/get-die-young-for-free-on-indiegala/",
+          "published": "2026-12-03T19:24:33.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "Strange Antiquities is free on Epic Games Store – a cozy adventure with a dark side",
+      "score": 8,
+      "sites": [
+        "gamerpower.com",
+        "indiegamebundles.com"
+      ],
+      "keywords": [
+        "free"
+      ],
+      "games": [],
+      "items": [
+        {
+          "source": "GamerPower (PC)",
+          "title": "Strange Antiquities (Epic Games) Giveaway",
+          "link": "https://www.gamerpower.com/strange-antiquities-epic-games-giveaway",
+          "published": "2026-12-03T16:00:16.000Z"
+        },
+        {
+          "source": "Indie Game Bundles",
+          "title": "Strange Antiquities is free on Epic Games Store – a cozy adventure with a dark side",
+          "link": "https://www.indiegamebundles.com/strange-antiquities-is-free-on-epic-games-store/",
+          "published": "2026-12-03T19:23:22.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "Edge of Memories - Legacy Costume Pack is FREE to keep on Steam for owners of the game",
+      "score": 8,
+      "sites": [
+        "gamerpower.com",
+        "gg.deals"
+      ],
+      "keywords": [
+        "free"
+      ],
+      "games": [],
+      "items": [
+        {
+          "source": "GamerPower (PC)",
+          "title": "Edge of Memories - Legacy Costume Pack Steam Giveaway",
+          "link": "https://www.gamerpower.com/edge-of-memories-legacy-costume-pack-steam-giveaway",
+          "published": "2026-12-03T13:28:15.000Z"
+        },
+        {
+          "source": "gg.deals Freebies",
+          "title": "Edge of Memories - Legacy Costume Pack is FREE to keep on Steam for owners of the game",
+          "link": "https://gg.deals/freebie/edge-of-memories-legacy-costume-pack-is-free-to-keep-on-steam-for-owners-of-the-game/",
+          "published": "2026-12-03T17:29:07.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "Today's Humble Holiday Encore Bundle brings back seven otome games (and two DLC packs) for $18",
+      "score": 7,
+      "sites": [
+        "gg.deals"
+      ],
+      "keywords": [
+        "bundle",
+        "humble"
+      ],
+      "games": [],
+      "items": [
+        {
+          "source": "gg.deals News",
+          "title": "Today's Humble Holiday Encore Bundle brings back seven otome games (and two DLC packs) for $18",
+          "link": "https://gg.deals/bundle/todays-humble-holiday-encore-bundle-brings-back-seven-otome-games-and-two-dlc-packs-for-18/",
+          "published": "2026-12-04T17:42:36.000Z"
         }
       ]
     }
@@ -329,25 +329,25 @@
   },
   "posts": {
     "x": {
-      "text": "This War of Mine: -85% at GOG\n$2.99 (was $19.99)\nPrice checked Dec 3. Sale ends Dec 11.\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-03\n\n#PCGaming #GOG\nAd",
-      "length": 131,
+      "text": "SimCity 4 Deluxe Edition: -75% at GOG\n$4.99 (was $19.99)\nPrice checked Dec 4. Sale ends Dec 11. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-04\n\n#PCGaming #SimCity4DeluxeEdition\nAd",
+      "length": 185,
       "max": 270,
-      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-03",
-      "deal": "gog-this-war-of-mine"
+      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-04",
+      "deal": "gog-simcity-4-deluxe-edition"
     },
     "bluesky": {
-      "text": "This War of Mine: -85% at GOG\n$2.99 (was $19.99)\nPrice checked Dec 3. Sale ends Dec 11.\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-03\n\n#PCGaming #GameDeals #GOG #Gaming #ThisWarOfMine\nAd",
-      "length": 167,
+      "text": "SimCity 4 Deluxe Edition: -75% at GOG\n$4.99 (was $19.99)\nPrice checked Dec 4. Sale ends Dec 11. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-04\n\n#PCGaming #GameDeals #VideoGames #DRMFree #Games\nAd",
+      "length": 203,
       "max": 300,
-      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-03",
-      "deal": "gog-this-war-of-mine"
+      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-04",
+      "deal": "gog-simcity-4-deluxe-edition"
     },
     "mastodon": {
-      "text": "This War of Mine: -85% at GOG\n$2.99 (was $19.99)\nYou save $17.00\nDRM-free\nPrice checked Dec 3. Sale ends Dec 11.\nWhy today: deepest-discount rank 1 of 2.\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-03\n\n#GameDeals #PCGaming #GOG #DRMFree #ThisWarOfMine\nAd",
-      "length": 232,
+      "text": "SimCity 4 Deluxe Edition: -75% at GOG\n$4.99 (was $19.99)\nYou save $15.00\nDRM-free\nPrice checked Dec 4. Sale ends Dec 11. Lowest price we've tracked.\nWhy today: deepest-discount rank 2 of 2.\n\nhttps://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-04\n\n#GameDeals #PCGaming #GOG #DRMFree #Gaming\nAd",
+      "length": 261,
       "max": 500,
-      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-03",
-      "deal": "gog-this-war-of-mine"
+      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-04",
+      "deal": "gog-simcity-4-deluxe-edition"
     }
   }
 }

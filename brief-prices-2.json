@@ -1,43 +1,49 @@
 {
   "account": "Honest prices (second deal of the day)",
-  "generatedAt": "2026-12-03T13:07:56.252Z",
-  "builtBy": "commit dd3f3f3, schedule, run #64 attempt 1",
-  "pricesCheckedAt": "2026-12-03T11:56:32.918Z",
+  "generatedAt": "2026-12-04T19:37:09.285Z",
+  "builtBy": "commit 862e419, schedule, run #65 attempt 1",
+  "pricesCheckedAt": "2026-12-04T18:16:23.671Z",
   "warnings": [],
   "candidates": [
     {
-      "id": "gog-simcity-4-deluxe-edition",
+      "id": "gog-this-war-of-mine",
       "kind": "deal",
-      "title": "SimCity 4 Deluxe Edition",
+      "title": "This War of Mine",
       "store": "GOG",
-      "price": 4.99,
+      "price": 2.99,
       "was": 19.99,
-      "discount": 75,
+      "discount": 85,
       "endsAt": "2026-12-11T15:59:00+02:00",
-      "endsInHours": 193,
-      "priceCheckedAt": "2026-12-03T11:56:32.918Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24780/header.jpg?t=1777484586",
+      "endsInHours": 162,
+      "priceCheckedAt": "2026-12-04T18:16:23.671Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/26fb8c9bb7b9e3a17469d8026ee3fa510ee7f8f5/header.jpg?t=1792057984",
       "drminfo": null,
-      "coverAlt": "Cover art for SimCity 4 Deluxe Edition",
+      "coverAlt": "Cover art for This War of Mine",
       "facts": {
-        "year": 2003,
+        "year": 2014,
         "genres": [
-          "Simulation",
-          "Building",
-          "Managerial"
+          "Action",
+          "Adventure",
+          "Survival"
         ],
         "tags": [
+          "Adventure",
+          "Action",
+          "Indie",
+          "Story Rich",
           "Atmospheric",
-          "Simulation",
-          "Classic",
-          "Great Soundtrack",
+          "Choices Matter",
           "Management",
-          "Sandbox",
+          "Survival",
+          "Resource Management",
           "Real-Time",
-          "Isometric",
-          "Building",
-          "Managerial",
-          "City builder"
+          "War",
+          "Crafting",
+          "Base Building",
+          "Emotional",
+          "Post-apocalyptic",
+          "Stealth",
+          "Psychological"
         ]
       },
       "marketplace": false,
@@ -47,15 +53,14 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 54,
-        "lowest": true,
-        "since": "2026-10-07"
+        "days": 46,
+        "lowest": false,
+        "since": "2026-10-19"
       },
-      "offeredOn": "2026-12-02",
-      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-03",
+      "offeredOn": "2026-12-03",
+      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-04",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (54 days of data)",
         "deepest-discount rank 1 of 1"
       ]
     }
@@ -81,18 +86,18 @@
   },
   "posts": {
     "x": {
-      "text": "SimCity 4 Deluxe Edition: -75% at GOG\n$4.99 (was $19.99)\nPrice checked Dec 3. Sale ends Dec 11. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-03\n\n#PCGaming #GOG\nAd",
-      "length": 167,
+      "text": "This War of Mine: -85% at GOG\n$2.99 (was $19.99)\nPrice checked Dec 4. Sale ends Dec 11.\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-04\n\n#PCGaming #ThisWarOfMine\nAd",
+      "length": 141,
       "max": 270,
-      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-03",
-      "deal": "gog-simcity-4-deluxe-edition"
+      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-04",
+      "deal": "gog-this-war-of-mine"
     },
     "bluesky": {
-      "text": "SimCity 4 Deluxe Edition: -75% at GOG\n$4.99 (was $19.99)\nPrice checked Dec 3. Sale ends Dec 11. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-03\n\n#PCGaming #GameDeals #Games #DRMFree #PCGames\nAd",
-      "length": 200,
+      "text": "This War of Mine: -85% at GOG\n$2.99 (was $19.99)\nPrice checked Dec 4. Sale ends Dec 11.\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-04\n\n#PCGaming #GameDeals #GOG #VideoGames #Gaming\nAd",
+      "length": 164,
       "max": 300,
-      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-03",
-      "deal": "gog-simcity-4-deluxe-edition"
+      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-04",
+      "deal": "gog-this-war-of-mine"
     }
   }
 }

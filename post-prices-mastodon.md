@@ -1,11 +1,11 @@
-This War of Mine: -85% at GOG
-$2.99 (was $19.99)
-You save $17.00
+SimCity 4 Deluxe Edition: -75% at GOG
+$4.99 (was $19.99)
+You save $15.00
 DRM-free
-Price checked Dec 3. Sale ends Dec 11.
-Why today: deepest-discount rank 1 of 2.
+Price checked Dec 4. Sale ends Dec 11. Lowest price we've tracked.
+Why today: deepest-discount rank 2 of 2.
 
-https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-03
+https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-04
 
-#GameDeals #PCGaming #GOG #DRMFree #ThisWarOfMine
+#GameDeals #PCGaming #GOG #DRMFree #Gaming
 Ad
