@@ -1,0 +1,19 @@
+{
+  "account": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "platform": "bluesky",
+  "stamp": "20261204-143941",
+  "madeAt": "2026-12-04T14:40:16.010Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:bvzwzbvwkyxkbl63n64p6mei/app.bsky.feed.post/3n3skdu4pvc2n",
+      "url": "https://bsky.app/profile/memoriesin8bit.bsky.social/post/3n3skdu4pvc2n",
+      "author": "memoriesin8bit.bsky.social",
+      "context": "I just remembered that Descent 1 was the first bigbox PC game I ever owned and a wave of nostalgia almost made me cry... Maybe I should go back to that source port one day. And maybe that's gonna be my big Rust project...",
+      "text": "Descent was such a leap with its full 6-degrees-of-freedom flight. A source port is a good way to run it on a modern PC. Hope the Rust project happens.",
+      "group": "childhood",
+      "heated": false
+    }
+  ]
+}

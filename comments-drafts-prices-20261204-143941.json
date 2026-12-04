@@ -1,0 +1,29 @@
+{
+  "account": "prices",
+  "handle": "saveandplay.com",
+  "platform": "bluesky",
+  "stamp": "20261204-143941",
+  "madeAt": "2026-12-04T14:40:15.753Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:edqchqq754ht4d46b2gypq7i/app.bsky.feed.post/3n3styzyx3q2v",
+      "url": "https://bsky.app/profile/respawnwire.bsky.social/post/3n3styzyx3q2v",
+      "author": "respawnwire.bsky.social",
+      "context": "Darkshaper Caeser, a Stealth-Action Game Set in Supernatural Ancient Rome, Announced for PC — Darkshaper Caesar is due to launch in Early Access in Q4 2027. Day-one purchase or wait for reviews? #SteamDeck\nlink card: Darkshaper Caeser, a Stealth-Action Game Set in Supernatural Ancient Rome, Announced for PC",
+      "text": "With Early Access due in Q4 2027, plans can shift a lot in a year. Waiting for player reviews closer to launch costs you very little.",
+      "group": "pcGaming",
+      "heated": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:3vz7cplqvwpvruyzexigsdcb/app.bsky.feed.post/3n3sknhngac2f",
+      "url": "https://bsky.app/profile/newperspective256.bsky.social/post/3n3sknhngac2f",
+      "author": "newperspective256.bsky.social",
+      "context": "Ubislop strikes again Anyone else having trouble launching Rayman on Steam? Might have to refund it smh\nimage, no description",
+      "text": "If it won't launch, Steam refunds cover purchases within 14 days and under 2 hours of play, so you have time to try it first.",
+      "group": "practical",
+      "heated": true
+    }
+  ]
+}
