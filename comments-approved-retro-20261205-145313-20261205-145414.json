@@ -1,0 +1,18 @@
+{
+  "account": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-retro-20261205-145313.json",
+  "approvedAt": "2026-12-05T14:54:14.212Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:u42biclynu2jwpugi3tn2bq7/app.bsky.feed.post/3n3vg34gsmk2f",
+      "url": "https://bsky.app/profile/jcdenden.bsky.social/post/3n3vg34gsmk2f",
+      "author": "jcdenden.bsky.social",
+      "context": "the latest game I have played in the GTA series remains to this day the classic Vice City. For 60 cents, I was able to pick up a complete-in-box PC copy of 2004’s follow-up San Andreas, aka the best-selling game on the Playstation 2. Back in the day, I was interested in the 80s vibes of Vice City",
+      "text": "60 cents for a complete-in-box copy is a great find. The PC version of San Andreas has a long modding scene too.",
+      "edited": false
+    }
+  ]
+}

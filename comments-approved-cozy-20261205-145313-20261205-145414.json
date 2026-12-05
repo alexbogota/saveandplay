@@ -1,0 +1,27 @@
+{
+  "account": "cozy",
+  "handle": "cozygame.bsky.social",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-cozy-20261205-145313.json",
+  "approvedAt": "2026-12-05T14:54:14.078Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:usazzf2dfb25zrejccvdu4f6/app.bsky.feed.post/3n3va357ljs2p",
+      "url": "https://bsky.app/profile/2adarkgirl.bsky.social/post/3n3va357ljs2p",
+      "author": "2adarkgirl.bsky.social",
+      "context": "I got myself a steam deck so I can play games and not just watch other folks. Will I just use this for my eleventyith game of Stardew Valley? Mind your business.\nquotes @dayofkaryn.bsky.social: For Jin’s birthday I will do the following Jin activities: - Get as cozy as humanly possible - Perform a harmless yet personally valuable g…",
+      "text": "Congrats on the Deck! Stardew is a good fit for it, since it's easy to pick up for a short session and put down again.",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:qj63pk6ksynavhfyx2bjhgjb/app.bsky.feed.post/3n3uzskwszs2h",
+      "url": "https://bsky.app/profile/waffliesprocliv.bsky.social/post/3n3uzskwszs2h",
+      "author": "waffliesprocliv.bsky.social",
+      "context": "saw someone describe it as a cozy game and i dont think thats entirely accurate. do cozy games usually allow you to make a leper colony? because i did in fact do that. i felt bad but i did purposefully send all of my sick beavers into the wilderness to die.",
+      "text": "Ha, fair. Cozy usually means gentle consequences, so that one sounds closer to a survival management game.",
+      "edited": false
+    }
+  ]
+}

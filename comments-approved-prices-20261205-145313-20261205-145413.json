@@ -1,0 +1,27 @@
+{
+  "account": "prices",
+  "handle": "saveandplay.com",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-prices-20261205-145313.json",
+  "approvedAt": "2026-12-05T14:54:13.936Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:5kbyhbgl63dhjpiuifttbscf/app.bsky.feed.post/3n3vljuuyq22g",
+      "url": "https://bsky.app/profile/princepiplup.bsky.social/post/3n3vljuuyq22g",
+      "author": "princepiplup.bsky.social",
+      "context": "Do companies get money simply for their games being downloaded? Like gacha games. Does their revenue only come from in-app purchases only? That’d really be a huge gamble as a business strategy.",
+      "text": "Mostly no. A free download doesn't earn much on its own. Revenue comes from in-game purchases and sometimes ads, usually from a small share of players.",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:f7jpwcgjx3ohyj4rvh3nuiog/app.bsky.feed.post/3n3utdbwxjs26",
+      "url": "https://bsky.app/profile/siaanme.bsky.social/post/3n3utdbwxjs26",
+      "author": "siaanme.bsky.social",
+      "context": "22) Heaven's Vault Archaeology-ish game about findings ruins and relics and translating an ancient language. There is a lot about this game I love, held back by a few things, like UI. And why is there not a dictionary so I can peruse all my discovered words at my leisure? Still very worth it though.\nimage: Key art for the game Heaven's Vault. A woman in a blue headscarf and a nose piercing is running her hand across a wall inscribed with glyphs. Some of the glyph…",
+      "text": "Translating an ancient language from fragments is such a distinctive idea for a game. It's one of those you remember long after the credits.",
+      "edited": false
+    }
+  ]
+}
