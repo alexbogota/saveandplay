@@ -1,57 +1,63 @@
 # Comment candidates: mastodon-prices (@saveandplay@mastodon.social)
-Made 2026-12-05T07:37Z. Searched: deck: handheldgaming | deck: steamdecklife | deck: steamdeckoled | deck: steamdeck | deck: steamos | practical: linuxgaming | practical: drmfree | practical: gog | practical: protondb | genres: coopgames | genres: citybuilder | genres: strategygames | genres: survivalgames | genres: horrorgaming | genres: cozygaming | genres: puzzlegames | genres: roguelike | genres: cozygames | genres: metroidvania | seasonal: halloweengames | seasonal: horrorgames | seasonal: spooktober | broadPlaying: videogames | broadPlaying: currentlyplaying | broadPlaying: indiegames | broadPlaying: indiegame | broadPlaying: pcgames | broadPlaying: steamgames | broadPlaying: gamer | broadPlaying: games | broadPlaying: rpg | broadPlaying: jrpg | broadPlaying: pcgaming | broadPlaying: gaming | broadPlaying: steam | broadAsk: recommendmeagame | broadAsk: gamerecommendation | broadAsk: recommendagame | broadAsk: whattoplay | broadAsk: gamesuggestion | broadAsk: hiddengem | broadAsk: underratedgames | broadAsk: gamesuggestions | backlog: gamingbacklog | backlog: backlog | backlog: pileofshame | backlog: whatshouldiplay | backlog: gamerecommendations | backlog: gamerecs.
-Posts below: 12. Dropped in this run: bot, shop or studio 793, too old 1237, skip word 205, other language 205, promo (link and hashtags) 128, other language (text) 142, link post, not a question 20, low score 23, already shown 9, own post 4, many links 2, not about games 25, profile says no bots or promo 4, console only 7, too long 8, hidden from search 3, content warning 1, earlier finds: low score 2.
+Made 2026-12-05T20:24Z. Searched: deck: handheldgaming | deck: steamdecklife | deck: steamdeckoled | deck: steamdeck | deck: steamos | practical: linuxgaming | practical: drmfree | practical: gog | practical: protondb | genres: coopgames | genres: citybuilder | genres: strategygames | genres: survivalgames | genres: horrorgaming | genres: cozygaming | genres: puzzlegames | genres: roguelike | genres: cozygames | genres: metroidvania | seasonal: halloweengames | seasonal: horrorgames | seasonal: spooktober | broadPlaying: videogames | broadPlaying: currentlyplaying | broadPlaying: indiegames | broadPlaying: indiegame | broadPlaying: pcgames | broadPlaying: steamgames | broadPlaying: gamer | broadPlaying: games | broadPlaying: rpg | broadPlaying: jrpg | broadPlaying: pcgaming | broadPlaying: gaming | broadPlaying: steam | broadAsk: recommendmeagame | broadAsk: gamerecommendation | broadAsk: recommendagame | broadAsk: whattoplay | broadAsk: gamesuggestion | broadAsk: hiddengem | broadAsk: underratedgames | broadAsk: gamesuggestions | backlog: gamingbacklog | backlog: backlog | backlog: pileofshame | backlog: whatshouldiplay | backlog: gamerecommendations | backlog: gamerecs.
+Posts below: 12 + 2 heated. Dropped in this run: bot, shop or studio 783, too old 1258, other language 246, not about games 34, skip word 182, promo (link and hashtags) 143, link post, not a question 20, other language (text) 176, already shown 13, many links 8, low score 34, own post 4, profile says no bots or promo 5, too long 15, console only 7, content warning 11, too short 1, earlier finds: low score 12.
 
 ## Posts
-1. @suburbantimewaster@mastodon.world (Suburban Timewaster) · 5h · likes 1 · replies 1 · question · genres
-   https://mastodon.social/@suburbantimewaster@mastodon.world/117731354955119888
-   original: https://mastodon.world/@suburbantimewaster/117731354831999714
-   Jasmine organizes an appreciation event for Matsuda. Why not use a famous #deathnote phrase? #tomodachilife #videogames #gaming #cozygames #short #clip
-   [video, no description]
-2. @gpowerf@mastodon.social (Dr. G. Power) · 27m · likes 0 · replies 0 · question · broadPlaying
-   https://mastodon.social/@gpowerf/117732451285459950
-   I've been playing Food Fight: Culinary Combat this morning. It's currently just under 3 quid on Steam, at that price this game is OK. It's a basic fun shooter, that's all it is. A bit like Splatoon. What got me thinking is how much nostalgia Atari injects into these things. And s
-   [3 images: Charley Chuck getting a look at an Atari 400. / Charley looking at all the consoles Atari made. / Close up of Charley Chuck looking at a heavy sixer in the gallery area of the game.]
-3. @OnceUponAGoblin@masto.pt (Telmo) · 17h · likes 4 · replies 0 · question · broadPlaying
-   https://mastodon.social/@OnceUponAGoblin@masto.pt/117728442022028329
-   original: https://masto.pt/@OnceUponAGoblin/117728441950544573
-   Last night, I was digging through a box of assorted controllers, looking for a particular one, when my kid pointed to another and said, “That’s the coolest one.” It was a #Dreamcast controller. I’ve never been prouder. 🥲 #videogames #retrogaming #retrocomputing #retrogames #sega
-4. @TristanKrs@loops.video (TristanKrs) · 8h · likes 1 · replies 0 · question · practical
-   https://mastodon.social/@TristanKrs@loops.video/117730747197513128
-   original: https://loops.video/v/jLH7l9z5yD
-   Even Heroes need some streetfood before fighting dragons #gaming #guildwars2 #LinuxGaming #loops
-   [video: A little rest for some streetfood before fighting a dragon]
-5. @DodoTheDev@front-end.social (dodothedev🦤💻) · 11h · likes 0 · replies 3 · question · deck
-   https://mastodon.social/@DodoTheDev@front-end.social/117729867367630372
-   original: https://front-end.social/@DodoTheDev/117729867203609160
-   I need a responsible adult! Someone stop me from getting a steam machine for my Christmas present! Convince me it's a bad idea! I already have a PS5 with disc drive, but I'm willing to swap to steam because I see them as a bit more ethical than Sony. Am I being naive? #gaming #St
-6. @s08nlql9@sopuli.xyz (s08nlql9) · 16h · likes 0 · replies 5 · question · deck
-   https://mastodon.social/@s08nlql9@sopuli.xyz/117728778555651811
-   original: https://sopuli.xyz/post/55482096
-   Music player with lyrics for Steam Deck? https://sopuli.xyz/post/55482096
-   [link card: Music player with lyrics for Steam Deck? - Sopuli]
-7. @SilverArrows@autistics.life (Silver Arrows) · 19h · likes 0 · replies 0 · question · broadPlaying
-   https://mastodon.social/@SilverArrows@autistics.life/117728187892224573
-   original: https://autistics.life/@SilverArrows/117728187850041966
-   Is your favourite (or second favourite) genre of #music video game soundtracks? #gaming #videogames #videogamemusic #soundtracks
-8. @pitcrewgg@mastodon.social (PitCrew) · 8h · likes 1 · replies 1 · practical
-   https://mastodon.social/@pitcrewgg/117730764049019441
-   🔄 War Thunder - Moscow Counteroffensive: 85 Years On Earn 10,000 mission points with rank III or higher USSR vehicles from December 4 to 7 to unlock the Ivan Panfilov player icon. 1/2 #WarThunder #Linux #LinuxGaming #PCGaming #FlightSim #FreeTrack #HeadTracking #MetaQuest #OpenX
+1. @negativeprimes@urusai.social (Patron Saint of FOMO) · 3h · likes 0 · replies 1 · question · broadPlaying
+   https://mastodon.social/@negativeprimes@urusai.social/117734917030996120
+   original: https://urusai.social/@negativeprimes/117734916895441865
+   So I finally beat the last boss in Hades. Very satisfying, a beautiful ending cinematic, and... Oh. We're just getting started? Okay. #Hades #VideoGames
+2. @Aerialslayer@mastodon.social (Aerialslayer) · 5h · likes 0 · replies 0 · question · broadPlaying
+   https://mastodon.social/@Aerialslayer/117734414430245418
+   What is your favorite game to play with someone on the couch? Overcooked comes to mind for me. #Gaming
+3. @pitcrewgg@mastodon.social (PitCrew) · 3h · likes 1 · replies 1 · practical
+   https://mastodon.social/@pitcrewgg/117734965333371571
+   🔄 BeamNG.Earth - Version 1.11.0 Beta For Windows, download `BeamNG.Earth-1.11.0-beta.exe`. For Linux or Steam Deck, download `BeamNG.Earth-1.11.0-beta-x86_64.AppImage`. 1/2 #BeamNGEarth #BeamNG #BeamMP #CarSim #Linux #LinuxGaming #PCGaming #FreeTrack #HeadTracking #OpenSource #M
    [image, no description]
-9. @pitcrewgg@mastodon.social (PitCrew) · 8h · likes 1 · replies 1 · practical
+4. @pitcrewgg@mastodon.social (PitCrew) · 3h · likes 1 · replies 1 · deck
+   https://mastodon.social/@pitcrewgg/117734964956415127
+   🔄 Heroic Games Launcher - Version 3.0 Beta 2 Heroic 3.0 Beta 2 adds a redesigned game page, Hexa themes, improved store integrations and Steam support on macOS, alongside many fixes and performance updates. 1/2 #HeroicLauncher #EGS #EpicGames #GOG #itchio #PrimeGaming #Steam #Li
+   [image, no description]
+5. @feistel@sns.feistel.party (feistel) · 2h · likes 1 · replies 0 · broadPlaying
+   https://mastodon.social/@feistel@sns.feistel.party/117735039553553705
+   original: https://sns.feistel.party/@feistel/117735039423116339
+   Running #Steam on #Linux, moving the shader cache to my fastest unencrypted available partition made a huge difference for performance.
+6. @Jointherich@mastodon.social · 2h · likes 0 · replies 0 · question · broadPlaying
+   https://mastodon.social/@Jointherich/117735021826057484
+   Markiplier just earned $38 MILLION in a year — and his film Iron Lung took $51M at the box office. Could gaming make you a movie mogul? #jointherich #markiplier #money #wealth #rich #creator #gaming #forbes #youtube #film #success #millionaire
+   [2 images, no description]
+7. @lashman@mastodon.social (lashman) · 2h · likes 2 · replies 1 · broadPlaying
+   https://mastodon.social/@lashman/117734996699137697
+   Developer: Pataleo Games Publisher: HopFrog Release date: 2027 Screenshots: #steam #gaming #videoGames #steamStorePage
+   [4 images: Screenshot 1 from Forager: Kingdoms / Screenshot 2 from Forager: Kingdoms / Screenshot 3 from Forager: Kingdoms / Screenshot 4 from Forager: Kingdoms]
+8. @CazimodoCreative@universeodon.com (Cazimodo Creative) · 6h · likes 1 · replies 0 · broadPlaying
+   https://mastodon.social/@CazimodoCreative@universeodon.com/117734185861557661
+   original: https://universeodon.com/@CazimodoCreative/117734185771981591
+   Well, that was a productive day. I did my tax return and sorted out all the photos I will need to update my website soon, and then I gamed for a couple of hours. Not BG3, but Dragon Age Origins.... it's been a few months, and it was calling to me again 😁 #Gaming #DAO
+9. @pitcrewgg@mastodon.social (PitCrew) · 13h · likes 1 · replies 1 · practical
+   https://mastodon.social/@pitcrewgg/117732619763689353
+   🚨 War Thunder - The Final Flash Screenshot Competition War Thunder’s 253rd screenshot contest seeks vehicle-and-explosion shots tagged #WTscreen253 by Dec. 11. Six winners will earn 300 GE each. 1/2 #WarThunder #Linux #LinuxGaming #PCGaming #FlightSim #FreeTrack #HeadTracking #M
+   [image, no description]
+10. @pitcrewgg@mastodon.social (PitCrew) · 20h · likes 1 · replies 1 · practical
    https://mastodon.social/@pitcrewgg/117730736731448138
    🔄 War Thunder - Submarine Testing in Naval Enduring Confrontation War Thunder’s submarine test runs Dec. 4–7 with US and German fleets, updated mechanics and maps, plus fixes for sonar, depth charges, torpedoes and sound. 1/2 #WarThunder #Linux #LinuxGaming #PCGaming #FlightSim 
    [image, no description]
-10. @thattagen@mastodon.art (thattagen) · 14h · likes 1 · replies 1 · question · broadPlaying
+11. @thattagen@mastodon.art (thattagen) · 26h · likes 1 · replies 1 · question · broadPlaying
    https://mastodon.social/@thattagen@mastodon.art/117729354854149280
    original: https://mastodon.art/@thattagen/117729354734018795
    2022 fanart. After starting XBC3 I briefly wondered what if the protags could inherit classes from their predecessors? So here's Sena with Brighid's ridiculously complex dress and weapons. "A bit too fancy for me... Let's make Lanz wear it!" #MastoArt #anime #gaming #xbc3 #xenobl
    [image, no description]
-11. @fkftsh@fkft.sh (FKFTSH) · 17m · likes 0 · replies 2 · broadPlaying
-   https://mastodon.social/@fkftsh@fkft.sh/117732494191497644
-   original: https://fkft.sh/@fkftsh/117732493547669577
-   don't stop, girlypop is like if they made doom eternal for trans women unhealthily obsessed with hyperpop if that makes sense #GAMES #GAMING
-12. @coa100@mastodon.social (👨‍💻 Coa) · 22m · likes 0 · replies 0 · broadPlaying
-   https://mastodon.social/@coa100/117732470812793541
-   🧙‍♂️ Mage Dream A progressive Adventure RPG #gaming #games
-   [image, no description]
+12. @fkftsh@fkft.sh (FKFTSH) · 15m · likes 0 · replies 0 · broadPlaying
+   https://mastodon.social/@fkftsh@fkft.sh/117735513683867506
+   original: https://fkft.sh/@fkftsh/117735513025192769
+   Recommending Outer Wilds to people is hard because it's one of those games where all of its fans are SUPER FUCKING OBNOXIOUS ABOUT IT but it's also the only such game where all the obnoxiousness is 100% justified Like it really just *is* a once in a lifetime game you need to avoi
+
+## Heated topics (AI debates etc.): reply only neutrally, with facts
+1. @jordan@mastodon.subj.am (Jordan Erickson) · 5h · likes 1 · replies 0 · broadPlaying
+   https://mastodon.social/@jordan@mastodon.subj.am/117734275261954929
+   original: https://mastodon.subj.am/@jordan/117734274968050011
+   It's very hard to explain the empty feeling I get when seeing a post about a new game for Atari 8-bit or Commodore, which looks really cool at first, but then realizing someone just vibe coded it. It's like feeling betrayal, deceit. It's counterfeit.... Like I'm living in The Tru
+2. @klu9@ohai.social (klu9 on ohai) · 3h · likes 0 · replies 0 · broadPlaying
+   https://mastodon.social/@klu9@ohai.social/117734752248337386
+   original: https://ohai.social/@klu9/117734752213464535
+   @YurkshireLad I seem to remember playing Top Trumps for cars, fighter planes and magical monsters. #UK #TopTrumps #Games
