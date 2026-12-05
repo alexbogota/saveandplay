@@ -1,0 +1,33 @@
+{
+  "madeAt": "2026-12-05T14:54:40.210Z",
+  "run": "47533139323",
+  "private": false,
+  "entries": [
+    {
+      "key": "prices|2026-12-04|/deals/gog/simcity-4-deluxe-edition/",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "n": 1,
+      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-04",
+      "text": "SimCity 4 Deluxe Edition: -75% at GOG\n$4.99 (was $19.99)\nPrice checked Dec 4. Sale ends Dec 11. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-04\n\n#PCGaming #GameDeals #VideoGames #DRMFree #Games\nAd",
+      "approvedFile": "posts-approved-20261205-145411.json",
+      "approvedAt": "2026-12-05T14:54:11.892Z",
+      "status": "skipped",
+      "reason": "already posted: https://bsky.app/profile/saveandplay.com/post/3n3tzlxhda32p",
+      "at": "2026-12-05T14:54:41.344Z"
+    },
+    {
+      "key": "prices-2|2026-12-04|/deals/gog/this-war-of-mine/",
+      "account": "prices-2",
+      "handle": "saveandplay.com",
+      "n": 2,
+      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-04",
+      "text": "This War of Mine: -85% at GOG\n$2.99 (was $19.99)\nPrice checked Dec 4. Sale ends Dec 11.\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-04\n\n#PCGaming #GameDeals #GOG #VideoGames #Gaming\nAd",
+      "approvedFile": "posts-approved-20261205-145411.json",
+      "approvedAt": "2026-12-05T14:54:11.892Z",
+      "status": "skipped",
+      "reason": "already posted: https://bsky.app/profile/saveandplay.com/post/3n3tzkv2pfg2x",
+      "at": "2026-12-05T14:54:41.346Z"
+    }
+  ]
+}
