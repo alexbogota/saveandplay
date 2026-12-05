@@ -1,61 +1,66 @@
 {
   "account": "Honest prices",
-  "generatedAt": "2026-12-04T19:37:09.285Z",
-  "builtBy": "commit 862e419, schedule, run #65 attempt 1",
-  "pricesCheckedAt": "2026-12-04T18:16:23.671Z",
+  "generatedAt": "2026-12-05T19:07:03.922Z",
+  "builtBy": "commit 4a7fb0b, schedule, run #66 attempt 1",
+  "pricesCheckedAt": "2026-12-05T18:20:26.921Z",
   "warnings": [],
   "candidates": [
     {
-      "id": "gog-simcity-4-deluxe-edition",
+      "id": "gog-this-war-of-mine",
       "kind": "deal",
-      "title": "SimCity 4 Deluxe Edition",
+      "title": "This War of Mine",
       "store": "GOG",
-      "price": 4.99,
+      "price": 2.99,
       "was": 19.99,
-      "discount": 75,
+      "discount": 85,
       "endsAt": "2026-12-11T15:59:00+02:00",
-      "endsInHours": 162,
-      "priceCheckedAt": "2026-12-04T18:16:23.671Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24780/header.jpg?t=1777484586",
+      "endsInHours": 139,
+      "priceCheckedAt": "2026-12-05T18:20:26.921Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/26fb8c9bb7b9e3a17469d8026ee3fa510ee7f8f5/header.jpg?t=1792057984",
       "drminfo": null,
-      "coverAlt": "Cover art for SimCity 4 Deluxe Edition",
+      "coverAlt": "Cover art for This War of Mine",
       "facts": {
-        "year": 2003,
+        "year": 2014,
         "genres": [
-          "Simulation",
-          "Building",
-          "Managerial"
+          "Action",
+          "Adventure",
+          "Survival"
         ],
         "tags": [
+          "Adventure",
+          "Action",
+          "Indie",
+          "Story Rich",
           "Atmospheric",
-          "Simulation",
-          "Classic",
-          "Great Soundtrack",
+          "Choices Matter",
           "Management",
-          "Sandbox",
+          "Survival",
+          "Resource Management",
           "Real-Time",
-          "Isometric",
-          "Building",
-          "Managerial",
-          "City builder"
+          "War",
+          "Crafting",
+          "Base Building",
+          "Emotional",
+          "Post-apocalyptic",
+          "Stealth",
+          "Psychological"
         ]
       },
       "marketplace": false,
       "compareTo": null,
-      "score": 9.5,
+      "score": 1.5,
       "discountRank": 1,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 55,
-        "lowest": true,
-        "since": "2026-10-07"
+        "days": 47,
+        "lowest": false,
+        "since": "2026-10-19"
       },
-      "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-04",
+      "offeredOn": "2026-12-03",
+      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-05",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (55 days of data)",
         "deepest-discount rank 1 of 1"
       ]
     }
@@ -63,146 +68,113 @@
   "gogNews": [],
   "topical": [
     {
-      "title": "Steam’s Rogue Duck Interactive Sale offers a bunch of casual indies at up to 80% off",
+      "title": "Steam Winter Sale 2026 is getting closer: Get ready for Valve’s annual Christmas sale",
       "source": "gg.deals News",
-      "link": "https://gg.deals/deal/steams-rogue-duck-interactive-sale-offers-a-bunch-of-casual-indies-at-up-to-80-off/",
-      "t": 1796410667000,
+      "link": "https://gg.deals/gaming-news/steam-winter-sale-2026-is-getting-closer-get-ready-for-valves-annual-christmas-sale/",
+      "t": 1796486460000,
       "keyword": "sale",
-      "summary": "From Kingdom&rsquo;s Deck to Dice & Fold."
+      "summary": "Prepare your wallets for the Steam Christmas Sale 2026, as the start date has already been confirmed. Deals are about to snowball!"
     },
     {
-      "title": "Neon Abyss 2's new FREE DLC adds two fresh game modes to the run-and-gun roguelite!",
+      "title": "New FREE games this weekend (December 5-6, 2026): your comprehensive roundup",
       "source": "gg.deals Freebies",
-      "link": "https://gg.deals/freebie/neon-abyss-2s-new-free-dlc-adds-two-fresh-game-modes-to-the-run-and-gun-roguelite/",
-      "t": 1796403060000,
+      "link": "https://gg.deals/freebie/new-free-games-this-weekend-december-5-6-2026-your-comprehensive-roundup/",
+      "t": 1796468460000,
       "keyword": "free",
-      "summary": "Called Sakura Discipline, it's completely free to bag on Steam, XBOX and PlayStation."
-    },
-    {
-      "title": "Steam's Drinkbox Sale offers Guacamelee and Nobody Saves the World at 75% off",
-      "source": "gg.deals News",
-      "link": "https://gg.deals/deal/steams-drinkbox-sale-offers-guacamelee-and-nobody-saves-the-world-at-75-off/",
-      "t": 1796402240000,
-      "keyword": "sale",
-      "summary": "The offer ends on December 10."
-    },
-    {
-      "title": "Steam's GSC Game World Publisher Sale kicks off with S.T.A.L.K.E.R. 2 at 40% off & more",
-      "source": "gg.deals News",
-      "link": "https://gg.deals/deal/steams-gsc-game-world-publisher-sale-2026/",
-      "t": 1796400000000,
-      "keyword": "sale",
-      "summary": "Now's the perfect moment to grow your collection of games developed and published by GSC Game World."
+      "summary": "See what games you can play for free. Just the price our bank accounts need between Black Friday and the Christmas sales."
     }
   ],
   "topics": [
     {
-      "headline": "The $24 World of Warships Ishizuchi Starter Pack is FREE on Steam for a limited time!",
-      "score": 8,
+      "headline": "Humble Wholesome Snack 2026 Bundle: 8 Cozy Steam Games for $12, Including A Short Hike and Flock",
+      "score": 10,
       "sites": [
-        "gamerpower.com",
-        "gg.deals"
+        "gg.deals",
+        "indiegamebundles.com"
       ],
       "keywords": [
-        "free"
+        "bundle",
+        "humble"
       ],
       "games": [],
       "items": [
         {
-          "source": "GamerPower (PC)",
-          "title": "World of Warships: Holiday Pack Giveaway",
-          "link": "https://www.gamerpower.com/world-of-warships-holiday-pack-giveaway",
-          "published": "2026-12-03T16:36:51.000Z"
+          "source": "gg.deals News",
+          "title": "Humble Wholesome Snack Bundle 2026 gets you eight cozy games for $12",
+          "link": "https://gg.deals/bundle/humble-wholesome-snack-bundle-2026-gets-you-eight-cozy-games-for-12/",
+          "published": "2026-12-04T19:46:18.000Z"
         },
         {
+          "source": "Indie Game Bundles",
+          "title": "Humble Wholesome Snack 2026 Bundle: 8 Cozy Steam Games for $12, Including A Short Hike and Flock",
+          "link": "https://www.indiegamebundles.com/humble-wholesome-snack-2026-bundle/",
+          "published": "2026-12-05T15:57:40.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "Humble Award Nomination Bundle 2026: 7 Steam Games for $15, Including Disco Elysium and HUMANKIND",
+      "score": 7,
+      "sites": [
+        "indiegamebundles.com"
+      ],
+      "keywords": [
+        "bundle",
+        "humble"
+      ],
+      "games": [],
+      "items": [
+        {
+          "source": "Indie Game Bundles",
+          "title": "Humble Award Nomination Bundle 2026: 7 Steam Games for $15, Including Disco Elysium and HUMANKIND",
+          "link": "https://www.indiegamebundles.com/humble-award-nomination-bundle-2026/",
+          "published": "2026-12-05T16:01:16.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "Humble Handsome Husbandos Holiday Encore Bundle: 7 Visual Novels and 2 DLC Packs for $18",
+      "score": 7,
+      "sites": [
+        "indiegamebundles.com"
+      ],
+      "keywords": [
+        "bundle",
+        "humble"
+      ],
+      "games": [],
+      "items": [
+        {
+          "source": "Indie Game Bundles",
+          "title": "Humble Handsome Husbandos Holiday Encore Bundle: 7 Visual Novels and 2 DLC Packs for $18",
+          "link": "https://www.indiegamebundles.com/humble-handsome-husbandos-holiday-encore-bundle/",
+          "published": "2026-12-05T09:12:24.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "Sorry to bug you, but THREE more games have gone free to play on Steam this weekend!",
+      "score": 7,
+      "sites": [
+        "gg.deals"
+      ],
+      "keywords": [
+        "free",
+        "free to play"
+      ],
+      "games": [],
+      "items": [
+        {
           "source": "gg.deals Freebies",
-          "title": "The $24 World of Warships Ishizuchi Starter Pack is FREE on Steam for a limited time!",
-          "link": "https://gg.deals/freebie/the-24-world-of-warships-ishizuchi-starter-pack-is-free-on-steam-for-a-limited-time/",
-          "published": "2026-12-03T20:45:00.000Z"
+          "title": "Sorry to bug you, but THREE more games have gone free to play on Steam this weekend!",
+          "link": "https://gg.deals/freebie/sorry-to-bug-you-but-three-more-games-have-gone-free-to-play-on-steam-this-weekend/",
+          "published": "2026-12-04T19:43:00.000Z"
         },
         {
           "source": "gg.deals News",
-          "title": "The $24 World of Warships Ishizuchi Starter Pack is FREE on Steam for a limited time!",
-          "link": "https://gg.deals/freebie/the-24-world-of-warships-ishizuchi-starter-pack-is-free-on-steam-for-a-limited-time/",
-          "published": "2026-12-03T20:45:00.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "Die Young is FREE on IndieGala again",
-      "score": 8,
-      "sites": [
-        "gamerpower.com",
-        "indiegamebundles.com"
-      ],
-      "keywords": [
-        "free"
-      ],
-      "games": [],
-      "items": [
-        {
-          "source": "GamerPower (PC)",
-          "title": "Die Young (IndieGala) Giveaway",
-          "link": "https://www.gamerpower.com/die-young",
-          "published": "2026-12-03T18:09:24.000Z"
-        },
-        {
-          "source": "Indie Game Bundles",
-          "title": "Die Young is FREE on IndieGala again",
-          "link": "https://www.indiegamebundles.com/get-die-young-for-free-on-indiegala/",
-          "published": "2026-12-03T19:24:33.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "Strange Antiquities is free on Epic Games Store – a cozy adventure with a dark side",
-      "score": 8,
-      "sites": [
-        "gamerpower.com",
-        "indiegamebundles.com"
-      ],
-      "keywords": [
-        "free"
-      ],
-      "games": [],
-      "items": [
-        {
-          "source": "GamerPower (PC)",
-          "title": "Strange Antiquities (Epic Games) Giveaway",
-          "link": "https://www.gamerpower.com/strange-antiquities-epic-games-giveaway",
-          "published": "2026-12-03T16:00:16.000Z"
-        },
-        {
-          "source": "Indie Game Bundles",
-          "title": "Strange Antiquities is free on Epic Games Store – a cozy adventure with a dark side",
-          "link": "https://www.indiegamebundles.com/strange-antiquities-is-free-on-epic-games-store/",
-          "published": "2026-12-03T19:23:22.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "Edge of Memories - Legacy Costume Pack is FREE to keep on Steam for owners of the game",
-      "score": 8,
-      "sites": [
-        "gamerpower.com",
-        "gg.deals"
-      ],
-      "keywords": [
-        "free"
-      ],
-      "games": [],
-      "items": [
-        {
-          "source": "GamerPower (PC)",
-          "title": "Edge of Memories - Legacy Costume Pack Steam Giveaway",
-          "link": "https://www.gamerpower.com/edge-of-memories-legacy-costume-pack-steam-giveaway",
-          "published": "2026-12-03T13:28:15.000Z"
-        },
-        {
-          "source": "gg.deals Freebies",
-          "title": "Edge of Memories - Legacy Costume Pack is FREE to keep on Steam for owners of the game",
-          "link": "https://gg.deals/freebie/edge-of-memories-legacy-costume-pack-is-free-to-keep-on-steam-for-owners-of-the-game/",
-          "published": "2026-12-03T17:29:07.000Z"
+          "title": "Sorry to bug you, but THREE more games have gone free to play on Steam this weekend!",
+          "link": "https://gg.deals/freebie/sorry-to-bug-you-but-three-more-games-have-gone-free-to-play-on-steam-this-weekend/",
+          "published": "2026-12-04T19:43:00.000Z"
         }
       ]
     },
