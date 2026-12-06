@@ -4521,6 +4521,61 @@
             "sig": "560a89455066a868a6fa8733a84bba44cfe66725cd3c978696bd221b5bd2af0e12c35911cb9b16517e57bf68404872aac836723bcee884bc0bc76305adde599d"
           }
         }
+      },
+      "2026-12-06": {
+        "deal": {
+          "status": "done",
+          "kind": "deal",
+          "id": "54f6f96186d6a28c57f35360baa638dea37a16c448df00e8132aac2c9e30a0bc",
+          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
+          "deal": "gog-this-war-of-mine",
+          "title": "This War of Mine",
+          "postedAt": "2026-12-06T19:26:55.000Z",
+          "accepted": [
+            "wss://nos.lol",
+            "wss://relay.primal.net",
+            "wss://offchain.pub",
+            "wss://nostr.mom"
+          ],
+          "failed": [
+            {
+              "url": "wss://relay.damus.io",
+              "reason": "connection failed"
+            }
+          ],
+          "event": {
+            "kind": 1,
+            "created_at": 1796585215,
+            "tags": [
+              [
+                "t",
+                "saveandplay"
+              ],
+              [
+                "t",
+                "saveandplay-deal"
+              ],
+              [
+                "t",
+                "pcgaming"
+              ],
+              [
+                "t",
+                "gamedeals"
+              ],
+              [
+                "imeta",
+                "url https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/26fb8c9bb7b9e3a17469d8026ee3fa510ee7f8f5/header.jpg?t=1792057984",
+                "m image/jpeg",
+                "alt Cover art for This War of Mine"
+              ]
+            ],
+            "content": "This War of Mine: -85% at GOG\n$2.99 (was $19.99)\nPrice checked 2026-12-06 18:07 UTC. Sale ends 2026-12-11 13:59 UTC.\nWhy today: deepest-discount rank 1 of 1.\nAd: we may earn a commission if you buy.\n\n#pcgaming #gamedeals\n\nhttps://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/26fb8c9bb7b9e3a17469d8026ee3fa510ee7f8f5/header.jpg?t=1792057984\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-06",
+            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
+            "id": "54f6f96186d6a28c57f35360baa638dea37a16c448df00e8132aac2c9e30a0bc",
+            "sig": "6a17eb281b83294702ee533b02122df21d7fd7217c18e2709c35d264e643751d60c645f8502f69ff0b13326e23ebb9d003d8c1490a7d914b3621ed47528a6031"
+          }
+        }
       }
     }
   },
