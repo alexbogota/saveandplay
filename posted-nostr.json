@@ -4575,6 +4575,58 @@
             "id": "54f6f96186d6a28c57f35360baa638dea37a16c448df00e8132aac2c9e30a0bc",
             "sig": "6a17eb281b83294702ee533b02122df21d7fd7217c18e2709c35d264e643751d60c645f8502f69ff0b13326e23ebb9d003d8c1490a7d914b3621ed47528a6031"
           }
+        },
+        "article": {
+          "status": "done",
+          "kind": "article",
+          "id": "8eb8e797a037ec9016a961abc54ca90417f0ae719bfa62cbc14a500a2f4f2e9a",
+          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
+          "article": "free-to-play-steam-in-game-purchases",
+          "postedAt": "2026-12-06T23:03:23.000Z",
+          "accepted": [
+            "wss://nos.lol",
+            "wss://relay.primal.net",
+            "wss://offchain.pub",
+            "wss://nostr.mom"
+          ],
+          "failed": [
+            {
+              "url": "wss://relay.damus.io",
+              "reason": "connection failed"
+            }
+          ],
+          "event": {
+            "kind": 1,
+            "created_at": 1796598203,
+            "tags": [
+              [
+                "t",
+                "saveandplay"
+              ],
+              [
+                "t",
+                "saveandplay-article"
+              ],
+              [
+                "t",
+                "pcgaming"
+              ],
+              [
+                "t",
+                "gamedeals"
+              ],
+              [
+                "imeta",
+                "url https://saveandplay.com/og/free-to-play-steam-in-game-purchases.png",
+                "m image/png",
+                "alt Three refund windows on Steam: a paid game 14 days and under 2 hours played; an in-game purchase in a Valve game 48 hours if unused; an in-game purchase in other games not refundable through Steam unless the developer opts in."
+              ]
+            ],
+            "content": "Free-to-play on Steam: what is free, and what in-game purchases do to refunds\n\nA free-to-play game costs nothing to download, but in-game purchases follow different refund rules. Here is what Valve's own pages say and what to check first.\n\n#pcgaming #gamedeals\n\nhttps://saveandplay.com/og/free-to-play-steam-in-game-purchases.png\n\nhttps://saveandplay.com/guides/free-to-play-steam-in-game-purchases/?utm_source=nostr-prices&utm_medium=social&utm_campaign=free-to-play-steam-in-game-purchases",
+            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
+            "id": "8eb8e797a037ec9016a961abc54ca90417f0ae719bfa62cbc14a500a2f4f2e9a",
+            "sig": "47a3ca7b8113128a56c642f5bc76ac572e661c02f242fbfa1d6b8e0317bfb1e7bbb265d6c87f11e348e29c6a332da9255e6ed8e9741828ab545204b9d7dca239"
+          }
         }
       }
     }
@@ -4696,6 +4748,10 @@
       "steam-free-weekends-what-to-know": {
         "day": "2026-12-04",
         "id": "6524c66fd32ce3ecdb92dff2d3dc1cbc1ea233e57ad77b470cc8c1d5120f9dd8"
+      },
+      "free-to-play-steam-in-game-purchases": {
+        "day": "2026-12-06",
+        "id": "8eb8e797a037ec9016a961abc54ca90417f0ae719bfa62cbc14a500a2f4f2e9a"
       }
     }
   },
