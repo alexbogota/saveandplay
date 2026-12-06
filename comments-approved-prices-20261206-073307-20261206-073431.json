@@ -1,0 +1,27 @@
+{
+  "account": "prices",
+  "handle": "saveandplay.com",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-prices-20261206-073307.json",
+  "approvedAt": "2026-12-06T07:34:31.770Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:megqsjzshxbzxuot3lljcbnk/app.bsky.feed.post/3n3xrys6vos2d",
+      "url": "https://bsky.app/profile/thepixelphantom.bsky.social/post/3n3xrys6vos2d",
+      "author": "thepixelphantom.bsky.social",
+      "context": "I always forget how important this game is to me. I need to replay it. The only choice is should I buy it a second time on Steam or Switch 2?",
+      "text": "Whichever you pick, Steam's refund rule (14 days, under 2 hours played) makes the PC version a low-risk try. A wishlist and its price history help you buy at a good moment.",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:tk7mccuv76bwt726irejvtyj/app.bsky.feed.post/3n3xxnlivts2t",
+      "url": "https://bsky.app/profile/grachevskaya.bsky.social/post/3n3xxnlivts2t",
+      "author": "grachevskaya.bsky.social",
+      "context": "is pronoun palace compatible with controller? (or more precisely with steam deck)",
+      "text": "Steam store pages list the Deck compatibility rating, and the controller support line sits under the game's features, so both are quick to check there before you buy.",
+      "edited": false
+    }
+  ]
+}
