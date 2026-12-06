@@ -1,0 +1,55 @@
+{
+  "madeAt": "2026-12-06T15:15:46.176Z",
+  "run": "47665802698",
+  "private": false,
+  "entries": [
+    {
+      "block": "prices",
+      "handle": "saveandplay.com",
+      "n": 1,
+      "uri": "at://did:plc:ffapuksizuob3acacrujcdqe/app.bsky.feed.post/3n3x6axbqnk2j",
+      "url": "https://bsky.app/profile/fishwives.bsky.social/post/3n3x6axbqnk2j",
+      "author": "fishwives.bsky.social",
+      "text": "The Deck works with most Xbox-style and PlayStation controllers over Bluetooth or USB, so you can pick by comfort and battery type. Steam's controller settings also let you remap buttons per game.",
+      "approvedFile": "comments-approved-prices-20261206-151232-20261206-151521.json",
+      "approvedAt": "2026-12-06T15:15:21.118Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-06T15:15:47.879Z",
+      "replyUri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n3z4ernwv32h",
+      "replyUrl": "https://bsky.app/profile/saveandplay.com/post/3n3z4ernwv32h"
+    },
+    {
+      "block": "retro",
+      "handle": "retrogamedeals.bsky.social",
+      "n": 1,
+      "uri": "at://did:plc:gp25toaa6ceshbnibjiwvsy2/app.bsky.feed.post/3n3wmns2tiuz2",
+      "url": "https://bsky.app/profile/tijn.dosgame.club.ap.brid.gy/post/3n3wmns2tiuz2",
+      "author": "tijn.dosgame.club.ap.brid.gy",
+      "text": "Fallout is a great pick. That installer menu is such a time capsule, since 645 MB was enormous in 1997.",
+      "approvedFile": "comments-approved-retro-20261206-151232-20261206-151521.json",
+      "approvedAt": "2026-12-06T15:15:21.292Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-06T15:15:49.012Z",
+      "replyUri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n3z4esqnol2g",
+      "replyUrl": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n3z4esqnol2g"
+    },
+    {
+      "block": "retro",
+      "handle": "retrogamedeals.bsky.social",
+      "n": 2,
+      "uri": "at://did:plc:mikd7sfmphjtfv7apr3vdzub/app.bsky.feed.post/3n3wjantstk2b",
+      "url": "https://bsky.app/profile/dylus.bsky.social/post/3n3wjantstk2b",
+      "author": "dylus.bsky.social",
+      "text": "Strong case. Simple controls and levels you can read at a glance are why Sonic 1 still works as a first game.",
+      "approvedFile": "comments-approved-retro-20261206-151232-20261206-151521.json",
+      "approvedAt": "2026-12-06T15:15:21.292Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-06T15:18:27.744Z",
+      "replyUri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n3z4jk4pia27",
+      "replyUrl": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n3z4jk4pia27"
+    }
+  ]
+}
