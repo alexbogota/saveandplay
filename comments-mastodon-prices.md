@@ -1,60 +1,58 @@
 # Comment candidates: mastodon-prices (@saveandplay@mastodon.social)
-Made 2026-12-06T07:25Z. Searched: deck: handheldgaming | deck: steamdecklife | deck: steamdeckoled | deck: steamdeck | deck: steamos | practical: linuxgaming | practical: drmfree | practical: gog | practical: protondb | genres: coopgames | genres: citybuilder | genres: strategygames | genres: survivalgames | genres: horrorgaming | genres: cozygaming | genres: puzzlegames | genres: roguelike | genres: cozygames | genres: metroidvania | seasonal: halloweengames | seasonal: horrorgames | seasonal: spooktober | broadPlaying: videogames | broadPlaying: currentlyplaying | broadPlaying: indiegames | broadPlaying: indiegame | broadPlaying: pcgames | broadPlaying: steamgames | broadPlaying: gamer | broadPlaying: games | broadPlaying: rpg | broadPlaying: jrpg | broadPlaying: pcgaming | broadPlaying: gaming | broadPlaying: steam | broadAsk: recommendmeagame | broadAsk: gamerecommendation | broadAsk: recommendagame | broadAsk: whattoplay | broadAsk: gamesuggestion | broadAsk: hiddengem | broadAsk: underratedgames | broadAsk: gamesuggestions | backlog: gamingbacklog | backlog: backlog | backlog: pileofshame | backlog: whatshouldiplay | backlog: gamerecommendations | backlog: gamerecs.
-Posts below: 12 + 1 heated. Dropped in this run: too old 1324, bot, shop or studio 660, other language 172, skip word 175, not about games 27, promo (link and hashtags) 145, already shown 10, many links 10, low score 36, link post, not a question 16, other language (text) 184, own post 4, profile says no bots or promo 10, too long 9, console only 6, content warning 8, earlier finds: low score 8.
+Made 2026-12-06T20:26Z. Searched: deck: handheldgaming | deck: steamdecklife | deck: steamdeckoled | deck: steamdeck | deck: steamos | practical: linuxgaming | practical: drmfree | practical: gog | practical: protondb | genres: coopgames | genres: citybuilder | genres: strategygames | genres: survivalgames | genres: horrorgaming | genres: cozygaming | genres: puzzlegames | genres: roguelike | genres: cozygames | genres: metroidvania | seasonal: halloweengames | seasonal: horrorgames | seasonal: spooktober | broadPlaying: videogames | broadPlaying: currentlyplaying | broadPlaying: indiegames | broadPlaying: indiegame | broadPlaying: pcgames | broadPlaying: steamgames | broadPlaying: gamer | broadPlaying: games | broadPlaying: rpg | broadPlaying: jrpg | broadPlaying: pcgaming | broadPlaying: gaming | broadPlaying: steam | broadAsk: recommendmeagame | broadAsk: gamerecommendation | broadAsk: recommendagame | broadAsk: whattoplay | broadAsk: gamesuggestion | broadAsk: hiddengem | broadAsk: underratedgames | broadAsk: gamesuggestions | backlog: gamingbacklog | backlog: backlog | backlog: pileofshame | backlog: whatshouldiplay | backlog: gamerecommendations | backlog: gamerecs.
+Posts below: 12 + 1 heated. Dropped in this run: too old 1268, bot, shop or studio 641, promo (link and hashtags) 215, other language 176, skip word 152, already shown 19, too long 18, other language (text) 187, many links 8, link post, not a question 15, low score 18, not about games 25, own post 4, profile says no bots or promo 12, console only 7, content warning 16, too short 1, earlier finds: low score 1.
 
 ## Posts
-1. @negativeprimes@urusai.social (Patron Saint of FOMO) · 14h · likes 0 · replies 1 · question · broadPlaying
-   https://mastodon.social/@negativeprimes@urusai.social/117734917030996120
-   original: https://urusai.social/@negativeprimes/117734916895441865
-   So I finally beat the last boss in Hades. Very satisfying, a beautiful ending cinematic, and... Oh. We're just getting started? Okay. #Hades #VideoGames
-2. @Aerialslayer@mastodon.social (Aerialslayer) · 16h · likes 0 · replies 0 · question · broadPlaying
-   https://mastodon.social/@Aerialslayer/117734414430245418
-   What is your favorite game to play with someone on the couch? Overcooked comes to mind for me. #Gaming
-3. @pitcrewgg@mastodon.social (PitCrew) · 14h · likes 1 · replies 1 · practical
-   https://mastodon.social/@pitcrewgg/117734965333371571
-   🔄 BeamNG.Earth - Version 1.11.0 Beta For Windows, download `BeamNG.Earth-1.11.0-beta.exe`. For Linux or Steam Deck, download `BeamNG.Earth-1.11.0-beta-x86_64.AppImage`. 1/2 #BeamNGEarth #BeamNG #BeamMP #CarSim #Linux #LinuxGaming #PCGaming #FreeTrack #HeadTracking #OpenSource #M
+1. @retro_brewz@mastodon.social (Retro Brewz) · 5h · likes 3 · replies 0 · question · broadPlaying
+   https://mastodon.social/@retro_brewz/117740135795664616
+   Are you celebrating #ScanlineSunday in style? Fire up those CRTs and PVMs! 📺🟥🟩🟦 #RetroGames #RetroGaming #CRTGaming #VideoGames #GamersUnite #GameRoom
    [image, no description]
-4. @pitcrewgg@mastodon.social (PitCrew) · 14h · likes 1 · replies 1 · deck
-   https://mastodon.social/@pitcrewgg/117734964956415127
-   🔄 Heroic Games Launcher - Version 3.0 Beta 2 Heroic 3.0 Beta 2 adds a redesigned game page, Hexa themes, improved store integrations and Steam support on macOS, alongside many fixes and performance updates. 1/2 #HeroicLauncher #EGS #EpicGames #GOG #itchio #PrimeGaming #Steam #Li
+2. @tenmagpies@mastodon.social (Ten Magpies) · 25m · likes 0 · replies 0 · question · broadPlaying
+   https://mastodon.social/@tenmagpies/117741143458929900
+   GTA 5 vs GTA 6: let the numbers decide 🌴 $800M vs $3.79B on day one. 97 vs 99 on Metacritic. 32.5M sold before launch. Which is the better game? Comment 5 or 6 👇 #GTA6 #GTA5 #RockstarGames #Gaming #GamingNews
+   [video: Animated bar charts on a neon Vice City skyline comparing GTA 5 and GTA 6: day-one sales $800 million (2013) vs $3.79 billion (2026), Metacritic 97 vs 99, GTA …]
+3. @nomxd@mastodon.social (Nom__XD, 飲ん,诺穆 🐈‍⬛) · 6h · likes 0 · replies 1 · question · broadPlaying
+   https://mastodon.social/@nomxd/117739791222997454
+   I just read a gamer celebrating that they got Conan after 5 prism pulls, and I was like, ‘Isn't it that more expensive for them?' Because to me, it’s cheaper to just buy Conan if I am willing to buy 5 prism shards. #raidshadowlegends #gamer 🐾
+4. @NEMOBeatrice@mastodon.social (Nemo Umbranox) · 46m · likes 0 · replies 0 · question · broadPlaying
+   https://mastodon.social/@NEMOBeatrice/117741061292103834
+   DmC Devil May Cry Screenshot 11/? #DevilMayCry #DmCDevilMayCry #Gaming
+   [image: A building on the left that's close. There's a huge statue in the middle, but it appears far away.]
+5. @lashman@mastodon.social (lashman) · 1h · likes 1 · replies 0 · broadPlaying
+   https://mastodon.social/@lashman/117740906682907574
+   Developer: Dactilo Games Publisher: Dactilo Games Release date: 2027 Screenshots: #steam #gaming #videoGames #steamStorePage
+   [4 images: Screenshot 1 from Aisle Architect / Screenshot 2 from Aisle Architect / Screenshot 3 from Aisle Architect / Screenshot 4 from Aisle Architect]
+6. @lashman@mastodon.social (lashman) · 2h · likes 1 · replies 0 · broadPlaying
+   https://mastodon.social/@lashman/117740854409221719
+   Developer: RageRun Games Publisher: RageRun Games Release date: Coming soon Screenshots: #steam #gaming #videoGames #steamStorePage
+   [4 images: Screenshot 1 from Knot Again! / Screenshot 2 from Knot Again! / Screenshot 3 from Knot Again! / Screenshot 4 from Knot Again!]
+7. @lashman@mastodon.social (lashman) · 2h · likes 1 · replies 0 · broadPlaying
+   https://mastodon.social/@lashman/117740853872636054
+   Developer: Atelier 801 Publisher: Atelier 801 Release date: 2027 Screenshots: #steam #gaming #videoGames #steamStorePage
+   [4 images: Screenshot 1 from Melodia: Baroque & Roll / Screenshot 2 from Melodia: Baroque & Roll / Screenshot 3 from Melodia: Baroque & Roll / Screenshot 4 from Melodia: Baroque & Roll]
+8. @lashman@mastodon.social (lashman) · 2h · likes 2 · replies 0 · broadPlaying
+   https://mastodon.social/@lashman/117740852669625510
+   Developer: Faynogames Publisher: Faynogames Release date: To be announced Screenshots: #steam #gaming #videoGames #steamStorePage
+   [4 images: Screenshot 1 from After Heaven / Screenshot 2 from After Heaven / Screenshot 3 from After Heaven / Screenshot 4 from After Heaven]
+9. @lashman@mastodon.social (lashman) · 2h · likes 1 · replies 0 · broadPlaying
+   https://mastodon.social/@lashman/117740847062905232
+   Developer: Reedlier Publisher: Reedlier Release date: 2027 Screenshots: #steam #gaming #videoGames #steamStorePage
+   [4 images: Screenshot 1 from Polaris / Screenshot 2 from Polaris / Screenshot 3 from Polaris / Screenshot 4 from Polaris]
+10. @lashman@mastodon.social (lashman) · 2h · likes 1 · replies 1 · broadPlaying
+   https://mastodon.social/@lashman/117740845863877397
+   Developer: Dadbod Games Publisher: Dadbod Games Release date: 2027 Screenshots: #steam #gaming #videoGames #steamStorePage
+   [4 images: Screenshot 1 from Tidy Cable Co. / Screenshot 2 from Tidy Cable Co. / Screenshot 3 from Tidy Cable Co. / Screenshot 4 from Tidy Cable Co.]
+11. @mentalmars@mastodon.social (MentalMars) · 4h · likes 0 · replies 0 · question · broadPlaying
+   https://mastodon.social/@mentalmars/117740199323882986
+   Which Encore Bosses do you want to see during the holiday break? Last year, we had all 3 Primordial Guardians for two weeks. I kinda think they can also put Minister Screw up there since Bounty Pack 1 is free. It would be nicely themed, but the Guardians would offer more loot #Bo
    [image, no description]
-5. @pitcrewgg@mastodon.social (PitCrew) · 24h · likes 1 · replies 1 · practical
-   https://mastodon.social/@pitcrewgg/117732619763689353
-   🚨 War Thunder - The Final Flash Screenshot Competition War Thunder’s 253rd screenshot contest seeks vehicle-and-explosion shots tagged #WTscreen253 by Dec. 11. Six winners will earn 300 GE each. 1/2 #WarThunder #Linux #LinuxGaming #PCGaming #FlightSim #FreeTrack #HeadTracking #M
-   [image, no description]
-6. @renwillis@mstdn.social (ren (a they/them) 🌈🎶) · 5h · likes 0 · replies 0 · broadPlaying
-   https://mastodon.social/@renwillis@mstdn.social/117736958653126746
-   original: https://mstdn.social/@renwillis/117736958478590065
-   Things picking up in Persona 3 Reload!!! Related. I may have developed a crush on Mitsuru. She don’t mess around! #persona #persona3reload #jrpg #gaming #videogames
-   [2 images: Screenshot from Persona 3 Reload / Screenshot from Persona 3 Reload]
-7. @scottymarinara@jorts.horse (s. marinara) · 7h · likes 1 · replies 0 · broadPlaying
-   https://mastodon.social/@scottymarinara@jorts.horse/117736609330091242
-   original: https://jorts.horse/@scottymarinara/117736609284082347
-   oh noooes!!! i have a craving to play #startrek birth of the federation. an ancient #4x #pcgame from like 1998 or 1999! i have it from an #abandonware site and every damn time i go to watch a battle playthrough it crashes! its probably something terminal in the 30 year old 3d stu
-8. @fabiscafe@mstdn.social (Fabian【ファビアン】🏳️‍🌈) · 9h · likes 0 · replies 1 · question · broadPlaying
-   https://mastodon.social/@fabiscafe@mstdn.social/117736067147534223
-   original: https://mstdn.social/@fabiscafe/117736066462782463
-   @ Skycommunity. Do you know what this [new?] cloud is supposed to be? I'm missing it and cant find anything about it. It's south of Aviary Village. #SkyCotl #Sky #Gaming #SkyCildrenOfTheLight #tgc
-   [image: A zoomed version of Sky map. Visible is home on the right, Aviary Village in the top and a red arrow pointing to an unknown location below Aviary Village]
-9. @dfx_tech@mastodon.social (DesertFOX) · 10h · likes 8 · replies 2 · broadPlaying
-   https://mastodon.social/@dfx_tech/117735863687636988
-   Oh, shit - it finally happened today! I just moved my files for the game "Command & Conquer - Generals" from their path in the regular games directory into a new folder labeled "Retro / Win32 / Games". I... am... old. Good night. *silentlycryinginadarkcorner* 😉 #Retro #RetroGami
-   [image: My C&C Generals game files...]
-10. @vikingperson@hachyderm.io (Jeremy Stephens) · 11h · likes 1 · replies 3 · question · broadPlaying
-   https://mastodon.social/@vikingperson@hachyderm.io/117735603486835684
-   original: https://hachyderm.io/@vikingperson/117735603447982103
-   Factorio players: do you prefer to transport raw crude oil via train to a production area or process it near the oil wells and then transport the intermediate products? @thedoh #gaming #factorio
-11. @mgorny@treehouse.systems (Jesus Michał von Gentoo 🏔 (he)) · 11h · likes 9 · replies 0 · broadPlaying
-   https://mastodon.social/@mgorny@treehouse.systems/117735496169767276
-   original: https://social.treehouse.systems/@mgorny/117735495777543417
-   So I've heard some of you like or hate GTA6. I don't have that problem. I've just finished #Blood and started #SuperMetroid. I'd recommend both! #games
-12. @feistel@sns.feistel.party (feistel) · 13h · likes 2 · replies 0 · broadPlaying
-   https://mastodon.social/@feistel@sns.feistel.party/117735039553553705
-   original: https://sns.feistel.party/@feistel/117735039423116339
-   Running #Steam on #Linux, moving the shader cache to my fastest unencrypted available partition made a huge difference for performance.
+12. @Dvalin@mastodon.social (Dvalin Gaming) · 6h · likes 0 · replies 1 · question · broadPlaying
+   https://mastodon.social/@Dvalin/117739908460556107
+   Hit level 60 yet in WoW: Forever, or still grinding? Drop your level and class in the comments #worldofwarcraft #warcraft #mmo #mmorpg #gaming
+   [image: Hit level 60 yet in WoW: Forever, or still grinding? Drop your level and class in the comments #worldofwarcraft #warcraft #mmo #mmorpg #gaming]
 
 ## Heated topics (AI debates etc.): reply only neutrally, with facts
-1. @jordan@mastodon.subj.am (Jordan Erickson) · 17h · likes 1 · replies 0 · broadPlaying
-   https://mastodon.social/@jordan@mastodon.subj.am/117734275261954929
-   original: https://mastodon.subj.am/@jordan/117734274968050011
-   It's very hard to explain the empty feeling I get when seeing a post about a new game for Atari 8-bit or Commodore, which looks really cool at first, but then realizing someone just vibe coded it. It's like feeling betrayal, deceit. It's counterfeit.... Like I'm living in The Tru
+1. @Flaky@furry.engineer (Flaky) · 5h · likes 0 · replies 2 · deck
+   https://mastodon.social/@Flaky@furry.engineer/117739954059773770
+   original: https://furry.engineer/@Flaky/117739953968696944
+   Saw some YouTube recommendation slop about SteamOS PROTECTING THE GAMERZ from evil Tim Sweeney by... not implementing Secure Boot. As much as Phoronix's forums tend to suck, Michael at least is not sensationalist about the stuff he reports on, so for Linux news I just go there no
