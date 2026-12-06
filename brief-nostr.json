@@ -1,8 +1,8 @@
 {
   "account": "Honest prices",
-  "generatedAt": "2026-12-05T19:07:03.922Z",
-  "builtBy": "commit 4a7fb0b, schedule, run #66 attempt 1",
-  "pricesCheckedAt": "2026-12-05T18:20:26.921Z",
+  "generatedAt": "2026-12-06T19:03:52.146Z",
+  "builtBy": "commit 3690b4b, schedule, run #67 attempt 1",
+  "pricesCheckedAt": "2026-12-06T18:07:10.751Z",
   "warnings": [],
   "candidates": [
     {
@@ -14,8 +14,8 @@
       "was": 19.99,
       "discount": 85,
       "endsAt": "2026-12-11T15:59:00+02:00",
-      "endsInHours": 139,
-      "priceCheckedAt": "2026-12-05T18:20:26.921Z",
+      "endsInHours": 115,
+      "priceCheckedAt": "2026-12-06T18:07:10.751Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/26fb8c9bb7b9e3a17469d8026ee3fa510ee7f8f5/header.jpg?t=1792057984",
       "drminfo": null,
       "coverAlt": "Cover art for This War of Mine",
@@ -53,12 +53,12 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 47,
+        "days": 48,
         "lowest": false,
         "since": "2026-10-19"
       },
-      "offeredOn": "2026-12-03",
-      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-05",
+      "offeredOn": "2026-12-05",
+      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-06",
       "linkKind": "link to our site",
       "whyToday": [
         "deepest-discount rank 1 of 1"
@@ -68,20 +68,20 @@
   "gogNews": [],
   "topical": [
     {
+      "title": "50 best Steam deals this week (November 30–December 6) to beat the post-Black Friday blues",
+      "source": "gg.deals News",
+      "link": "https://gg.deals/deal/50-best-steam-deals-this-week-november-30-december-6/",
+      "t": 1796552100000,
+      "keyword": "deals",
+      "summary": "Feel like adding a few more games to your Steam library?"
+    },
+    {
       "title": "Steam Winter Sale 2026 is getting closer: Get ready for Valve’s annual Christmas sale",
       "source": "gg.deals News",
       "link": "https://gg.deals/gaming-news/steam-winter-sale-2026-is-getting-closer-get-ready-for-valves-annual-christmas-sale/",
       "t": 1796486460000,
       "keyword": "sale",
       "summary": "Prepare your wallets for the Steam Christmas Sale 2026, as the start date has already been confirmed. Deals are about to snowball!"
-    },
-    {
-      "title": "New FREE games this weekend (December 5-6, 2026): your comprehensive roundup",
-      "source": "gg.deals Freebies",
-      "link": "https://gg.deals/freebie/new-free-games-this-weekend-december-5-6-2026-your-comprehensive-roundup/",
-      "t": 1796468460000,
-      "keyword": "free",
-      "summary": "See what games you can play for free. Just the price our bank accounts need between Black Friday and the Christmas sales."
     }
   ],
   "topics": [
@@ -113,6 +113,89 @@
       ]
     },
     {
+      "headline": "Crusader Kings 3 game director admits to using AI in writing its latest DLC, but claims the bigger problem is he didn't let anyone check the results: 'A portion of the events have writing that is significantly below our quality standards'",
+      "score": 9,
+      "sites": [
+        "pcgamer.com",
+        "rockpapershotgun.com",
+        "eurogamer.net"
+      ],
+      "keywords": [],
+      "games": [],
+      "items": [
+        {
+          "source": "PC Gamer",
+          "title": "Crusader Kings 3 game director admits to using AI in writing its latest DLC, but claims the bigger problem is he didn't let anyone check the results: 'A portion of the events have writing that is significantly below our quality standards'",
+          "link": "https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/",
+          "published": "2026-12-05T12:39:45.000Z"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "Crusader Kings 3's director admits to using AI to help write its latest DLC and concludes that the main problem is the writing was bad, not how it was written",
+          "link": "https://www.rockpapershotgun.com/crusader-kings-3s-director-admits-to-using-ai-to-help-write-its-latest-dlc-and-concludes-that-the-main-problem-is-the-writing-was-bad-not-how-it-was-written",
+          "published": "2026-12-06T17:00:20.000Z"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\"",
+          "link": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
+          "published": "2026-12-04T20:08:50.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "New FREE games this weekend (December 5-6, 2026): your comprehensive roundup",
+      "score": 8,
+      "sites": [
+        "gg.deals",
+        "indiegamebundles.com"
+      ],
+      "keywords": [
+        "free"
+      ],
+      "games": [],
+      "items": [
+        {
+          "source": "gg.deals Freebies",
+          "title": "New FREE games this weekend (December 5-6, 2026): your comprehensive roundup",
+          "link": "https://gg.deals/freebie/new-free-games-this-weekend-december-5-6-2026-your-comprehensive-roundup/",
+          "published": "2026-12-05T11:01:00.000Z"
+        },
+        {
+          "source": "gg.deals News",
+          "title": "New FREE games this weekend (December 5-6, 2026): your comprehensive roundup",
+          "link": "https://gg.deals/freebie/new-free-games-this-weekend-december-5-6-2026-your-comprehensive-roundup/",
+          "published": "2026-12-05T11:01:00.000Z"
+        },
+        {
+          "source": "Indie Game Bundles",
+          "title": "Free Games with Amazon Luna December 2026",
+          "link": "https://www.indiegamebundles.com/free-games-with-amazon-luna-december-2026/",
+          "published": "2026-12-06T10:47:41.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "Humble Mecha Mania Holiday Encore Bundle: 9 Steam Games for $14, Including Mechabellum and Bounty Star",
+      "score": 7,
+      "sites": [
+        "indiegamebundles.com"
+      ],
+      "keywords": [
+        "bundle",
+        "humble"
+      ],
+      "games": [],
+      "items": [
+        {
+          "source": "Indie Game Bundles",
+          "title": "Humble Mecha Mania Holiday Encore Bundle: 9 Steam Games for $14, Including Mechabellum and Bounty Star",
+          "link": "https://www.indiegamebundles.com/humble-mecha-mania-holiday-encore/",
+          "published": "2026-12-06T10:59:42.000Z"
+        }
+      ]
+    },
+    {
       "headline": "Humble Award Nomination Bundle 2026: 7 Steam Games for $15, Including Disco Elysium and HUMANKIND",
       "score": 7,
       "sites": [
@@ -129,72 +212,6 @@
           "title": "Humble Award Nomination Bundle 2026: 7 Steam Games for $15, Including Disco Elysium and HUMANKIND",
           "link": "https://www.indiegamebundles.com/humble-award-nomination-bundle-2026/",
           "published": "2026-12-05T16:01:16.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "Humble Handsome Husbandos Holiday Encore Bundle: 7 Visual Novels and 2 DLC Packs for $18",
-      "score": 7,
-      "sites": [
-        "indiegamebundles.com"
-      ],
-      "keywords": [
-        "bundle",
-        "humble"
-      ],
-      "games": [],
-      "items": [
-        {
-          "source": "Indie Game Bundles",
-          "title": "Humble Handsome Husbandos Holiday Encore Bundle: 7 Visual Novels and 2 DLC Packs for $18",
-          "link": "https://www.indiegamebundles.com/humble-handsome-husbandos-holiday-encore-bundle/",
-          "published": "2026-12-05T09:12:24.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "Sorry to bug you, but THREE more games have gone free to play on Steam this weekend!",
-      "score": 7,
-      "sites": [
-        "gg.deals"
-      ],
-      "keywords": [
-        "free",
-        "free to play"
-      ],
-      "games": [],
-      "items": [
-        {
-          "source": "gg.deals Freebies",
-          "title": "Sorry to bug you, but THREE more games have gone free to play on Steam this weekend!",
-          "link": "https://gg.deals/freebie/sorry-to-bug-you-but-three-more-games-have-gone-free-to-play-on-steam-this-weekend/",
-          "published": "2026-12-04T19:43:00.000Z"
-        },
-        {
-          "source": "gg.deals News",
-          "title": "Sorry to bug you, but THREE more games have gone free to play on Steam this weekend!",
-          "link": "https://gg.deals/freebie/sorry-to-bug-you-but-three-more-games-have-gone-free-to-play-on-steam-this-weekend/",
-          "published": "2026-12-04T19:43:00.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "Today's Humble Holiday Encore Bundle brings back seven otome games (and two DLC packs) for $18",
-      "score": 7,
-      "sites": [
-        "gg.deals"
-      ],
-      "keywords": [
-        "bundle",
-        "humble"
-      ],
-      "games": [],
-      "items": [
-        {
-          "source": "gg.deals News",
-          "title": "Today's Humble Holiday Encore Bundle brings back seven otome games (and two DLC packs) for $18",
-          "link": "https://gg.deals/bundle/todays-humble-holiday-encore-bundle-brings-back-seven-otome-games-and-two-dlc-packs-for-18/",
-          "published": "2026-12-04T17:42:36.000Z"
         }
       ]
     }
