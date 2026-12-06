@@ -1,0 +1,19 @@
+{
+  "account": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "platform": "bluesky",
+  "stamp": "20261206-073307",
+  "madeAt": "2026-12-06T07:33:39.647Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:xbejiddbjwvsbkawr4tdznu7/app.bsky.feed.post/3n3xiny6esk2y",
+      "url": "https://bsky.app/profile/pauljeremiah.bsky.social/post/3n3xiny6esk2y",
+      "author": "pauljeremiah.bsky.social",
+      "context": "Has retro gaming become less about preserving and appreciating the history of video games and more about commodifying nostalgia, where the value of a game is increasingly determined by its rarity rather than the experience of playing it? #videogames #retrogames",
+      "text": "Fair question. Re-releases of classics at normal prices are one way to keep playing without chasing rare originals.",
+      "group": "nostalgia",
+      "heated": false
+    }
+  ]
+}

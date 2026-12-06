@@ -1,0 +1,19 @@
+{
+  "account": "cozy",
+  "handle": "cozygame.bsky.social",
+  "platform": "bluesky",
+  "stamp": "20261206-073307",
+  "madeAt": "2026-12-06T07:33:46.253Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:q5xh4konbigfvez3o7girgsm/app.bsky.feed.post/3n3xvwyu3js2g",
+      "url": "https://bsky.app/profile/nelannette.bsky.social/post/3n3xvwyu3js2g",
+      "author": "nelannette.bsky.social",
+      "context": "Started Yoshi's Crafted World tonight. Had no idea the game was already seven years old. It's chill. It *looks* great, the levels are just a bit... boring? We'll see.",
+      "text": "It's a relaxed one. If the main run feels light, the flip side of each level adds a bit more to look for.",
+      "group": "evening",
+      "heated": false
+    }
+  ]
+}
