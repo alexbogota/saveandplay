@@ -1,0 +1,67 @@
+{
+  "block": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "madeAt": "2026-12-06T20:45:51.459Z",
+  "days": 14,
+  "total": 28,
+  "mature": {
+    "count": 25,
+    "withLike": 11,
+    "withReply": 4,
+    "likes": 12,
+    "replies": 4,
+    "byProgram": 25
+  },
+  "top": [
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n3wkzm6toz2v",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n3wkzm6toz2v",
+      "text": "60 cents for a complete-in-box copy is a great find. The PC version of San Andreas has a long modding scene too.",
+      "at": "2026-12-05T14:59:59.879Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "jcdenden.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n3tzmcc4p422",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n3tzmcc4p422",
+      "text": "Descent was such a leap with its full 6-degrees-of-freedom flight. A source port is a good way to run it on a modern PC. Hope the Rust project happens.",
+      "at": "2026-12-04T14:43:00.236Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "memoriesin8bit.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n3ean3sugj2i",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n3ean3sugj2i",
+      "text": "Congrats on beating it! Save crystals made every checkpoint feel like a real decision on PS1.",
+      "at": "2026-11-28T08:06:07.367Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "tunnotron3000.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n2ycsyee5z2a",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n2ycsyee5z2a",
+      "text": "Congrats on the 100%! Vice City hits differently when it's a childhood game.",
+      "at": "2026-11-23T14:13:15.550Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "valyriann.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n3bwawuetm2r",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n3bwawuetm2r",
+      "text": "Vib-Ribbon is such a wonderfully strange pick. Great list!",
+      "at": "2026-11-27T09:55:02.489Z",
+      "likes": 2,
+      "replies": 0,
+      "reposts": 0,
+      "to": "dollfih.feesh.dev"
+    }
+  ]
+}
