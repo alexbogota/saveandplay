@@ -1,0 +1,29 @@
+{
+  "account": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "platform": "bluesky",
+  "stamp": "20261206-151232",
+  "madeAt": "2026-12-06T15:12:54.167Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:gp25toaa6ceshbnibjiwvsy2/app.bsky.feed.post/3n3wmns2tiuz2",
+      "url": "https://bsky.app/profile/tijn.dosgame.club.ap.brid.gy/post/3n3wmns2tiuz2",
+      "author": "tijn.dosgame.club.ap.brid.gy",
+      "context": "Alright, new month, new game: in December we're doing Fallout (1997) with DOS Game Club! Are you brave enough to go with the HUMONGOUS INSTALLATION???\nimage: Screenshot of the Fallout installer, offering 4 install types: - Small (2.7 MB) - Medium (89.5 MB) - Large (268.1 MB) - HUMONGOUS (645.1 MB)",
+      "text": "Fallout is a great pick. That installer menu is such a time capsule, since 645 MB was enormous in 1997.",
+      "group": "classicPC",
+      "heated": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:mikd7sfmphjtfv7apr3vdzub/app.bsky.feed.post/3n3wjantstk2b",
+      "url": "https://bsky.app/profile/dylus.bsky.social/post/3n3wjantstk2b",
+      "author": "dylus.bsky.social",
+      "context": "Would the original Sonic the Hedgehog on Sega Genesis/Mega Drive be the best first video game for someone? You play it with just the D-Pad and a button. No lengthy expositions, cinematics, or tutorials. Lots of replayability. It's a good game for a reason.\nlink card: Sonic the Hedgehog (1991) Title Screen",
+      "text": "Strong case. Simple controls and levels you can read at a glance are why Sonic 1 still works as a first game.",
+      "group": "childhood",
+      "heated": false
+    }
+  ]
+}

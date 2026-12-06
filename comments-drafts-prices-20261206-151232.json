@@ -1,0 +1,19 @@
+{
+  "account": "prices",
+  "handle": "saveandplay.com",
+  "platform": "bluesky",
+  "stamp": "20261206-151232",
+  "madeAt": "2026-12-06T15:12:54.034Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:ffapuksizuob3acacrujcdqe/app.bsky.feed.post/3n3x6axbqnk2j",
+      "url": "https://bsky.app/profile/fishwives.bsky.social/post/3n3x6axbqnk2j",
+      "author": "fishwives.bsky.social",
+      "context": "I need a new controller for my steam deck- any reccs?",
+      "text": "The Deck works with most Xbox-style and PlayStation controllers over Bluetooth or USB, so you can pick by comfort and battery type. Steam's controller settings also let you remap buttons per game.",
+      "group": "deck",
+      "heated": false
+    }
+  ]
+}
