@@ -1,0 +1,71 @@
+{
+  "madeAt": "2026-12-06T07:34:56.167Z",
+  "run": "47623554249",
+  "private": false,
+  "entries": [
+    {
+      "block": "prices",
+      "handle": "saveandplay.com",
+      "n": 1,
+      "uri": "at://did:plc:megqsjzshxbzxuot3lljcbnk/app.bsky.feed.post/3n3xrys6vos2d",
+      "url": "https://bsky.app/profile/thepixelphantom.bsky.social/post/3n3xrys6vos2d",
+      "author": "thepixelphantom.bsky.social",
+      "text": "Whichever you pick, Steam's refund rule (14 days, under 2 hours played) makes the PC version a low-risk try. A wishlist and its price history help you buy at a good moment.",
+      "approvedFile": "comments-approved-prices-20261206-073307-20261206-073431.json",
+      "approvedAt": "2026-12-06T07:34:31.770Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-06T07:34:57.455Z",
+      "replyUri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n3ycmq5wqs2f",
+      "replyUrl": "https://bsky.app/profile/saveandplay.com/post/3n3ycmq5wqs2f"
+    },
+    {
+      "block": "prices",
+      "handle": "saveandplay.com",
+      "n": 2,
+      "uri": "at://did:plc:tk7mccuv76bwt726irejvtyj/app.bsky.feed.post/3n3xxnlivts2t",
+      "url": "https://bsky.app/profile/grachevskaya.bsky.social/post/3n3xxnlivts2t",
+      "author": "grachevskaya.bsky.social",
+      "text": "Steam store pages list the Deck compatibility rating, and the controller support line sits under the game's features, so both are quick to check there before you buy.",
+      "approvedFile": "comments-approved-prices-20261206-073307-20261206-073431.json",
+      "approvedAt": "2026-12-06T07:34:31.770Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-06T07:36:56.015Z",
+      "replyUri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n3ycqba3rw2r",
+      "replyUrl": "https://bsky.app/profile/saveandplay.com/post/3n3ycqba3rw2r"
+    },
+    {
+      "block": "cozy",
+      "handle": "cozygame.bsky.social",
+      "n": 1,
+      "uri": "at://did:plc:q5xh4konbigfvez3o7girgsm/app.bsky.feed.post/3n3xvwyu3js2g",
+      "url": "https://bsky.app/profile/nelannette.bsky.social/post/3n3xvwyu3js2g",
+      "author": "nelannette.bsky.social",
+      "text": "It's a relaxed one. If the main run feels light, the flip side of each level adds a bit more to look for.",
+      "approvedFile": "comments-approved-cozy-20261206-073307-20261206-073431.json",
+      "approvedAt": "2026-12-06T07:34:31.894Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-06T07:36:57.486Z",
+      "replyUri": "at://did:plc:hetuk3i3qgtst7ck7zzjszq5/app.bsky.feed.post/3n3ycqcmwol26",
+      "replyUrl": "https://bsky.app/profile/cozygame.bsky.social/post/3n3ycqcmwol26"
+    },
+    {
+      "block": "retro",
+      "handle": "retrogamedeals.bsky.social",
+      "n": 1,
+      "uri": "at://did:plc:xbejiddbjwvsbkawr4tdznu7/app.bsky.feed.post/3n3xiny6esk2y",
+      "url": "https://bsky.app/profile/pauljeremiah.bsky.social/post/3n3xiny6esk2y",
+      "author": "pauljeremiah.bsky.social",
+      "text": "Fair question. Re-releases of classics at normal prices are one way to keep playing without chasing rare originals.",
+      "approvedFile": "comments-approved-retro-20261206-073307-20261206-073431.json",
+      "approvedAt": "2026-12-06T07:34:31.973Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-06T07:36:58.602Z",
+      "replyUri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n3ycqdp3na27",
+      "replyUrl": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n3ycqdp3na27"
+    }
+  ]
+}
