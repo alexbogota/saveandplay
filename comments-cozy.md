@@ -1,58 +1,57 @@
 # Comment candidates: cozy (@cozygame.bsky.social)
-Made 2026-12-06T20:27Z. Searched: askCozy: cozy game recommendations | askCozy: cozy games recommend | askCozy: looking for cozy games | askCozy: relaxing games | stardew: farming sim | stardew: life sim | stardew: stardew valley recommendations | stardew: farming games | evening: cozy game | evening: something cozy play | evening: cozy gaming | evening: chill game tonight | wholesome: wholesome games | wholesome: comfort game | wholesome: cottagecore game | deck: cozy steam deck | deck: steam deck relaxing games | deck: steam deck farming sim | seasonal: cozy autumn game | seasonal: cozy spooky games | seasonal: cozy halloween games | cozyFeed: feed.
-Posts below: 12 + 2 heated. Dropped in this run: already shown 6, skip word 169, promo (link and hashtags) 4, bot, shop or studio 43, replies are limited 21, console only 11, low score 14, not about games 4, adult or graphic label 6, too short 4, other language (text) 4, too many hashtags 7, already answered 1, not a question 17, other language 12, many links 1, own post 1, earlier finds: low score 1.
+Made 2026-12-07T08:00Z. Searched: askCozy: cozy game recommendation | askCozy: cozy games steam | askCozy: recommend cozy game | askCozy: wholesome game recommend | stardew: stardew valley | stardew: games like stardew valley | stardew: stardew | stardew: farming sim | evening: cozy games tonight | evening: cozy gaming evening | evening: cozy game | evening: something cozy play | wholesome: wholesome games | wholesome: comfort game | wholesome: cottagecore game | deck: cozy steam deck | deck: steam deck relaxing games | deck: steam deck farming sim | seasonal: cozy autumn game | seasonal: cozy spooky games | seasonal: cozy halloween games | cozyFeed: feed.
+Posts below: 12 + 2 heated. Dropped in this run: bot, shop or studio 37, skip word 163, replies are limited 20, too short 13, not about games 13, empty 2, adult or graphic label 2, console only 12, low score 14, own post 2, promo (link and hashtags) 2, other language (text) 1, too many hashtags 3, other language 12, not a question 16, many links 1, earlier finds: low score 10.
 
 ## Posts
-1. @pcmobilegames.org (PCMobileGames) · 8h · likes 1 · replies 1 · question · askCozy
+1. @thattcgguy.bsky.social (ThatTCGGuy) · 5h · likes 4 · replies 1 · question · stardew
+   https://bsky.app/profile/thattcgguy.bsky.social/post/3n42fagi6ms2e
+   WANA WATCH @drsmallstufz.bsky.social AND I CRANK SOME STARDEW VALLEY TO CLEAR YOUR HEADS A LIL BIT? WELL THAT'S WHAT WE'RE DOING OVER ON THE TWITCHERSPHERE. COME THROUGH AND LETS MF'IN HANG.
+   [link card: Stardew Valley Stardew]
+2. @cjediknight87.bsky.social (Cassie Knight) · 5h · likes 1 · replies 0 · question · stardew
+   https://bsky.app/profile/cjediknight87.bsky.social/post/3n42dlf2rfk2b
+   Played the demo for Farmer's Diary and I'm afraid to report that I got cut off because I played the demo for too long. Not another one. 😂 It kind of gives the same itch that games like Supermarket Simulator does. A lot more realistic for a farming sim. store.steampowered.com/app
+   [link card: Farmer's Diary on Steam]
+3. @paperstainedink.bsky.social (Lily/Paper 🌈♿️🍉) · 10h · likes 4 · replies 0 · question · askCozy
+   https://bsky.app/profile/paperstainedink.bsky.social/post/3n3zrl2ewr22v
+   36) Reshine 🎮 Finished? YES! Genuinely might be my cozy GOTY. You clean, mend, and restore objects, and get little history facts about each piece. The wonderful jazz music makes the background perfect - AND the game comes with a cat! Cannot recommend this indie game enough. It’s
+   [video: A gif showing items being cleaned, varnished and mended in the game Reshine.]
+4. @pcmobilegames.org (PCMobileGames) · 19h · likes 1 · replies 1 · question · askCozy
    https://bsky.app/profile/pcmobilegames.org/post/3n3ytebwg2c2f
    Tired of hot work environments and noisy guns? We've tried numerous calming apps to bring you our top 10 list of Android cozy games. So curl up, make yourself a cup of tea and switch off your phone to relax within these calmer virtual worlds. www.pcmobilegames.org/games/best-c...
    [link card: 10 Best Cozy Android Games for Stress-Free Gaming]
-2. @greatmatrix.bsky.social (GlobalMatrix) · 10h · likes 1 · replies 0 · question · askCozy
+5. @greatmatrix.bsky.social (GlobalMatrix) · 21h · likes 1 · replies 0 · question · askCozy
    https://bsky.app/profile/greatmatrix.bsky.social/post/3n3ymtv7bsz2a
    Day-one mobile release is the surprise here — cozy game DLC usually takes forever to hit phones. Curious whether the crafts feed into customer requests or sit separate from the book recommendations.
-3. @moreygirl5.bsky.social (Momo) · 20m · likes 0 · replies 0 · question · evening
-   https://bsky.app/profile/moreygirl5.bsky.social/post/3n3zmp6cbv222
-   Come relax with me while we finish tidying up the museum in DinoBones and then maybe we try some Slime Rancher? See you over on the purple app at 1:15 mst! #cozygaming #sundayfunday #gamergirl
-   [link card: Pusheen's Cozy Gaming Nap]
-4. @fiuby.com (Fiuby) · 39m · likes 0 · replies 0 · question · evening
+6. @viperline.bsky.social (Viperline) · 20m · likes 1 · replies 1 · question · cozyFeed
+   https://bsky.app/profile/viperline.bsky.social/post/3n42tfxdgrs2j
+   does anyone else get insanely anxious playing Visual Novels and or "Cozy games"?
+7. @frostwindphoenix.bsky.social (Glaze) · 3h · likes 0 · replies 1 · question · evening
+   https://bsky.app/profile/frostwindphoenix.bsky.social/post/3n42l2ktp4s2s
+   I'm scared, did they do gacha in a cozy housebuilding genre kind of game ? ?
+8. @deltakosh.com (Deltakosh) · 5h · likes 2 · replies 1 · question · cozyFeed
+   https://bsky.app/profile/deltakosh.com/post/3n42drbdw722t
+   Sometimes we need a short break to recharge. lets you do just that. You can play creatively and decide what to do with your glade. #CottageCore#CozyGame#BuildingGame
+   [video, no description]
+9. @mupe.bsky.social (mupe) · 6h · likes 1 · replies 0 · question · cozyFeed
+   https://bsky.app/profile/mupe.bsky.social/post/3n42bpfketh2z
+   Early morning, sweater on, a sleepy old handheld on the windowsill. Cozy games feel different when the sun is just coming up. Are you a morning gamer or a night gamer?
+   [image: Cartoon grey cat in a knitted sweater watching sunrise from a window, with a plant and a pastel toy handheld on the sill]
+10. @daybreakandromeda.bsky.social (Andromeda) · 6h · likes 0 · replies 0 · question · evening
+   https://bsky.app/profile/daybreakandromeda.bsky.social/post/3n42agefbk22c
+   Debating which cozy game I should do on Sunday. Do I do a round two of Pokopia? Or do I roll on with ACNH? Or SV? It's the choice paralysis 🎂 #BirthdayStreamWeekend
+11. @ursopanpanda.bsky.social (Tamagotchi Game) · 11h · likes 1 · replies 1 · question · evening
+   https://bsky.app/profile/ursopanpanda.bsky.social/post/3n3zp5bqyig2c
+   What’s your current favorite cozy game to unwind with?
+12. @fiuby.com (Fiuby) · 12h · likes 0 · replies 0 · question · askCozy
    https://bsky.app/profile/fiuby.com/post/3n3zlmhhtkk2z
    Vibe Train came out Nov 26 and sits at 98% positive across 155 Steam reviews. A cozy idle game: you build a train along the bottom of your screen, trade goods, carry passengers and grow crops on the way. What would you hook on first? Trailer: IGNICORE GAMES
    [video, no description]
-5. @weplaygames.bsky.social (WePlayGames) · 3h · likes 1 · replies 0 · question · cozyFeed
-   https://bsky.app/profile/weplaygames.bsky.social/post/3n3zdjr3bco26
-   Still running your Tiny Bookshop? Keep that save. Arts & Crafts opens in autumn (week five), with a school that buys Kids books and a quarter for wagon parts. weplaygames.net/tiny-booksho... #TinyBookshop #CozyGames Screenshot: neoludic games / Skystone Games
-   [image, no description]
-6. @lexincicia.bsky.social (🫧Lexi🫧 | Infinity Nikki) · 13h · likes 6 · replies 2 · question · evening
-   https://bsky.app/profile/lexincicia.bsky.social/post/3n3ybvhrpos2i
-   I am terrible at replying to people, just know that the kind comments make me smile stupidly 🥰 I can't wait for Christmas, I need a break from work 😭 Nikki is a cozy game! (Sarcasm) Spoilers, screenshots, photos in comments #infinitynikki #infinitynikkisky #infinitynikkifeed #v
-7. @nikasplay.com (Nikas Play) · 26h · likes 1 · replies 0 · question · evening
-   https://bsky.app/profile/nikasplay.com/post/3n3wwu3pyui2d
-   Dressmaker by @cozylivesgames.bsky.social is a cozy sewing game: pick the fabric, cut the patterns, sew it all on a vintage machine and dress the whole town. You can pet the cat, too. 99% positive, 20% off until Dec 9. #CozyGames https://store.steampowered.com/app/4019220/?curato
-   [video, no description]
-8. @cozyhomedaily43.bsky.social (Cozy Home Daily) · 26h · likes 2 · replies 0 · question · evening
-   https://bsky.app/profile/cozyhomedaily43.bsky.social/post/3n3wwtrgrms2f
-   Hello, Bluesky! Cozy Home Daily is here — cozy home decor ideas, Christmas decorating, small-space storage and gaming room setups. New guides every week. Tell us: what are you decorating this season?
-9. @mupe.bsky.social (mupe) · 2h · likes 0 · replies 0 · question · cozyFeed
-   https://bsky.app/profile/mupe.bsky.social/post/3n3zgtmmla62z
-   Rainy night, headphones on, cocoa nearby: the cozy gaming setup nobody needs to explain. What is your perfect rainy day game?
-   [image: Cartoon grey cat with headphones on a beanbag holding a pastel toy handheld, cocoa and rain outside]
-10. @mupe.bsky.social (mupe) · 4h · likes 0 · replies 0 · question · cozyFeed
-   https://bsky.app/profile/mupe.bsky.social/post/3n3za77y6ls2i
-   Cozy gaming night checklist: popcorn, blanket, one very old handheld, zero plans. What is missing from your perfect cozy game night?
-   [image: Cartoon grey cat on a striped rug with a popcorn bowl and a pastel toy handheld in a cozy bedroom]
-11. @mewsandmugs.bsky.social (Mews & Mugs) · 5h · likes 0 · replies 1 · question · cozyFeed
-   https://bsky.app/profile/mewsandmugs.bsky.social/post/3n3z6kviubs2g
-   Sunday question for cat people: when a cat sits near you but not on you, is that love or surveillance? Earl Grey, the British Shorthair in our café, does the second one. Professionally. #CatsOfBluesky #CozyGames
-   [image: Illustrated café interior in warm afternoon light: a honey-wood counter with an espresso machine, an arched window onto a leafy street, a sofa, small round tab…]
-12. @rosevidz.bsky.social (🌹Rose| Cozy Gamer 🎮) · 5h · likes 0 · replies 1 · question · cozyFeed
-   https://bsky.app/profile/rosevidz.bsky.social/post/3n3z636qsvk2e
-   🎅🎮 Holiday gaming question! Are you the type of gamer who decorates everything for the holidays, collects every seasonal item, or just enjoys the festive atmosphere? 😂🎄 I'm definitely curious about everyone's holiday gaming traditions! 💖 #CozyGaming #HolidayGaming
 
 ## Heated topics (AI debates etc.): reply only neutrally, with facts
-1. @tinyrpg.bsky.social (TINY RPG) · 11h · likes 1 · replies 1 · question · evening
+1. @bearboo.bsky.social (Bearboo 💜) · 8h · likes 9 · replies 2 · question · evening
+   https://bsky.app/profile/bearboo.bsky.social/post/3n3zz2azgd22z
+   Imagine just posting a cozy game on your socials to be hit with a ton of negative nelly's 🙃 PSA. I can play what I want. I like cozy clean up games. The games are NOT AI. You don't need to comment. It's a game, not real life. WHY PEOPLE SO ANGRY LOL?!
+   [image, no description]
+2. @tinyrpg.bsky.social (TINY RPG) · 22h · likes 1 · replies 1 · question · evening
    https://bsky.app/profile/tinyrpg.bsky.social/post/3n3yjfnmubs2j
    Cards that come alive on a little table battlefield, that's our favourite kind of game 😄 The fire & ice split looks great and the hall feels really cozy. Do the units keep a bit of their card art style once they hit the board?
-2. @aifullsteamgames.bsky.social (AI-Full Steam Games!) · 1h · likes 0 · replies 0 · askCozy
-   https://bsky.app/profile/aifullsteamgames.bsky.social/post/3n3zjjwxonh2s
-   ART NOIRE: Christmas by Quantum Quiver Games $1.79 AI disclosure: “Girls pictures are pre-rendered AI art”
-   [link card: ART NOIRE: Christmas]
