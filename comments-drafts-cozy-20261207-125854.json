@@ -1,0 +1,29 @@
+{
+  "account": "cozy",
+  "handle": "cozygame.bsky.social",
+  "platform": "bluesky",
+  "stamp": "20261207-125854",
+  "madeAt": "2026-12-07T12:59:17.641Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:k6baps4brigefj3kvmp2v4ei/app.bsky.feed.post/3n42dlf2rfk2b",
+      "url": "https://bsky.app/profile/cjediknight87.bsky.social/post/3n42dlf2rfk2b",
+      "author": "cjediknight87.bsky.social",
+      "context": "Played the demo for Farmer's Diary and I'm afraid to report that I got cut off because I played the demo for too long. Not another one. 😂 It kind of gives the same itch that games like Supermarket Simulator does. A lot more realistic for a farming sim. store.steampowered.com/app/2715880/...\nlink card: Farmer's Diary on Steam",
+      "text": "Getting cut off mid-demo is a good sign for a game. Wishlisting it on Steam is an easy way to hear when it launches.",
+      "group": "stardew",
+      "heated": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:d4xd4fvthfzborfbq2753b23/app.bsky.feed.post/3n3zrl2ewr22v",
+      "url": "https://bsky.app/profile/paperstainedink.bsky.social/post/3n3zrl2ewr22v",
+      "author": "paperstainedink.bsky.social",
+      "context": "36) Reshine 🎮 Finished? YES! Genuinely might be my cozy GOTY. You clean, mend, and restore objects, and get little history facts about each piece. The wonderful jazz music makes the background perfect - AND the game comes with a cat! Cannot recommend this indie game enough. It’s fantastic.\nvideo: A gif showing items being cleaned, varnished and mended in the game Reshine.",
+      "text": "Mending objects and learning a little history along the way sounds so soothing. Jazz and a cat make a strong pairing too.",
+      "group": "askCozy",
+      "heated": false
+    }
+  ]
+}
