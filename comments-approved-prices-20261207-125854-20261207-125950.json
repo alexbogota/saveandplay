@@ -1,0 +1,18 @@
+{
+  "account": "prices",
+  "handle": "saveandplay.com",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-prices-20261207-125854.json",
+  "approvedAt": "2026-12-07T12:59:50.202Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:n34gnzpxg7jd37jtb6fho4i5/app.bsky.feed.post/3n42spaqkhk2k",
+      "url": "https://bsky.app/profile/icyrose.bsky.social/post/3n42spaqkhk2k",
+      "author": "icyrose.bsky.social",
+      "context": "And with that done, my next game I'm going to play is Eiyuden Chronicle, which was what I had set up as my reward for finishing at least 12 games. Gotta try get it done before all the games I was looking forward to next year come out.",
+      "text": "Finishing 12 games is a real milestone, and a fine reward to unlock. Eiyuden's huge cast of recruitable characters should make a fun one to settle into.",
+      "edited": false
+    }
+  ]
+}
