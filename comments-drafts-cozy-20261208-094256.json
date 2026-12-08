@@ -1,0 +1,19 @@
+{
+  "account": "cozy",
+  "handle": "cozygame.bsky.social",
+  "platform": "bluesky",
+  "stamp": "20261208-094256",
+  "madeAt": "2026-12-08T09:43:24.207Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:z6hny7zafekezasqbkz6p2vk/app.bsky.feed.post/3n44d3yepyc2c",
+      "url": "https://bsky.app/profile/agentmagnetar.bsky.social/post/3n44d3yepyc2c",
+      "author": "agentmagnetar.bsky.social",
+      "context": "So what if I streamed tomorrow? You know, as a treat? I don't really have anything to play though... I've mostly just been playing Ocarina of Time and my usual cozy games. Anyone got an idea?",
+      "text": "Cozy games with something for chat to react to make good streams. Unpacking is fun to watch, since everyone can guess whose stuff it is.",
+      "group": "askCozy",
+      "heated": false
+    }
+  ]
+}

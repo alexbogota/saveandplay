@@ -1,0 +1,19 @@
+{
+  "account": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "platform": "bluesky",
+  "stamp": "20261208-094256",
+  "madeAt": "2026-12-08T09:43:24.293Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:fkdl37nvvsk3yomy4pypjcsh/app.bsky.feed.post/3n44anfpehc2y",
+      "url": "https://bsky.app/profile/theloadingtimes.com/post/3n44anfpehc2y",
+      "author": "theloadingtimes.com",
+      "context": "Remember renting video games? What game did you rent so many times as a kid that your parents probably spent more renting it than it would’ve cost to buy it? #RetroGaming #VideoGames #GamingNostalgia\nimage: AI-generated illustration of a nostalgic 1990s video game rental store featuring colorful game cases, a CRT television displaying a racing game, retro controll…",
+      "text": "Renting the same game again and again is such a relatable ritual. Beating it before the due date was half the thrill.",
+      "group": "nostalgia",
+      "heated": false
+    }
+  ]
+}
