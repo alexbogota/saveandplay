@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#0D1117"/>
+<rect x="56" y="22" width="1088" height="586" rx="28" fill="#161B22" stroke="#262D38"/>
+<g font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<text x="100" y="105" font-size="44" font-weight="700" fill="#FFFFFF">Languages listed is not the same as</text>
+<text x="100" y="158" font-size="44" font-weight="700" fill="#FFFFFF">subtitles or audio</text>
+<text x="560" y="228" font-size="28" fill="#9AA5B4">Interface</text>
+<text x="720" y="228" font-size="28" fill="#9AA5B4">Audio</text>
+<text x="860" y="228" font-size="28" fill="#9AA5B4">Subtitles</text>
+<g font-size="30" fill="#E8ECF1">
+<text x="100" y="298">This War of Mine</text>
+<text x="100" y="378">No Man's Sky</text>
+<text x="100" y="458">Thronebreaker</text>
+<text x="100" y="538">SimCity 4 Deluxe</text>
+<text x="590" y="298">12</text><text x="740" y="298">1</text><text x="900" y="298">12</text>
+<text x="590" y="378">14</text><text x="740" y="378">13</text><text x="900" y="378">0</text>
+<text x="590" y="458">13</text><text x="740" y="458">13</text><text x="900" y="458">13</text>
+<text x="590" y="538">8</text><text x="740" y="538">0</text><text x="900" y="538">0</text>
+</g>
+<rect x="880" y="340" width="120" height="52" rx="10" fill="none" stroke="#3DDC97" stroke-width="4"/>
+<text x="1090" y="580" font-size="26" fill="#9AA5B4" text-anchor="end">Steam pages, Dec 8, 2026</text>
+</g>
+</svg>
