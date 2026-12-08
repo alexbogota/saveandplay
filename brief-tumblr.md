@@ -1,5 +1,5 @@
-# Brief: Honest prices (saveandplay.tumblr.com), 2026-12-06 19:03 UTC
-Prices checked 2026-12-06 18:07 UTC (1 h ago). News: 11 of 11 sources read, 50 items from the last 48 h, 0 of 1 offered deals mentioned.
+# Brief: Honest prices (saveandplay.tumblr.com), 2026-12-08 00:20 UTC
+Prices checked 2026-12-07 23:10 UTC (1 h ago). News: 11 of 11 sources read, 82 items from the last 48 h, 0 of 1 offered deals mentioned.
 
 Write ONE post about the first item below (take another one only if it looks wrong, and say why).
 Rules:
@@ -11,38 +11,38 @@ Rules:
 - The post is made by scripts/post-tumblr.mjs from a template, without AI. This account is automated and some links are affiliate links; the blog description says so.
 
 ## 1. This War of Mine: GOG $2.99 (was $19.99, -85%)
-Sale ends 2026-12-11 13:59 UTC (in 5 days). Price checked 2026-12-06 18:07 UTC. Score 1.5.
+Sale ends 2026-12-11 13:59 UTC (in 4 days). Price checked 2026-12-07 23:10 UTC. Score 1.5.
 Why today: deepest-discount rank 1 of 1.
-Note: suggested on 2026-12-05, already used recently.
-Link for the post (link to our site): https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-06
+Note: suggested on 2026-12-06, already used recently.
+Link for the post (link to our site): https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-08
 Cover image: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/26fb8c9bb7b9e3a17469d8026ee3fa510ee7f8f5/header.jpg?t=1792057984
 Alt text: Cover art for This War of Mine
 
 ## News on the topic (no deal)
-- gg.deals News, Dec 6: "50 best Steam deals this week (November 30–December 6) to beat the post-Black Friday blues" https://gg.deals/deal/50-best-steam-deals-this-week-november-30-december-6/ | Feel like adding a few more games to your Steam library?
-- gg.deals News, Dec 5: "Steam Winter Sale 2026 is getting closer: Get ready for Valve’s annual Christmas sale" https://gg.deals/gaming-news/steam-winter-sale-2026-is-getting-closer-get-ready-for-valves-annual-christmas-sale/ | Prepare your wallets for the Steam Christmas Sale 2026, as the start date has already been confirmed. Deals are about to snowball!
+- gg.deals News, Dec 7: "Steam Weeklong Sale kicks off December with savings of up to 95%" https://gg.deals/deal/steam-weeklong-sale-kicks-off-december-with-savings-of-up-to-95/ | Explore over 4,000 deals and catch discounts on games like Hollow Knight, Project Zomboid, or Tiny Bookshop.
+- gg.deals News, Dec 7: "Humble’s Sekai Project Bundle returns for Holiday Encore with 20 visual novels at $15" https://gg.deals/bundle/humbles-sekai-project-bundle-returns-for-holiday-encore-with-20-visual-novels-at-15/ | Probably best enjoyed behind closed doors.
 
 ## Topics for articles (stories without a deal; headlines and links only. Write an article only if the owner asks)
-1. Humble Wholesome Snack 2026 Bundle: 8 Cozy Steam Games for $12, Including A Short Hike and Flock (score 10)
-Why now: 2 sites wrote about it in the last 48 h (gg.deals, indiegamebundles.com); matches keywords: bundle, humble; newest Dec 5.
-- Indie Game Bundles, Dec 5: "Humble Wholesome Snack 2026 Bundle: 8 Cozy Steam Games for $12, Including A Short Hike and Flock" https://www.indiegamebundles.com/humble-wholesome-snack-2026-bundle/
-- gg.deals News, Dec 4: "Humble Wholesome Snack Bundle 2026 gets you eight cozy games for $12" https://gg.deals/bundle/humble-wholesome-snack-bundle-2026-gets-you-eight-cozy-games-for-12/
-2. Crusader Kings 3 game director admits to using AI in writing its latest DLC, but claims the bigger problem is… (score 9)
-Why now: 3 sites wrote about it in the last 48 h (pcgamer.com, rockpapershotgun.com, eurogamer.net); newest Dec 6.
-- Rock Paper Shotgun, Dec 6: "Crusader Kings 3's director admits to using AI to help write its latest DLC and concludes that the …" https://www.rockpapershotgun.com/crusader-kings-3s-director-admits-to-using-ai-to-help-write-its-latest-dlc-and-concludes-that-the-main-problem-is-the-writing-was-bad-not-how-it-was-written
-- PC Gamer, Dec 5: "Crusader Kings 3 game director admits to using AI in writing its latest DLC, but claims the bigger …" https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/
-- Eurogamer, Dec 4: "Crusader Kings 3 game director admits he used AI to help write new scenes that "did not meet our qu…" https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes
-3. New FREE games this weekend (December 5-6, 2026): your comprehensive roundup (score 8)
-Why now: 2 sites wrote about it in the last 48 h (gg.deals, indiegamebundles.com); matches keywords: free; newest Dec 6.
-- Indie Game Bundles, Dec 6: "Free Games with Amazon Luna December 2026" https://www.indiegamebundles.com/free-games-with-amazon-luna-december-2026/
-- gg.deals Freebies, Dec 5: "New FREE games this weekend (December 5-6, 2026): your comprehensive roundup" https://gg.deals/freebie/new-free-games-this-weekend-december-5-6-2026-your-comprehensive-roundup/
-4. Humble Mecha Mania Holiday Encore Bundle: 9 Steam Games for $14, Including Mechabellum and Bounty Star (score 7)
-Why now: 1 site wrote about it in the last 48 h (indiegamebundles.com); matches keywords: bundle, humble; newest Dec 6.
+1. Humble Big Family Fun Bundle: 11 Steam Games for $18, Including Bluey, SpongeBob and Nicktoons (score 10)
+Why now: 2 sites wrote about it in the last 48 h (gg.deals, indiegamebundles.com); matches keywords: bundle, humble; newest Dec 7.
+- Indie Game Bundles, Dec 7: "Humble Big Family Fun Bundle: 11 Steam Games for $18, Including Bluey, SpongeBob and Nicktoons" https://www.indiegamebundles.com/humble-big-family-fun-bundle/
+- gg.deals News, Dec 7: "Humble’s latest bundle brings fun for the whole family with 11 games for $18" https://gg.deals/bundle/humbles-latest-bundle-brings-fun-for-the-whole-family-with-11-games-for-18/
+2. Humble's Mecha Mania Bundle stomps back into action with 9 games for $14 (score 10)
+Why now: 2 sites wrote about it in the last 48 h (gg.deals, indiegamebundles.com); matches keywords: bundle, humble; newest Dec 7.
+- gg.deals News, Dec 7: "Humble's Mecha Mania Bundle stomps back into action with 9 games for $14" https://gg.deals/bundle/humbles-mecha-mania-bundle-holiday-encore/
 - Indie Game Bundles, Dec 6: "Humble Mecha Mania Holiday Encore Bundle: 9 Steam Games for $14, Including Mechabellum and Bounty S…" https://www.indiegamebundles.com/humble-mecha-mania-holiday-encore/
-5. Humble Award Nomination Bundle 2026: 7 Steam Games for $15, Including Disco Elysium and HUMANKIND (score 7)
-Why now: 1 site wrote about it in the last 48 h (indiegamebundles.com); matches keywords: bundle, humble; newest Dec 5.
-- Indie Game Bundles, Dec 5: "Humble Award Nomination Bundle 2026: 7 Steam Games for $15, Including Disco Elysium and HUMANKIND" https://www.indiegamebundles.com/humble-award-nomination-bundle-2026/
+3. Switchmas 2026 is LIVE! Get ready to claim first of the 11 FREE Nintendo Switch games (updated) (score 8)
+Why now: 2 sites wrote about it in the last 48 h (gg.deals, indiegamebundles.com); matches keywords: free; newest Dec 7.
+- Indie Game Bundles, Dec 7: "Switchmas 2026: Claim 11 free Nintendo Switch games this December" https://www.indiegamebundles.com/switchmas-2026-claim-11-free-nintendo-switch-games-this-december/
+- gg.deals Freebies, Dec 7: "Switchmas 2026 is LIVE! Get ready to claim first of the 11 FREE Nintendo Switch games (updated)" https://gg.deals/freebie/switchmas-2026/
+4. Fanatical Collect & Organize Bundle: Choose 3 Steam Games for $5.99 (score 8)
+Why now: 2 sites wrote about it in the last 48 h (gg.deals, indiegamebundles.com); matches keywords: bundle; newest Dec 7.
+- Indie Game Bundles, Dec 7: "Fanatical Collect & Organize Bundle: Choose 3 Steam Games for $5.99" https://www.indiegamebundles.com/fanatical-collect-organize-bundle-choose-3-steam-games-for-5-99/
+- gg.deals News, Dec 7: "Fanatical's BYO Collect & Organize Bundle is a must-have for neat freaks! It starts at $5.99 for 3 …" https://gg.deals/bundle/fanaticals-byo-collect-organize-bundle/
+5. Steam’s Psychological Horror Stories Sale offers a bunch of sanity-testing discounts (score 7)
+Why now: 1 site wrote about it in the last 48 h (gg.deals); matches keywords: sale, discounts; newest Dec 7.
+- gg.deals News, Dec 7: "Steam’s Psychological Horror Stories Sale offers a bunch of sanity-testing discounts" https://gg.deals/deal/steams-psychological-horror-stories-sale-offers-a-bunch-of-sanity-testing-discounts/
 
 Left out: 0 other-store deals, 0 hidden duplicates, 0 under 50%, 0 ended, 0 ending within 6 h, 0 old prices, 1 taken by another account today.
 Sources not read: none.
-Built by: commit 3690b4b, schedule, run #67 attempt 1.
+Built by: commit 83af26d, schedule, run #68 attempt 1.
