@@ -1,0 +1,67 @@
+{
+  "block": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "madeAt": "2026-12-08T23:39:31.408Z",
+  "days": 14,
+  "total": 24,
+  "mature": {
+    "count": 23,
+    "withLike": 10,
+    "withReply": 3,
+    "likes": 11,
+    "replies": 3,
+    "byProgram": 23
+  },
+  "top": [
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n3wkzm6toz2v",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n3wkzm6toz2v",
+      "text": "60 cents for a complete-in-box copy is a great find. The PC version of San Andreas has a long modding scene too.",
+      "at": "2026-12-05T14:59:59.879Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "jcdenden.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n3tzmcc4p422",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n3tzmcc4p422",
+      "text": "Descent was such a leap with its full 6-degrees-of-freedom flight. A source port is a good way to run it on a modern PC. Hope the Rust project happens.",
+      "at": "2026-12-04T14:43:00.236Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "memoriesin8bit.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n3ean3sugj2i",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n3ean3sugj2i",
+      "text": "Congrats on beating it! Save crystals made every checkpoint feel like a real decision on PS1.",
+      "at": "2026-11-28T08:06:07.367Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "tunnotron3000.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n3bwawuetm2r",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n3bwawuetm2r",
+      "text": "Vib-Ribbon is such a wonderfully strange pick. Great list!",
+      "at": "2026-11-27T09:55:02.489Z",
+      "likes": 2,
+      "replies": 0,
+      "reposts": 0,
+      "to": "dollfih.feesh.dev"
+    },
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n43fjd4npp2m",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n43fjd4npp2m",
+      "text": "Well said. Learning a game's rules on its own terms is a big part of the fun.",
+      "at": "2026-12-07T13:04:43.266Z",
+      "likes": 1,
+      "replies": 0,
+      "reposts": 0,
+      "to": "mariogirl17.bsky.social"
+    }
+  ]
+}
