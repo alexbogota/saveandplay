@@ -1,8 +1,8 @@
 {
   "account": "Honest prices",
-  "generatedAt": "2026-12-08T00:20:53.459Z",
-  "builtBy": "commit 83af26d, schedule, run #68 attempt 1",
-  "pricesCheckedAt": "2026-12-07T23:10:37.000Z",
+  "generatedAt": "2026-12-08T22:13:26.121Z",
+  "builtBy": "commit 446385a, schedule, run #69 attempt 1",
+  "pricesCheckedAt": "2026-12-08T21:30:46.132Z",
   "warnings": [],
   "candidates": [
     {
@@ -14,8 +14,8 @@
       "was": 19.99,
       "discount": 85,
       "endsAt": "2026-12-11T15:59:00+02:00",
-      "endsInHours": 86,
-      "priceCheckedAt": "2026-12-07T23:10:37.000Z",
+      "endsInHours": 64,
+      "priceCheckedAt": "2026-12-08T21:30:46.132Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/26fb8c9bb7b9e3a17469d8026ee3fa510ee7f8f5/header.jpg?t=1792057984",
       "drminfo": null,
       "coverAlt": "Cover art for This War of Mine",
@@ -48,16 +48,16 @@
       },
       "marketplace": false,
       "compareTo": null,
-      "score": 1.5,
+      "score": 9.5,
       "discountRank": 1,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 49,
+        "days": 50,
         "lowest": false,
         "since": "2026-10-19"
       },
-      "offeredOn": "2026-12-06",
+      "offeredOn": null,
       "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=lemmy-prices&utm_medium=social&utm_campaign=deals-2026-12-08",
       "linkKind": "link to our site",
       "whyToday": [
@@ -68,20 +68,36 @@
   "gogNews": [],
   "topical": [
     {
-      "title": "Steam Weeklong Sale kicks off December with savings of up to 95%",
+      "title": "Steam's Oro Publisher Sale features indie hits you don't wanna miss!",
       "source": "gg.deals News",
-      "link": "https://gg.deals/deal/steam-weeklong-sale-kicks-off-december-with-savings-of-up-to-95/",
-      "t": 1796669145000,
+      "link": "https://gg.deals/deal/steams-oro-publisher-sale-features-indie-hits-you-dont-wanna-miss/",
+      "t": 1796760300000,
       "keyword": "sale",
-      "summary": "Explore over 4,000 deals and catch discounts on games like Hollow Knight, Project Zomboid, or Tiny Bookshop."
+      "summary": "Save big on some brilliant indie gems with this special Steam publisher sale from Belgian studio Oro Interactive."
     },
     {
-      "title": "Humble’s Sekai Project Bundle returns for Holiday Encore with 20 visual novels at $15",
+      "title": "Steam’s Alawar Publisher Sale offers the Beholder games and more indies with up to 90% off",
       "source": "gg.deals News",
-      "link": "https://gg.deals/bundle/humbles-sekai-project-bundle-returns-for-holiday-encore-with-20-visual-novels-at-15/",
-      "t": 1796666400000,
-      "keyword": "bundle",
-      "summary": "Probably best enjoyed behind closed doors."
+      "link": "https://gg.deals/deal/steams-alawar-publisher-sale-offers-the-beholder-games-and-more-indies-with-up-to-90-off/",
+      "t": 1796755373000,
+      "keyword": "sale",
+      "summary": "Catch discounts on They Always Run, Wall World, and Karate Survivor."
+    },
+    {
+      "title": "Duskfade's Coliseum DLC has landed FREE on Steam for owners of the base game!",
+      "source": "gg.deals News",
+      "link": "https://gg.deals/deal/duskfades-coliseum-dlc-has-landed-free-on-steam-for-owners-of-the-base-game/",
+      "t": 1796753700000,
+      "keyword": "free",
+      "summary": "Not got it? You can save up to 52% on a Duskfade Steam key thanks to the latest offers."
+    },
+    {
+      "title": "Humble CRPG Pack Holiday Encore: 9 Steam RPGs and 2 DLCs for $23, Including Rogue Trader and Pathfinder",
+      "source": "Indie Game Bundles",
+      "link": "https://www.indiegamebundles.com/humble-crpg-pack-holiday-encore/",
+      "t": 1796753111000,
+      "keyword": "humble",
+      "summary": "This bundle includes Warhammer 40,000: Rogue Trader, Pathfinder: Wrath of the Righteous, Disco Elysium, and SKALD: Against the Black Priory. The post Humble CR…"
     }
   ],
   "topics": [
@@ -113,34 +129,38 @@
       ]
     },
     {
-      "headline": "Humble's Mecha Mania Bundle stomps back into action with 9 games for $14",
-      "score": 10,
+      "headline": "Marvel's Iron Man Steam page reportedly sees EA disclosure that \"generative AI may have been used\" fly in, out, and back again like Tony Stark with a broken sat-nav",
+      "score": 9,
       "sites": [
-        "gg.deals",
-        "indiegamebundles.com"
+        "pcgamer.com",
+        "rockpapershotgun.com",
+        "eurogamer.net"
       ],
-      "keywords": [
-        "bundle",
-        "humble"
-      ],
+      "keywords": [],
       "games": [],
       "items": [
         {
-          "source": "gg.deals News",
-          "title": "Humble's Mecha Mania Bundle stomps back into action with 9 games for $14",
-          "link": "https://gg.deals/bundle/humbles-mecha-mania-bundle-holiday-encore/",
-          "published": "2026-12-07T11:03:31.000Z"
+          "source": "PC Gamer",
+          "title": "Iron Man AI disclosure returns to Steam after a mysterious disappearance, still says only that it 'may have' used generative AI",
+          "link": "https://www.pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-ai-and-im-pretty-sure-that-means-it-did/",
+          "published": "2026-12-07T19:04:57.000Z"
         },
         {
-          "source": "Indie Game Bundles",
-          "title": "Humble Mecha Mania Holiday Encore Bundle: 9 Steam Games for $14, Including Mechabellum and Bounty Star",
-          "link": "https://www.indiegamebundles.com/humble-mecha-mania-holiday-encore/",
-          "published": "2026-12-06T10:59:42.000Z"
+          "source": "Rock Paper Shotgun",
+          "title": "Marvel's Iron Man Steam page reportedly sees EA disclosure that \"generative AI may have been used\" fly in, out, and back again like Tony Stark with a broken sat-nav",
+          "link": "https://www.rockpapershotgun.com/marvels-iron-man-steam-page-reportedly-sees-ea-disclosure-that-generative-ai-may-have-been-used-fly-in-out-and-back-again-like-tony-stark-with-a-broken-sat-nav",
+          "published": "2026-12-08T11:26:50.000Z"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "Gen-AI \"may have been used\" in EA's Iron Man, the game's confusing Steam disclosure says",
+          "link": "https://www.eurogamer.net/gen-ai-may-have-been-used-ea-iron-man",
+          "published": "2026-12-07T17:57:40.000Z"
         }
       ]
     },
     {
-      "headline": "Switchmas 2026 is LIVE! Get ready to claim first of the 11 FREE Nintendo Switch games (updated)",
+      "headline": "Switchmas 2026 is LIVE! Claim second of the 11 FREE Nintendo Switch games (updated)",
       "score": 8,
       "sites": [
         "gg.deals",
@@ -153,53 +173,41 @@
       "items": [
         {
           "source": "gg.deals Freebies",
-          "title": "Switchmas 2026 is LIVE! Get ready to claim first of the 11 FREE Nintendo Switch games (updated)",
+          "title": "Switchmas 2026 is LIVE! Claim second of the 11 FREE Nintendo Switch games (updated)",
           "link": "https://gg.deals/freebie/switchmas-2026/",
-          "published": "2026-12-07T09:00:00.000Z"
+          "published": "2026-12-08T08:43:00.000Z"
         },
         {
           "source": "gg.deals News",
-          "title": "Switchmas 2026 is LIVE! Get ready to claim first of the 11 FREE Nintendo Switch games (updated)",
+          "title": "Switchmas 2026 is LIVE! Claim second of the 11 FREE Nintendo Switch games (updated)",
           "link": "https://gg.deals/freebie/switchmas-2026/",
-          "published": "2026-12-07T09:00:00.000Z"
+          "published": "2026-12-08T08:43:00.000Z"
         },
         {
           "source": "Indie Game Bundles",
           "title": "Switchmas 2026: Claim 11 free Nintendo Switch games this December",
           "link": "https://www.indiegamebundles.com/switchmas-2026-claim-11-free-nintendo-switch-games-this-december/",
           "published": "2026-12-07T17:10:08.000Z"
-        },
-        {
-          "source": "Indie Game Bundles",
-          "title": "Free Games with Amazon Luna December 2026",
-          "link": "https://www.indiegamebundles.com/free-games-with-amazon-luna-december-2026/",
-          "published": "2026-12-06T10:47:41.000Z"
         }
       ]
     },
     {
-      "headline": "Fanatical Collect & Organize Bundle: Choose 3 Steam Games for $5.99",
-      "score": 8,
+      "headline": "Humble’s new Holiday Encore Bundle is chock-full of isometric RPGs starting at $10",
+      "score": 7,
       "sites": [
-        "gg.deals",
-        "indiegamebundles.com"
+        "gg.deals"
       ],
       "keywords": [
-        "bundle"
+        "bundle",
+        "humble"
       ],
       "games": [],
       "items": [
         {
           "source": "gg.deals News",
-          "title": "Fanatical's BYO Collect & Organize Bundle is a must-have for neat freaks! It starts at $5.99 for 3 games",
-          "link": "https://gg.deals/bundle/fanaticals-byo-collect-organize-bundle/",
-          "published": "2026-12-07T14:25:00.000Z"
-        },
-        {
-          "source": "Indie Game Bundles",
-          "title": "Fanatical Collect & Organize Bundle: Choose 3 Steam Games for $5.99",
-          "link": "https://www.indiegamebundles.com/fanatical-collect-organize-bundle-choose-3-steam-games-for-5-99/",
-          "published": "2026-12-07T16:50:52.000Z"
+          "title": "Humble’s new Holiday Encore Bundle is chock-full of isometric RPGs starting at $10",
+          "link": "https://gg.deals/bundle/humbles-new-holiday-encore-bundle-is-chock-full-of-isometric-rpgs-starting-at-10/",
+          "published": "2026-12-08T17:41:21.000Z"
         }
       ]
     },

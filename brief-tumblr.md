@@ -1,5 +1,5 @@
-# Brief: Honest prices (saveandplay.tumblr.com), 2026-12-08 00:20 UTC
-Prices checked 2026-12-07 23:10 UTC (1 h ago). News: 11 of 11 sources read, 82 items from the last 48 h, 0 of 1 offered deals mentioned.
+# Brief: Honest prices (saveandplay.tumblr.com), 2026-12-08 22:13 UTC
+Prices checked 2026-12-08 21:30 UTC (1 h ago). News: 11 of 11 sources read, 108 items from the last 48 h, 0 of 1 offered deals mentioned.
 
 Write ONE post about the first item below (take another one only if it looks wrong, and say why).
 Rules:
@@ -11,38 +11,39 @@ Rules:
 - The post is made by scripts/post-tumblr.mjs from a template, without AI. This account is automated and some links are affiliate links; the blog description says so.
 
 ## 1. This War of Mine: GOG $2.99 (was $19.99, -85%)
-Sale ends 2026-12-11 13:59 UTC (in 4 days). Price checked 2026-12-07 23:10 UTC. Score 1.5.
+Sale ends 2026-12-11 13:59 UTC (in 3 days). Price checked 2026-12-08 21:30 UTC. Score 9.5.
 Why today: deepest-discount rank 1 of 1.
-Note: suggested on 2026-12-06, already used recently.
 Link for the post (link to our site): https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-08
 Cover image: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/26fb8c9bb7b9e3a17469d8026ee3fa510ee7f8f5/header.jpg?t=1792057984
 Alt text: Cover art for This War of Mine
 
 ## News on the topic (no deal)
-- gg.deals News, Dec 7: "Steam Weeklong Sale kicks off December with savings of up to 95%" https://gg.deals/deal/steam-weeklong-sale-kicks-off-december-with-savings-of-up-to-95/ | Explore over 4,000 deals and catch discounts on games like Hollow Knight, Project Zomboid, or Tiny Bookshop.
-- gg.deals News, Dec 7: "Humble’s Sekai Project Bundle returns for Holiday Encore with 20 visual novels at $15" https://gg.deals/bundle/humbles-sekai-project-bundle-returns-for-holiday-encore-with-20-visual-novels-at-15/ | Probably best enjoyed behind closed doors.
+- gg.deals News, Dec 8: "Steam's Oro Publisher Sale features indie hits you don't wanna miss!" https://gg.deals/deal/steams-oro-publisher-sale-features-indie-hits-you-dont-wanna-miss/ | Save big on some brilliant indie gems with this special Steam publisher sale from Belgian studio Oro Interactive.
+- gg.deals News, Dec 8: "Steam’s Alawar Publisher Sale offers the Beholder games and more indies with up to 90% off" https://gg.deals/deal/steams-alawar-publisher-sale-offers-the-beholder-games-and-more-indies-with-up-to-90-off/ | Catch discounts on They Always Run, Wall World, and Karate Survivor.
+- gg.deals News, Dec 8: "Duskfade's Coliseum DLC has landed FREE on Steam for owners of the base game!" https://gg.deals/deal/duskfades-coliseum-dlc-has-landed-free-on-steam-for-owners-of-the-base-game/ | Not got it? You can save up to 52% on a Duskfade Steam key thanks to the latest offers.
+- Indie Game Bundles, Dec 8: "Humble CRPG Pack Holiday Encore: 9 Steam RPGs and 2 DLCs for $23, Including Rogue Trader and Pathfi…" https://www.indiegamebundles.com/humble-crpg-pack-holiday-encore/ | This bundle includes Warhammer 40,000: Rogue Trader, Pathfinder: Wrath of the Righteous, Disco Elysium, and SKALD: Against the Black Priory. The post Humble CR…
 
 ## Topics for articles (stories without a deal; headlines and links only. Write an article only if the owner asks)
 1. Humble Big Family Fun Bundle: 11 Steam Games for $18, Including Bluey, SpongeBob and Nicktoons (score 10)
 Why now: 2 sites wrote about it in the last 48 h (gg.deals, indiegamebundles.com); matches keywords: bundle, humble; newest Dec 7.
 - Indie Game Bundles, Dec 7: "Humble Big Family Fun Bundle: 11 Steam Games for $18, Including Bluey, SpongeBob and Nicktoons" https://www.indiegamebundles.com/humble-big-family-fun-bundle/
 - gg.deals News, Dec 7: "Humble’s latest bundle brings fun for the whole family with 11 games for $18" https://gg.deals/bundle/humbles-latest-bundle-brings-fun-for-the-whole-family-with-11-games-for-18/
-2. Humble's Mecha Mania Bundle stomps back into action with 9 games for $14 (score 10)
-Why now: 2 sites wrote about it in the last 48 h (gg.deals, indiegamebundles.com); matches keywords: bundle, humble; newest Dec 7.
-- gg.deals News, Dec 7: "Humble's Mecha Mania Bundle stomps back into action with 9 games for $14" https://gg.deals/bundle/humbles-mecha-mania-bundle-holiday-encore/
-- Indie Game Bundles, Dec 6: "Humble Mecha Mania Holiday Encore Bundle: 9 Steam Games for $14, Including Mechabellum and Bounty S…" https://www.indiegamebundles.com/humble-mecha-mania-holiday-encore/
-3. Switchmas 2026 is LIVE! Get ready to claim first of the 11 FREE Nintendo Switch games (updated) (score 8)
-Why now: 2 sites wrote about it in the last 48 h (gg.deals, indiegamebundles.com); matches keywords: free; newest Dec 7.
+2. Marvel's Iron Man Steam page reportedly sees EA disclosure that "generative AI may have been used" fly in, ou… (score 9)
+Why now: 3 sites wrote about it in the last 48 h (pcgamer.com, rockpapershotgun.com, eurogamer.net); newest Dec 8.
+- Rock Paper Shotgun, Dec 8: "Marvel's Iron Man Steam page reportedly sees EA disclosure that "generative AI may have been used" …" https://www.rockpapershotgun.com/marvels-iron-man-steam-page-reportedly-sees-ea-disclosure-that-generative-ai-may-have-been-used-fly-in-out-and-back-again-like-tony-stark-with-a-broken-sat-nav
+- PC Gamer, Dec 7: "Iron Man AI disclosure returns to Steam after a mysterious disappearance, still says only that it '…" https://www.pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-ai-and-im-pretty-sure-that-means-it-did/
+- Eurogamer, Dec 7: "Gen-AI "may have been used" in EA's Iron Man, the game's confusing Steam disclosure says" https://www.eurogamer.net/gen-ai-may-have-been-used-ea-iron-man
+3. Switchmas 2026 is LIVE! Claim second of the 11 FREE Nintendo Switch games (updated) (score 8)
+Why now: 2 sites wrote about it in the last 48 h (gg.deals, indiegamebundles.com); matches keywords: free; newest Dec 8.
+- gg.deals Freebies, Dec 8: "Switchmas 2026 is LIVE! Claim second of the 11 FREE Nintendo Switch games (updated)" https://gg.deals/freebie/switchmas-2026/
 - Indie Game Bundles, Dec 7: "Switchmas 2026: Claim 11 free Nintendo Switch games this December" https://www.indiegamebundles.com/switchmas-2026-claim-11-free-nintendo-switch-games-this-december/
-- gg.deals Freebies, Dec 7: "Switchmas 2026 is LIVE! Get ready to claim first of the 11 FREE Nintendo Switch games (updated)" https://gg.deals/freebie/switchmas-2026/
-4. Fanatical Collect & Organize Bundle: Choose 3 Steam Games for $5.99 (score 8)
-Why now: 2 sites wrote about it in the last 48 h (gg.deals, indiegamebundles.com); matches keywords: bundle; newest Dec 7.
-- Indie Game Bundles, Dec 7: "Fanatical Collect & Organize Bundle: Choose 3 Steam Games for $5.99" https://www.indiegamebundles.com/fanatical-collect-organize-bundle-choose-3-steam-games-for-5-99/
-- gg.deals News, Dec 7: "Fanatical's BYO Collect & Organize Bundle is a must-have for neat freaks! It starts at $5.99 for 3 …" https://gg.deals/bundle/fanaticals-byo-collect-organize-bundle/
+4. Humble’s new Holiday Encore Bundle is chock-full of isometric RPGs starting at $10 (score 7)
+Why now: 1 site wrote about it in the last 48 h (gg.deals); matches keywords: bundle, humble; newest Dec 8.
+- gg.deals News, Dec 8: "Humble’s new Holiday Encore Bundle is chock-full of isometric RPGs starting at $10" https://gg.deals/bundle/humbles-new-holiday-encore-bundle-is-chock-full-of-isometric-rpgs-starting-at-10/
 5. Steam’s Psychological Horror Stories Sale offers a bunch of sanity-testing discounts (score 7)
 Why now: 1 site wrote about it in the last 48 h (gg.deals); matches keywords: sale, discounts; newest Dec 7.
 - gg.deals News, Dec 7: "Steam’s Psychological Horror Stories Sale offers a bunch of sanity-testing discounts" https://gg.deals/deal/steams-psychological-horror-stories-sale-offers-a-bunch-of-sanity-testing-discounts/
 
 Left out: 0 other-store deals, 0 hidden duplicates, 0 under 50%, 0 ended, 0 ending within 6 h, 0 old prices, 1 taken by another account today.
 Sources not read: none.
-Built by: commit 83af26d, schedule, run #68 attempt 1.
+Built by: commit 446385a, schedule, run #69 attempt 1.
