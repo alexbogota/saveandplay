@@ -419,6 +419,16 @@
           "foundOnServer": true,
           "postedAt": "2026-12-05T21:07:23.000Z"
         }
+      },
+      "2026-12-07": {
+        "deal": {
+          "id": "gog-this-war-of-mine",
+          "title": "This War of Mine",
+          "status": "done",
+          "postId": "835398371012395008",
+          "url": "https://saveandplay.tumblr.com/post/835398371012395008",
+          "postedAt": "2026-12-08T02:46:09.805Z"
+        }
       }
     }
   },
