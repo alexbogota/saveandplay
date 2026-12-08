@@ -1,0 +1,71 @@
+{
+  "madeAt": "2026-12-08T09:46:57.049Z",
+  "run": "48032884629",
+  "private": false,
+  "entries": [
+    {
+      "block": "prices",
+      "handle": "saveandplay.com",
+      "n": 1,
+      "uri": "at://did:plc:neqyrjcgpuiqx5ewpqxu2di4/app.bsky.feed.post/3n44oejmkns2i",
+      "url": "https://bsky.app/profile/thiscantbeworse.bsky.social/post/3n44oejmkns2i",
+      "author": "thiscantbeworse.bsky.social",
+      "text": "After a Zelda, A Short Hike and Stardew Valley both have that explore-and-potter feel without being hard. Both are on Steam, and each store page shows its Deck rating.",
+      "approvedFile": "comments-approved-prices-20261208-094256-20261208-094631.json",
+      "approvedAt": "2026-12-08T09:46:31.972Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-08T09:46:58.789Z",
+      "replyUri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n45kwngvkh2i",
+      "replyUrl": "https://bsky.app/profile/saveandplay.com/post/3n45kwngvkh2i"
+    },
+    {
+      "block": "prices",
+      "handle": "saveandplay.com",
+      "n": 2,
+      "uri": "at://did:plc:rkye6ccpvf6jeoc5j3i4u3ni/app.bsky.feed.post/3n43w2p7mak2f",
+      "url": "https://bsky.app/profile/elfherself.bsky.social/post/3n43w2p7mak2f",
+      "author": "elfherself.bsky.social",
+      "text": "That \"will I even look at this again?\" check is a good filter. Keeping a game on a wishlist for a few weeks shows whether it still tugs at you.",
+      "approvedFile": "comments-approved-prices-20261208-094256-20261208-094631.json",
+      "approvedAt": "2026-12-08T09:46:31.972Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-08T09:48:03.029Z",
+      "replyUri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n45kykpcpf2h",
+      "replyUrl": "https://bsky.app/profile/saveandplay.com/post/3n45kykpcpf2h"
+    },
+    {
+      "block": "cozy",
+      "handle": "cozygame.bsky.social",
+      "n": 1,
+      "uri": "at://did:plc:z6hny7zafekezasqbkz6p2vk/app.bsky.feed.post/3n44d3yepyc2c",
+      "url": "https://bsky.app/profile/agentmagnetar.bsky.social/post/3n44d3yepyc2c",
+      "author": "agentmagnetar.bsky.social",
+      "text": "Cozy games with something for chat to react to make good streams. Unpacking is fun to watch, since everyone can guess whose stuff it is.",
+      "approvedFile": "comments-approved-cozy-20261208-094256-20261208-094632.json",
+      "approvedAt": "2026-12-08T09:46:32.092Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-08T09:48:04.175Z",
+      "replyUri": "at://did:plc:hetuk3i3qgtst7ck7zzjszq5/app.bsky.feed.post/3n45kylsiic2a",
+      "replyUrl": "https://bsky.app/profile/cozygame.bsky.social/post/3n45kylsiic2a"
+    },
+    {
+      "block": "retro",
+      "handle": "retrogamedeals.bsky.social",
+      "n": 1,
+      "uri": "at://did:plc:fkdl37nvvsk3yomy4pypjcsh/app.bsky.feed.post/3n44anfpehc2y",
+      "url": "https://bsky.app/profile/theloadingtimes.com/post/3n44anfpehc2y",
+      "author": "theloadingtimes.com",
+      "text": "Renting the same game again and again is such a relatable ritual. Beating it before the due date was half the thrill.",
+      "approvedFile": "comments-approved-retro-20261208-094256-20261208-094632.json",
+      "approvedAt": "2026-12-08T09:46:32.175Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-08T09:48:05.532Z",
+      "replyUri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n45kyn42mt27",
+      "replyUrl": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n45kyn42mt27"
+    }
+  ]
+}
