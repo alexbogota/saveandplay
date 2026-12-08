@@ -1,0 +1,27 @@
+{
+  "account": "prices",
+  "handle": "saveandplay.com",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-prices-20261208-094256.json",
+  "approvedAt": "2026-12-08T09:46:31.972Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:neqyrjcgpuiqx5ewpqxu2di4/app.bsky.feed.post/3n44oejmkns2i",
+      "url": "https://bsky.app/profile/thiscantbeworse.bsky.social/post/3n44oejmkns2i",
+      "author": "thiscantbeworse.bsky.social",
+      "context": "🥺👉👈 I need recommendations for games I’m feeling a lil sad after beating OOT and don’t know what to play next and I’m too himbo to the hard games. I have a Switch 2, ps5 and a Steam Deck.",
+      "text": "After a Zelda, A Short Hike and Stardew Valley both have that explore-and-potter feel without being hard. Both are on Steam, and each store page shows its Deck rating.",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:rkye6ccpvf6jeoc5j3i4u3ni/app.bsky.feed.post/3n43w2p7mak2f",
+      "url": "https://bsky.app/profile/elfherself.bsky.social/post/3n43w2p7mak2f",
+      "author": "elfherself.bsky.social",
+      "context": "My sense of value for price is very skewed because I've been buying megabundles at itch for several years. Buying an individual game, even at $3-5, comes with the question \"will I even look at this again? Will I enjoy this more than the cool games in my current 4000+ rpg collection?\"",
+      "text": "That \"will I even look at this again?\" check is a good filter. Keeping a game on a wishlist for a few weeks shows whether it still tugs at you.",
+      "edited": false
+    }
+  ]
+}
