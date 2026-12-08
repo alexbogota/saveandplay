@@ -1,49 +1,51 @@
 # Comment candidates: retro (@retrogamedeals.bsky.social)
-Made 2026-12-08T01:57Z. Searched: childhood: played this as a kid game | childhood: first pc game | childhood: childhood game | childhood: game from my childhood | classicPC: retro pc gaming | classicPC: dos game | classicPC: classic pc game | classicPC: old pc games | holdUp: old games hold up | holdUp: aged well game | holdUp: still worth playing old game | gogOld: good old games | gogOld: gog old games | gogOld: old games modern pc | nostalgia: nostalgia video game | nostalgia: nostalgic game | nostalgia: favorite retro game | askRetro: best old games | askRetro: old game recommend | askRetro: retro game recommendations | askRetro: old games recommend | retroFeed: feed.
-Posts below: 12. Dropped in this run: not about games 90, replies are limited 12, skip word 67, bot, shop or studio 13, too short 11, adult or graphic label 2, other language (text) 5, empty 1, too many hashtags 4, already shown 2, low score 2, not a question 25, other language 19, earlier finds: low score 2.
+Made 2026-12-08T18:15Z. Searched: childhood: childhood favorite game | childhood: games from my childhood | childhood: first video game | childhood: played this as a kid game | classicPC: dos games | classicPC: classic pc games | classicPC: old pc game | classicPC: retro pc gaming | holdUp: old games hold up | holdUp: aged well game | holdUp: still worth playing old game | gogOld: good old games | gogOld: gog old games | gogOld: old games modern pc | nostalgia: nostalgia video game | nostalgia: nostalgic game | nostalgia: favorite retro game | askRetro: retro games recommend | askRetro: best retro games | askRetro: best old games | askRetro: old game recommend | retroFeed: feed.
+Posts below: 12. Dropped in this run: not about games 71, skip word 66, replies are limited 10, promo (link and hashtags) 1, bot, shop or studio 19, low score 14, too short 6, other language (text) 14, too many hashtags 4, already shown 3, already answered 1, not a question 20, other language 31.
 
 ## Posts
-1. @dorianblackwood.bsky.social (Dorian Blackwood) · 2h · likes 1 · replies 0 · question · gogOld
-   https://bsky.app/profile/dorianblackwood.bsky.social/post/3n44keuuof22e
-   Hello all! I’ve been quiet online as I’ve been flat out with my regular work, then attempting to cram everything else into my evenings. But many good things are going on! Writing games with friends, improving the accessibility of my old games, and prepping for something big and e
-2. @theloadingtimes.com (The Loading Times) · 5h · likes 3 · replies 0 · question · nostalgia
-   https://bsky.app/profile/theloadingtimes.com/post/3n44anfpehc2y
-   Remember renting video games? What game did you rent so many times as a kid that your parents probably spent more renting it than it would’ve cost to buy it? #RetroGaming #VideoGames #GamingNostalgia
-   [image: AI-generated illustration of a nostalgic 1990s video game rental store featuring colorful game cases, a CRT television displaying a racing game, retro controll…]
-3. @playedbefore.bsky.social (Played Before) · 2h · likes 3 · replies 0 · question · retroFeed
-   https://bsky.app/profile/playedbefore.bsky.social/post/3n44iel5cn722
-   What song should be next? Star Light Zone from Sonic the Hedgehog (Sega Genesis, 1991). Music by Masato Nakamura. #sonic #retrogaming #videogamemusic
+1. @nintendosouthwales.bsky.social (Nintendo South Wales) · 1h · likes 1 · replies 0 · question · childhood
+   https://bsky.app/profile/nintendosouthwales.bsky.social/post/3n46d7j2wok2u
+   🎮🕹️A look inside the first Retro gaming-only #CEX store, opening in #Birmingham this week CeX Retro stores are set to be smaller than your average CeX, and stock retro video game products only, including imported titles. Would you like to see CeX Retro come to South Wales?
    [video, no description]
-4. @ylathel.bsky.social (Ylathel) · 9h · likes 0 · replies 1 · question · classicPC
-   https://bsky.app/profile/ylathel.bsky.social/post/3n43svkj5gk27
-   "just you wait, the real world has consequences" I dont get it....like the guy ur defending has called so many groups and individuals p*dos then gets an ounce of what he dishes out because he puts und*rage strippers for the villain of his shit game, and cries defamation?
-5. @camenwolf.bsky.social (Camenwolf) · 12h · likes 0 · replies 0 · question · classicPC
-   https://bsky.app/profile/camenwolf.bsky.social/post/3n43itbxvwl27
-   Virtual Desktop's developer says the Steam Frame app will stream compatible Meta PC VR games and offer foveated streaming. Quest owners need a separate Steam purchase. Which Rift-era game would you take with you? #SteamFrame #VirtualDesktop #PCVR
-   [link card: Virtual Desktop for Steam Frame Will Run Your Meta PC Games, Its Developer Says, and Quest Owners P…]
-6. @camenwolf.bsky.social (Camenwolf) · 12h · likes 0 · replies 0 · question · childhood
-   https://bsky.app/profile/camenwolf.bsky.social/post/3n43it74e5i2z
-   Path of Exile 2 goes free-to-play Dec. 11 at 1 p.m. CT. Realms go down 12 hours earlier for the update, and the full install is about 150 GB. Two new acts, Duelist, Shadow. What's your first 1.0 build? #PathOfExile2 #ARPG #SteamDeck
-   [link card: Path of Exile 2 - Path of Exile 2: 1.0 Full Release FAQ - Steam News]
-7. @mercurycdx.bsky.social (MercuryCDX) · 13h · likes 12 · replies 2 · question · nostalgia
-   https://bsky.app/profile/mercurycdx.bsky.social/post/3n43e76tlek2y
-   Nobody told these people that "nostalgia" is not "history" but who is going to argue with that? Your average video game fan is not a proper historian. Your average historian was not typically a video game fan. Never will the two meet, at least not for another hundred plus years.
-8. @klyraven.bsky.social · 14h · likes 0 · replies 0 · question · childhood
-   https://bsky.app/profile/klyraven.bsky.social/post/3n43bwoqt5326
-   A puzzle series returns after nearly a decade. Professor Layton and the New World of Steam is due 10 December, and it's coming to PC for the first time. Good puzzle design doesn't age. Which game would you wait four years for? #Gaming #PuzzleGames
-   [link card: RPGs Coming This Week, December 6–12, 2026 - Two(-Headed) Birds are Better Than One | RPGFan]
-9. @lost-engines.bsky.social (Lost Engines) · 18h · likes 0 · replies 0 · question · classicPC
-   https://bsky.app/profile/lost-engines.bsky.social/post/3n42uf4chbc2h
-   Want to hear the soundtrack on its own in TFX, the 1993 DOS flight sim? In the latest TFX Redux, open Volume in the flight menu and turn Sound down. The music keeps playing, including CD tracks. Bring Sound back up for speech and effects. github.com/Lost-Engines...
-   [link card: Release TFX Redux 4025fff · Lost-Engines/tfx-redux]
-10. @discontinued.stefanbohacek.online.ap.brid.gy (Discontinued) · 3h · likes 0 · replies 0 · question · retroFeed
-   https://bsky.app/profile/discontinued.stefanbohacek.online.ap.brid.gy/post/3n44hp7xuq2z2
-   Hey, remember Nintendo DS? en.wikipedia.org/wiki/Nintend… #discontinued #nostalgia
-   [image: An image related to the linked discontinued product or service.]
-11. @stochasticooze.bsky.social (Ankle Megami Tensei) · 4h · likes 5 · replies 1 · classicPC
-   https://bsky.app/profile/stochasticooze.bsky.social/post/3n44cwurqhc25
-   Yeah any console game prior to the NES is pretty rough There are some PC games from that era I've played though and appreciated Like the original Castle Wolfenstein
-   [2 images: Title screen for the MS-DOS version of Castle Wolfenstein by Muse Software. It shows a castle looming in the background and a soldier in a blue uniform and ora… / Screenshot from the MS-DOS version of Castle Wolfenstein. The player character (standing at the bottom) is in a red brick room with three corpses laying next t…]
-12. @chrisxswe.bsky.social (Gameable Audio Chris) · 9h · likes 0 · replies 1 · question · nostalgia
-   https://bsky.app/profile/chrisxswe.bsky.social/post/3n43qy3q6z22g
-   Another package reached me with more SNES titles ✨😎🔥 Any nostalgic game for you that I recieved?
+2. @ceeceeceeceecee.bsky.social (🕎🎄festiviCEE🎄🕎) · 2h · likes 4 · replies 1 · question · childhood
+   https://bsky.app/profile/ceeceeceeceecee.bsky.social/post/3n46b3bnhgs2k
+   I remember Tommy Hanks Pro Skater 1 from the 90s which was the first video game to become a actual irl sport.
+   [quotes @struggalo.bsky.social: Colin Hanks is almost as old as Tom Hanks now.]
+3. @puke.bsky.social (퓨̸크̸ Games 'n Junk - Puke) · 2h · likes 2 · replies 1 · question · classicPC
+   https://bsky.app/profile/puke.bsky.social/post/3n467qbr47k2q
+   After Burner II, but on a PC Engine? Is that even legal? Sure is, they ported this thing to just about any platform. Still a little weird to see the Sega logo on there I haven't played it, but it does look remarkably competent. Not bad for a PC Engine port 👌 #gaming #retro #Sega
+   [video: After Burner II, but on a PC Engine. It's a jet plane zooming really fast, shooting a lot of other planes and doing flips]
+4. @olhardigital01.bsky.social (Olhar Digital) · 2h · likes 0 · replies 0 · question · classicPC
+   https://bsky.app/profile/olhardigital01.bsky.social/post/5l4gsp42ag7oi
+   NPCs com IA generativa: e se os personagens dos games finalmente começassem a pensar fora do roteiro?
+   [link card: NPCs com IA generativa: e se os personagens dos games finalmente começassem a pensar fora do roteir…]
+5. @trevorsideas.bsky.social (Trevor 🇨🇦) · 37m · likes 3 · replies 1 · question · retroFeed
+   https://bsky.app/profile/trevorsideas.bsky.social/post/3n46fbhtlfc23
+   Time to start a new adventure into the NES versions of Dragon Quest! These are the one I remember from childhood and in some instances haven't played them since then. Naturally we're going to start with the manual, maps, and materials! (Feel free to mute thread if not interested)
+   [image, no description]
+6. @theswolenerd.bsky.social (Valiant Tor Johnson) · 6m · likes 1 · replies 0 · childhood
+   https://bsky.app/profile/theswolenerd.bsky.social/post/3n46gywyryk2r
+   In my personal experience 40 year old men want to watch non-cynical retrospectives of video games from their childhood, true paranormal stories and intense technical breakdowns of music that they can barely comprehend but nod along to anyway like I know what the fuck any of it me
+7. @randynelson.bsky.social (Randy Nelson) · 12m · likes 0 · replies 1 · question · childhood
+   https://bsky.app/profile/randynelson.bsky.social/post/3n46gnhjpxc2u
+   31 years ago today, Artdink's Carnage Heart launched on PlayStation in Japan. I remember seeing the U.S. version for the first time and thinking the "programmed" combat was neat. It was also tough. The game came with a 50+ page strategy guide AND a second disc containing a 30-min
+   [image: Japanese cover art for Artdink's PlayStation game Carnage Heart.]
+8. @rainemagnus.bsky.social (Raine Magnus) · 50m · likes 0 · replies 0 · question · childhood
+   https://bsky.app/profile/rainemagnus.bsky.social/post/3n46ekihc6s2m
+   qtp with a gif of your first gaming console!! Haha.....really showin' my age here. 😏 Anyone remember Intelevision? Back from the Atari-era, before the NES hit. Games came with this plastic overlay that went over a controller's 12-key so you'd know what buttons to use for a speci
+   [image: Stock photo of the Intellivision video game console. A cartridge for the game Astrosmash has been inserted and one of the control overlays for it has been plac…; quotes @thechromatroid.bsky.social: qtp with a gif of your first gaming console!!]
+9. @techno-thing.bsky.social (Techno Thing) · 53m · likes 0 · replies 0 · question · retroFeed
+   https://bsky.app/profile/techno-thing.bsky.social/post/3n46ee3nap22j
+   want to play R◉TYPE LEO on SEGA Saturn without being an annoying retro douchebag? well you can now - mega.nz/file/Wp5DRbD... (runs on the fenrir drive replacement with ram cart)
+   [2 images, no description]
+10. @saskiahm.bsky.social (Saskia HM) · 1h · likes 0 · replies 0 · question · childhood
+   https://bsky.app/profile/saskiahm.bsky.social/post/3n46czzf76c2z
+   Did you actually read beyond the first part of the abstract of the article they posted? Because the point was that video games can have both positive and negative effects, depending on the type of game and how people are playing it.
+11. @alexissara.bsky.social (Alexis Sara) · 2h · likes 7 · replies 1 · classicPC
+   https://bsky.app/profile/alexissara.bsky.social/post/3n46acyzom223
+   Next up we have Rollergirl, this game was shown I think at the last PC game showcase and it confirmed gay romance there but you know, this thread is some people's first exposure to stuff, I don't expect people to go find my old ones so this is nostalgia trip type game and you can
+   [image, no description]
+12. @whrwlfthrwlf85v.bsky.social (Mitch Wolfe) · 13h · likes 1 · replies 0 · question · childhood
+   https://bsky.app/profile/whrwlfthrwlf85v.bsky.social/post/3n453ntkius2x
+   I remember staying up in 2012 to watch the Video Game Awards and seeing the very first teaser for Metal Gear Solid V: The Phantom Pain, when it was just known as “The Phantom Pain” from “Moby Dick Studios.”
+   [quotes @elephanttail.bsky.social: this prompted me to look into whether Spike TV is still around, and apparently the answer is, "kinda, technically, but it got renamed to Pa…]
