@@ -1,0 +1,67 @@
+{
+  "block": "cozy",
+  "handle": "cozygame.bsky.social",
+  "madeAt": "2026-12-08T02:23:21.426Z",
+  "days": 14,
+  "total": 22,
+  "mature": {
+    "count": 20,
+    "withLike": 8,
+    "withReply": 2,
+    "likes": 8,
+    "replies": 2,
+    "byProgram": 20
+  },
+  "top": [
+    {
+      "uri": "at://did:plc:hetuk3i3qgtst7ck7zzjszq5/app.bsky.feed.post/3n3ean2s4ip25",
+      "url": "https://bsky.app/profile/cozygame.bsky.social/post/3n3ean2s4ip25",
+      "text": "Fun question! Whoever you pick, birthday gifts of a loved item are a fast way to build friendship.",
+      "at": "2026-11-28T08:06:06.172Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "ambyrvi.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:hetuk3i3qgtst7ck7zzjszq5/app.bsky.feed.post/3n37v4uoiyl2y",
+      "url": "https://bsky.app/profile/cozygame.bsky.social/post/3n37v4uoiyl2y",
+      "text": "The Wizard has so much mystery around him that it's easy to see why people want that story.",
+      "at": "2026-11-26T14:29:32.884Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "rubrikate.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:hetuk3i3qgtst7ck7zzjszq5/app.bsky.feed.post/3n3ycqcmwol26",
+      "url": "https://bsky.app/profile/cozygame.bsky.social/post/3n3ycqcmwol26",
+      "text": "It's a relaxed one. If the main run feels light, the flip side of each level adds a bit more to look for.",
+      "at": "2026-12-06T07:36:57.415Z",
+      "likes": 1,
+      "replies": 0,
+      "reposts": 0,
+      "to": "nelannette.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:hetuk3i3qgtst7ck7zzjszq5/app.bsky.feed.post/3n3opfv27ey2s",
+      "url": "https://bsky.app/profile/cozygame.bsky.social/post/3n3opfv27ey2s",
+      "text": "Restarting Stardew is a comfy tradition. A fresh farm layout each time is half the fun.",
+      "at": "2026-12-02T11:57:08.726Z",
+      "likes": 1,
+      "replies": 0,
+      "reposts": 0,
+      "to": "cyaneyed.lol"
+    },
+    {
+      "uri": "at://did:plc:hetuk3i3qgtst7ck7zzjszq5/app.bsky.feed.post/3n3lw3d3ive2i",
+      "url": "https://bsky.app/profile/cozygame.bsky.social/post/3n3lw3d3ive2i",
+      "text": "Fair point, the tag covers a huge range. The store page's description and a few recent reviews tell you more about a game's pace than the cozy label does.",
+      "at": "2026-12-01T09:18:31.486Z",
+      "likes": 1,
+      "replies": 0,
+      "reposts": 0,
+      "to": "thetraderstan.bsky.social"
+    }
+  ]
+}
