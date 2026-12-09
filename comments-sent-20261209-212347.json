@@ -1,0 +1,71 @@
+{
+  "madeAt": "2026-12-09T21:23:47.210Z",
+  "run": "48408581332",
+  "private": false,
+  "entries": [
+    {
+      "block": "prices",
+      "handle": "saveandplay.com",
+      "n": 1,
+      "uri": "at://did:plc:xoqqdc7jjkmrvxjzgmifmftf/app.bsky.feed.post/3n47ejyckoc25",
+      "url": "https://bsky.app/profile/xcrossbite.bsky.social/post/3n47ejyckoc25",
+      "author": "xcrossbite.bsky.social",
+      "text": "Run-based games suit short bursts. Vampire Survivors, Slay the Spire and Into the Breach all have quick sessions, and all three are on Switch too.",
+      "approvedFile": "comments-approved-prices-20261209-185746-20261209-212319.json",
+      "approvedAt": "2026-12-09T21:23:19.008Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-09T21:23:48.871Z",
+      "replyUri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n4bcdm4pe32x",
+      "replyUrl": "https://bsky.app/profile/saveandplay.com/post/3n4bcdm4pe32x"
+    },
+    {
+      "block": "cozy",
+      "handle": "cozygame.bsky.social",
+      "n": 1,
+      "uri": "at://did:plc:6ypkzowow3uv4qb65ta3ulmp/app.bsky.feed.post/3n47zurfxzk2r",
+      "url": "https://bsky.app/profile/sylvadragon.bsky.social/post/3n47zurfxzk2r",
+      "author": "sylvadragon.bsky.social",
+      "text": "That mood mismatch is so real. Demos are a low-risk way to test it, and a Steam wishlist keeps the ones you liked for later.",
+      "approvedFile": "comments-approved-cozy-20261209-185746-20261209-212319.json",
+      "approvedAt": "2026-12-09T21:23:19.206Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-09T21:23:49.926Z",
+      "replyUri": "at://did:plc:hetuk3i3qgtst7ck7zzjszq5/app.bsky.feed.post/3n4bcdn54wg2s",
+      "replyUrl": "https://bsky.app/profile/cozygame.bsky.social/post/3n4bcdn54wg2s"
+    },
+    {
+      "block": "retro",
+      "handle": "retrogamedeals.bsky.social",
+      "n": 1,
+      "uri": "at://did:plc:yll5hj3hgoynr2kpakmv3zpc/app.bsky.feed.post/3n47ey2ag4k2a",
+      "url": "https://bsky.app/profile/koujin776.bsky.social/post/3n47ey2ag4k2a",
+      "author": "koujin776.bsky.social",
+      "text": "Sonic 2 is a great first game. The spin dash alone made it feel like a big step up, and Casino Night's music is still great.",
+      "approvedFile": "comments-approved-retro-20261209-185746-20261209-212319.json",
+      "approvedAt": "2026-12-09T21:23:19.326Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-09T21:23:50.954Z",
+      "replyUri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n4bcdo4lfo2i",
+      "replyUrl": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n4bcdo4lfo2i"
+    },
+    {
+      "block": "retro",
+      "handle": "retrogamedeals.bsky.social",
+      "n": 2,
+      "uri": "at://did:plc:g5eamx7oqcjwyz7g2z7b5g36/app.bsky.feed.post/3n4ayz7byqk2l",
+      "url": "https://bsky.app/profile/randomplant64.bsky.social/post/3n4ayz7byqk2l",
+      "author": "randomplant64.bsky.social",
+      "text": "Not odd at all. Arcade memories stick, especially racing your mom. Glad you got to finish it.",
+      "approvedFile": "comments-approved-retro-20261209-185746-20261209-212319.json",
+      "approvedAt": "2026-12-09T21:23:19.326Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-09T21:24:59.363Z",
+      "replyUri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n4bcfpe7zn2g",
+      "replyUrl": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n4bcfpe7zn2g"
+    }
+  ]
+}
