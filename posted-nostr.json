@@ -1,53 +1,6 @@
 {
   "accounts": {
     "nostr": {
-      "2026-10-10": {
-        "deal": {
-          "status": "done",
-          "kind": "deal",
-          "id": "96bc7c5e0b16762e2d6f68a488930ff299bae8e7db82e468d0212c472d740426",
-          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
-          "deal": "indiegala-lego-star-wars-the-skywalker-saga-deluxe-edition",
-          "title": "LEGO® Star Wars™:The Skywalker Saga Deluxe Edition",
-          "postedAt": "2026-10-10T11:40:57.000Z",
-          "accepted": [
-            "wss://relay.damus.io",
-            "wss://nos.lol",
-            "wss://relay.primal.net",
-            "wss://offchain.pub",
-            "wss://nostr.mom"
-          ],
-          "failed": [],
-          "event": {
-            "kind": 1,
-            "created_at": 1791632457,
-            "tags": [
-              [
-                "t",
-                "saveandplay"
-              ],
-              [
-                "t",
-                "pcgaming"
-              ],
-              [
-                "t",
-                "gamedeals"
-              ],
-              [
-                "imeta",
-                "url https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/920210/header.jpg?t=1747346983",
-                "m image/jpeg",
-                "alt Cover art for LEGO® Star Wars™:The Skywalker Saga Deluxe Edition"
-              ]
-            ],
-            "content": "LEGO® Star Wars™:The Skywalker Saga Deluxe Edition: -87% at IndieGala\n$8.09 (was $59.99)\nPrice checked 2026-10-10 09:48 UTC. Sale ends 2026-10-11 23:59 UTC.\nWhy today: sale ends in 37 h.\nAd: we may earn a commission if you buy.\n\n#pcgaming #gamedeals\n\nhttps://shared.akamai.steamstatic.com/store_item_assets/steam/apps/920210/header.jpg?t=1747346983\n\nhttps://saveandplay.com/deals/indiegala/lego-star-wars-the-skywalker-saga-deluxe-edition/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-10-10",
-            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
-            "id": "96bc7c5e0b16762e2d6f68a488930ff299bae8e7db82e468d0212c472d740426",
-            "sig": "35b069215225bc8df0a1b08bda07f9be7171dddb1e73d29ef46fe339182a4f257894d7324a76c47c9e3f431ea400061b5b49a878f5ff0d251d89a2a89ad65ac9"
-          }
-        }
-      },
       "2026-10-11": {
         "deal": {
           "status": "done",
@@ -4624,6 +4577,58 @@
             "id": "123bab25331474ed9ed80e52b0375aa92e1c2845b6b7dcf29af28221162b6283",
             "sig": "e9fefc06071e446c7b1af7667263dee5ee0f40537bbdacb3c3365c6f7d547d70497f2390de116ddabd2f7754c5c7c6e36fae8713c578e9c7a62e08341bb264b2"
           }
+        },
+        "article": {
+          "status": "done",
+          "kind": "article",
+          "id": "94fbc40a9ec4f570e94f237cc89464d75a3427bd24ac07cf462dc64023781b9a",
+          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
+          "article": "steam-language-support-table",
+          "postedAt": "2026-12-09T02:15:26.000Z",
+          "accepted": [
+            "wss://relay.damus.io",
+            "wss://nos.lol",
+            "wss://relay.primal.net",
+            "wss://nostr.mom"
+          ],
+          "failed": [
+            {
+              "url": "wss://offchain.pub",
+              "reason": "no answer (timeout)"
+            }
+          ],
+          "event": {
+            "kind": 1,
+            "created_at": 1796782526,
+            "tags": [
+              [
+                "t",
+                "saveandplay"
+              ],
+              [
+                "t",
+                "saveandplay-article"
+              ],
+              [
+                "t",
+                "pcgaming"
+              ],
+              [
+                "t",
+                "gamedeals"
+              ],
+              [
+                "imeta",
+                "url https://saveandplay.com/og/steam-language-support-table.png",
+                "m image/png",
+                "alt Grid of the Steam language table for four games read on December 8, 2026. This War of Mine: 12 languages, 12 with interface and subtitles, 1 with full audio. No Man's Sky: 14 interface, 13 full audio, 0 subtitles. Thronebreaker: 13 in every column. SimCity 4 Deluxe Edition: 8 interface only."
+              ]
+            ],
+            "content": "Steam language table: interface, full audio and subtitles are three different things\n\nA game can list 14 languages and still have no subtitles at all. Here is how to read the Steam language table, with four real store pages.\n\n#pcgaming #gamedeals\n\nhttps://saveandplay.com/og/steam-language-support-table.png\n\nhttps://saveandplay.com/guides/steam-language-support-table/?utm_source=nostr-prices&utm_medium=social&utm_campaign=steam-language-support-table",
+            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
+            "id": "94fbc40a9ec4f570e94f237cc89464d75a3427bd24ac07cf462dc64023781b9a",
+            "sig": "79a49415585bee6703cb5d6df8d121827b84899ebfe99b7e8d8e0ce712726a6d95f9d969f70247f8c1e4960050115095a8bb7cba0eba2478a3105d72b4960124"
+          }
         }
       }
     }
@@ -4749,6 +4754,10 @@
       "free-to-play-steam-in-game-purchases": {
         "day": "2026-12-06",
         "id": "8eb8e797a037ec9016a961abc54ca90417f0ae719bfa62cbc14a500a2f4f2e9a"
+      },
+      "steam-language-support-table": {
+        "day": "2026-12-08",
+        "id": "94fbc40a9ec4f570e94f237cc89464d75a3427bd24ac07cf462dc64023781b9a"
       }
     }
   },
