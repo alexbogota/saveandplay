@@ -1,0 +1,29 @@
+{
+  "account": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "platform": "bluesky",
+  "stamp": "20261209-185746",
+  "madeAt": "2026-12-09T19:01:57.012Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:yll5hj3hgoynr2kpakmv3zpc/app.bsky.feed.post/3n47ey2ag4k2a",
+      "url": "https://bsky.app/profile/koujin776.bsky.social/post/3n47ey2ag4k2a",
+      "author": "koujin776.bsky.social",
+      "context": "What game was a big part of your childhood? Wouldn't be hopping on this trend without including the very first video game I played now would I? lol\nlink card: Sonic The Hedgehog 2 Gameplay & Title Screen; quotes @ladybuggames.bsky.social: What game was a big part of your childhood? Original answer, I know.",
+      "text": "Sonic 2 is a great first game. The spin dash alone made it feel like a big step up, and Casino Night's music is still great.",
+      "group": "childhood",
+      "heated": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:g5eamx7oqcjwyz7g2z7b5g36/app.bsky.feed.post/3n4ayz7byqk2l",
+      "url": "https://bsky.app/profile/randomplant64.bsky.social/post/3n4ayz7byqk2l",
+      "author": "randomplant64.bsky.social",
+      "context": "Mario Kart Arcade GP 2 I beat 100cc in full, and I feel weirdly nostalgic for this game? Is it odd to feel so nostalgic for an arcade game I played a handful of times as a kid? I still remember racing against my mom in the arcades way back in the day and its kinda nice. Anyways game good go play it\nimage, no description",
+      "text": "Not odd at all. Arcade memories stick, especially racing your mom. Glad you got to finish it.",
+      "group": "childhood",
+      "heated": false
+    }
+  ]
+}
