@@ -8,43 +8,43 @@
   },
   "sources": {
     "moreGaming": {
-      "runs": 1120,
-      "posts": 47000,
-      "fit": 622,
+      "runs": 1128,
+      "posts": 47320,
+      "fit": 629,
       "last": {
         "posts": 40,
         "fit": 4,
-        "at": "2026-12-09T19:00:23.375Z"
+        "at": "2026-12-09T20:48:30.934Z"
       }
     },
     "moreAsk": {
-      "runs": 700,
-      "posts": 6300,
+      "runs": 705,
+      "posts": 6345,
       "fit": 0,
       "last": {
         "posts": 0,
         "fit": 0,
-        "at": "2026-12-09T19:00:23.375Z"
+        "at": "2026-12-09T20:48:30.934Z"
       }
     },
     "moreRetro": {
-      "runs": 700,
-      "posts": 43800,
-      "fit": 1628,
+      "runs": 705,
+      "posts": 44160,
+      "fit": 1638,
       "last": {
         "posts": 40,
         "fit": 0,
-        "at": "2026-12-09T19:00:23.375Z"
+        "at": "2026-12-09T20:48:30.934Z"
       }
     },
     "morePlaying": {
-      "runs": 700,
-      "posts": 2940,
+      "runs": 705,
+      "posts": 2961,
       "fit": 0,
       "last": {
         "posts": 17,
         "fit": 0,
-        "at": "2026-12-09T19:00:23.375Z"
+        "at": "2026-12-09T20:48:30.934Z"
       }
     }
   },
@@ -102,62 +102,6 @@
       "heated": false,
       "isReply": false,
       "media": "4 images, no description",
-      "firstSeen": "2026-12-08T18:14:33.259Z"
-    },
-    "https://mastodon.social/@andyvaisey@oldbytes.space/117751208833007776": {
-      "uri": "https://mastodon.social/@andyvaisey@oldbytes.space/117751208833007776",
-      "url": "https://mastodon.social/@andyvaisey@oldbytes.space/117751208833007776",
-      "handle": "andyvaisey@oldbytes.space",
-      "name": "aNdy",
-      "text": "Finally got round to doing a real hardware test of Spheroid on the #C64, while having a re-read of #FREEZE64! @FREEZE64 @EC64 #Commodore #retrogaming #retrogames #8bit #commodore64",
-      "createdAt": "2026-12-08T14:40:54.000Z",
-      "likes": 1,
-      "replies": 0,
-      "group": "moreRetro",
-      "query": "retrogames",
-      "score": 5,
-      "question": false,
-      "heated": false,
-      "isReply": false,
-      "origin": "https://oldbytes.space/@andyvaisey/117751208645104397",
-      "media": "image, no description",
-      "firstSeen": "2026-12-08T18:14:33.259Z"
-    },
-    "https://mastodon.social/@kelpana@mastodon.ie/117750984860177355": {
-      "uri": "https://mastodon.social/@kelpana@mastodon.ie/117750984860177355",
-      "url": "https://mastodon.social/@kelpana@mastodon.ie/117750984860177355",
-      "handle": "kelpana@mastodon.ie",
-      "name": "Alanna",
-      "text": "So, If I put all the Dizzy games into a LLM/GPT and tell it to make a Dizzy game I won't get sued right? Cause plagiarism is OK now according to the creators of Dizzy? 🍳 #dizzyegg #plagiarism #retrogaming #sarcasm",
-      "createdAt": "2026-12-08T13:43:59.000Z",
-      "likes": 3,
-      "replies": 0,
-      "group": "moreRetro",
-      "query": "retrogaming",
-      "score": 8,
-      "question": true,
-      "heated": true,
-      "isReply": false,
-      "origin": "https://mastodon.ie/@kelpana/117750984805476465",
-      "media": null,
-      "firstSeen": "2026-12-08T18:14:33.259Z"
-    },
-    "https://mastodon.social/@checkpointretro/117750934498528500": {
-      "uri": "https://mastodon.social/@checkpointretro/117750934498528500",
-      "url": "https://mastodon.social/@checkpointretro/117750934498528500",
-      "handle": "checkpointretro@mastodon.social",
-      "name": "Checkpoint Retro",
-      "text": "Rage Invaders brings indie arcade action to the Commodore 64, with a menu and gameplay on display. A fresh 8-bit game for C64 fans to check out. Video: Saberman RetroNews / YouTube #RageInvaders #Commodore64 #C64 #RetroGaming",
-      "createdAt": "2026-12-08T13:31:11.437Z",
-      "likes": 1,
-      "replies": 0,
-      "group": "moreRetro",
-      "query": "retrogaming",
-      "score": 5,
-      "question": false,
-      "heated": false,
-      "isReply": false,
-      "media": "video: Rage Invaders brings indie arcade action to the Commodore 64, with a menu and gameplay on display. A fresh 8-bit game for C64 fans to check out.",
       "firstSeen": "2026-12-08T18:14:33.259Z"
     },
     "https://mastodon.social/@Dvalin/117752596616007929": {
@@ -464,7 +408,7 @@
       "replies": 0,
       "group": "moreRetro",
       "query": "retrogaming",
-      "score": 4,
+      "score": 3,
       "question": false,
       "heated": false,
       "isReply": false,
@@ -483,7 +427,7 @@
       "replies": 0,
       "group": "moreRetro",
       "query": "retrogaming",
-      "score": 5,
+      "score": 4,
       "question": false,
       "heated": true,
       "isReply": false,
@@ -507,6 +451,43 @@
       "isReply": false,
       "media": "video, no description",
       "firstSeen": "2026-12-09T19:00:23.375Z"
+    },
+    "https://mastodon.social/@mrcl@cupoftea.social/117758100123393446": {
+      "uri": "https://mastodon.social/@mrcl@cupoftea.social/117758100123393446",
+      "url": "https://mastodon.social/@mrcl@cupoftea.social/117758100123393446",
+      "handle": "mrcl@cupoftea.social",
+      "name": "The Simps Son",
+      "text": "DreamWeb #retrogaming #retro #retrocomputing #gaming #pointandclick",
+      "createdAt": "2026-12-09T19:53:30.000Z",
+      "likes": 1,
+      "replies": 1,
+      "group": "moreRetro",
+      "query": "retrogaming",
+      "score": 4,
+      "question": false,
+      "heated": false,
+      "isReply": false,
+      "origin": "https://cupoftea.social/@mrcl/117758100163107043",
+      "media": "image: The 'Diary of a (Mad?) Man' booklet from the game DreamWeb: A green diary with bloodstains and the title cutten into it.",
+      "firstSeen": "2026-12-09T20:48:30.934Z"
+    },
+    "https://mastodon.social/@checkpointretro/117758019610317109": {
+      "uri": "https://mastodon.social/@checkpointretro/117758019610317109",
+      "url": "https://mastodon.social/@checkpointretro/117758019610317109",
+      "handle": "checkpointretro@mastodon.social",
+      "name": "Checkpoint Retro",
+      "text": "Green Beret: a 128K Deluxe Edition gameplay showcase for ZX Spectrum, with a menu and in-game action. A fresh take on an 8-bit classic for Spectrum fans. Video: Saberman RetroNews / YouTube #GreenBeret #Konami #ZXSpectrum #RetroGaming",
+      "createdAt": "2026-12-09T19:33:01.653Z",
+      "likes": 1,
+      "replies": 1,
+      "group": "moreRetro",
+      "query": "retrogaming",
+      "score": 6,
+      "question": false,
+      "heated": false,
+      "isReply": false,
+      "media": "video: Green Beret: a 128K Deluxe Edition gameplay showcase for ZX Spectrum, with a menu and in-game action. A fresh take on an 8-bit classic for Spectrum fans.",
+      "firstSeen": "2026-12-09T20:48:30.934Z"
     }
   }
 }
