@@ -1,0 +1,18 @@
+{
+  "account": "cozy",
+  "handle": "cozygame.bsky.social",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-cozy-20261209-185746.json",
+  "approvedAt": "2026-12-09T21:23:19.206Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:6ypkzowow3uv4qb65ta3ulmp/app.bsky.feed.post/3n47zurfxzk2r",
+      "url": "https://bsky.app/profile/sylvadragon.bsky.social/post/3n47zurfxzk2r",
+      "author": "sylvadragon.bsky.social",
+      "context": "Sometimes it's so hard finding games that suit my mood, espeicially when I might think I want cosy relaxing games and what I really want is to go bash monsters.😂 what demos did you download?",
+      "text": "That mood mismatch is so real. Demos are a low-risk way to test it, and a Steam wishlist keeps the ones you liked for later.",
+      "edited": false
+    }
+  ]
+}
