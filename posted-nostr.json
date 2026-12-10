@@ -1,53 +1,6 @@
 {
   "accounts": {
     "nostr": {
-      "2026-10-11": {
-        "deal": {
-          "status": "done",
-          "kind": "deal",
-          "id": "6cb3d06fba34d4b547b8a946f1c6d5ac145ee94ba677cae42d4a8552625918d1",
-          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
-          "deal": "indiegala-the-pathless",
-          "title": "The Pathless",
-          "postedAt": "2026-10-11T11:41:09.000Z",
-          "accepted": [
-            "wss://relay.damus.io",
-            "wss://nos.lol",
-            "wss://relay.primal.net",
-            "wss://offchain.pub",
-            "wss://nostr.mom"
-          ],
-          "failed": [],
-          "event": {
-            "kind": 1,
-            "created_at": 1791718869,
-            "tags": [
-              [
-                "t",
-                "saveandplay"
-              ],
-              [
-                "t",
-                "pcgaming"
-              ],
-              [
-                "t",
-                "gamedeals"
-              ],
-              [
-                "imeta",
-                "url https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1492680/header.jpg?t=1736954957",
-                "m image/jpeg",
-                "alt Cover art for The Pathless"
-              ]
-            ],
-            "content": "The Pathless: -84% at IndieGala\n$6.29 (was $39.99)\nPrice checked 2026-10-11 09:46 UTC. Sale ends 2026-10-11 23:59 UTC.\nWhy today: sale ends in 13 h.\nAd: we may earn a commission if you buy.\n\n#pcgaming #gamedeals\n\nhttps://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1492680/header.jpg?t=1736954957\n\nhttps://saveandplay.com/deals/indiegala/the-pathless/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-10-11",
-            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
-            "id": "6cb3d06fba34d4b547b8a946f1c6d5ac145ee94ba677cae42d4a8552625918d1",
-            "sig": "f82ee154646d174946178be5b01ba45f601367de927bcc29b48c6d5f29368ac3dd6dcf7520986645c5afcc353eea06cfd777ee2ab42fe245fd142da1536786f1"
-          }
-        }
-      },
       "2026-10-12": {
         "deal": {
           "status": "done",
@@ -4628,6 +4581,57 @@
             "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
             "id": "94fbc40a9ec4f570e94f237cc89464d75a3427bd24ac07cf462dc64023781b9a",
             "sig": "79a49415585bee6703cb5d6df8d121827b84899ebfe99b7e8d8e0ce712726a6d95f9d969f70247f8c1e4960050115095a8bb7cba0eba2478a3105d72b4960124"
+          }
+        }
+      },
+      "2026-12-09": {
+        "deal": {
+          "status": "done",
+          "kind": "deal",
+          "id": "1c0002af864b9ec1b861a0b936cb80932ce7df1790d0853edf8f256681f9c7cd",
+          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
+          "deal": "gog-this-war-of-mine",
+          "title": "This War of Mine",
+          "postedAt": "2026-12-10T01:38:52.000Z",
+          "accepted": [
+            "wss://relay.damus.io",
+            "wss://nos.lol",
+            "wss://relay.primal.net",
+            "wss://offchain.pub",
+            "wss://nostr.mom"
+          ],
+          "failed": [],
+          "event": {
+            "kind": 1,
+            "created_at": 1796866732,
+            "tags": [
+              [
+                "t",
+                "saveandplay"
+              ],
+              [
+                "t",
+                "saveandplay-deal"
+              ],
+              [
+                "t",
+                "pcgaming"
+              ],
+              [
+                "t",
+                "gamedeals"
+              ],
+              [
+                "imeta",
+                "url https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/26fb8c9bb7b9e3a17469d8026ee3fa510ee7f8f5/header.jpg?t=1792057984",
+                "m image/jpeg",
+                "alt Cover art for This War of Mine"
+              ]
+            ],
+            "content": "This War of Mine: -85% at GOG\n$2.99 (was $19.99)\nPrice checked 2026-12-10 00:18 UTC. Sale ends 2026-12-11 13:59 UTC.\nWhy today: sale ends in 37 h; deepest-discount rank 1 of 1.\nAd: we may earn a commission if you buy.\n\n#pcgaming #gamedeals\n\nhttps://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/26fb8c9bb7b9e3a17469d8026ee3fa510ee7f8f5/header.jpg?t=1792057984\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-10",
+            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
+            "id": "1c0002af864b9ec1b861a0b936cb80932ce7df1790d0853edf8f256681f9c7cd",
+            "sig": "695b787bcd1714c6d52d2f83e1586ad35f04d1ca04ed7de469180535596adecc822b9be1e8351d869294ff80a049b22890bedb7fc9194ef753bab11bd2c4a287"
           }
         }
       }
