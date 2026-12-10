@@ -8,43 +8,43 @@
   },
   "sources": {
     "moreGaming": {
-      "runs": 1136,
-      "posts": 47640,
-      "fit": 633,
+      "runs": 1144,
+      "posts": 47960,
+      "fit": 636,
       "last": {
         "posts": 40,
         "fit": 1,
-        "at": "2026-12-10T11:48:02.570Z"
+        "at": "2026-12-10T14:25:35.883Z"
       }
     },
     "moreAsk": {
-      "runs": 710,
-      "posts": 6390,
+      "runs": 715,
+      "posts": 6435,
       "fit": 0,
       "last": {
         "posts": 0,
         "fit": 0,
-        "at": "2026-12-10T11:48:02.570Z"
+        "at": "2026-12-10T14:25:35.883Z"
       }
     },
     "moreRetro": {
-      "runs": 710,
-      "posts": 44480,
-      "fit": 1650,
+      "runs": 715,
+      "posts": 44800,
+      "fit": 1663,
       "last": {
         "posts": 40,
         "fit": 0,
-        "at": "2026-12-10T11:48:02.570Z"
+        "at": "2026-12-10T14:25:35.883Z"
       }
     },
     "morePlaying": {
-      "runs": 710,
-      "posts": 2982,
+      "runs": 715,
+      "posts": 3003,
       "fit": 0,
       "last": {
         "posts": 17,
         "fit": 0,
-        "at": "2026-12-10T11:48:02.570Z"
+        "at": "2026-12-10T14:25:35.883Z"
       }
     }
   },
@@ -232,24 +232,6 @@
       "media": "video: Green Beret: a 128K Deluxe Edition gameplay showcase for ZX Spectrum, with a menu and in-game action. A fresh take on an 8-bit classic for Spectrum fans.",
       "firstSeen": "2026-12-09T20:48:30.934Z"
     },
-    "https://mastodon.social/@supertuxkart_community/117760825718952625": {
-      "uri": "https://mastodon.social/@supertuxkart_community/117760825718952625",
-      "url": "https://mastodon.social/@supertuxkart_community/117760825718952625",
-      "handle": "supertuxkart_community@mastodon.social",
-      "name": "SuperTuxKart Evolution Community",
-      "text": "👋 Hi, SuperTuxKart 🏁 fans! Post using the hashtag #SuperTuxKart (and #STKFedi, don't forget!) to share the name of your current favorite ❤️ track 🛣️ or all-time favorite 🏆 track 🛣️, along with a screenshot 📸 and an explanation of why you think it's great 🥰. Have a nice #STK day ! ... and don't forget to forward this toot ! 🔄 🙏 #️⃣ #OpenSource #FreeSoftware #Gaming #VideoGame #VideosGames #FLOSS #FOSS #Linux #LinuxGaming",
-      "createdAt": "2026-12-10T07:26:39.490Z",
-      "likes": 4,
-      "replies": 1,
-      "group": "moreGaming",
-      "query": "videogame",
-      "score": 6,
-      "question": false,
-      "heated": false,
-      "isReply": false,
-      "media": null,
-      "firstSeen": "2026-12-10T11:48:02.570Z"
-    },
     "https://mastodon.social/@checkpointretro/117761721502909979": {
       "uri": "https://mastodon.social/@checkpointretro/117761721502909979",
       "url": "https://mastodon.social/@checkpointretro/117761721502909979",
@@ -275,7 +257,7 @@
       "name": "Oregon Pacifist",
       "text": "It’s not the prettiest retro setup ever but it’s mine and I love it 🕹️ #RetroGaming #Arcade",
       "createdAt": "2026-12-10T03:15:14.000Z",
-      "likes": 5,
+      "likes": 6,
       "replies": 0,
       "group": "moreRetro",
       "query": "retrogaming",
@@ -361,6 +343,61 @@
       "isReply": false,
       "media": "image: Metro Wars game for Sega Master System, displaying box, cartridge, and manual.",
       "firstSeen": "2026-12-10T11:48:02.570Z"
+    },
+    "https://mastodon.social/@kuroneko@socials.thundercleess.com/117762225817067331": {
+      "uri": "https://mastodon.social/@kuroneko@socials.thundercleess.com/117762225817067331",
+      "url": "https://mastodon.social/@kuroneko@socials.thundercleess.com/117762225817067331",
+      "handle": "kuroneko@socials.thundercleess.com",
+      "name": "Blackcat",
+      "text": "🎮 On This Day in Gaming — December 10 Cyberpunk 2077 (2020) launched into Night City today, a sprawling open-world RPG that went from a rocky release to a celebrated comeback story. Also released today: 📅 2012: Game Dev Tycoon 📅 2015: SteamWorld Heist 📅 2018: Kingdom: Two Crowns #Gaming #OnThisDay #RetroGaming #Cyberpunk2077",
+      "createdAt": "2026-12-10T13:22:36.000Z",
+      "likes": 1,
+      "replies": 0,
+      "group": "moreRetro",
+      "query": "retrogaming",
+      "score": 6,
+      "question": false,
+      "heated": false,
+      "isReply": false,
+      "origin": "https://socials.thundercleess.com/@kuroneko/117762225393857702",
+      "media": "4 images: Promotional artwork for Cyberpunk 2077 / Screenshot from Game Dev Tycoon / Promotional artwork for SteamWorld Heist / Promotional artwork for Kingdom: Two Crowns",
+      "firstSeen": "2026-12-10T14:25:35.883Z"
+    },
+    "https://mastodon.social/@checkpointretro/117762194343034371": {
+      "uri": "https://mastodon.social/@checkpointretro/117762194343034371",
+      "url": "https://mastodon.social/@checkpointretro/117762194343034371",
+      "handle": "checkpointretro@mastodon.social",
+      "name": "Checkpoint Retro",
+      "text": "Bosconian500 v1.1 brings arcade-style gameplay to Amiga 500, 600, 1200, 2000, 3000 and 4000 systems. A fresh take on a retro space shooter for Amiga fans. Video: Saberman RetroNews / YouTube #Bosconian500 #Amiga #RetroGaming",
+      "createdAt": "2026-12-10T13:14:43.031Z",
+      "likes": 1,
+      "replies": 0,
+      "group": "moreRetro",
+      "query": "retrogaming",
+      "score": 6,
+      "question": false,
+      "heated": false,
+      "isReply": false,
+      "media": "video: Bosconian500 v1.1 brings arcade-style gameplay to Amiga 500, 600, 1200, 2000, 3000 and 4000 systems. A fresh take on a retro space shooter for Amiga fans.",
+      "firstSeen": "2026-12-10T14:25:35.883Z"
+    },
+    "https://mastodon.social/@stunningshemp/117762110891825294": {
+      "uri": "https://mastodon.social/@stunningshemp/117762110891825294",
+      "url": "https://mastodon.social/@stunningshemp/117762110891825294",
+      "handle": "stunningshemp@mastodon.social",
+      "name": "Chris Coats",
+      "text": "This guy #retrogaming #retrogames #stunningshemp #twitch #twitchclips #phantasystar",
+      "createdAt": "2026-12-10T12:53:29.652Z",
+      "likes": 1,
+      "replies": 0,
+      "group": "moreRetro",
+      "query": "retrogaming",
+      "score": 6,
+      "question": false,
+      "heated": false,
+      "isReply": false,
+      "media": "video, no description",
+      "firstSeen": "2026-12-10T14:25:35.883Z"
     }
   }
 }

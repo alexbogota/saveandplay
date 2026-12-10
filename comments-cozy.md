@@ -1,57 +1,54 @@
 # Comment candidates: cozy (@cozygame.bsky.social)
-Made 2026-12-10T11:48Z. Searched: askCozy: cozy games recommend | askCozy: looking for cozy games | askCozy: relaxing games | askCozy: cozy game recommendation | stardew: farming sim | stardew: life sim | stardew: stardew valley recommendations | stardew: farming games | evening: cozy games tonight | evening: cozy gaming evening | evening: cozy game | evening: something cozy play | wholesome: wholesome games | wholesome: comfort game | wholesome: cottagecore game | deck: cozy steam deck | deck: steam deck relaxing games | deck: steam deck farming sim | seasonal: cozy autumn game | seasonal: cozy spooky games | seasonal: cozy halloween games | cozyFeed: feed.
-Posts below: 12 + 2 heated. Dropped in this run: skip word 96, many links 3, promo (link and hashtags) 2, replies are limited 11, already answered 1, not about games 2, too short 2, bot, shop or studio 25, already shown 1, console only 8, low score 10, other language (text) 2, not a question 22, too many hashtags 3, other language 11, earlier finds: low score 1.
+Made 2026-12-10T14:26Z. Searched: askCozy: cozy games steam | askCozy: recommend cozy game | askCozy: wholesome game recommend | askCozy: cozy games | stardew: stardew valley | stardew: games like stardew valley | stardew: stardew | stardew: farming sim | evening: cozy gaming | evening: chill game tonight | evening: cozy games tonight | evening: cozy gaming evening | wholesome: wholesome games | wholesome: comfort game | wholesome: cottagecore game | deck: cozy steam deck | deck: steam deck relaxing games | deck: steam deck farming sim | seasonal: cozy autumn game | seasonal: cozy spooky games | seasonal: cozy halloween games | cozyFeed: feed.
+Posts below: 12 + 2 heated. Dropped in this run: skip word 167, console only 15, bot, shop or studio 35, replies are limited 14, other language (text) 3, many links 3, too short 11, adult or graphic label 4, promo (link and hashtags) 7, already shown 7, not about games 10, too many hashtags 6, own post 3, low score 11, empty 4, other language 14, not a question 20, earlier finds: low score 2.
 
 ## Posts
-1. @dayofthedevs.org (Day of the Devs) · 19h · likes 29 · replies 1 · question · askCozy
-   https://bsky.app/profile/dayofthedevs.org/post/3n4au7o2v3s2b
-   Our next w-w-w-w-WORLD PREMIERE comes from the team at Outerloop Games! CHUMS is a cozy co-op fishing nightmare where everything goes wrong. Will you escape the fortress? Or sink under the pressure?
+1. @cynicalasian.bsky.social (Cyn 5 Cents ➡️MFF) · 2h · likes 4 · replies 1 · question · askCozy
+   https://bsky.app/profile/cynicalasian.bsky.social/post/3n4ctpcbbbs2h
+   Parallel play is underrated fur real fur real Non verbal? Playing games? Seeing those pfps of the funny lil creatures you call on the side? Knowing your friends are there? Yeah, it's cozy
+2. @tsurugistar.bsky.social (Tsurugi Star) · 5h · likes 1 · replies 1 · question · askCozy
+   https://bsky.app/profile/tsurugistar.bsky.social/post/3n4ck63wtj22d
+   WE DID IT!!!!! Finally done with the story!!! And I really enjoyed it! The finale was awesome, gave me so many feels! And now I think... what else did they cook for 2 more games??? I got to know!!! ^^ We also went for some cozy Petit Planet vibes! Thanks Zy_Lunari for games! ^^
+   [quotes @tsurugistar.bsky.social: Going Live! 🌟 Finally, the end is near! Let's see how this story will end! ...well, at least until we start XIII-2! ^^ www.twitch.tv/tsuru…]
+3. @acnatsukira.bsky.social (x (sleepy zzz)) · 9h · likes 3 · replies 0 · question · askCozy
+   https://bsky.app/profile/acnatsukira.bsky.social/post/3n4c67y3bgk2w
+   I wonder if Akira enjoys "cozy" games like these...I can't imagine he'd try to be as overly perfect as some people end up of playing as.
+4. @justanotherbyte.bsky.social (Villox) · 9h · likes 2 · replies 0 · question · askCozy
+   https://bsky.app/profile/justanotherbyte.bsky.social/post/3n4c3vlhqcs25
+   I looooove incremental games. Like Playrooms. I had a blast spending around ten hours picking up balls for ball pits. Liiiike 270,000 balls or so? ... I played on Cozy mode, though! I don't need the scaries.~ ;vvv;
+5. @merryminigames.bsky.social (Merry Mini-Games) · 10h · likes 1 · replies 0 · question · askCozy
+   https://bsky.app/profile/merryminigames.bsky.social/post/3n4bzfbyqqq2w
+   🎄 Door 9 is ready. One tap and the surprise is yours. 🧩 Festive Slide is today's Daily. Slide the tiles back into a cozy clay scene. Daily #40 is one board for everyone, all day. How did you do? 👇 Free on iPhone and iPad. No ads, no accounts, plays offline. games.epicgrowthsol
+   [3 images: Advent door 9 is open, with a clay piece glowing behind it / Daily #40, Festive Slide, being played in Merry Mini-Games / Clay art for Reindeer Run, one of the games in Merry Mini-Games]
+6. @tikofluff.bsky.social (Tiko (Startide)) · 13h · likes 2 · replies 1 · question · askCozy
+   https://bsky.app/profile/tikofluff.bsky.social/post/3n4bqtpz2n22u
+   For some reason it really irritates me in games like Skyrim, BOTW etc where when you use a bed, they don't have any sort of animation of you getting into bed and getting cozy and falling asleep. Even something that's like a little short montage the way they did in Night in the Wo
+7. @uv-raccoon.bsky.social (UV_Raccoon) · 2h · likes 0 · replies 0 · question · stardew
+   https://bsky.app/profile/uv-raccoon.bsky.social/post/3n4cvw5u7wk26
+   Ooh, what stardew valley mod is this?
+8. @hecki97.bsky.social (Evelynn 🌸) · 2h · likes 1 · replies 1 · question · wholesome
+   https://bsky.app/profile/hecki97.bsky.social/post/3n4cu3ikdoc2k
+   Out of curiosity how long did it take you to beat the game + DLC? Because I’m looking for a comfort game to maybe play over the holidays 👀
+9. @garethtdigital.bsky.social · 4h · likes 1 · replies 0 · question · cozyFeed
+   https://bsky.app/profile/garethtdigital.bsky.social/post/3n4cmpxc3dw2a
+   Who gave her bowling shoes? The pinecone is bigger than she is. 🎳🐝 Play Pollen Madness on iOS and Android. #PollenMadness #PuzzleGame #CozyGaming #FunnyGaming
    [video, no description]
-2. @katyar.bsky.social (Katya Ryabova) · 19h · likes 9 · replies 2 · question · askCozy
-   https://bsky.app/profile/katyar.bsky.social/post/3n4atwudwlc2o
-   I took an extended break from demanding games (Alan Wake II, you too scary) and finally gave Disney Dreamlight Valley a shot. It's a gorgeous game, but is it chill? Let's take a look: playingthisweek.substack.com/p/disney-dre...
-   [link card: Disney Dreamlight Valley is a haven with an asterisk]
-3. @momentaryunicorn.bsky.social (Momentary Unicorn | Vgen Comms Open) · 25h · likes 1 · replies 0 · question · askCozy
-   https://bsky.app/profile/momentaryunicorn.bsky.social/post/3n4a6f4ecr22u
-   I've been really sucked into cozy games lately instead of working on artwork. I enjoy drawing but I guess I just need an escape from life right now? I also might just be too addicted to games right now lol.
-4. @ursopanpanda.bsky.social (Tamagotchi Game) · 27h · likes 1 · replies 0 · question · askCozy
-   https://bsky.app/profile/ursopanpanda.bsky.social/post/3n47ynjawje2q
-   What surprised you most about switching from art to cozy games mid-stream?
-5. @brunofadigas.com (Bruno Fadigas) · 2h · likes 0 · replies 0 · question · evening
-   https://bsky.app/profile/brunofadigas.com/post/3n4clwl6zfc2d
-   For the first time, I'm working on a cozy game trailer and I'm really excited about it! I'd love to get better at editing for this genre. Do you guys have any tips?
-   [link card: Coffee Fire]
-6. @strawbeekiwi.bsky.social (Jasmin Bliss) · 4h · likes 2 · replies 0 · question · wholesome
-   https://bsky.app/profile/strawbeekiwi.bsky.social/post/3n4cfppgu2225
-   Pikmin 3 Deluxe (replay) I played this again for comfort, since I needed a game to help me fight depression and trauma I've been dealing with Its one of my favourite games and I still love it. It was also the first time I got to show this game to my little elephant friend 💗 Yay 
-   [2 images, no description]
-7. @hallowayrpmobile.bsky.social (Halloway RP) · 4h · likes 0 · replies 0 · question · stardew
-   https://bsky.app/profile/hallowayrpmobile.bsky.social/post/3n4cfovdz722s
-   Trying every job in Halloway RP: 2/17 🚌 Redhound Coach Driver. Would you drive it? 👇 17 jobs, switch any time. Online life sim coming to iOS & Android. 🔔 Follow so you don't miss job 3. First 100 in the Discord get their name on an in-game billboard 👀 discord.gg/eH2TffzXaq #i
-   [video, no description]
-8. @itsmemira.bsky.social (Mira) · 10h · likes 1 · replies 0 · question · evening
-   https://bsky.app/profile/itsmemira.bsky.social/post/3n4bsdltw6k27
-   20+ fictional bands, dreamy indie to punk to metal?? a whole fake music scene someone had to write 90 minutes of 😭 just found out it's a cozy-punk record store game and now i need it. saving the bandcamp for my late-night listening 🩵
-9. @jasonthecartoonfan.bsky.social (Jason the Cartoon Fan) · 11h · likes 5 · replies 2 · question · evening
-   https://bsky.app/profile/jasonthecartoonfan.bsky.social/post/3n4boephee22y
-   I’m the exact kind of person this title is primarily targeting and thus looking forward to it, but The Loud House continuing to be the only post-2005 franchise in a modern NickToons crossover game despite Nickelodeon’s current indifference towards it makes me feel empty inside.
-   [2 images: A snowy area in Nickelodeon Cozy Adventures features a cardboard cutout of Lucy Loud. / Two of the pieces of headwear you can get for your outfit in Nickelodeon Cozy Adventures are Lucy’s turban, and a molded hat themed to the Loud family’s cat Cl…; quotes @everyfilmnow.bsky.social: First trailer for ‘NICKELODEON COZY ADVENTURES’, a life-sim game where players build their own Nickelodeon camp. Features SpongeBob, Jimmy …]
-10. @rosenthorne.bsky.social (Rosen Thorne) · 12h · likes 0 · replies 1 · question · askCozy
-   https://bsky.app/profile/rosenthorne.bsky.social/post/3n4bkuboywk2a
-   I am genuinely curious to hear more about this, any primary sources you’d recommend? Googling “cozy games alt-right pipeline” didn’t net me anything.
-11. @flippantsausage.bsky.social (Flippant Sausage) · 12h · likes 1 · replies 1 · question · stardew
-   https://bsky.app/profile/flippantsausage.bsky.social/post/3n4bjrn3tu22a
-   Also interested in this, the opposite of cozy it looks like but......horror farm sim? Yessssss. Let me harvest dread and potatoes. store.steampowered.com/app/3645050/...
-   [link card: Crop on Steam]
-12. @catkraft.bsky.social (CatKraft) · 20h · likes 0 · replies 0 · question · askCozy
-   https://bsky.app/profile/catkraft.bsky.social/post/3j2ssajc2evav
-   Playing on a Mac with your partner? Of our picks for two, five run on Mac: Stardew Valley, Spiritfarer, Farm Together 2, Overcooked! 2 and Cuphead. Which ones are calm and which one tests how well you talk to each other: https://playcatkraft.com/guides/games-for-couples-pc-mac/
-   [link card: Video games for couples on PC and Mac: cozy and co-op picks for two]
+10. @pickles4nickles.bsky.social (Salt Knight Pickles) · 8h · likes 7 · replies 1 · question · stardew
+   https://bsky.app/profile/pickles4nickles.bsky.social/post/3n4cbyuue722m
+   Here's a closeup of the food display case and I made a guide to all the games I referenced in the pic! There's 35 games total. Did anyone notice the MECCHA CHAMELEON lil guy? :3c
+   [2 images: Closeup of the food display case, there's Slime Rancher shaped manju, cookies of the Slay the Spire 2 cast, more Wayne crossaints, Bing Bong from PEAK in a lit… / 1. Baba Is You 2. Great God Grove 3. Castle Crashers 4. Rift of the Necrodancer 5. Nuclear Throne 6. Hylics 7. Wobbledogs 8. World of Goo 9. Pikuniku 10. Cuphe…]
+11. @bairdlytrying.games (Dylan Baird (BardicGeek)) · 9h · likes 4 · replies 1 · question · evening
+   https://bsky.app/profile/bairdlytrying.games/post/3n4c4keejqc2m
+   Hypothetically, ***HYPOTHETICALLY*** if someone were going to use a vtuber character to stream using an in-character voice with fantasy world lore and such for cozy gaming and just chatting / coworking streams. Is it better to do so on a new channel or use a a small one that exis
+12. @cherubi.bsky.social (ribombee please survive (sey!)) · 12h · likes 1 · replies 1 · question · stardew
+   https://bsky.app/profile/cherubi.bsky.social/post/3n4btulczx22y
+   the way how we were talking about what games we liked and she mentioned stardew and was like "i like emily, but i'm also a girl" and i was like ok and? thats cool, girls can love girls wtf
 
 ## Heated topics (AI debates etc.): reply only neutrally, with facts
-1. @wingreat6666.bsky.social · 4h · likes 0 · replies 0 · question · evening
-   https://bsky.app/profile/wingreat6666.bsky.social/post/3n4cfgwcgcc2q
-   A tired sun and a rain-soaked cloud need different tools. What helps you learn a cozy game: one short hint, or a tiny demonstration? Odd Weather Workshop: free early playtest on TapTap (China; app required). www.taptap.cn/app/1086870 AI-assisted art, models & code.
-2. @shynieke.nl (ShyNieke) · 15m · likes 1 · replies 0 · evening
-   https://bsky.app/profile/shynieke.nl/post/3n4crtketts2f
-   Ugh nothing better then finding out a cozy game you have been playing has suddenly gone into Ai slop territory... Welp was fun while it lasted I guess. Hope people stop buying their slop from the macrotransactions ingame store
+1. @pinkbubblewitch.bsky.social (Merry pinkmas) · 45m · likes 2 · replies 2 · question · stardew
+   https://bsky.app/profile/pinkbubblewitch.bsky.social/post/3n4cyw6a7b22r
+   I think I just dread people going like "FINALLY a GOOD farming sim" or "a farming sim that's NOT COZYSLOP!?" or other rage-bait nonsense like that in response to this game
+2. @kittykerosene.bsky.social (Kitty Kerosene) · 7h · likes 1 · replies 0 · stardew
+   https://bsky.app/profile/kittykerosene.bsky.social/post/3n4cdpcra7c2f
+   One of two things will happen here: - This is the thing that finally turns me into a gamer* - AI is used to make it and it's dead to me No other options, I fear. *Stardew Valley notwithstanding. I do like planting some parsnips.
+   [quotes @wario64.bsky.social: Twin Peaks game announced from Observer Interactive, takes place between seasons 2 and 3, features full cast of the TV show]
