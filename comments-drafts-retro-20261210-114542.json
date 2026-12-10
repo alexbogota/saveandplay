@@ -1,0 +1,40 @@
+{
+  "account": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "platform": "bluesky",
+  "stamp": "20261210-114542",
+  "madeAt": "2026-12-10T11:49:58.899Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:cvktuj2fbwt6b24mdrs72yp3/app.bsky.feed.post/3n4a7oj7tyc2d",
+      "url": "https://bsky.app/profile/pixelgrotto.bsky.social/post/3n4a7oj7tyc2d",
+      "author": "pixelgrotto.bsky.social",
+      "context": "Fate of Atlantis and Infernal Machine were childhood experiences I'll always remember. RIP to a great designer and one of the best to take a licensed film character like Indiana Jones and translate him successfully to the computer game space.\nquotes @timoflegend.bsky.social: Very sad to hear about the passing of the great Hal Barwood. Hal was a super smart and inspirational mentor to many of us when we were youn…",
+      "text": "Fate of Atlantis is such a classic, and the three paths through it (Team, Wits or Fists) still feel clever. A great designer to remember.",
+      "verify": "Новость о смерти Хэла Барвуда взята из цитируемого поста; проверьте, что это правда, прежде чем соболезновать.",
+      "group": "childhood",
+      "heated": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:saucd4bspubopirrzrjo5nnb/app.bsky.feed.post/3n4bph57gos2g",
+      "url": "https://bsky.app/profile/zoeyann52287.bsky.social/post/3n4bph57gos2g",
+      "author": "zoeyann52287.bsky.social",
+      "context": "Dude, it’s a dos game…. What kind of crappy computer do you have?!? Also, jokes on you. It’s already installed. I still have orcs and humans installed.",
+      "text": "Still having Orcs and Humans installed is the right call. Those old DOS classics deserve the love.",
+      "group": "classicPC",
+      "heated": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:5nhm6hcuyslxpqfo2e7yxmjc/app.bsky.feed.post/3n47pdf44422g",
+      "url": "https://bsky.app/profile/ciph-3r.bsky.social/post/3n47pdf44422g",
+      "author": "ciph-3r.bsky.social",
+      "context": "What game was a big part of your childhood? Need for Speed, specifically the first Underground. It was the first video game I ever played and I kept replaying it well into college.\nlink card: Need for Speed Underground: Night Race; quotes @sammieweiss.bsky.social: What game was a big part of your childhood? I know I keep saying it, but Tales of Symphonia will always be my most fav because its what tru…",
+      "text": "Great pick. Underground really nailed that neon night-city tuning look, and replaying it well into college says a lot.",
+      "group": "childhood",
+      "heated": false
+    }
+  ]
+}
