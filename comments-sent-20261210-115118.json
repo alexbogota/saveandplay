@@ -1,0 +1,71 @@
+{
+  "madeAt": "2026-12-10T11:51:18.948Z",
+  "run": "48539543207",
+  "private": false,
+  "entries": [
+    {
+      "block": "prices",
+      "handle": "saveandplay.com",
+      "n": 1,
+      "uri": "at://did:plc:4hjetjo2zyq2bjnx3rwtkdtw/app.bsky.feed.post/3n4by37ny522t",
+      "url": "https://bsky.app/profile/degni.bsky.social/post/3n4by37ny522t",
+      "author": "degni.bsky.social",
+      "text": "Buying games is half the fun, I get it. Wishlisting what you actually want first helps: when the sale starts you can see just those games and pick the ones worth a backlog slot.",
+      "approvedFile": "comments-approved-prices-20261210-114542-20261210-115052.json",
+      "approvedAt": "2026-12-10T11:50:52.639Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-10T11:51:20.386Z",
+      "replyUri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n4cssuct3w2f",
+      "replyUrl": "https://bsky.app/profile/saveandplay.com/post/3n4cssuct3w2f"
+    },
+    {
+      "block": "cozy",
+      "handle": "cozygame.bsky.social",
+      "n": 1,
+      "uri": "at://did:plc:xdlop6sshybnte26fqrlugwg/app.bsky.feed.post/3n4bsdltw6k27",
+      "url": "https://bsky.app/profile/itsmemira.bsky.social/post/3n4bsdltw6k27",
+      "author": "itsmemira.bsky.social",
+      "text": "A whole fake music scene sounds like such a fun detail to explore. Saving the bandcamp for late-night listening is the right call.",
+      "approvedFile": "comments-approved-cozy-20261210-114542-20261210-115052.json",
+      "approvedAt": "2026-12-10T11:50:52.778Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-10T11:51:21.649Z",
+      "replyUri": "at://did:plc:hetuk3i3qgtst7ck7zzjszq5/app.bsky.feed.post/3n4cssvjikc2w",
+      "replyUrl": "https://bsky.app/profile/cozygame.bsky.social/post/3n4cssvjikc2w"
+    },
+    {
+      "block": "retro",
+      "handle": "retrogamedeals.bsky.social",
+      "n": 2,
+      "uri": "at://did:plc:saucd4bspubopirrzrjo5nnb/app.bsky.feed.post/3n4bph57gos2g",
+      "url": "https://bsky.app/profile/zoeyann52287.bsky.social/post/3n4bph57gos2g",
+      "author": "zoeyann52287.bsky.social",
+      "text": "Still having Orcs and Humans installed is the right call. Those old DOS classics deserve the love.",
+      "approvedFile": "comments-approved-retro-20261210-114542-20261210-115052.json",
+      "approvedAt": "2026-12-10T11:50:52.881Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-10T11:51:22.789Z",
+      "replyUri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n4csswm7kt2s",
+      "replyUrl": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n4csswm7kt2s"
+    },
+    {
+      "block": "retro",
+      "handle": "retrogamedeals.bsky.social",
+      "n": 3,
+      "uri": "at://did:plc:5nhm6hcuyslxpqfo2e7yxmjc/app.bsky.feed.post/3n47pdf44422g",
+      "url": "https://bsky.app/profile/ciph-3r.bsky.social/post/3n47pdf44422g",
+      "author": "ciph-3r.bsky.social",
+      "text": "Great pick. Underground really nailed that neon night-city tuning look, and replaying it well into college says a lot.",
+      "approvedFile": "comments-approved-retro-20261210-114542-20261210-115052.json",
+      "approvedAt": "2026-12-10T11:50:52.881Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-10T11:52:58.403Z",
+      "replyUri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n4csvrquzz2i",
+      "replyUrl": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n4csvrquzz2i"
+    }
+  ]
+}
