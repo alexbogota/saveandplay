@@ -1,0 +1,65 @@
+{
+  "approvedAt": "2026-12-10T11:50:50.658Z",
+  "items": [
+    {
+      "n": 1,
+      "kind": "deal",
+      "platform": "bluesky",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "text": "This War of Mine: -85% at GOG\n$2.99 (was $19.99)\nPrice checked Dec 10. Sale ends Dec 11.\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-10\n\n#PCGaming #GameDeals #GOG #Gaming #ThisWarOfMine\nAd",
+      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-10",
+      "day": "2026-12-10",
+      "key": "prices|2026-12-10|/deals/gog/this-war-of-mine/",
+      "notBefore": "2026-12-10T11:50:50.658Z"
+    },
+    {
+      "n": 2,
+      "kind": "deal",
+      "platform": "bluesky",
+      "account": "prices-2",
+      "handle": "saveandplay.com",
+      "text": "SimCity 4 Deluxe Edition: -75% at GOG\n$4.99 (was $19.99)\nPrice checked Dec 10. Sale ends Dec 11. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-10\n\n#PCGaming #GameDeals #Games #DRMFree #PCGames\nAd",
+      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-10",
+      "day": "2026-12-10",
+      "key": "prices-2|2026-12-10|/deals/gog/simcity-4-deluxe-edition/",
+      "notBefore": "2026-12-10T13:50:50.658Z"
+    },
+    {
+      "n": 6,
+      "kind": "article",
+      "platform": "bluesky",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "text": "Two of four Steam pages showed no controller line when we read them as plain text, yet Steam's own store data had one. Our 5-minute check for gamepad players:\nhttps://saveandplay.com/guides/steam-controller-support-labels/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=guide-controller-labels\n#PCGaming #GameDeals #Steam",
+      "link": "https://saveandplay.com/guides/steam-controller-support-labels/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=guide-controller-labels",
+      "day": null,
+      "key": "prices|article|/guides/steam-controller-support-labels/",
+      "notBefore": "2026-12-10T15:50:50.658Z"
+    },
+    {
+      "n": 7,
+      "kind": "coop",
+      "platform": "bluesky",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "text": "Factorio has online co-op on Steam.\nA rented server keeps your world online when the host logs off.\n\nhttps://saveandplay.com/servers/factorio/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=coop-2026-12-10\n\n#PCGaming #Factorio\nAd",
+      "link": "https://saveandplay.com/servers/factorio/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=coop-2026-12-10",
+      "day": "2026-12-10",
+      "key": "prices|coop-2026-12-10|/servers/factorio/",
+      "notBefore": "2026-12-10T17:50:50.658Z"
+    },
+    {
+      "n": 8,
+      "kind": "coop",
+      "platform": "bluesky",
+      "account": "cozy",
+      "handle": "cozygame.bsky.social",
+      "text": "Planting season with friends? Stardew Valley has online co-op for up to 8 players.\nHere is what a Stardew Valley server gives you, in plain words.\n\nhttps://saveandplay.com/servers/stardew-valley/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=coop-2026-12-10\n\n#CozyGames #StardewValley\nAd",
+      "link": "https://saveandplay.com/servers/stardew-valley/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=coop-2026-12-10",
+      "day": "2026-12-10",
+      "key": "cozy|coop-2026-12-10|/servers/stardew-valley/",
+      "notBefore": "2026-12-10T11:50:50.658Z"
+    }
+  ]
+}
