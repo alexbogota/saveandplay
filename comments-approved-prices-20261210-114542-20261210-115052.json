@@ -1,0 +1,18 @@
+{
+  "account": "prices",
+  "handle": "saveandplay.com",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-prices-20261210-114542.json",
+  "approvedAt": "2026-12-10T11:50:52.639Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:4hjetjo2zyq2bjnx3rwtkdtw/app.bsky.feed.post/3n4by37ny522t",
+      "url": "https://bsky.app/profile/degni.bsky.social/post/3n4by37ny522t",
+      "author": "degni.bsky.social",
+      "context": "Do you think my waiting room (backlog) will reach 100 during the Winter sale? I'm still trying to get out of this funk to return to PBZ (return to gaming in general) but when I see a good deal I dive in. Buying games is almost as fun as playing them for me, even if they're only digital.\nimage, no description",
+      "text": "Buying games is half the fun, I get it. Wishlisting what you actually want first helps: when the sale starts you can see just those games and pick the ones worth a backlog slot.",
+      "edited": false
+    }
+  ]
+}

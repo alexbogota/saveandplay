@@ -1,0 +1,27 @@
+{
+  "account": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-retro-20261210-114542.json",
+  "approvedAt": "2026-12-10T11:50:52.881Z",
+  "items": [
+    {
+      "n": 2,
+      "uri": "at://did:plc:saucd4bspubopirrzrjo5nnb/app.bsky.feed.post/3n4bph57gos2g",
+      "url": "https://bsky.app/profile/zoeyann52287.bsky.social/post/3n4bph57gos2g",
+      "author": "zoeyann52287.bsky.social",
+      "context": "Dude, it’s a dos game…. What kind of crappy computer do you have?!? Also, jokes on you. It’s already installed. I still have orcs and humans installed.",
+      "text": "Still having Orcs and Humans installed is the right call. Those old DOS classics deserve the love.",
+      "edited": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:5nhm6hcuyslxpqfo2e7yxmjc/app.bsky.feed.post/3n47pdf44422g",
+      "url": "https://bsky.app/profile/ciph-3r.bsky.social/post/3n47pdf44422g",
+      "author": "ciph-3r.bsky.social",
+      "context": "What game was a big part of your childhood? Need for Speed, specifically the first Underground. It was the first video game I ever played and I kept replaying it well into college.\nlink card: Need for Speed Underground: Night Race; quotes @sammieweiss.bsky.social: What game was a big part of your childhood? I know I keep saying it, but Tales of Symphonia will always be my most fav because its what tru…",
+      "text": "Great pick. Underground really nailed that neon night-city tuning look, and replaying it well into college says a lot.",
+      "edited": false
+    }
+  ]
+}

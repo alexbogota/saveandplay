@@ -1,0 +1,18 @@
+{
+  "account": "cozy",
+  "handle": "cozygame.bsky.social",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-cozy-20261210-114542.json",
+  "approvedAt": "2026-12-10T11:50:52.778Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:xdlop6sshybnte26fqrlugwg/app.bsky.feed.post/3n4bsdltw6k27",
+      "url": "https://bsky.app/profile/itsmemira.bsky.social/post/3n4bsdltw6k27",
+      "author": "itsmemira.bsky.social",
+      "context": "20+ fictional bands, dreamy indie to punk to metal?? a whole fake music scene someone had to write 90 minutes of 😭 just found out it's a cozy-punk record store game and now i need it. saving the bandcamp for my late-night listening 🩵",
+      "text": "A whole fake music scene sounds like such a fun detail to explore. Saving the bandcamp for late-night listening is the right call.",
+      "edited": false
+    }
+  ]
+}
