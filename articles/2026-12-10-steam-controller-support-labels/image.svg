@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#0D1117"/>
+<rect x="56" y="22" width="1088" height="586" rx="28" fill="#161B22" stroke="#262D38"/>
+<text x="100" y="100" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="44" font-weight="700" fill="#FFFFFF">Steam controller label</text>
+<text x="100" y="146" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="28" fill="#9AA5B4">Four store pages, read December 10, 2026</text>
+<g font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="30">
+<rect x="100" y="190" width="1000" height="76" rx="14" fill="#0D1117" stroke="#3DDC97" stroke-width="4"/>
+<text x="130" y="238" fill="#E8ECF1">No Man's Sky</text>
+<rect x="760" y="206" width="320" height="44" rx="10" fill="#FFB454"/>
+<text x="776" y="238" font-size="28" fill="#1B1203">Full controller</text>
+<rect x="100" y="286" width="1000" height="76" rx="14" fill="#0D1117" stroke="#3DDC97" stroke-width="4"/>
+<text x="130" y="334" fill="#E8ECF1">Thronebreaker</text>
+<rect x="760" y="302" width="320" height="44" rx="10" fill="#FFB454"/>
+<text x="776" y="334" font-size="28" fill="#1B1203">Full controller</text>
+<rect x="100" y="382" width="1000" height="76" rx="14" fill="#0D1117" stroke="#3DDC97" stroke-width="4"/>
+<text x="130" y="430" fill="#E8ECF1">This War of Mine</text>
+<rect x="760" y="398" width="320" height="44" rx="10" fill="#FFB454"/>
+<text x="776" y="430" font-size="28" fill="#1B1203">Partial controller</text>
+<rect x="100" y="478" width="1000" height="76" rx="14" fill="#0D1117" stroke="#262D38" stroke-width="4"/>
+<text x="130" y="526" fill="#E8ECF1">SimCity 4 Deluxe</text>
+<text x="776" y="526" font-size="28" fill="#9AA5B4">No label</text>
+</g>
+<text x="100" y="588" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="26" fill="#9AA5B4">saveandplay.com</text>
+</svg>

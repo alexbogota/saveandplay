@@ -139,7 +139,12 @@
       "date": "2026-12-08",
       "slug": "steam-language-support-table",
       "title": "Steam language table: interface, full audio and subtitles are three different things"
+    },
+    {
+      "date": "2026-12-10",
+      "slug": "steam-controller-support-labels",
+      "title": "Steam controller support: what Full, Partial and no label mean before you buy"
     }
   ],
-  "lastDate": "2026-12-08"
+  "lastDate": "2026-12-10"
 }
