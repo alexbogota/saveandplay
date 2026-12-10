@@ -1,8 +1,8 @@
 {
   "account": "Honest prices",
-  "generatedAt": "2026-12-08T22:13:26.121Z",
-  "builtBy": "commit 446385a, schedule, run #69 attempt 1",
-  "pricesCheckedAt": "2026-12-08T21:30:46.132Z",
+  "generatedAt": "2026-12-10T01:18:23.513Z",
+  "builtBy": "commit 48ff2f1, schedule, run #70 attempt 1",
+  "pricesCheckedAt": "2026-12-10T00:18:16.217Z",
   "warnings": [],
   "candidates": [
     {
@@ -14,8 +14,8 @@
       "was": 19.99,
       "discount": 85,
       "endsAt": "2026-12-11T15:59:00+02:00",
-      "endsInHours": 64,
-      "priceCheckedAt": "2026-12-08T21:30:46.132Z",
+      "endsInHours": 37,
+      "priceCheckedAt": "2026-12-10T00:18:16.217Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/26fb8c9bb7b9e3a17469d8026ee3fa510ee7f8f5/header.jpg?t=1792057984",
       "drminfo": null,
       "coverAlt": "Cover art for This War of Mine",
@@ -48,61 +48,68 @@
       },
       "marketplace": false,
       "compareTo": null,
-      "score": 9.5,
+      "score": 3.5,
       "discountRank": 1,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 50,
+        "days": 51,
         "lowest": false,
         "since": "2026-10-19"
       },
-      "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-08",
+      "offeredOn": "2026-12-08",
+      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-10",
       "linkKind": "link to our site",
       "whyToday": [
+        "sale ends in 37 h",
         "deepest-discount rank 1 of 1"
       ]
     }
   ],
   "gogNews": [],
-  "topical": [
-    {
-      "title": "Steam's Oro Publisher Sale features indie hits you don't wanna miss!",
-      "source": "gg.deals News",
-      "link": "https://gg.deals/deal/steams-oro-publisher-sale-features-indie-hits-you-dont-wanna-miss/",
-      "t": 1796760300000,
-      "keyword": "sale",
-      "summary": "Save big on some brilliant indie gems with this special Steam publisher sale from Belgian studio Oro Interactive."
-    },
-    {
-      "title": "Steam’s Alawar Publisher Sale offers the Beholder games and more indies with up to 90% off",
-      "source": "gg.deals News",
-      "link": "https://gg.deals/deal/steams-alawar-publisher-sale-offers-the-beholder-games-and-more-indies-with-up-to-90-off/",
-      "t": 1796755373000,
-      "keyword": "sale",
-      "summary": "Catch discounts on They Always Run, Wall World, and Karate Survivor."
-    },
-    {
-      "title": "Duskfade's Coliseum DLC has landed FREE on Steam for owners of the base game!",
-      "source": "gg.deals News",
-      "link": "https://gg.deals/deal/duskfades-coliseum-dlc-has-landed-free-on-steam-for-owners-of-the-base-game/",
-      "t": 1796753700000,
-      "keyword": "free",
-      "summary": "Not got it? You can save up to 52% on a Duskfade Steam key thanks to the latest offers."
-    },
-    {
-      "title": "Humble CRPG Pack Holiday Encore: 9 Steam RPGs and 2 DLCs for $23, Including Rogue Trader and Pathfinder",
-      "source": "Indie Game Bundles",
-      "link": "https://www.indiegamebundles.com/humble-crpg-pack-holiday-encore/",
-      "t": 1796753111000,
-      "keyword": "humble",
-      "summary": "This bundle includes Warhammer 40,000: Rogue Trader, Pathfinder: Wrath of the Righteous, Disco Elysium, and SKALD: Against the Black Priory. The post Humble CR…"
-    }
-  ],
+  "topical": [],
   "topics": [
     {
-      "headline": "Humble Big Family Fun Bundle: 11 Steam Games for $18, Including Bluey, SpongeBob and Nicktoons",
+      "headline": "Call of Juarez: Gunslinger is FREE to keep on Steam for a limited time!",
+      "score": 11,
+      "sites": [
+        "gamerpower.com",
+        "gg.deals",
+        "indiegamebundles.com"
+      ],
+      "keywords": [
+        "free"
+      ],
+      "games": [],
+      "items": [
+        {
+          "source": "GamerPower (PC)",
+          "title": "Call of Juarez: Gunslinger (Steam) Giveaway",
+          "link": "https://www.gamerpower.com/call-of-juarez-gunslinger",
+          "published": "2026-12-09T18:10:38.000Z"
+        },
+        {
+          "source": "gg.deals Freebies",
+          "title": "Call of Juarez: Gunslinger is FREE to keep on Steam for a limited time!",
+          "link": "https://gg.deals/freebie/call-of-juarez-gunslinger-is-free-to-keep-on-steam-for-a-limited-time/",
+          "published": "2026-12-09T18:31:53.000Z"
+        },
+        {
+          "source": "gg.deals News",
+          "title": "Call of Juarez: Gunslinger is FREE to keep on Steam for a limited time!",
+          "link": "https://gg.deals/freebie/call-of-juarez-gunslinger-is-free-to-keep-on-steam-for-a-limited-time/",
+          "published": "2026-12-09T18:31:53.000Z"
+        },
+        {
+          "source": "Indie Game Bundles",
+          "title": "Call of Juarez: Gunslinger is FREE to keep on Steam",
+          "link": "https://www.indiegamebundles.com/call-of-juarez-gunslinger-is-free-to-keep-on-steam/",
+          "published": "2026-12-09T19:01:17.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "Humble Indie Metroidvania Mayhem Bundle: 7 Steam Games for $15, Including Tombwater and Islets",
       "score": 10,
       "sites": [
         "gg.deals",
@@ -116,103 +123,20 @@
       "items": [
         {
           "source": "gg.deals News",
-          "title": "Humble’s latest bundle brings fun for the whole family with 11 games for $18",
-          "link": "https://gg.deals/bundle/humbles-latest-bundle-brings-fun-for-the-whole-family-with-11-games-for-18/",
-          "published": "2026-12-07T19:48:15.000Z"
+          "title": "Humble Indie Metroidvania Mayhem Bundle offers 7 thrilling adventures for just $15",
+          "link": "https://gg.deals/bundle/humble-indie-metroidvania-mayhem-bundle-offers-7-thrilling-adventures-for-just-15/",
+          "published": "2026-12-09T10:05:00.000Z"
         },
         {
           "source": "Indie Game Bundles",
-          "title": "Humble Big Family Fun Bundle: 11 Steam Games for $18, Including Bluey, SpongeBob and Nicktoons",
-          "link": "https://www.indiegamebundles.com/humble-big-family-fun-bundle/",
-          "published": "2026-12-07T20:03:30.000Z"
+          "title": "Humble Indie Metroidvania Mayhem Bundle: 7 Steam Games for $15, Including Tombwater and Islets",
+          "link": "https://www.indiegamebundles.com/humble-indie-metroidvania-mayhem-bundle/",
+          "published": "2026-12-09T14:03:17.000Z"
         }
       ]
     },
     {
-      "headline": "Marvel's Iron Man Steam page reportedly sees EA disclosure that \"generative AI may have been used\" fly in, out, and back again like Tony Stark with a broken sat-nav",
-      "score": 9,
-      "sites": [
-        "pcgamer.com",
-        "rockpapershotgun.com",
-        "eurogamer.net"
-      ],
-      "keywords": [],
-      "games": [],
-      "items": [
-        {
-          "source": "PC Gamer",
-          "title": "Iron Man AI disclosure returns to Steam after a mysterious disappearance, still says only that it 'may have' used generative AI",
-          "link": "https://www.pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-ai-and-im-pretty-sure-that-means-it-did/",
-          "published": "2026-12-07T19:04:57.000Z"
-        },
-        {
-          "source": "Rock Paper Shotgun",
-          "title": "Marvel's Iron Man Steam page reportedly sees EA disclosure that \"generative AI may have been used\" fly in, out, and back again like Tony Stark with a broken sat-nav",
-          "link": "https://www.rockpapershotgun.com/marvels-iron-man-steam-page-reportedly-sees-ea-disclosure-that-generative-ai-may-have-been-used-fly-in-out-and-back-again-like-tony-stark-with-a-broken-sat-nav",
-          "published": "2026-12-08T11:26:50.000Z"
-        },
-        {
-          "source": "Eurogamer",
-          "title": "Gen-AI \"may have been used\" in EA's Iron Man, the game's confusing Steam disclosure says",
-          "link": "https://www.eurogamer.net/gen-ai-may-have-been-used-ea-iron-man",
-          "published": "2026-12-07T17:57:40.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "Switchmas 2026 is LIVE! Claim second of the 11 FREE Nintendo Switch games (updated)",
-      "score": 8,
-      "sites": [
-        "gg.deals",
-        "indiegamebundles.com"
-      ],
-      "keywords": [
-        "free"
-      ],
-      "games": [],
-      "items": [
-        {
-          "source": "gg.deals Freebies",
-          "title": "Switchmas 2026 is LIVE! Claim second of the 11 FREE Nintendo Switch games (updated)",
-          "link": "https://gg.deals/freebie/switchmas-2026/",
-          "published": "2026-12-08T08:43:00.000Z"
-        },
-        {
-          "source": "gg.deals News",
-          "title": "Switchmas 2026 is LIVE! Claim second of the 11 FREE Nintendo Switch games (updated)",
-          "link": "https://gg.deals/freebie/switchmas-2026/",
-          "published": "2026-12-08T08:43:00.000Z"
-        },
-        {
-          "source": "Indie Game Bundles",
-          "title": "Switchmas 2026: Claim 11 free Nintendo Switch games this December",
-          "link": "https://www.indiegamebundles.com/switchmas-2026-claim-11-free-nintendo-switch-games-this-december/",
-          "published": "2026-12-07T17:10:08.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "Humble’s new Holiday Encore Bundle is chock-full of isometric RPGs starting at $10",
-      "score": 7,
-      "sites": [
-        "gg.deals"
-      ],
-      "keywords": [
-        "bundle",
-        "humble"
-      ],
-      "games": [],
-      "items": [
-        {
-          "source": "gg.deals News",
-          "title": "Humble’s new Holiday Encore Bundle is chock-full of isometric RPGs starting at $10",
-          "link": "https://gg.deals/bundle/humbles-new-holiday-encore-bundle-is-chock-full-of-isometric-rpgs-starting-at-10/",
-          "published": "2026-12-08T17:41:21.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "Steam’s Psychological Horror Stories Sale offers a bunch of sanity-testing discounts",
+      "headline": "Steam's Fulqrum Publisher Sale offers cult classics at deep discounts for a limited time!",
       "score": 7,
       "sites": [
         "gg.deals"
@@ -225,9 +149,49 @@
       "items": [
         {
           "source": "gg.deals News",
-          "title": "Steam’s Psychological Horror Stories Sale offers a bunch of sanity-testing discounts",
-          "link": "https://gg.deals/deal/steams-psychological-horror-stories-sale-offers-a-bunch-of-sanity-testing-discounts/",
-          "published": "2026-12-07T19:16:05.000Z"
+          "title": "Steam's Fulqrum Publisher Sale offers cult classics at deep discounts for a limited time!",
+          "link": "https://gg.deals/deal/steam-fulqrum-publisher-sale-cult-classic-discounts/",
+          "published": "2026-12-09T20:13:00.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "Humble's Women-Led Games Grant Program Bundle gets you 15 titles for $10",
+      "score": 7,
+      "sites": [
+        "gg.deals"
+      ],
+      "keywords": [
+        "bundle",
+        "humble"
+      ],
+      "games": [],
+      "items": [
+        {
+          "source": "gg.deals News",
+          "title": "Humble's Women-Led Games Grant Program Bundle gets you 15 titles for $10",
+          "link": "https://gg.deals/bundle/humble-women-led-games-grant-program-bundle/",
+          "published": "2026-12-09T19:50:00.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "Steam’s Milestone Sale warms up for Winter Fest with deals on Hot Wheels, Screamer, and more",
+      "score": 7,
+      "sites": [
+        "gg.deals"
+      ],
+      "keywords": [
+        "sale",
+        "deals"
+      ],
+      "games": [],
+      "items": [
+        {
+          "source": "gg.deals News",
+          "title": "Steam’s Milestone Sale warms up for Winter Fest with deals on Hot Wheels, Screamer, and more",
+          "link": "https://gg.deals/deal/steams-milestone-sale-warms-up-for-winter-fest-with-deals-on-hot-wheels-screamer-and-more/",
+          "published": "2026-12-09T19:05:15.000Z"
         }
       ]
     }

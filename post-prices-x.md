@@ -1,8 +1,8 @@
 This War of Mine: -85% at GOG
 $2.99 (was $19.99)
-Price checked Dec 8. Sale ends Dec 11.
+Price checked Dec 10. Sale ends Dec 11.
 
-https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-08
+https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-10
 
-#PCGaming #GameDeals
+#PCGaming #ThisWarOfMine
 Ad
