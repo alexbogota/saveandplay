@@ -8,43 +8,43 @@
   },
   "sources": {
     "moreGaming": {
-      "runs": 1152,
-      "posts": 48280,
+      "runs": 1160,
+      "posts": 48600,
       "fit": 636,
       "last": {
         "posts": 40,
         "fit": 0,
-        "at": "2026-12-11T08:09:23.387Z"
+        "at": "2026-12-11T09:12:31.464Z"
       }
     },
     "moreAsk": {
-      "runs": 720,
-      "posts": 6480,
+      "runs": 725,
+      "posts": 6525,
       "fit": 0,
       "last": {
         "posts": 0,
         "fit": 0,
-        "at": "2026-12-11T08:09:23.387Z"
+        "at": "2026-12-11T09:12:31.464Z"
       }
     },
     "moreRetro": {
-      "runs": 720,
-      "posts": 45120,
-      "fit": 1678,
+      "runs": 725,
+      "posts": 45440,
+      "fit": 1692,
       "last": {
         "posts": 40,
         "fit": 0,
-        "at": "2026-12-11T08:09:23.387Z"
+        "at": "2026-12-11T09:12:31.464Z"
       }
     },
     "morePlaying": {
-      "runs": 720,
-      "posts": 3024,
+      "runs": 725,
+      "posts": 3045,
       "fit": 0,
       "last": {
         "posts": 17,
         "fit": 0,
-        "at": "2026-12-11T08:09:23.387Z"
+        "at": "2026-12-11T09:12:31.464Z"
       }
     }
   },
@@ -84,44 +84,6 @@
       "isReply": false,
       "origin": "https://retro-gaiden.com/@Oregon_Pacifist/117759837131077454",
       "media": "image, no description",
-      "firstSeen": "2026-12-10T11:48:02.570Z"
-    },
-    "https://mastodon.social/@erika@sorceress.town/117759690142628500": {
-      "uri": "https://mastodon.social/@erika@sorceress.town/117759690142628500",
-      "url": "https://mastodon.social/@erika@sorceress.town/117759690142628500",
-      "handle": "erika@sorceress.town",
-      "name": "Erika",
-      "text": "Time for some festive holiday gaming... #Gaming #RetroGaming #3DO",
-      "createdAt": "2026-12-10T02:37:19.000Z",
-      "likes": 1,
-      "replies": 0,
-      "group": "moreRetro",
-      "query": "retrogaming",
-      "score": 3,
-      "question": false,
-      "heated": false,
-      "isReply": false,
-      "origin": "https://sorceress.town/@erika/statuses/01M9EWZXKPMXQAFRFHW43B9Q38",
-      "media": "image: Road Rash on the 3DO being played next to a Christmas tree on an old CRT TV in a cozy room",
-      "firstSeen": "2026-12-10T11:48:02.570Z"
-    },
-    "https://mastodon.social/@warthunder1969@fosstodon.org/117759642389350705": {
-      "uri": "https://mastodon.social/@warthunder1969@fosstodon.org/117759642389350705",
-      "url": "https://mastodon.social/@warthunder1969@fosstodon.org/117759642389350705",
-      "handle": "warthunder1969@fosstodon.org",
-      "name": "Warthunder",
-      "text": "True 90s Jank at it jankiest. The old Games sometimes were better. #sega32x #retrogaming",
-      "createdAt": "2026-12-10T02:25:37.000Z",
-      "likes": 1,
-      "replies": 0,
-      "group": "moreRetro",
-      "query": "retrogaming",
-      "score": 5,
-      "question": false,
-      "heated": false,
-      "isReply": false,
-      "origin": "https://fosstodon.org/@warthunder1969/117759642002857987",
-      "media": "video, no description",
       "firstSeen": "2026-12-10T11:48:02.570Z"
     },
     "https://mastodon.social/@kuroneko@socials.thundercleess.com/117762225817067331": {
@@ -171,7 +133,7 @@
       "likes": 1,
       "replies": 0,
       "group": "moreRetro",
-      "query": "retrogaming",
+      "query": "retrogames",
       "score": 5,
       "question": false,
       "heated": false,
@@ -226,7 +188,7 @@
       "replies": 1,
       "group": "moreRetro",
       "query": "retrogaming",
-      "score": 4,
+      "score": 3,
       "question": false,
       "heated": false,
       "isReply": false,
@@ -244,7 +206,7 @@
       "replies": 0,
       "group": "moreRetro",
       "query": "retrogaming",
-      "score": 9,
+      "score": 8,
       "question": true,
       "heated": false,
       "isReply": false,
