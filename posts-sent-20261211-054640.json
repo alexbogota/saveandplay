@@ -1,0 +1,55 @@
+{
+  "madeAt": "2026-12-11T05:46:40.139Z",
+  "run": "48723184897",
+  "private": false,
+  "entries": [
+    {
+      "key": "prices-2|2026-12-10|/deals/gog/simcity-4-deluxe-edition/",
+      "account": "prices-2",
+      "handle": "saveandplay.com",
+      "n": 2,
+      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-10",
+      "text": "SimCity 4 Deluxe Edition: -75% at GOG\n$4.99 (was $19.99)\nPrice checked Dec 10. Sale ends Dec 11. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-10\n\n#PCGaming #GameDeals #Games #DRMFree #PCGames\nAd",
+      "approvedFile": "posts-approved-20261210-115050.json",
+      "approvedAt": "2026-12-10T11:50:50.658Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-11T05:46:43.136Z",
+      "postUri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n4eovryy6w2x",
+      "postUrl": "https://bsky.app/profile/saveandplay.com/post/3n4eovryy6w2x",
+      "picture": true
+    },
+    {
+      "key": "prices|article|/guides/steam-controller-support-labels/",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "n": 6,
+      "link": "https://saveandplay.com/guides/steam-controller-support-labels/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=guide-controller-labels",
+      "text": "Two of four Steam pages showed no controller line when we read them as plain text, yet Steam's own store data had one. Our 5-minute check for gamepad players:\nhttps://saveandplay.com/guides/steam-controller-support-labels/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=guide-controller-labels\n#PCGaming #GameDeals #Steam",
+      "approvedFile": "posts-approved-20261210-115050.json",
+      "approvedAt": "2026-12-10T11:50:50.658Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-11T05:47:44.139Z",
+      "postUri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n4eoxlowu42x",
+      "postUrl": "https://bsky.app/profile/saveandplay.com/post/3n4eoxlowu42x",
+      "picture": true
+    },
+    {
+      "key": "prices|coop-2026-12-10|/servers/factorio/",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "n": 7,
+      "link": "https://saveandplay.com/servers/factorio/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=coop-2026-12-10",
+      "text": "Factorio has online co-op on Steam.\nA rented server keeps your world online when the host logs off.\n\nhttps://saveandplay.com/servers/factorio/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=coop-2026-12-10\n\n#PCGaming #Factorio\nAd",
+      "approvedFile": "posts-approved-20261210-115050.json",
+      "approvedAt": "2026-12-10T11:50:50.658Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-11T05:48:47.571Z",
+      "postUri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n4eozi5eri2i",
+      "postUrl": "https://bsky.app/profile/saveandplay.com/post/3n4eozi5eri2i",
+      "picture": true
+    }
+  ]
+}
