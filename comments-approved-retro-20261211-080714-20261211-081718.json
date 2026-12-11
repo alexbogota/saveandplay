@@ -1,0 +1,36 @@
+{
+  "account": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-retro-20261211-080714.json",
+  "approvedAt": "2026-12-11T08:17:18.019Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:je2wsoxs7gtbjwlvpljjnajc/app.bsky.feed.post/3n4esgpe5tp3j",
+      "url": "https://bsky.app/profile/carodjah.bsky.social/post/3n4esgpe5tp3j",
+      "author": "carodjah.bsky.social",
+      "context": "Wonder what mine had. It was used, given to grandma by a coworker at the care home. DOS, took floppies, and the ones it came with were Win, Lose, or Draw, and Hollywood Squares (there was a third game but don’t remember it).",
+      "text": "Game show games on floppies is a great combo. Funny how the third game is always the one nobody remembers.",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:q5wikbaodwmbift7xhapec2c/app.bsky.feed.post/3n4ekyub3tk2x",
+      "url": "https://bsky.app/profile/justbeefly.blacksky.app/post/3n4ekyub3tk2x",
+      "author": "justbeefly.blacksky.app",
+      "context": "New Ace Attorney?! I’m being fed. Paralives, GTA 6, and this backlog of PC games. Thirteen year old me is looking like 😮",
+      "text": "That's a lot of good news in one night. If you want to catch up on the series, most of the older Ace Attorney games are already on PC.",
+      "edited": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:uhfdw5qmqrejxekfxy5b27ir/app.bsky.feed.post/3n4eoo2iuuc2z",
+      "url": "https://bsky.app/profile/ravenmercdenton.bsky.social/post/3n4eoo2iuuc2z",
+      "author": "ravenmercdenton.bsky.social",
+      "context": "Honestly with all the games out that I want to play and one game I'm excited for. It just reminds me that I'm going to need a better PC than the old piece of shit laptop I have for years now. But that's a hope and a prayer for me, considering the current PC market prices.",
+      "text": "An old laptop still goes a long way with older games. Many classics from the 90s and 2000s run fine on modest hardware, and the store page lists the minimum requirements.",
+      "edited": false
+    }
+  ]
+}
