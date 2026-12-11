@@ -1,0 +1,29 @@
+{
+  "account": "cozy",
+  "handle": "cozygame.bsky.social",
+  "platform": "bluesky",
+  "stamp": "20261211-080714",
+  "madeAt": "2026-12-11T08:11:13.692Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:atcf2v7zjsnhjzebhixggd5b/app.bsky.feed.post/3n4elag2ziv2z",
+      "url": "https://bsky.app/profile/ursopanpanda.bsky.social/post/3n4elag2ziv2z",
+      "author": "ursopanpanda.bsky.social",
+      "context": "What part of Stardew Valley trips you up the most?",
+      "text": "Keeping track of birthdays and festivals trips a lot of people up. The calendar on the town board in Pelican Town shows both, so it's worth a glance each morning.",
+      "group": "stardew",
+      "heated": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:3ooobihj4i3tv3tv5j5mu75h/app.bsky.feed.post/3n4ctpcbbbs2h",
+      "url": "https://bsky.app/profile/cynicalasian.bsky.social/post/3n4ctpcbbbs2h",
+      "author": "cynicalasian.bsky.social",
+      "context": "Parallel play is underrated fur real fur real Non verbal? Playing games? Seeing those pfps of the funny lil creatures you call on the side? Knowing your friends are there? Yeah, it's cozy",
+      "text": "Parallel play is the best. Farming games like Stardew Valley are great for it: everyone works on their own corner of the farm while you chat.",
+      "group": "askCozy",
+      "heated": false
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "account": "prices",
+  "handle": "saveandplay.com",
+  "platform": "bluesky",
+  "stamp": "20261211-080714",
+  "madeAt": "2026-12-11T08:11:13.559Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:vskh6wzgjfiiglqdspsyljnf/app.bsky.feed.post/3n4etcbdrj722",
+      "url": "https://bsky.app/profile/jitsumi.bsky.social/post/3n4etcbdrj722",
+      "author": "jitsumi.bsky.social",
+      "context": "Valve cancelled February's Steam Next Fest because Steam has too many games: over 30,000 this year, up from 21,000 last year. The next fest is planned for June, and itch.io is holding its own in February. How many did you play? #Steam #PCGaming\nvideo, no description",
+      "text": "Demos are a great way to find games before paying for them. A wishlist helps too: it keeps the ones you liked in one place so you can spot a good price later.",
+      "group": "pcGaming",
+      "heated": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:ymwuqugulo462bzbmltqzd7z/app.bsky.feed.post/3n4cxfp53222z",
+      "url": "https://bsky.app/profile/lorelyra.bsky.social/post/3n4cxfp53222z",
+      "author": "lorelyra.bsky.social",
+      "context": "i was cautiously optimistic about stage tour (new guitar hero type game) but it's looking reaaaally rough around the edges to me. anyone tried it? is it worth getting and playing over like, clone hero or yarg?",
+      "text": "Clone Hero and YARG are both free, so they make an easy baseline to compare against. If you try Stage Tour, Steam refunds work within 14 days and under 2 hours of playtime.",
+      "verify": "Проверьте, что Stage Tour продаётся в Steam (автор магазин не назвал) и что Clone Hero и YARG сейчас бесплатные.",
+      "group": "waitForSale",
+      "heated": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:epb4hz7pijegbml7rctqkelv/app.bsky.feed.post/3n4cyzkd3tc25",
+      "url": "https://bsky.app/profile/mxabye.bsky.social/post/3n4cyzkd3tc25",
+      "author": "mxabye.bsky.social",
+      "context": "Ordered some modern lightguns (Sinden) to continue making my Steam Deck a mini arcade of sorts. Looking forward to catching up on some missed out experiences. I did have a working lightgun on the PS1. But it degraded over time, and it was only really good for unlocking a weapon in Silent Hill.",
+      "text": "A Steam Deck mini arcade with real lightguns sounds like a great setup. Hope the games you missed live up to it.",
+      "group": "deck",
+      "heated": false
+    },
+    {
+      "n": 4,
+      "uri": "at://did:plc:oqqdrpnvc77f7aummurefcjc/app.bsky.feed.post/3n4czl2cmn22t",
+      "url": "https://bsky.app/profile/ohfivepro.bsky.social/post/3n4czl2cmn22t",
+      "author": "ohfivepro.bsky.social",
+      "context": "My Steam library has grown to unimaginable size. 5 games. Possibly the most computer games ever owned by an individual? Better start saving for a £60K graphics card now that I'm a serious PC gamer\nimage: My Steam library of 5 games. Mobile phone Druaga, MSX Relics, Ninja Hiyate & Time Gal HD & FFV Pixel Remaster; quotes @ohfivepro.bsky.social: Guess I'm buying 2 games today, assuming Hamster doesn't forget to release something, which seems unlikely",
+      "text": "Five games you actually want beats a backlog of five hundred. That's a solid start.",
+      "group": "practical",
+      "heated": false
+    },
+    {
+      "n": 5,
+      "uri": "at://did:plc:eampf6l63g7jaehovmsg3weo/app.bsky.feed.post/3n4d46v3yd22e",
+      "url": "https://bsky.app/profile/skyburkson.bsky.social/post/3n4d46v3yd22e",
+      "author": "skyburkson.bsky.social",
+      "context": "to name a few games falling into my backlog for 2027 that I just didn't get to but am looking forward to finally exploring: Tom the Postgirl, Forbidden Solitaire, Well Dweller, and Penguin Colony and gdamnit of course Sea of Sorrow DLC is dropping tomorrow",
+      "text": "Nice list for 2027. Wishlisting the ones you're excited about keeps them in one place, so a sale won't catch you off guard.",
+      "group": "backlog",
+      "heated": false
+    }
+  ]
+}
