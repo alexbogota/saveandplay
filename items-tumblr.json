@@ -1,9 +1,1306 @@
 {
  "account": "Honest prices",
- "generatedAt": "2026-12-10T01:18:23.513Z",
+ "generatedAt": "2026-12-11T04:11:18.117Z",
  "windowHours": 48,
- "count": 126,
+ "count": 177,
  "items": [
+  {
+   "source": "Eurogamer",
+   "domain": "eurogamer.net",
+   "title": "Injustice 3 is real and it's coming April 2027",
+   "link": "https://www.eurogamer.net/injustice-3-reveal-the-game-awards-2026",
+   "published": "2026-12-11T03:58:10.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Eurogamer",
+   "domain": "eurogamer.net",
+   "title": "Persona 6 appeared at The Game Awards 2026, but it's more a treat for the ears than for the eyes",
+   "link": "https://www.eurogamer.net/persona-6-game-awards-2026",
+   "published": "2026-12-11T03:54:10.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "'I f**kin' love Johnny Silverhand': Keanu Reeves announces new Cyberpunk anthology on Netflix",
+   "link": "https://www.pcgamer.com/movies-tv/i-f-kin-love-johnny-silverhand-keanu-reeves-announces-new-cyberpunk-anthology-on-netflix/",
+   "published": "2026-12-11T03:48:05.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Eurogamer",
+   "domain": "eurogamer.net",
+   "title": "Resident Evil Veronica gets autumn 2027 release date at The Game Awards 2026",
+   "link": "https://www.eurogamer.net/resident-evil-veronica-the-game-awards-2026",
+   "published": "2026-12-11T03:45:30.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "Judas is coming in 2027 and tracking your choices with a hand-implanted soul",
+   "link": "https://www.pcgamer.com/games/fps/judas-is-coming-in-2027-and-tracking-your-choices-with-a-hand-implanted-soul/",
+   "published": "2026-12-11T03:45:24.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Eurogamer",
+   "domain": "eurogamer.net",
+   "title": "Until Dawn 2's tropical horror makes a fresh splash with new trailer ahead of January's arrival",
+   "link": "https://www.eurogamer.net/until-dawn-2-new-trailer-game-awards-2026",
+   "published": "2026-12-11T03:43:40.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "FromSoftware announces Armored Core 6 follow-up, Prisoner's Vigil",
+   "link": "https://www.pcgamer.com/games/action/fromsoftware-announces-armored-core-6-follow-up-prisoners-vigil/",
+   "published": "2026-12-11T03:36:13.000Z",
+   "status": "topic-below-cut",
+   "storyHeadline": "FromSoftware announces Armored Core 6 follow-up, Prisoner's Vigil",
+   "score": 6
+  },
+  {
+   "source": "Eurogamer",
+   "domain": "eurogamer.net",
+   "title": "CD Projekt Red reveals another Cyberpunk TV show, Night City Stories",
+   "link": "https://www.eurogamer.net/cyberpunk-night-city-stories-reveal-cd-projekt-red-the-game-awards-2026",
+   "published": "2026-12-11T03:36:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Eurogamer",
+   "domain": "eurogamer.net",
+   "title": "Armored Core Prisoner's Vigil is FromSoftware's next single-player title, coming 2027",
+   "link": "https://www.eurogamer.net/armored-core-prisoners-vigil-fromsoftware-the-game-awards-2026",
+   "published": "2026-12-11T03:31:20.000Z",
+   "status": "topic-below-cut",
+   "storyHeadline": "FromSoftware announces Armored Core 6 follow-up, Prisoner's Vigil",
+   "score": 6
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "Resident Evil is getting a wild Animatrix-style animated anthology and new Requiem DLC",
+   "link": "https://www.pcgamer.com/games/resident-evil/resident-evil-is-getting-a-wild-animatrix-style-animated-anthology-and-new-requiem-dlc/",
+   "published": "2026-12-11T03:15:56.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "Josef Fares drops a couple F-bombs, announces It Takes Two sequel",
+   "link": "https://www.pcgamer.com/games/puzzle/josef-fares-drops-a-couple-f-bombs-announces-it-takes-two-sequel/",
+   "published": "2026-12-11T03:12:07.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Eurogamer",
+   "domain": "eurogamer.net",
+   "title": "Spyro: A Realm Beyond is an open world sequel, launches April 2027, includes 'chonky Spyro' skin for anyone that pre-orders",
+   "link": "https://www.eurogamer.net/spyro-realm-reborn-reveal-game-awards-release-date",
+   "published": "2026-12-11T02:56:10.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Eurogamer",
+   "domain": "eurogamer.net",
+   "title": "Back 4 Blood 2 officially unveiled at The Game Awards 2026",
+   "link": "https://www.eurogamer.net/back-4-blood-2-turtle-rock-reveal-the-game-awards-2026",
+   "published": "2026-12-11T02:55:40.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "Here comes a singleplayer Ready or Not spinoff where you arrest people as a plain clothes cop",
+   "link": "https://www.pcgamer.com/games/fps/here-comes-a-singleplayer-ready-or-not-spinoff-where-you-arrest-people-as-a-plain-clothes-cop/",
+   "published": "2026-12-11T02:52:08.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "Back 4 Blood 2 is a ferocious follow-up to Turtle Rock's co-op zombie FPS with big maps, bigger bosses, and custom characters",
+   "link": "https://www.pcgamer.com/games/fps/back-4-blood-2-is-a-ferocious-follow-up-to-turtle-rocks-co-op-zombie-fps-with-big-maps-bigger-bosses-and-custom-characters/",
+   "published": "2026-12-11T02:47:13.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Eurogamer",
+   "domain": "eurogamer.net",
+   "title": "Tomb Raider: Legacy of Atlantis gets a new trailer, shows off Lara Croft's newest look",
+   "link": "https://www.eurogamer.net/tomb-raider-legacy-of-atlantis-tga-trailer",
+   "published": "2026-12-11T02:47:10.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "Big Walk developer sounds off at The Game Awards: 'Free Palestine. Cancel your Game Pass subscription, boycott Xbox games'",
+   "link": "https://www.pcgamer.com/games/puzzle/big-walk-developer-sounds-off-at-the-game-awards-free-palestine-cancel-your-game-pass-subscription-boycott-xbox-games/",
+   "published": "2026-12-11T02:44:00.000Z",
+   "status": "topic-below-cut",
+   "score": 5
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "The Simpsons: Hit & Run remaster is real, not cancelled, and coming next year",
+   "link": "https://www.pcgamer.com/games/the-simpsons-hit-and-run-remaster-is-real-not-cancelled-and-coming-next-year/",
+   "published": "2026-12-11T02:32:12.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Eurogamer",
+   "domain": "eurogamer.net",
+   "title": "Lord of the Rings: Legolas game announced, from Marvel's Avengers and Tomb Raider dev Crystal Dynamics",
+   "link": "https://www.eurogamer.net/lord-of-the-rings-legolas-game-announced-crystal-dynamics",
+   "published": "2026-12-11T02:25:30.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Eurogamer",
+   "domain": "eurogamer.net",
+   "title": "Resident Evil director Shinji Mikami unveils his latest project and it's just one of three in the works at his new studio",
+   "link": "https://www.eurogamer.net/resident-evil-director-shinji-mikami-project-sanguis",
+   "published": "2026-12-11T02:12:10.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "Everyone's favorite communism-hating robot, Liberty Prime, just appeared in the teaser for Fallout Season 3",
+   "link": "https://www.pcgamer.com/games/fallout/everyones-favorite-communism-hating-robot-liberty-prime-just-appeared-in-the-teaser-for-fallout-season-3/",
+   "published": "2026-12-11T02:12:04.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Eurogamer",
+   "domain": "eurogamer.net",
+   "title": "Forza Horizon veterans' story-led racing game Clutch gets a release date",
+   "link": "https://www.eurogamer.net/clutch-release-date-tga-forza-horizon-racing-game",
+   "published": "2026-12-11T02:12:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Eurogamer",
+   "domain": "eurogamer.net",
+   "title": "FromSoftware's The Duskbloods finally gets a release date at The Game Awards 2026",
+   "link": "https://www.eurogamer.net/the-duskbloods-switch-2-release-date-the-game-awards-2026",
+   "published": "2026-12-11T02:09:30.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "One of the best Tales games ever is getting a remake 20 years later",
+   "link": "https://www.pcgamer.com/games/rpg/one-of-the-best-tales-games-ever-is-getting-a-remake-20-years-later/",
+   "published": "2026-12-11T02:09:19.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "You can play an hour of Exodus right now on Steam",
+   "link": "https://www.pcgamer.com/games/rpg/you-can-play-an-hour-of-exodus-right-now-on-steam/",
+   "published": "2026-12-11T02:09:10.000Z",
+   "status": "topic-below-cut",
+   "storyHeadline": "You can play an hour of Exodus right now on Steam",
+   "score": 6
+  },
+  {
+   "source": "Eurogamer",
+   "domain": "eurogamer.net",
+   "title": "A demo for the Mass Effect-like Exodus is available to play right now, and here's what's in it",
+   "link": "https://www.eurogamer.net/exodus-demo-released-mass-effect-sci-fi-rpg",
+   "published": "2026-12-11T02:08:30.000Z",
+   "status": "topic-below-cut",
+   "storyHeadline": "You can play an hour of Exodus right now on Steam",
+   "score": 6
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "Capcom announces a new Dead Rising, the first in 10 years",
+   "link": "https://www.pcgamer.com/games/action/dead-rising-is-finally-coming-back-after-10-years/",
+   "published": "2026-12-11T02:04:45.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Eurogamer",
+   "domain": "eurogamer.net",
+   "title": "Metro 2039 sets the scene with a dark new trailer that puts real in-game footage onto 35mm film for authenticity",
+   "link": "https://www.eurogamer.net/metro-2039-35mm-film-trailer-game-awards",
+   "published": "2026-12-11T01:52:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "Who is Aurelia Vanderhoff in The Witcher 4?",
+   "link": "https://www.pcgamer.com/games/the-witcher/witcher-4-aurelia-vanderhoff/",
+   "published": "2026-12-11T01:51:38.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "Who is Iorveth in The Witcher 4?",
+   "link": "https://www.pcgamer.com/games/the-witcher/witcher-4-iorveth/",
+   "published": "2026-12-11T01:50:09.000Z",
+   "status": "dropped",
+   "storyHeadline": "Who is Iorveth in The Witcher 4?",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "Who is Tankred in The Witcher 4?",
+   "link": "https://www.pcgamer.com/games/the-witcher/witcher-4-tankred-thyssen/",
+   "published": "2026-12-11T01:49:20.000Z",
+   "status": "dropped",
+   "storyHeadline": "Who is Iorveth in The Witcher 4?",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "Who is Zayin in The Witcher 4?",
+   "link": "https://www.pcgamer.com/games/the-witcher/witcher-4-zayin/",
+   "published": "2026-12-11T01:48:38.000Z",
+   "status": "dropped",
+   "storyHeadline": "Who is Iorveth in The Witcher 4?",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "The Witcher 4 got a new trailer at The Game Awards, revealing new characters, celebrity actors, and a returning fan favourite from The Witcher 2",
+   "link": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-got-a-new-trailer-at-the-game-awards-revealing-new-characters-celebrity-actors-and-a-returning-fan-favourite-from-the-witcher-2/",
+   "published": "2026-12-11T01:46:56.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Eurogamer",
+   "domain": "eurogamer.net",
+   "title": "Dead Rising Wreckoning gets surprise The Game Awards 2026 reveal, coming in 2028",
+   "link": "https://www.eurogamer.net/dead-rising-wreckoning-the-game-awards-2028",
+   "published": "2026-12-11T01:39:30.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "The next BioShock game, plus 'a complete ground-up remake' of the original, revealed at The Game Awards",
+   "link": "https://www.pcgamer.com/games/fps/the-next-bioshock-game-and-a-complete-ground-up-remake-of-the-original-revealed-at-the-game-awards/",
+   "published": "2026-12-11T01:37:23.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "The Witcher 3 just won its first Game Award in a decade",
+   "link": "https://www.pcgamer.com/games/the-witcher/the-witcher-3-just-won-its-first-game-award-in-over-a-decade/",
+   "published": "2026-12-11T01:33:23.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Eurogamer",
+   "domain": "eurogamer.net",
+   "title": "Move aside Keanu Reeves, megastar Lady Gaga is in The Witcher 4 - and it looks like she's the baddie",
+   "link": "https://www.eurogamer.net/lady-gaga-witcher-4-cd-projekt-red",
+   "published": "2026-12-11T01:33:10.000Z",
+   "status": "topic-below-cut",
+   "storyHeadline": "Move aside Keanu Reeves, megastar Lady Gaga is in The Witcher 4 - and it looks like she's the baddie",
+   "score": 6
+  },
+  {
+   "source": "GOG front page",
+   "domain": "gog.com",
+   "title": "Coming soon: The Witcher 4",
+   "link": "http://www.gog.com/news/coming_soon_the_witcher_4",
+   "published": "2026-12-11T01:29:11.000Z",
+   "status": "store-own-news"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "Yep, Lady frickin' Gaga is in The Witcher 4",
+   "link": "https://www.pcgamer.com/games/the-witcher/lady-gaga-the-witcher-4/",
+   "published": "2026-12-11T01:27:46.000Z",
+   "status": "topic-below-cut",
+   "storyHeadline": "Move aside Keanu Reeves, megastar Lady Gaga is in The Witcher 4 - and it looks like she's the baddie",
+   "score": 6
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "Lucia actor Manni L Perez wins Best Performance at The Game Awards, says GTA 6 is a testament to the work of 'actual artists, real people, real creatives'",
+   "link": "https://www.pcgamer.com/games/grand-theft-auto/lucia-actor-manni-l-perez-wins-best-performance-at-the-game-awards-says-gta-6-is-a-testament-to-the-work-of-actual-artists-real-people-real-creatives/",
+   "published": "2026-12-11T01:26:06.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Eurogamer",
+   "domain": "eurogamer.net",
+   "title": "The original BioShock is getting a remake, but you're going to have to wait until 2028 to dive back into Rapture",
+   "link": "https://www.eurogamer.net/bioshock-remake-game-awards-reveal-trailer",
+   "published": "2026-12-11T01:23:20.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Eurogamer",
+   "domain": "eurogamer.net",
+   "title": "Here's everything announced at The Game Awards 2026",
+   "link": "https://www.eurogamer.net/heres-everything-announced-at-the-game-awards-2026",
+   "published": "2026-12-11T01:22:00.000Z",
+   "status": "dropped",
+   "storyHeadline": "Here's everything announced at The Game Awards 2026",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Eurogamer",
+   "domain": "eurogamer.net",
+   "title": "2K's troubled new BioShock game, Memento Mori, rears its head at The Game Awards, shows a brief teaser trailer",
+   "link": "https://www.eurogamer.net/bioshock-4-game-awards-2k-reveal",
+   "published": "2026-12-11T01:21:20.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "Chants of Sennaar studio reveals its next game: A puzzle adventure where you'll ensure a city's survival, or seal its downfall",
+   "link": "https://www.pcgamer.com/games/puzzle/chants-of-sennaar-studio-reveals-its-next-game-a-puzzle-adventure-where-youll-ensure-a-citys-survival-or-seal-its-downfall/",
+   "published": "2026-12-11T01:06:25.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "Besiege Together brings 4-player co-op chaos to the hit medieval destruction simulator",
+   "link": "https://www.pcgamer.com/games/action/besiege-together-brings-4-player-co-op-chaos-to-the-hit-medieval-destruction-simulator/",
+   "published": "2026-12-11T00:36:15.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "GamerPower (PC)",
+   "domain": "gamerpower.com",
+   "title": "Dying Light: The Beast - Action Hero Essentials (Epic Games) Giveaway",
+   "link": "https://www.gamerpower.com/dying-light-the-beast-action-hero-essentials-epic-games-giveaway",
+   "published": "2026-12-11T00:35:46.000Z",
+   "status": "dropped",
+   "storyHeadline": "Dying Light: The Beast - Action Hero Essentials (Epic Games) Giveaway",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "GamerPower (PC)",
+   "domain": "gamerpower.com",
+   "title": "Dying Light - Hellraid (Epic Games) Giveaway",
+   "link": "https://www.gamerpower.com/dying-light-hellraid-epic-games-giveaway",
+   "published": "2026-12-11T00:30:20.000Z",
+   "status": "dropped",
+   "storyHeadline": "Dying Light: The Beast - Action Hero Essentials (Epic Games) Giveaway",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "The Bioshock Remasters are now Bioshock Legacy Editions, updated with 'Lore-expanding Newspaper and Journal collectibles' and some quality-of-life tweaks",
+   "link": "https://www.pcgamer.com/games/fps/the-bioshock-remasters-are-now-bioshock-legacy-editions-updated-with-lore-expanding-newspaper-and-journal-collectibles-and-some-quality-of-life-tweaks/",
+   "published": "2026-12-10T23:11:34.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Rock Paper Shotgun",
+   "domain": "rockpapershotgun.com",
+   "title": "Boomer shooter turned dungeon crawler Dungeons of DUSK sets its bloody sights on an early access release window",
+   "link": "https://www.rockpapershotgun.com/boomer-shooter-turned-dungeon-crawler-dungeons-of-dusk-sets-its-bloody-sights-on-an-early-access-release-window",
+   "published": "2026-12-10T22:52:10.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Rock Paper Shotgun",
+   "domain": "rockpapershotgun.com",
+   "title": "\"The numbers to keep Arkheron alive are achievable\": After Bonfire Studios announced the end of their debut game, they're making one last shot to keep it going",
+   "link": "https://www.rockpapershotgun.com/the-numbers-to-keep-arkheron-alive-are-achievable-after-bonfire-studios-announced-the-end-of-their-debut-game-theyre-making-one-last-shot-to-keep-it-going",
+   "published": "2026-12-10T21:39:10.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "WoW: Forever's new raid is demolishing players more than Blizzard intended: 'I think it's pretty safe to say the raids were a bit harder than we expected'",
+   "link": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-new-raid-is-demolishing-players-more-than-blizzard-intended-i-think-its-pretty-safe-to-say-the-raids-were-a-bit-harder-than-we-expected/",
+   "published": "2026-12-10T21:26:45.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "Get the world's first 'quadruple-A' game for free in the Epic Games Store's 2026 Holiday Sale",
+   "link": "https://www.pcgamer.com/games/get-the-worlds-first-quadruple-a-game-for-free-in-the-epic-games-stores-2026-holiday-sale/",
+   "published": "2026-12-10T21:26:28.000Z",
+   "status": "topic",
+   "topic": 5,
+   "score": 7
+  },
+  {
+   "source": "Rock Paper Shotgun",
+   "domain": "rockpapershotgun.com",
+   "title": "The original three BioShock games have received a suspiciously timed update that adds in new bits of collectible lore and quality of life improvements",
+   "link": "https://www.rockpapershotgun.com/the-original-three-bioshock-games-have-received-a-suspiciously-timed-update-that-adds-in-new-bits-of-collectible-lore-and-quality-of-life-improvements",
+   "published": "2026-12-10T19:57:20.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "Arkheron devs kick off a last-ditch effort to save the game after player numbers spike following closure announcement",
+   "link": "https://www.pcgamer.com/games/action/arkheron-devs-kick-off-a-last-ditch-effort-to-save-the-game-after-player-numbers-spike-following-closure-announcement/",
+   "published": "2026-12-10T19:55:01.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Indie Game Bundles",
+   "domain": "indiegamebundles.com",
+   "title": "Humble Upload VR Winter 2026 Bundle: 9 Steam Games + 2 DLCs for $18, Including The Midnight Walk and Arizona Sunshine 2",
+   "link": "https://www.indiegamebundles.com/humble-upload-vr-winter-2026-bundle/",
+   "published": "2026-12-10T19:50:30.000Z",
+   "status": "topic-below-cut",
+   "score": 7
+  },
+  {
+   "source": "gg.deals Freebies",
+   "domain": "gg.deals",
+   "title": "Steam’s latest FREE Weekend dishes out six games to try",
+   "link": "https://gg.deals/freebie/steams-latest-free-weekend-dishes-out-six-games-to-try/",
+   "published": "2026-12-10T19:49:49.000Z",
+   "status": "topic-below-cut",
+   "storyHeadline": "Steam’s latest FREE Weekend dishes out six games to try",
+   "score": 5
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "Steam’s latest FREE Weekend dishes out six games to try",
+   "link": "https://gg.deals/freebie/steams-latest-free-weekend-dishes-out-six-games-to-try/",
+   "published": "2026-12-10T19:49:49.000Z",
+   "status": "topic-below-cut",
+   "storyHeadline": "Steam’s latest FREE Weekend dishes out six games to try",
+   "score": 5
+  },
+  {
+   "source": "Indie Game Bundles",
+   "domain": "indiegamebundles.com",
+   "title": "Humble Women-Led Games Bundle: 15 Steam Games for $10",
+   "link": "https://www.indiegamebundles.com/humble-women-led-games-bundle-15-steam-games-for-10/",
+   "published": "2026-12-10T19:46:14.000Z",
+   "status": "topic-below-cut",
+   "score": 7
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "Humble's Holiday Encore brings back the Ready Play One & Two Bundle (but with one change)",
+   "link": "https://gg.deals/bundle/humbles-holiday-encore-brings-back-the-ready-play-one-two-bundle-but-with-one-change/",
+   "published": "2026-12-10T19:15:00.000Z",
+   "status": "topic-below-cut",
+   "score": 7
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "Steam’s Assassin’s Creed Sale strikes from the shadows with up to 90% off",
+   "link": "https://gg.deals/deal/steams-assassins-creed-sale-strikes-from-the-shadows-with-up-to-90-off/",
+   "published": "2026-12-10T18:59:00.000Z",
+   "status": "topic-below-cut",
+   "score": 5
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "Here's the Path of Exile 2 release time for your region",
+   "link": "https://www.pcgamer.com/games/rpg/path-of-exile-2-launch-times/",
+   "published": "2026-12-10T18:37:05.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals Freebies",
+   "domain": "gg.deals",
+   "title": "The FREE one-month Discord Nitro offer is back on the Epic Games Store for a limited time",
+   "link": "https://gg.deals/freebie/the-free-one-month-discord-nitro-offer-is-back-on-the-epic-games-store-for-a-limited-time/",
+   "published": "2026-12-10T18:20:33.000Z",
+   "status": "topic-below-cut",
+   "storyHeadline": "The FREE one-month Discord Nitro offer is back on the Epic Games Store for a limited time",
+   "score": 5
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "The FREE one-month Discord Nitro offer is back on the Epic Games Store for a limited time",
+   "link": "https://gg.deals/freebie/the-free-one-month-discord-nitro-offer-is-back-on-the-epic-games-store-for-a-limited-time/",
+   "published": "2026-12-10T18:20:33.000Z",
+   "status": "topic-below-cut",
+   "storyHeadline": "The FREE one-month Discord Nitro offer is back on the Epic Games Store for a limited time",
+   "score": 5
+  },
+  {
+   "source": "Rock Paper Shotgun",
+   "domain": "rockpapershotgun.com",
+   "title": "Rizz Dungeon: Skeleton Key to My Heart's name still makes my millenial heart cringe, but with its release date now in sight I'm still looking forward to it",
+   "link": "https://www.rockpapershotgun.com/rizz-dungeon-skeleton-key-to-my-hearts-name-still-makes-my-millenial-heart-cringe-but-with-its-release-date-now-in-sight-im-still-looking-forward-to-it",
+   "published": "2026-12-10T18:08:40.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "New Prime Gaming (Amazon Luna) FREEBIE builds things up just to knock them down",
+   "link": "https://gg.deals/subscription-news/new-prime-gaming-amazon-luna-freebie-builds-things-up-just-to-knock-them-down/",
+   "published": "2026-12-10T18:02:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "Epic's Holiday Sale packs a sackful of savings with more than 5000 titles discounted this Christmas!",
+   "link": "https://gg.deals/deal/epics-holiday-sale-offers-a-sackful-of-savings-with-more-than-5000-titles-discounted-this-christmas/",
+   "published": "2026-12-10T17:56:00.000Z",
+   "status": "topic-below-cut",
+   "score": 5
+  },
+  {
+   "source": "Rock Paper Shotgun",
+   "domain": "rockpapershotgun.com",
+   "title": "I'm enjoying my time as a Darktide Sister Novitiate, whose kit is ideal for smiting heretics and blinding teammates",
+   "link": "https://www.rockpapershotgun.com/im-enjoying-my-time-as-a-darktide-sister-novitiate-whose-kit-is-ideal-for-smiting-heretics-and-blinding-teammates",
+   "published": "2026-12-10T17:38:20.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "Control Resonant gets a free demo on Steam, plus a major update that adds photo mode and 'Story mode' difficulty",
+   "link": "https://www.pcgamer.com/games/action/control-resonant-gets-a-free-demo-on-steam-plus-a-major-update-that-adds-photo-mode-and-story-mode-difficulty/",
+   "published": "2026-12-10T17:31:50.000Z",
+   "status": "topic",
+   "topic": 2,
+   "storyHeadline": "Control Resonant gets a free demo on Steam, plus a major update that adds photo mode and 'Story mode' difficulty",
+   "score": 8
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "Rockstar chose GTA 6's location because 'Florida is a good place to give you a wide range of craziness'",
+   "link": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-chose-gta-6s-location-because-florida-is-a-good-place-to-give-you-a-wide-range-of-craziness/",
+   "published": "2026-12-10T17:23:13.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Rock Paper Shotgun",
+   "domain": "rockpapershotgun.com",
+   "title": "Warhammer 40,000: Dawn of War 4's first major patch makes getting back into multiplayer matches a lot quicker and does away with that pesky input delay problem",
+   "link": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4s-first-major-patch-makes-getting-back-into-multiplayer-matches-a-lot-quicker-and-does-away-with-that-pesky-input-delay-problem",
+   "published": "2026-12-10T17:06:30.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals Freebies",
+   "domain": "gg.deals",
+   "title": "Epic’s new mobile FREEBIE sends you on a fantasy adventure with an ill-tempered sidekick",
+   "link": "https://gg.deals/freebie/epics-new-mobile-freebie-sends-you-on-a-fantasy-adventure-with-an-ill-tempered-sidekick/",
+   "published": "2026-12-10T16:52:00.000Z",
+   "status": "dropped",
+   "storyHeadline": "Epic’s new mobile FREEBIE sends you on a fantasy adventure with an ill-tempered sidekick",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "Epic’s new mobile FREEBIE sends you on a fantasy adventure with an ill-tempered sidekick",
+   "link": "https://gg.deals/freebie/epics-new-mobile-freebie-sends-you-on-a-fantasy-adventure-with-an-ill-tempered-sidekick/",
+   "published": "2026-12-10T16:52:00.000Z",
+   "status": "dropped",
+   "storyHeadline": "Epic’s new mobile FREEBIE sends you on a fantasy adventure with an ill-tempered sidekick",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "EA Sports takes over XBOX Free Play Days this weekend with EIGHT games to try",
+   "link": "https://gg.deals/subscription-news/ea-sports-takes-over-xbox-free-play-days-this-weekend-with-eight-games-to-try/",
+   "published": "2026-12-10T16:44:00.000Z",
+   "status": "topic-below-cut",
+   "score": 5
+  },
+  {
+   "source": "Rock Paper Shotgun",
+   "domain": "rockpapershotgun.com",
+   "title": "For just $1 a year, you could reportedly pay the salary of a reinstated Nvidia boss, the very much not endangered Jensen Huang",
+   "link": "https://www.rockpapershotgun.com/for-just-1-a-year-you-could-reportedly-pay-the-salary-of-a-reinstated-nvidia-boss-the-very-much-not-endangered-jensen-huang",
+   "published": "2026-12-10T16:25:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Indie Game Bundles",
+   "domain": "indiegamebundles.com",
+   "title": "Skull and Bones Deluxe Edition is FREE on Epic Games Store",
+   "link": "https://www.indiegamebundles.com/skull-and-bones-deluxe-edition-is-free-on-epic-games-store/",
+   "published": "2026-12-10T16:20:08.000Z",
+   "status": "topic",
+   "topic": 3,
+   "storyHeadline": "Skull and Bones Deluxe Edition is FREE on Epic Games Store",
+   "score": 8
+  },
+  {
+   "source": "GamerPower (PC)",
+   "domain": "gamerpower.com",
+   "title": "Skull and Bones Deluxe Edition (Epic Games) Giveaway",
+   "link": "https://www.gamerpower.com/skull-and-bones-deluxe-edition-epic-games-giveaway",
+   "published": "2026-12-10T16:04:49.000Z",
+   "status": "topic",
+   "topic": 3,
+   "storyHeadline": "Skull and Bones Deluxe Edition is FREE on Epic Games Store",
+   "score": 8
+  },
+  {
+   "source": "gg.deals Freebies",
+   "domain": "gg.deals",
+   "title": "Epic's first mystery giveaway is even better than a AAA game",
+   "link": "https://gg.deals/freebie/epics-first-mystery-giveaway-is-even-better-than-a-aaa-game/",
+   "published": "2026-12-10T16:00:00.000Z",
+   "status": "dropped",
+   "storyHeadline": "Epic's first mystery giveaway is even better than a AAA game",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "Epic's first mystery giveaway is even better than a AAA game",
+   "link": "https://gg.deals/freebie/epics-first-mystery-giveaway-is-even-better-than-a-aaa-game/",
+   "published": "2026-12-10T16:00:00.000Z",
+   "status": "dropped",
+   "storyHeadline": "Epic's first mystery giveaway is even better than a AAA game",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Rock Paper Shotgun",
+   "domain": "rockpapershotgun.com",
+   "title": "Following Timberborn and Whiskerwood, the squirrels are getting in on the animal city-building craze with Nutopia",
+   "link": "https://www.rockpapershotgun.com/following-timberborn-and-whiskerwood-the-squirrels-are-getting-in-on-the-animal-city-building-craze-with-nutopia",
+   "published": "2026-12-10T15:53:50.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "PlayStation Studios CTO warns that ballooning game budgets are becoming 'dangerous' for the industry",
+   "link": "https://www.pcgamer.com/software/ai/playstation-studios-cto-warns-that-ballooning-game-budgets-are-becoming-dangerous-for-the-industry/",
+   "published": "2026-12-10T15:32:31.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "Pre-Christmas Sale on Steam: Grab discounted indie games from ASH Games",
+   "link": "https://gg.deals/deal/pre-christmas-sale-on-steam-grab-discounted-indie-games-from-ash-games/",
+   "published": "2026-12-10T15:31:00.000Z",
+   "status": "topic-below-cut",
+   "score": 5
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "PlayStation Wrap-Up 2026 is live, and there's a FREE PSN avatar up for grabs!",
+   "link": "https://gg.deals/gaming-news/playstation-wrap-up-2026-is-live/",
+   "published": "2026-12-10T15:25:00.000Z",
+   "status": "topic-below-cut",
+   "score": 5
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "Power Rangers: Battle for the Grid is being delisted TOMORROW! Get it while you still can (updated)",
+   "link": "https://gg.deals/gaming-news/power-rangers-battle-for-the-grid-is-being-delisted-from-all-platforms/",
+   "published": "2026-12-10T15:22:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals Freebies",
+   "domain": "gg.deals",
+   "title": "CONTROL Resonant gets a FREE Steam demo, as it goes up for GOTY at tonight's TGAs",
+   "link": "https://gg.deals/freebie/control-resonant-gets-a-free-steam-demo-as-it-goes-up-for-goty-at-tonights-tgas/",
+   "published": "2026-12-10T15:21:00.000Z",
+   "status": "topic-below-cut",
+   "storyHeadline": "CONTROL Resonant gets a FREE Steam demo, as it goes up for GOTY at tonight's TGAs",
+   "score": 5
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "CONTROL Resonant gets a FREE Steam demo, as it goes up for GOTY at tonight's TGAs",
+   "link": "https://gg.deals/freebie/control-resonant-gets-a-free-steam-demo-as-it-goes-up-for-goty-at-tonights-tgas/",
+   "published": "2026-12-10T15:21:00.000Z",
+   "status": "topic-below-cut",
+   "storyHeadline": "CONTROL Resonant gets a FREE Steam demo, as it goes up for GOTY at tonight's TGAs",
+   "score": 5
+  },
+  {
+   "source": "Rock Paper Shotgun",
+   "domain": "rockpapershotgun.com",
+   "title": "New Control Resonant demo lets you try the action-RPG's most sublimely surreal level, as its latest update adds new items and photo mode",
+   "link": "https://www.rockpapershotgun.com/new-control-resonant-demo-lets-you-try-the-action-rpgs-most-sublimely-surreal-level-as-its-latest-update-adds-new-items-and-photo-mode",
+   "published": "2026-12-10T15:18:20.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Eurogamer",
+   "domain": "eurogamer.net",
+   "title": "Control Resonant gets Steam demo alongside major update, adding a new difficulty, QSSR support on PS5, Photo Mode, and more",
+   "link": "https://www.eurogamer.net/control-resonant-update-1-5-steam-demo-ps5-qssr",
+   "published": "2026-12-10T15:18:20.000Z",
+   "status": "topic",
+   "topic": 2,
+   "storyHeadline": "Control Resonant gets a free demo on Steam, plus a major update that adds photo mode and 'Story mode' difficulty",
+   "score": 8
+  },
+  {
+   "source": "gg.deals Freebies",
+   "domain": "gg.deals",
+   "title": "007 First Light gets another FREE DLC! Enjoy 'You Only Live Once' mode & more",
+   "link": "https://gg.deals/freebie/007-first-light-gets-another-free-dlc-enjoy-you-only-live-once-mode-more/",
+   "published": "2026-12-10T14:55:00.000Z",
+   "status": "topic",
+   "topic": 4,
+   "storyHeadline": "007 First Light gets another FREE DLC! Enjoy 'You Only Live Once' mode & more",
+   "score": 8
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "007 First Light gets another FREE DLC! Enjoy 'You Only Live Once' mode & more",
+   "link": "https://gg.deals/freebie/007-first-light-gets-another-free-dlc-enjoy-you-only-live-once-mode-more/",
+   "published": "2026-12-10T14:55:00.000Z",
+   "status": "topic",
+   "topic": 4,
+   "storyHeadline": "007 First Light gets another FREE DLC! Enjoy 'You Only Live Once' mode & more",
+   "score": 8
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "Where to find the Takashiro region Treasure Hunt in Forza Horizon 6",
+   "link": "https://www.pcgamer.com/games/racing/forza-horizon-6-takashiro-treasure-hunt-location/",
+   "published": "2026-12-10T14:33:25.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Rock Paper Shotgun",
+   "domain": "rockpapershotgun.com",
+   "title": "You only live once in 007 First Light's free new DLC, cos it adds campaign permadeath alongside a roguelite challenge mode and weakness-detecting techno goggles",
+   "link": "https://www.rockpapershotgun.com/you-only-live-once-in-007-first-lights-free-new-dlc-cos-it-adds-campaign-permadeath-alongside-a-roguelite-challenge-mode-and-weakness-detecting-techno-goggles",
+   "published": "2026-12-10T14:30:00.000Z",
+   "status": "topic",
+   "topic": 4,
+   "storyHeadline": "007 First Light gets another FREE DLC! Enjoy 'You Only Live Once' mode & more",
+   "score": 8
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "The massive Fanatical Winter Sale has sensational seasonal savings waiting to be snapped up!",
+   "link": "https://gg.deals/deal/fanatical-winter-sale-2026/",
+   "published": "2026-12-10T14:12:00.000Z",
+   "status": "topic-below-cut",
+   "score": 5
+  },
+  {
+   "source": "Eurogamer",
+   "domain": "eurogamer.net",
+   "title": "CD Projekt Red reportedly developing \"AI-based tools\" to improve efficiency, but everything the player sees \"is created by people for people\"",
+   "link": "https://www.eurogamer.net/cd-projekt-red-the-witcher-4-cyberpunk-2-gen-ai-made-by-people",
+   "published": "2026-12-10T13:53:10.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals Freebies",
+   "domain": "gg.deals",
+   "title": "FREE LEGO Batman demo is out! See what it's like to be the Dark Knight",
+   "link": "https://gg.deals/freebie/free-lego-batman-demo/",
+   "published": "2026-12-10T13:40:00.000Z",
+   "status": "topic-below-cut",
+   "storyHeadline": "FREE LEGO Batman demo is out! See what it's like to be the Dark Knight",
+   "score": 5
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "FREE LEGO Batman demo is out! See what it's like to be the Dark Knight",
+   "link": "https://gg.deals/freebie/free-lego-batman-demo/",
+   "published": "2026-12-10T13:40:00.000Z",
+   "status": "topic-below-cut",
+   "storyHeadline": "FREE LEGO Batman demo is out! See what it's like to be the Dark Knight",
+   "score": 5
+  },
+  {
+   "source": "Rock Paper Shotgun",
+   "domain": "rockpapershotgun.com",
+   "title": "Beat 'em up RPG Unrivaled Under The Sun will hone your fighting skills though the pugnacious application of cooking and gardening",
+   "link": "https://www.rockpapershotgun.com/beat-em-up-rpg-unrivaled-under-the-sun-will-hone-your-fighting-skills-though-the-pugnacious-application-of-cooking-and-gardening",
+   "published": "2026-12-10T13:30:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "Illicit business sim Schedule I finally lands on Game Pass today!",
+   "link": "https://gg.deals/subscription-news/illicit-business-sim-schedule-i-finally-lands-on-game-pass-today/",
+   "published": "2026-12-10T13:13:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Rock Paper Shotgun",
+   "domain": "rockpapershotgun.com",
+   "title": "Tencent throw Ubisoft another €448 million in return for more control over Assassin's Creed, Far Cry and Rainbow Six subsidiary Vantage Studios",
+   "link": "https://www.rockpapershotgun.com/tencent-throw-ubisoft-another-448-million-in-return-for-more-control-over-assassins-creed-far-cry-and-rainbow-six-subsidiary-vantage-studios",
+   "published": "2026-12-10T13:02:50.000Z",
+   "status": "topic-below-cut",
+   "storyHeadline": "Tencent throw Ubisoft another €448 million in return for more control over Assassin's Creed, Far Cry and Rainbow Six subsidiary Vantage Studios",
+   "score": 6
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "After its demo was cancelled to avoid AI vibe coders, Drunken Goddess Reflux scores a spot on Steam's most played list with 128,399 concurrent players in just 2 days",
+   "link": "https://www.pcgamer.com/games/roguelike/after-its-demo-was-cancelled-to-avoid-ai-vibe-coders-drunken-goddess-reflux-scores-a-spot-on-steams-most-played-list-with-128-399-concurrent-players-in-just-2-days/",
+   "published": "2026-12-10T13:00:25.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Eurogamer",
+   "domain": "eurogamer.net",
+   "title": "The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything",
+   "link": "https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements",
+   "published": "2026-12-10T12:55:00.000Z",
+   "status": "dropped",
+   "storyHeadline": "Here's everything announced at The Game Awards 2026",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "Intel VP seems to confirm upcoming Nova Lake's compute tiles will use the latest 18A-P process – not long to wait now, folks",
+   "link": "https://www.pcgamer.com/hardware/processors/intel-vp-seems-to-confirm-upcoming-nova-lakes-compute-tiles-will-use-the-latest-18a-p-process-not-long-to-wait-now-folks/",
+   "published": "2026-12-10T12:40:05.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "Xbox Store's Game Awards Sale is live with discounts on acclaimed PC and Xbox games",
+   "link": "https://gg.deals/deal/xbox-store-game-awards-sale/",
+   "published": "2026-12-10T12:27:02.000Z",
+   "status": "topic-below-cut",
+   "score": 7
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "Nvidia reveals it has cut CEO Jensen Huang's salary to $1 and warns of potential risk of export fines in its SEC filings",
+   "link": "https://www.pcgamer.com/hardware/nvidia-reveals-it-has-cut-ceo-jensen-huangs-salary-to-usd1-and-warns-of-potential-risk-of-export-fines-in-its-sec-filings/",
+   "published": "2026-12-10T12:14:28.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Rock Paper Shotgun",
+   "domain": "rockpapershotgun.com",
+   "title": "Esoteric Ebb made it a parade of cool cRPGs this year, with fantasy funkiness, dangerous dice rolls and at least one shouty skull",
+   "link": "https://www.rockpapershotgun.com/esoteric-ebb-made-it-a-parade-of-cool-crpgs-this-year-with-fantasy-funkiness-dangerous-dice-rolls-and-at-least-one-shouty-skull",
+   "published": "2026-12-10T12:00:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Eurogamer",
+   "domain": "eurogamer.net",
+   "title": "Marathon player-numbers bounce back as the new PvE mode goes live in the update Symbiosis",
+   "link": "https://www.eurogamer.net/marathon-steam-numbers-boost-symbiosis-pve-update",
+   "published": "2026-12-10T11:52:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "Leaked KOTOR remake trailer has me hooting and hollering at some familiar voices",
+   "link": "https://www.pcgamer.com/games/rpg/leaked-kotor-remake-trailer-has-me-hooting-and-hollering-at-some-familiar-voices/",
+   "published": "2026-12-10T11:42:33.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "WoW: Forever players are being very normal about these pants, which are less useful if you're a morning person",
+   "link": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-players-are-being-very-normal-about-these-pants-which-are-less-useful-if-youre-a-morning-person/",
+   "published": "2026-12-10T11:36:43.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "Star Wars KOTOR Remake leaks suggest it will be revealed during The Game Awards",
+   "link": "https://gg.deals/gaming-news/star-wars-kotor-remake-leaks-suggest-it-will-be-revealed-during-the-game-awards/",
+   "published": "2026-12-10T11:36:01.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Rock Paper Shotgun",
+   "domain": "rockpapershotgun.com",
+   "title": "Twin Peaks is finally getting an official videogame with the David Lynch estate's blessing, and it's an isometric adventure set in the Black Lodge",
+   "link": "https://www.rockpapershotgun.com/twin-peaks-is-finally-getting-an-official-videogame-with-the-david-lynch-estates-blessing-and-its-an-isometric-adventure-set-in-the-black-lodge",
+   "published": "2026-12-10T11:20:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "GamesRadar deals",
+   "domain": "gamesradar.com",
+   "title": "Live tracking PS5 and PS5 Pro restocks, all the latest updates as consoles run dry",
+   "link": "https://www.gamesradar.com/live/news/ps5-and-ps5-pro-restock-live-tracker-dec-week-2/",
+   "published": "2026-12-10T11:17:32.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "Steam's Techland Publisher Sale features Dying Light for just $2.49 & more",
+   "link": "https://gg.deals/deal/steam-techland-publisher-sale-2026/",
+   "published": "2026-12-10T11:07:31.000Z",
+   "status": "topic-below-cut",
+   "score": 5
+  },
+  {
+   "source": "Eurogamer",
+   "domain": "eurogamer.net",
+   "title": "Star Wars KOTOR Remake re-reveal leaked by the Microsoft Store - screenshots, trailer and all",
+   "link": "https://www.eurogamer.net/star-wars-kotor-remake-leaked-microsoft-store-trailer-screenshots",
+   "published": "2026-12-10T11:04:20.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Rock Paper Shotgun",
+   "domain": "rockpapershotgun.com",
+   "title": "GTA 6's online mode may not arrive until summer 2027 or later, report claims, which would give Rockstar a nice window to get PC folks on board beforehand",
+   "link": "https://www.rockpapershotgun.com/gta-6s-online-mode-may-not-arrive-until-summer-2027-or-later-report-claims-which-would-give-rockstar-a-nice-window-to-get-pc-folks-on-board-beforehand",
+   "published": "2026-12-10T10:47:20.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "The Game Awards 2026 goes live today! Check the TGA start time & where to watch (updated)",
+   "link": "https://gg.deals/gaming-news/the-game-awards-2026-is-live-this-week-check-the-tga-start-time-where-to-watch/",
+   "published": "2026-12-10T10:42:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Rock Paper Shotgun",
+   "domain": "rockpapershotgun.com",
+   "title": "Star Wars: Knights of the Old Republic remake trailer and screenshots escape Geoff Keighley's tractor beam, showing off new Ebon Hawk and redesigned cast",
+   "link": "https://www.rockpapershotgun.com/star-wars-knights-of-the-old-republic-remake-trailer-and-screenshots-escape-geoff-keighleys-tractor-beam-showing-off-new-ebon-hawk-and-redesigned-cast",
+   "published": "2026-12-10T10:17:10.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "Nvidia finally launches Reflex 2 in The Finals – claims up to 74% latency reduction and hopefully more games to join soon",
+   "link": "https://www.pcgamer.com/hardware/nvidia-finally-launches-reflex-2-in-the-finals-claims-up-to-74-percent-latency-reduction-and-hopefully-more-games-to-join-soon/",
+   "published": "2026-12-10T10:00:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "Humble Upload VR Bundle Winter 2026 brings 11 VR goodies, with prices starting at $12",
+   "link": "https://gg.deals/bundle/humble-upload-vr-bundle-winter-2026/",
+   "published": "2026-12-10T09:56:29.000Z",
+   "status": "topic-below-cut",
+   "score": 7
+  },
+  {
+   "source": "Eurogamer",
+   "domain": "eurogamer.net",
+   "title": "Ubisoft to receive nearly $500m more from Tencent as it increases stake in subsidiary that controls Assassin's Creed, Rainbow Six and Far Cry",
+   "link": "https://www.eurogamer.net/tencent-ubisoft-500-million-investment-vantage-studios",
+   "published": "2026-12-10T09:33:50.000Z",
+   "status": "topic-below-cut",
+   "storyHeadline": "Tencent throw Ubisoft another €448 million in return for more control over Assassin's Creed, Far Cry and Rainbow Six subsidiary Vantage Studios",
+   "score": 6
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "Out now! Bag your Attack on Titan 3 Steam key up to 37% off & start slaying giants (updated)",
+   "link": "https://gg.deals/deal/attack-on-titan-3-deals-aot3-steam-keys/",
+   "published": "2026-12-10T09:31:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals Freebies",
+   "domain": "gg.deals",
+   "title": "Switchmas 2026 is LIVE! Claim fourth of the 11 FREE Nintendo Switch games (updated)",
+   "link": "https://gg.deals/freebie/switchmas-2026/",
+   "published": "2026-12-10T08:29:00.000Z",
+   "status": "topic-below-cut",
+   "storyHeadline": "Switchmas 2026 is LIVE! Claim fourth of the 11 FREE Nintendo Switch games (updated)",
+   "score": 5
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "Switchmas 2026 is LIVE! Claim fourth of the 11 FREE Nintendo Switch games (updated)",
+   "link": "https://gg.deals/freebie/switchmas-2026/",
+   "published": "2026-12-10T08:29:00.000Z",
+   "status": "topic-below-cut",
+   "storyHeadline": "Switchmas 2026 is LIVE! Claim fourth of the 11 FREE Nintendo Switch games (updated)",
+   "score": 5
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "Looks like Injustice 3 has leaked right before The Game Awards",
+   "link": "https://www.pcgamer.com/games/fighting/looks-like-injustice-3-has-leaked-right-before-the-game-awards/",
+   "published": "2026-12-10T05:00:46.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "When does Silksong: Sea of Sorrow release?",
+   "link": "https://www.pcgamer.com/games/action/silksong-sea-of-sorrow-release-date-launch-time/",
+   "published": "2026-12-10T03:00:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "GamerPower (PC)",
+   "domain": "gamerpower.com",
+   "title": "TTPK (Stove) Giveaway",
+   "link": "https://www.gamerpower.com/ttpk-stove-giveaway",
+   "published": "2026-12-10T02:16:57.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "The Game Awards premieres live on Thursday, here's exactly when and where to watch and what to expect",
+   "link": "https://www.pcgamer.com/gaming-industry/events-conferences/what-time-is-the-game-awards-2026/",
+   "published": "2026-12-10T02:00:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "GamerPower (PC)",
+   "domain": "gamerpower.com",
+   "title": "PInlody Midnight Gold (Epic Games) Giveaway",
+   "link": "https://www.gamerpower.com/pinlody-midnight-gold-epic-games-giveaway",
+   "published": "2026-12-10T01:59:19.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "GamerPower (PC)",
+   "domain": "gamerpower.com",
+   "title": "Wondering Heart (Epic Games) Giveaway",
+   "link": "https://www.gamerpower.com/wondering-heart-epic-games-giveaway",
+   "published": "2026-12-10T01:50:37.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "GOG front page",
+   "domain": "gog.com",
+   "title": "Release: Valor Mortis",
+   "link": "http://www.gog.com/news/release_valor_mortis",
+   "published": "2026-12-10T01:22:02.000Z",
+   "status": "store-own-news"
+  },
+  {
+   "source": "GOG front page",
+   "domain": "gog.com",
+   "title": "Release: Unusual Findings",
+   "link": "http://www.gog.com/news/release_unusual_findings",
+   "published": "2026-12-10T00:57:53.000Z",
+   "status": "store-own-news"
+  },
+  {
+   "source": "GOG front page",
+   "domain": "gog.com",
+   "title": "New games from FreeMind S.A. are here!",
+   "link": "http://www.gog.com/news/new_games_from_freemind_s_a_are_here",
+   "published": "2026-12-10T00:52:40.000Z",
+   "status": "store-own-news"
+  },
   {
    "source": "PC Gamer",
    "domain": "pcgamer.com",
@@ -55,26 +1352,6 @@
    "note": "one site, no keyword of the account, not about a game we list"
   },
   {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "Steam's Fulqrum Publisher Sale offers cult classics at deep discounts for a limited time!",
-   "link": "https://gg.deals/deal/steam-fulqrum-publisher-sale-cult-classic-discounts/",
-   "published": "2026-12-09T20:13:00.000Z",
-   "status": "topic",
-   "topic": 3,
-   "score": 7
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "Humble's Women-Led Games Grant Program Bundle gets you 15 titles for $10",
-   "link": "https://gg.deals/bundle/humble-women-led-games-grant-program-bundle/",
-   "published": "2026-12-09T19:50:00.000Z",
-   "status": "topic",
-   "topic": 4,
-   "score": 7
-  },
-  {
    "source": "PC Gamer",
    "domain": "pcgamer.com",
    "title": "How to get the Pegassi Toros in GTA 6",
@@ -115,16 +1392,6 @@
    "note": "one site, no keyword of the account, not about a game we list"
   },
   {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "Steam’s Milestone Sale warms up for Winter Fest with deals on Hot Wheels, Screamer, and more",
-   "link": "https://gg.deals/deal/steams-milestone-sale-warms-up-for-winter-fest-with-deals-on-hot-wheels-screamer-and-more/",
-   "published": "2026-12-09T19:05:15.000Z",
-   "status": "topic",
-   "topic": 5,
-   "score": 7
-  },
-  {
    "source": "Indie Game Bundles",
    "domain": "indiegamebundles.com",
    "title": "Call of Juarez: Gunslinger is FREE to keep on Steam",
@@ -132,7 +1399,7 @@
    "published": "2026-12-09T19:01:17.000Z",
    "status": "topic",
    "topic": 1,
-   "storyHeadline": "Call of Juarez: Gunslinger is FREE to keep on Steam for a limited time!",
+   "storyHeadline": "Call of Juarez: Gunslinger is FREE to keep on Steam",
    "score": 11
   },
   {
@@ -152,6 +1419,7 @@
    "link": "https://www.eurogamer.net/everything-announced-day-of-the-devs-showcase-december-2026",
    "published": "2026-12-09T18:45:00.000Z",
    "status": "dropped",
+   "storyHeadline": "Here's everything announced at The Game Awards 2026",
    "score": 3,
    "note": "one site, no keyword of the account, not about a game we list"
   },
@@ -173,18 +1441,7 @@
    "published": "2026-12-09T18:31:53.000Z",
    "status": "topic",
    "topic": 1,
-   "storyHeadline": "Call of Juarez: Gunslinger is FREE to keep on Steam for a limited time!",
-   "score": 11
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "Call of Juarez: Gunslinger is FREE to keep on Steam for a limited time!",
-   "link": "https://gg.deals/freebie/call-of-juarez-gunslinger-is-free-to-keep-on-steam-for-a-limited-time/",
-   "published": "2026-12-09T18:31:53.000Z",
-   "status": "topic",
-   "topic": 1,
-   "storyHeadline": "Call of Juarez: Gunslinger is FREE to keep on Steam for a limited time!",
+   "storyHeadline": "Call of Juarez: Gunslinger is FREE to keep on Steam",
    "score": 11
   },
   {
@@ -194,17 +1451,6 @@
    "link": "https://gg.deals/freebie/hardcore-platformer-escape-initiative-is-free-to-keep-on-steam-before-it-jumps-to-799-later-this-month/",
    "published": "2026-12-09T18:24:00.000Z",
    "status": "topic-below-cut",
-   "storyHeadline": "Hardcore platformer Escape Initiative is FREE to keep on Steam before it jumps to $7.99 this month!",
-   "score": 5
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "Hardcore platformer Escape Initiative is FREE to keep on Steam before it jumps to $7.99 this month!",
-   "link": "https://gg.deals/freebie/hardcore-platformer-escape-initiative-is-free-to-keep-on-steam-before-it-jumps-to-799-later-this-month/",
-   "published": "2026-12-09T18:24:00.000Z",
-   "status": "topic-below-cut",
-   "storyHeadline": "Hardcore platformer Escape Initiative is FREE to keep on Steam before it jumps to $7.99 this month!",
    "score": 5
   },
   {
@@ -215,17 +1461,8 @@
    "published": "2026-12-09T18:10:38.000Z",
    "status": "topic",
    "topic": 1,
-   "storyHeadline": "Call of Juarez: Gunslinger is FREE to keep on Steam for a limited time!",
+   "storyHeadline": "Call of Juarez: Gunslinger is FREE to keep on Steam",
    "score": 11
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "Today’s Humble Holiday Encore Bundle brings back a pack of very spicy visual novels",
-   "link": "https://gg.deals/bundle/todays-humble-holiday-encore-bundle-brings-back-a-pack-of-very-spicy-visual-novels/",
-   "published": "2026-12-09T17:56:45.000Z",
-   "status": "topic-below-cut",
-   "score": 7
   },
   {
    "source": "PC Gamer",
@@ -243,18 +1480,9 @@
    "title": "Here are our PS Plus Premium and Extra games for December",
    "link": "https://www.eurogamer.net/playstation-plus-december-2026-games",
    "published": "2026-12-09T17:45:40.000Z",
-   "status": "topic-below-cut",
-   "storyHeadline": "Here are our PS Plus Premium and Extra games for December",
-   "score": 6
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "Guns of Eschaton's Soulslike FPS has early discounts for players ready to brave its Wildest West!",
-   "link": "https://gg.deals/deal/guns-of-eschaton-deals/",
-   "published": "2026-12-09T17:45:00.000Z",
-   "status": "topic-below-cut",
-   "score": 5
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
   },
   {
    "source": "Rock Paper Shotgun",
@@ -265,16 +1493,6 @@
    "status": "dropped",
    "score": 3,
    "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "PS Plus Extra and Premium December 2026 lineup revealed, headlined by Astro Bot",
-   "link": "https://gg.deals/subscription-news/ps-plus-extra-and-premium-december-2026-lineup-revealed-headlined-by-astro-bot/",
-   "published": "2026-12-09T17:16:51.000Z",
-   "status": "topic-below-cut",
-   "storyHeadline": "Here are our PS Plus Premium and Extra games for December",
-   "score": 6
   },
   {
    "source": "PC Gamer",
@@ -306,43 +1524,12 @@
    "score": 5
   },
   {
-   "source": "PC Gamer",
-   "domain": "pcgamer.com",
-   "title": "Europa Universalis 5's game director says he's trying to save jobs with AI as more Paradox devs defend using Claude: 'Don't f*cking call this corporate greed'",
-   "link": "https://www.pcgamer.com/games/strategy/europa-universalis-5s-game-director-says-hes-trying-to-save-jobs-with-ai-as-more-paradox-devs-defend-using-claude-dont-f-cking-call-this-corporate-greed/",
-   "published": "2026-12-09T16:37:11.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "PC Gamer",
-   "domain": "pcgamer.com",
-   "title": "5 years, 10 months, and over 700 documents later, a lawsuit against Valve will finally be going to court for a jury trial",
-   "link": "https://www.pcgamer.com/gaming-industry/5-years-10-months-and-over-700-documents-later-a-lawsuit-against-valve-will-finally-be-going-to-court-for-a-jury-trial/",
-   "published": "2026-12-09T16:37:02.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
    "source": "gg.deals Freebies",
    "domain": "gg.deals",
    "title": "Path of Exile 2 announces a new round of FREE Twitch Drops for its full release",
    "link": "https://gg.deals/freebie/path-of-exile-2-full-release-twitch-drops/",
    "published": "2026-12-09T16:31:14.000Z",
    "status": "topic-below-cut",
-   "storyHeadline": "Path of Exile 2 announces a new round of FREE Twitch Drops for its full release",
-   "score": 5
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "Path of Exile 2 announces a new round of FREE Twitch Drops for its full release",
-   "link": "https://gg.deals/freebie/path-of-exile-2-full-release-twitch-drops/",
-   "published": "2026-12-09T16:31:14.000Z",
-   "status": "topic-below-cut",
-   "storyHeadline": "Path of Exile 2 announces a new round of FREE Twitch Drops for its full release",
    "score": 5
   },
   {
@@ -351,26 +1538,6 @@
    "title": "FREE Dave the Diver Godzilla Content Pack is back! Grab it while you can (updated)",
    "link": "https://gg.deals/freebie/free-dave-the-diver-godzilla-content-pack-is-back/",
    "published": "2026-12-09T16:31:00.000Z",
-   "status": "topic-below-cut",
-   "storyHeadline": "FREE Dave the Diver Godzilla Content Pack is back! Grab it while you can (updated)",
-   "score": 5
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "FREE Dave the Diver Godzilla Content Pack is back! Grab it while you can (updated)",
-   "link": "https://gg.deals/freebie/free-dave-the-diver-godzilla-content-pack-is-back/",
-   "published": "2026-12-09T16:31:00.000Z",
-   "status": "topic-below-cut",
-   "storyHeadline": "FREE Dave the Diver Godzilla Content Pack is back! Grab it while you can (updated)",
-   "score": 5
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "50 Steam key deals under $2 worth checking out right now",
-   "link": "https://gg.deals/wallet-friendly/50-steam-key-deals-under-2-worth-checking-out-right-now/",
-   "published": "2026-12-09T16:30:00.000Z",
    "status": "topic-below-cut",
    "score": 5
   },
@@ -381,17 +1548,6 @@
    "link": "https://gg.deals/freebie/back-thens-emotionally-impactful-narrative-puzzle-is-now-free-to-keep-forever/",
    "published": "2026-12-09T16:24:00.000Z",
    "status": "topic-below-cut",
-   "storyHeadline": "Back Then's emotionally impactful narrative puzzle is now FREE to keep forever!",
-   "score": 5
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "Back Then's emotionally impactful narrative puzzle is now FREE to keep forever!",
-   "link": "https://gg.deals/freebie/back-thens-emotionally-impactful-narrative-puzzle-is-now-free-to-keep-forever/",
-   "published": "2026-12-09T16:24:00.000Z",
-   "status": "topic-below-cut",
-   "storyHeadline": "Back Then's emotionally impactful narrative puzzle is now FREE to keep forever!",
    "score": 5
   },
   {
@@ -401,28 +1557,7 @@
    "link": "https://gg.deals/freebie/a-wonderfully-witchy-puzzle-adventure-is-free-to-keep-on-epic-games-store/",
    "published": "2026-12-09T16:00:00.000Z",
    "status": "topic-below-cut",
-   "storyHeadline": "A wonderfully witchy puzzle adventure is FREE to keep on Epic, but only until tomorrow (updated)",
    "score": 5
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "A wonderfully witchy puzzle adventure is FREE to keep on Epic, but only until tomorrow (updated)",
-   "link": "https://gg.deals/freebie/a-wonderfully-witchy-puzzle-adventure-is-free-to-keep-on-epic-games-store/",
-   "published": "2026-12-09T16:00:00.000Z",
-   "status": "topic-below-cut",
-   "storyHeadline": "A wonderfully witchy puzzle adventure is FREE to keep on Epic, but only until tomorrow (updated)",
-   "score": 5
-  },
-  {
-   "source": "PC Gamer",
-   "domain": "pcgamer.com",
-   "title": "Surprise! Fallout's cat-themed hidden object spin-off is out today as part of a larger celebration of pets in Fallout",
-   "link": "https://www.pcgamer.com/games/fallout/surprise-fallouts-cat-themed-hidden-object-spin-off-is-out-today-as-part-of-a-larger-celebration-of-pets-in-fallout/",
-   "published": "2026-12-09T16:00:00.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
   },
   {
    "source": "Rock Paper Shotgun",
@@ -450,64 +1585,7 @@
    "link": "https://gg.deals/freebie/marathon-is-free-to-play-for-a-week/",
    "published": "2026-12-09T15:36:57.000Z",
    "status": "topic-below-cut",
-   "storyHeadline": "Marathon is FREE to play for a week, and there's a whole new way to enjoy Bungie's shooter",
    "score": 7
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "Marathon is FREE to play for a week, and there's a whole new way to enjoy Bungie's shooter",
-   "link": "https://gg.deals/freebie/marathon-is-free-to-play-for-a-week/",
-   "published": "2026-12-09T15:36:57.000Z",
-   "status": "topic-below-cut",
-   "storyHeadline": "Marathon is FREE to play for a week, and there's a whole new way to enjoy Bungie's shooter",
-   "score": 7
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "Save yourself from spoilers: bag your Attack on Titan 3 deal today, ready to play at launch tomorrow!",
-   "link": "https://gg.deals/deal/attack-on-titan-3-deals-aot3-steam-keys/",
-   "published": "2026-12-09T15:21:00.000Z",
-   "status": "topic-below-cut",
-   "score": 5
-  },
-  {
-   "source": "PC Gamer",
-   "domain": "pcgamer.com",
-   "title": "'It's almost more art than science at this point': After 10 years Overwatch is still bringing us new hero abilities thanks to Team 4's huge backlog of ideas",
-   "link": "https://www.pcgamer.com/games/fps/its-almost-more-art-than-science-at-this-point-after-10-years-overwatch-is-still-bringing-us-new-hero-abilities-thanks-to-team-4s-huge-backlog-of-ideas/",
-   "published": "2026-12-09T15:08:41.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "Dying Light 2 has hit an all-time low price! Now's a good time to visit Villedor",
-   "link": "https://gg.deals/deal/dying-light-2-has-hit-an-all-time-low-price/",
-   "published": "2026-12-09T14:30:00.000Z",
-   "status": "topic-below-cut",
-   "score": 5
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "Final Stage: The Game Awards Sale is live on Nuuvem! Get top-tier titles with special discount code",
-   "link": "https://gg.deals/deal/final-stage-the-game-awards-sale-is-live-on-nuuvem/",
-   "published": "2026-12-09T14:19:00.000Z",
-   "status": "topic-below-cut",
-   "score": 7
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "Fanatical's BYO Indie Legends Bundle packs in 17 top-rated games from small-scale studios",
-   "link": "https://gg.deals/bundle/fanaticals-byo-indie-legends-bundle-packs-in-17-top-rated-games-from-small-scale-studios/",
-   "published": "2026-12-09T14:05:37.000Z",
-   "status": "topic-below-cut",
-   "score": 5
   },
   {
    "source": "Indie Game Bundles",
@@ -515,10 +1593,8 @@
    "title": "Humble Indie Metroidvania Mayhem Bundle: 7 Steam Games for $15, Including Tombwater and Islets",
    "link": "https://www.indiegamebundles.com/humble-indie-metroidvania-mayhem-bundle/",
    "published": "2026-12-09T14:03:17.000Z",
-   "status": "topic",
-   "topic": 2,
-   "storyHeadline": "Humble Indie Metroidvania Mayhem Bundle: 7 Steam Games for $15, Including Tombwater and Islets",
-   "score": 10
+   "status": "topic-below-cut",
+   "score": 7
   },
   {
    "source": "Indie Game Bundles",
@@ -541,15 +1617,6 @@
    "note": "one site, no keyword of the account, not about a game we list"
   },
   {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "Gamesplanet's Game Awards Sale lets you save on some of 2026's biggest releases",
-   "link": "https://gg.deals/deal/gamesplanets-game-awards-sale-brings-tempting-discounts-on-some-of-2026s-biggest-releases/",
-   "published": "2026-12-09T13:23:00.000Z",
-   "status": "topic-below-cut",
-   "score": 5
-  },
-  {
    "source": "Eurogamer",
    "domain": "eurogamer.net",
    "title": "$55bn later, Saudi Arabia's sovereign Public Investment Fund reportedly is closing on a deal to merge EA with its Savvy Games Group",
@@ -557,26 +1624,6 @@
    "published": "2026-12-09T13:15:30.000Z",
    "status": "topic-below-cut",
    "score": 5
-  },
-  {
-   "source": "PC Gamer",
-   "domain": "pcgamer.com",
-   "title": "Anthropic shuts AI cybersecurity barn door, horses still missing",
-   "link": "https://www.pcgamer.com/software/ai/anthropic-shuts-ai-cybersecurity-barn-door-horses-still-missing/",
-   "published": "2026-12-09T13:11:03.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "Things are getting spooky for Game Pass members as the latest Day One addition lands in libraries",
-   "link": "https://gg.deals/subscription-news/things-are-getting-spooky-for-game-pass-members-as-the-latest-day-one-addition-lands-in-libraries/",
-   "published": "2026-12-09T13:08:10.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
   },
   {
    "source": "Rock Paper Shotgun",
@@ -604,17 +1651,6 @@
    "link": "https://gg.deals/freebie/heres-how-to-claim-free-in-game-items-for-iconic-blizzard-games/",
    "published": "2026-12-09T12:11:00.000Z",
    "status": "topic-below-cut",
-   "storyHeadline": "Here's how to claim FREE in-game goodies for iconic Blizzard games",
-   "score": 5
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "Here's how to claim FREE in-game goodies for iconic Blizzard games",
-   "link": "https://gg.deals/freebie/heres-how-to-claim-free-in-game-items-for-iconic-blizzard-games/",
-   "published": "2026-12-09T12:11:00.000Z",
-   "status": "topic-below-cut",
-   "storyHeadline": "Here's how to claim FREE in-game goodies for iconic Blizzard games",
    "score": 5
   },
   {
@@ -643,26 +1679,6 @@
    "title": "It's now possible to play GTA 6 on Samsung TVs without owning a console",
    "link": "https://www.eurogamer.net/grand-theft-auto-6-samsung-tvs-xbox-cloud-gaming",
    "published": "2026-12-09T11:33:50.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "PC Gamer",
-   "domain": "pcgamer.com",
-   "title": "WoW: Forever makes one of its new systems actually worthwhile in its latest hotfix",
-   "link": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-makes-one-of-its-new-systems-actually-worthwhile-in-its-latest-hotfix/",
-   "published": "2026-12-09T11:28:40.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "PC Gamer",
-   "domain": "pcgamer.com",
-   "title": "'You thought you were just playing Solitaire': Ex-Microsoft engineer Dave Plummer explains how Windows games weren't just for fun but had real purpose",
-   "link": "https://www.pcgamer.com/software/windows/you-thought-you-were-just-playing-solitaire-ex-microsoft-engineer-dave-plummer-explains-how-windows-games-werent-just-for-fun-but-had-real-purpose/",
-   "published": "2026-12-09T11:13:59.000Z",
    "status": "dropped",
    "score": 3,
    "note": "one site, no keyword of the account, not about a game we list"
@@ -720,26 +1736,7 @@
    "link": "https://gg.deals/freebie/lenovos-free-evoland-giveaway-postponed/",
    "published": "2026-12-09T10:49:00.000Z",
    "status": "topic-below-cut",
-   "storyHeadline": "Lenovo's free Evoland giveaway has been postponed! Here's when you can claim it",
    "score": 5
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "Lenovo's free Evoland giveaway has been postponed! Here's when you can claim it",
-   "link": "https://gg.deals/freebie/lenovos-free-evoland-giveaway-postponed/",
-   "published": "2026-12-09T10:49:00.000Z",
-   "status": "topic-below-cut",
-   "storyHeadline": "Lenovo's free Evoland giveaway has been postponed! Here's when you can claim it",
-   "score": 5
-  },
-  {
-   "source": "GOG front page",
-   "domain": "gog.com",
-   "title": "Release: Rig'n'Roll: GOLD",
-   "link": "http://www.gog.com/news/release_rig_n_roll_gold",
-   "published": "2026-12-09T10:45:42.000Z",
-   "status": "store-own-news"
   },
   {
    "source": "Rock Paper Shotgun",
@@ -752,487 +1749,11 @@
    "note": "one site, no keyword of the account, not about a game we list"
   },
   {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "The Game Awards 2026 is tomorrow! Check the TGA start time & where to watch (updated)",
-   "link": "https://gg.deals/gaming-news/the-game-awards-2026-is-live-this-week-check-the-tga-start-time-where-to-watch/",
-   "published": "2026-12-09T10:28:00.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "Humble Indie Metroidvania Mayhem Bundle offers 7 thrilling adventures for just $15",
-   "link": "https://gg.deals/bundle/humble-indie-metroidvania-mayhem-bundle-offers-7-thrilling-adventures-for-just-15/",
-   "published": "2026-12-09T10:05:00.000Z",
-   "status": "topic",
-   "topic": 2,
-   "storyHeadline": "Humble Indie Metroidvania Mayhem Bundle: 7 Steam Games for $15, Including Tombwater and Islets",
-   "score": 10
-  },
-  {
    "source": "Eurogamer",
    "domain": "eurogamer.net",
    "title": "Sony's cut-off point for new PlayStation games ordering discs is reportedly less than a year away",
    "link": "https://www.eurogamer.net/sonys-cut-off-point-for-new-playstation-games-ordering-discs-is-reportedly-less-than-a-year-away",
    "published": "2026-12-09T09:31:00.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "gg.deals Freebies",
-   "domain": "gg.deals",
-   "title": "Switchmas 2026 is LIVE! Claim third of the 11 FREE Nintendo Switch games (updated)",
-   "link": "https://gg.deals/freebie/switchmas-2026/",
-   "published": "2026-12-09T08:28:00.000Z",
-   "status": "topic-below-cut",
-   "score": 5
-  },
-  {
-   "source": "PC Gamer",
-   "domain": "pcgamer.com",
-   "title": "Frank Miller, creator of Batman: The Dark Knight Returns, has died",
-   "link": "https://www.pcgamer.com/movies-tv/frank-miller-creator-of-batman-the-dark-knight-returns-has-died/",
-   "published": "2026-12-09T02:23:59.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "PC Gamer",
-   "domain": "pcgamer.com",
-   "title": "Nvidia is being sued for rehiring Jensen Huang as CEO",
-   "link": "https://www.pcgamer.com/software/ai/nvidia-is-being-sued-for-rehiring-jensen-huang-as-ceo/",
-   "published": "2026-12-08T23:51:19.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "GOG front page",
-   "domain": "gog.com",
-   "title": "Release: Theatre of War: Rearmed",
-   "link": "http://www.gog.com/news/release_theatre_of_war_rearmed",
-   "published": "2026-12-08T23:22:28.000Z",
-   "status": "store-own-news"
-  },
-  {
-   "source": "GOG front page",
-   "domain": "gog.com",
-   "title": "Release: Wartales - Expansion: Knights of Fardensa",
-   "link": "http://www.gog.com/news/release_wartales_expansion_knights_of_fardensa",
-   "published": "2026-12-08T23:20:25.000Z",
-   "status": "store-own-news"
-  },
-  {
-   "source": "PC Gamer",
-   "domain": "pcgamer.com",
-   "title": "Fresh from a Star Trek crossover, Magic: The Gathering announces multiple Star Wars sets are coming",
-   "link": "https://www.pcgamer.com/games/card-games/fresh-from-a-star-trek-crossover-magic-the-gathering-announces-multiple-star-wars-sets-are-coming/",
-   "published": "2026-12-08T23:02:17.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "Rock Paper Shotgun",
-   "domain": "rockpapershotgun.com",
-   "title": "Teardown takes a hard right away from being a heist sim with its new Rally mode update that adds in appropriately destructible racing",
-   "link": "https://www.rockpapershotgun.com/teardown-takes-a-hard-right-away-from-being-a-heist-sim-with-its-new-rally-mode-update-that-adds-in-appropriately-destructible-racing",
-   "published": "2026-12-08T22:55:00.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "PC Gamer",
-   "domain": "pcgamer.com",
-   "title": "5 months after it was cut loose by Xbox, Compulsion Games gets some good news: 'South of Midnight is coming to TV!'",
-   "link": "https://www.pcgamer.com/movies-tv/5-months-after-it-was-cut-loose-by-xbox-compulsion-games-gets-some-good-news-south-of-midnight-is-coming-to-tv/",
-   "published": "2026-12-08T22:33:13.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "PC Gamer",
-   "domain": "pcgamer.com",
-   "title": "Bungie's head of product says frustration over Destiny's fate is 'justified'",
-   "link": "https://www.pcgamer.com/games/fps/bungies-head-of-product-says-frustration-over-destinys-fate-is-justified/",
-   "published": "2026-12-08T22:19:30.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "PC Gamer",
-   "domain": "pcgamer.com",
-   "title": "Path of Exile 2's 1.0 patch notes are 36,000 words long: Here's what you need to know before launch",
-   "link": "https://www.pcgamer.com/games/rpg/path-of-exile-2s-1-0-patch-notes-are-36-000-words-long-heres-what-you-need-to-know-before-launch/",
-   "published": "2026-12-08T21:46:07.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "Rock Paper Shotgun",
-   "domain": "rockpapershotgun.com",
-   "title": "Guns of Eschaton, the occultic Western Soulslike FPS from the late art director of Half-Life 2 and Dishonored, is out now",
-   "link": "https://www.rockpapershotgun.com/guns-of-eschaton-the-occultic-western-soulslike-fps-from-the-late-art-director-of-half-life-2-and-dishonored-is-out-now",
-   "published": "2026-12-08T21:40:10.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "PC Gamer",
-   "domain": "pcgamer.com",
-   "title": "Amazon's Fallout reality show is going full Traitors, but in a Vault",
-   "link": "https://www.pcgamer.com/movies-tv/amazons-fallout-reality-show-is-going-full-traitors-but-in-a-vault/",
-   "published": "2026-12-08T19:53:42.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "Rock Paper Shotgun",
-   "domain": "rockpapershotgun.com",
-   "title": "Following Crusader Kings 3's AI controversy, devs of several other Paradox games like Stellaris, Victoria 3 and Afterworld detail how and why they're using it",
-   "link": "https://www.rockpapershotgun.com/following-crusader-king-3s-ai-controversy-devs-of-several-other-paradox-games-like-stellaris-victoria-3-and-afterworld-detail-how-and-why-theyre-using-it",
-   "published": "2026-12-08T19:11:30.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "PC Gamer",
-   "domain": "pcgamer.com",
-   "title": "Back 4 Blood 2 leaked by SteamDB beta test listing",
-   "link": "https://www.pcgamer.com/games/fps/back-4-blood-2-leaked-by-steamdb-beta-test-listing/",
-   "published": "2026-12-08T18:40:38.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "PC Gamer",
-   "domain": "pcgamer.com",
-   "title": "Valve disables Portal 2's 'Find a Friend' matchmaking, and it sure looks like a newly-discovered Source engine exploit is to blame",
-   "link": "https://www.pcgamer.com/games/puzzle/valve-disables-portal-2s-find-a-friend-matchmaking-and-it-sure-looks-like-a-newly-discovered-source-engine-exploit-is-to-blame/",
-   "published": "2026-12-08T18:37:04.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "Indie Game Bundles",
-   "domain": "indiegamebundles.com",
-   "title": "Humble CRPG Pack Holiday Encore: 9 Steam RPGs and 2 DLCs for $23, Including Rogue Trader and Pathfinder",
-   "link": "https://www.indiegamebundles.com/humble-crpg-pack-holiday-encore/",
-   "published": "2026-12-08T18:05:11.000Z",
-   "status": "topic-below-cut",
-   "score": 5
-  },
-  {
-   "source": "Rock Paper Shotgun",
-   "domain": "rockpapershotgun.com",
-   "title": "\"I don't think Telltale management believed\": How The Wolf Among Us survived false starts, sceptical execs and workplace \"madness\"",
-   "link": "https://www.rockpapershotgun.com/i-dont-think-telltale-management-believed-how-the-wolf-among-us-survived-false-starts-sceptical-execs-and-workplace-madness",
-   "published": "2026-12-08T18:00:10.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "Rock Paper Shotgun",
-   "domain": "rockpapershotgun.com",
-   "title": "RuneScape: Dragonwilds' first big update lets you live out your elven roleplay dreams with some new cosmetics and a snazzy lyre",
-   "link": "https://www.rockpapershotgun.com/runescape-dragonwilds-first-big-update-lets-you-live-out-your-elven-roleplay-dreams-with-some-new-cosmetics-and-a-snazzy-lyre",
-   "published": "2026-12-08T17:30:00.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "Rock Paper Shotgun",
-   "domain": "rockpapershotgun.com",
-   "title": "Grasshopper Manufacture has filed a new trademark for 90s mecha series Remote Control Dandy, which could be a simple renewal or a new mecha game from Suda51",
-   "link": "https://www.rockpapershotgun.com/grasshopper-manufacture-has-filed-a-new-trademark-for-90s-mecha-series-remote-control-dandy-which-could-be-a-simple-renewal-or-a-new-mecha-game-from-suda51",
-   "published": "2026-12-08T17:03:50.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "PC Gamer",
-   "domain": "pcgamer.com",
-   "title": "Warframe creative director says it'll be playable even if hardware manufacturers 'abandon the gaming consumer altogether'",
-   "link": "https://www.pcgamer.com/games/third-person-shooter/warframe-creative-director-says-itll-be-playable-even-if-hardware-manufacturers-abandon-the-gaming-consumer-altogether/",
-   "published": "2026-12-08T17:00:00.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "PC Gamer",
-   "domain": "pcgamer.com",
-   "title": "You can start earning Guild Wars 3 goodies by playing Guild Wars 2 now",
-   "link": "https://www.pcgamer.com/games/mmo/you-can-start-earning-guild-wars-3-goodies-by-playing-guild-wars-2-now/",
-   "published": "2026-12-08T17:00:00.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "PC Gamer",
-   "domain": "pcgamer.com",
-   "title": "Things not expensive enough for you yet? Samsung has just the thing, with a reported 20% hike in DRAM prices – happy holidays, everyone",
-   "link": "https://www.pcgamer.com/hardware/memory/things-not-expensive-enough-for-you-yet-samsung-has-just-the-thing-with-a-reported-20-percent-hike-in-dram-prices-happy-holidays-everyone/",
-   "published": "2026-12-08T16:31:14.000Z",
-   "status": "topic-below-cut",
-   "score": 5
-  },
-  {
-   "source": "PC Gamer",
-   "domain": "pcgamer.com",
-   "title": "Onimusha: Way of the Sword has sold 2 million copies within just 3 months, and the devs are astounded that 'so many of you are still playing'",
-   "link": "https://www.pcgamer.com/games/action/onimusha-way-of-the-sword-has-sold-2-million-copies-within-just-3-months-and-the-devs-are-astounded-that-so-many-of-you-are-still-playing/",
-   "published": "2026-12-08T16:05:05.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "Rock Paper Shotgun",
-   "domain": "rockpapershotgun.com",
-   "title": "The War Thunder forums are soon to close, which I'm sure will definitely stop classified military documents being posted on the new Discord instead",
-   "link": "https://www.rockpapershotgun.com/the-war-thunder-forums-are-soon-to-close-which-im-sure-will-definitely-stop-classified-military-documents-being-posted-on-the-new-discord-instead",
-   "published": "2026-12-08T15:49:50.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "PC Gamer",
-   "domain": "pcgamer.com",
-   "title": "Warframe's creative director is going to keep going sicko mode: 'Being decisive can sometimes be more important than making a perfect choice'",
-   "link": "https://www.pcgamer.com/games/third-person-shooter/warframes-creative-director-is-going-to-keep-going-sicko-mode-being-decisive-can-sometimes-be-more-important-than-making-a-perfect-choice/",
-   "published": "2026-12-08T15:00:00.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "PC Gamer",
-   "domain": "pcgamer.com",
-   "title": "Ex-Blizzard CCO's studio shuts down after its first game's early access: 'We're clearly much better at making games than we are at marketing them'",
-   "link": "https://www.pcgamer.com/games/action/ex-blizzard-ccos-studio-shuts-down-after-its-first-games-early-access-were-clearly-much-better-at-making-games-than-we-are-at-marketing-them/",
-   "published": "2026-12-08T14:35:39.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "Rock Paper Shotgun",
-   "domain": "rockpapershotgun.com",
-   "title": "Square Enix Collective, the company's indie publishing arm that helped launch Powerwash Simulator, is relaunching for \"content originating beyond Japan\"",
-   "link": "https://www.rockpapershotgun.com/square-enix-collective-the-companys-indie-publishing-arm-that-helped-launch-powerwash-simulator-is-relaunching-for-content-originating-beyond-japan",
-   "published": "2026-12-08T14:19:40.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "PC Gamer",
-   "domain": "pcgamer.com",
-   "title": "Aspyr's KOTOR remake purportedly shown in leaked screens and, yup, looks like KOTOR to me",
-   "link": "https://www.pcgamer.com/games/rpg/aspyrs-kotor-remake-purportedly-shown-in-leaked-screens-and-yup-looks-like-kotor-to-me/",
-   "published": "2026-12-08T14:08:42.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "PC Gamer",
-   "domain": "pcgamer.com",
-   "title": "We're finally getting a blind ability in Overwatch after a decade and some failed attempts: 'It felt right for this hero'",
-   "link": "https://www.pcgamer.com/games/fps/were-finally-getting-a-blind-ability-in-overwatch-after-a-decade-and-some-failed-attempts-it-felt-right-for-this-hero/",
-   "published": "2026-12-08T14:08:35.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "Eurogamer",
-   "domain": "eurogamer.net",
-   "title": "Why is Persona 4 Revival's nearly \"impossible\" Switch 2 version shipping three months late? Because of \"a lot of Unreal Engine features\", apparently",
-   "link": "https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal",
-   "published": "2026-12-08T13:04:40.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "Rock Paper Shotgun",
-   "domain": "rockpapershotgun.com",
-   "title": "Helldivers 2's Wings of Annihilation major update launches an Automaton armada assault with new missions, enemies and embiggened megacities",
-   "link": "https://www.rockpapershotgun.com/helldivers-2s-wings-of-annihilation-major-update-launches-an-automaton-armada-assault-with-new-missions-enemies-and-embiggened-megacities",
-   "published": "2026-12-08T13:00:00.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "PC Gamer",
-   "domain": "pcgamer.com",
-   "title": "Linus Torvalds' one-line Linux Wi-Fi driver fix means 'wireless no longer needs a manual restart when the firmware goes tits up'",
-   "link": "https://www.pcgamer.com/hardware/networking/linus-torvalds-one-line-linux-wi-fi-driver-fix-means-wireless-no-longer-needs-a-manual-restart-when-the-firmware-goes-tits-up/",
-   "published": "2026-12-08T12:45:36.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "Rock Paper Shotgun",
-   "domain": "rockpapershotgun.com",
-   "title": "Portal 2 and other multiplayer Source 1 games affected by remote code execution exploit, with Portal 2's co-op disabled entirely for now",
-   "link": "https://www.rockpapershotgun.com/portal-2-and-other-multiplayer-source-1-games-affected-by-remote-code-execution-exploit-with-portal-2s-co-op-disabled-entirely-for-now",
-   "published": "2026-12-08T12:35:20.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "PC Gamer",
-   "domain": "pcgamer.com",
-   "title": "A PSU brand has reportedly been fined by the Chinese government for faking power efficiency certificates",
-   "link": "https://www.pcgamer.com/hardware/power-supplies/a-psu-brand-has-reportedly-been-fined-by-the-chinese-government-for-faking-power-efficiency-certificates/",
-   "published": "2026-12-08T12:34:05.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "Eurogamer",
-   "domain": "eurogamer.net",
-   "title": "GTA 6's third big patch brings more autosave updates and critical mission fixes",
-   "link": "https://www.eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes",
-   "published": "2026-12-08T12:21:30.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "Eurogamer",
-   "domain": "eurogamer.net",
-   "title": "Leaked Star Wars KOTOR remake screenshots appear ahead of rumoured Game Awards reveal",
-   "link": "https://www.eurogamer.net/kotor-remake-screenshots-star-wars-rpg-saber-aspyr",
-   "published": "2026-12-08T12:19:50.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "gg.deals Freebies",
-   "domain": "gg.deals",
-   "title": "Another FREE Sims 4 Maker Drop is here! This set is truly cozy",
-   "link": "https://gg.deals/freebie/another-free-sims-4-maker-drop-is-here-this-set-is-truly-cozy/",
-   "published": "2026-12-08T12:03:54.000Z",
-   "status": "topic-below-cut",
-   "score": 5
-  },
-  {
-   "source": "Rock Paper Shotgun",
-   "domain": "rockpapershotgun.com",
-   "title": "Forza Horizon 6 kept up the series' relentless presence in the racing game podium places this year, despite some seriously swift competition",
-   "link": "https://www.rockpapershotgun.com/forza-horizon-6-kept-up-the-series-relentless-presence-in-the-racing-game-podium-places-this-year-despite-some-seriously-swift-competition",
-   "published": "2026-12-08T12:01:00.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "PC Gamer",
-   "domain": "pcgamer.com",
-   "title": "Blizzard will need to reset everyone's WoW UI after Midnight's latest update, which deleted macros, keybindings, and more for some players",
-   "link": "https://www.pcgamer.com/games/world-of-warcraft/blizzard-will-need-to-reset-everyones-wow-ui-after-midnights-latest-update-which-deleted-macros-keybindings-and-more-for-some-players/",
-   "published": "2026-12-08T11:41:53.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "Rock Paper Shotgun",
-   "domain": "rockpapershotgun.com",
-   "title": "Marvel's Iron Man Steam page reportedly sees EA disclosure that \"generative AI may have been used\" fly in, out, and back again like Tony Stark with a broken sat-nav",
-   "link": "https://www.rockpapershotgun.com/marvels-iron-man-steam-page-reportedly-sees-ea-disclosure-that-generative-ai-may-have-been-used-fly-in-out-and-back-again-like-tony-stark-with-a-broken-sat-nav",
-   "published": "2026-12-08T11:26:50.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "Eurogamer",
-   "domain": "eurogamer.net",
-   "title": "Back 4 Blood 2 appears to be real as evidence of a presumably imminent Steam closed beta appears",
-   "link": "https://www.eurogamer.net/back-4-blood-2-closed-beta-steam-leak",
-   "published": "2026-12-08T11:11:20.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "Rock Paper Shotgun",
-   "domain": "rockpapershotgun.com",
-   "title": "\"Making games is incredibly hard\": Fortnight-old arena brawler Arkheron to shut down by end of year as Bonfire Studios implodes",
-   "link": "https://www.rockpapershotgun.com/making-games-is-incredibly-hard-fortnight-old-arena-brawler-arkheron-to-shut-down-by-end-of-year-as-bonfire-studios-implodes",
-   "published": "2026-12-08T10:44:20.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "GOG front page",
-   "domain": "gog.com",
-   "title": "Release: Don't Fret",
-   "link": "http://www.gog.com/news/release_don_t_fret",
-   "published": "2026-12-08T10:21:21.000Z",
-   "status": "store-own-news"
-  },
-  {
-   "source": "Eurogamer",
-   "domain": "eurogamer.net",
-   "title": "Despite being mostly overlooked at The Game Awards, Capcom has just announced Onimusha: Way of the Sword has passed 2 million sales",
-   "link": "https://www.eurogamer.net/despite-being-mostly-overlooked-at-the-game-awards-capcom-has-just-announced-onimusha-way-of-the-sword-has-passed-2-million-sales",
-   "published": "2026-12-08T09:51:30.000Z",
-   "status": "topic-below-cut",
-   "score": 5
-  },
-  {
-   "source": "GOG front page",
-   "domain": "gog.com",
-   "title": "Release: Elements Destiny",
-   "link": "http://www.gog.com/news/release_elements_destiny",
-   "published": "2026-12-08T09:36:50.000Z",
-   "status": "store-own-news"
-  },
-  {
-   "source": "GOG front page",
-   "domain": "gog.com",
-   "title": "Release: Always With You",
-   "link": "http://www.gog.com/news/release_always_with_you",
-   "published": "2026-12-08T09:34:55.000Z",
-   "status": "store-own-news"
-  },
-  {
-   "source": "Eurogamer",
-   "domain": "eurogamer.net",
-   "title": "Portal 2 co-op has been disabled in new update, and people seem to think it's because of a dangerous new hack",
-   "link": "https://www.eurogamer.net/portal-2-co-op-disabled-source-engine-hacking-rce-exploit",
-   "published": "2026-12-08T09:20:40.000Z",
    "status": "dropped",
    "score": 3,
    "note": "one site, no keyword of the account, not about a game we list"
