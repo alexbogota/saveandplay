@@ -1,159 +1,147 @@
 # Comment candidates: retro-wide (@retrogamedeals.bsky.social)
-Made 2026-12-10T14:26Z. Searched: childhood: childhood game | childhood: game from my childhood | childhood: childhood favorite game | childhood: games from my childhood | childhood: first video game | classicPC: dos game | classicPC: classic pc game | classicPC: old pc games | classicPC: dos games | classicPC: classic pc games | holdUp: old games hold up | holdUp: aged well game | holdUp: still worth playing old game | gogOld: good old games | gogOld: gog old games | gogOld: old games modern pc | nostalgia: nostalgia video game | nostalgia: nostalgic game | nostalgia: favorite retro game | askRetro: old game recommend | askRetro: retro game recommendations | askRetro: old games recommend | askRetro: retro games recommend | askRetro: best retro games | retroBuying: gog classic | retroBuying: old game on sale | retroBuying: classic game sale | retroBuying: retro game steam | retroBuying: old pc game worth buying | retroPlaying: replaying old game | retroPlaying: replaying classic game | retroPlaying: playing old game | retroPlaying: childhood game pc | retroPlaying: old game nostalgia pc | retroAsk: best dos games | retroAsk: best old pc games | retroAsk: old game recommend pc | retroAsk: games like diablo | retroAsk: games like age of empires | retroTalk: old school pc | retroTalk: 90s pc games | retroTalk: 2000s pc games | retroTalk: pc gaming memories | retroTalk: first pc game | retroFeed: feed.
-Posts below: 40 + 2 heated. Dropped in this run: skip word 85, not about games 116, replies are limited 9, already shown 14, bot, shop or studio 40, other language (text) 25, promo (link and hashtags) 3, too short 11, adult or graphic label 2, already answered 2, not a question 21, other language 34, too many hashtags 3.
+Made 2026-12-11T08:10Z. Searched: childhood: played this as a kid game | childhood: first pc game | childhood: childhood game | childhood: game from my childhood | childhood: childhood favorite game | classicPC: old pc game | classicPC: retro pc gaming | classicPC: dos game | classicPC: classic pc game | classicPC: old pc games | holdUp: old games hold up | holdUp: aged well game | holdUp: still worth playing old game | gogOld: good old games | gogOld: gog old games | gogOld: old games modern pc | nostalgia: nostalgia video game | nostalgia: nostalgic game | nostalgia: favorite retro game | askRetro: best old games | askRetro: old game recommend | askRetro: retro game recommendations | askRetro: old games recommend | askRetro: retro games recommend | retroBuying: gog classic | retroBuying: old game on sale | retroBuying: classic game sale | retroBuying: retro game steam | retroBuying: old pc game worth buying | retroPlaying: replaying old game | retroPlaying: replaying classic game | retroPlaying: playing old game | retroPlaying: childhood game pc | retroPlaying: old game nostalgia pc | retroAsk: best dos games | retroAsk: best old pc games | retroAsk: old game recommend pc | retroAsk: games like diablo | retroAsk: games like age of empires | retroTalk: old school pc | retroTalk: 90s pc games | retroTalk: 2000s pc games | retroTalk: pc gaming memories | retroTalk: first pc game | retroFeed: feed.
+Posts below: 40 + 1 heated. Dropped in this run: replies are limited 17, skip word 86, not about games 219, bot, shop or studio 52, adult or graphic label 4, promo (link and hashtags) 5, other language (text) 17, too short 11, already shown 3, empty 2, low score 1, not a question 30, other language 23, too many hashtags 3, earlier finds: low score 2.
 
 ## Posts
-1. @xuxu.rocks (kkkkkk a para ne) · 2h · likes 1 · replies 0 · classicPC
-   https://bsky.app/profile/xuxu.rocks/post/3n4cvvexwic2h
-   Bommm dia gamers! Hoje é dia do The Game Awards, o "oscar" dos games
-2. @gamesthatwerent.com (Games That Weren't) · 5h · likes 18 · replies 1 · classicPC
-   https://bsky.app/profile/gamesthatwerent.com/post/3n4cljt2a3c27
-   Pac-Man, Space Invaders, Arkanoid and Galaga, alongside some rather bizarre "Baby" versions! We recovered the long-lost PC edition of Classic & Baby Arcadia, bringing back a wonderfully peculiar collection of arcade-inspired games. GTW Highlight 19/45
-   [video, no description]
-3. @rpgtowns.bsky.social (RPG towns) · 6m · likes 1 · replies 1 · nostalgia
-   https://bsky.app/profile/rpgtowns.bsky.social/post/3n4d36cv4rs22
-   I watch them for nostalgic reasons. Reminds me of holiday tv concerts and ofc of game magazines because they all glazed e3.
-   [image: Новогодняя ночь на первом]
-4. @candle340.bsky.social (Michael Mazzaferri) · 1h · likes 0 · replies 0 · childhood
-   https://bsky.app/profile/candle340.bsky.social/post/3n4cwnosofc2i
-   Just saw the trailer for Sonic 4, and I am HERE for it. While not the first in the series I played (Sonic 1 was my first-ever video game), Sonic CD is the one I have the most nostalgia for. If they don't play Sonic Boom during the end credits, we RIOT!
-5. @arturscukurs.bsky.social (Artūrs Cukurs) · 3h · likes 14 · replies 1 · question · retroFeed
-   https://bsky.app/profile/arturscukurs.bsky.social/post/3n4ct33aqec2e
-   Par tiem 2 dzimumiem, kā tāds sūds vispār var nonākt parlamenta dienaskārtībā? Ko vēl ierakstīt Satversmē? Ka Latvijā ir četri gadalaiki? Ka latviešiem ir 5 pirksti gan kājām, gan rokām? Ka nēģi nav zivis? Ka ikvienam ir tiesības neatklāt savas sēņu vietas? Ka zirneklis nes laimi
-6. @hexmaniacwingy.bsky.social (LⱯuren) · 4h · likes 1 · replies 0 · retroBuying
-   https://bsky.app/profile/hexmaniacwingy.bsky.social/post/3n4cp4pu7qk2n
-   Ok correction there is a capsule monster game in the early days collection store.steampowered.com/app/3013550/...
-   [link card: Yu-Gi-Oh! EARLY DAYS COLLECTION on Steam]
-7. @netmassimo.mastodon.social.ap.brid.gy (Massimo Luciani) · 5h · likes 0 · replies 0 · classicPC
-   https://bsky.app/profile/netmassimo.mastodon.social.ap.brid.gy/post/3n4clcorjolf2
-   #VideoGames 33 years ago, id Software made ​​available the MS-DOS computer game “Doom” english.netmassimo.com/2013/12/10/d…
-   [link card: Doom was launched 20 years ago]
-8. @snow-the-bear.bsky.social (Snow the Bear) · 12h · likes 3 · replies 1 · childhood
-   https://bsky.app/profile/snow-the-bear.bsky.social/post/3n4bu46j6bc2s
-   Honestly, 20's, 30's and 40's kind of all felt the same. It was only the last few years I've started to notice. Seeing announcements for 40th anniversaries for games and shows from my childhood is always shocking.
-9. @endesu.bsky.social (Endesu) · 13h · likes 1 · replies 0 · childhood
-   https://bsky.app/profile/endesu.bsky.social/post/3n4bp3olmps2i
-   299. Sniper Killer. Steam. Another hit from BEP & HH: blood-soaked clashing perspective thriller setting titular SK against struggling detective, w/surprising twists along the way. Finale still lingers in my mind; frustrating but tune ultimately pushes you until you get it done.
-   [4 images: SNIPER KILLER New Game Chapters Bonus Missions Options Quit / Detective Comardy: I see... well this was all very productive and helpful, I guess I'll just fuck right off then. / SNIPER KILLER Created by Jordan King Henry Hoare Presented By Torture Star Video Produced By Ben Cocuzza Sound Design James Post Original Soundtrack By Clement…]
-10. @wiredwizard42.bsky.social (Wiredwizard42) · 13h · likes 4 · replies 0 · classicPC
-   https://bsky.app/profile/wiredwizard42.bsky.social/post/3n4bol65ric27
-   My first pc was an IBM 5150 running DOS 1.0. Played a lot of text only games on that thing...
-11. @flolake.bsky.social (@FloLake™️) · 14h · likes 0 · replies 0 · question · retroPlaying
-   https://bsky.app/profile/flolake.bsky.social/post/3n4bo6cwbxs2q
-   www.ms.now/news/house-s... . What’s to stop or slow Mr. Balloon Pants from getting one of his kin or buddies from playing the same old game & draw up a pre-pardon, just for shitz & giggles? In other words, more bullshit from #BLOATUS.
-   [link card: House passes bill banning lawmakers and the president from buying stocks]
-12. @drvoltron.bsky.social (Dr V) · 15h · likes 0 · replies 0 · question · childhood
-   https://bsky.app/profile/drvoltron.bsky.social/post/3n4bjhmd64s26
-   im being so serious when i ask who the fuck is working on Aram Mayhem and HOW the fuck are they all so bad at their jobs? first iteration was great with some glaring outliers. 2nd iteration was the least fun ive ever had playing a video game. 3rd iteration is a genuine crime agai
-13. @zackzwiezen.com (Zack Zwiezen) · 15h · likes 7 · replies 3 · question · childhood
-   https://bsky.app/profile/zackzwiezen.com/post/3n4bi6kjbck2j
-   Hey, just in case I missed something this year: What are some of the best video game shooters (first-person, third-person, whatever) of 2026?! Ones I already know about: Marathon, Splatoon Raiders, Gears Eday, Derelikt, Boltgun 2, Wardogs, Agent 64, Twisted Tower, Better Than Dea
-   [4 images, no description]
-14. @mulled-thoughts.bsky.social (🌻chelsea🌻) · 18h · likes 0 · replies 1 · question · classicPC
-   https://bsky.app/profile/mulled-thoughts.bsky.social/post/3n4b7rewlqc2c
-   I just learned that the incredible surrealist masterpiece, Twin Peaks, is getting its own video game adaptation, and hype just isn’t the word, you guys. 💖🔥 And while there is a high chance that it could suck, I’m just happy this show getting any love in the gaming scene at all,
-   [link card: Twin Peaks: The Game announced for PS5, Xbox Series, Switch 2, and PC]
-15. @unknowngaruda.bsky.social (Garuda) · 19h · likes 1 · replies 1 · classicPC
-   https://bsky.app/profile/unknowngaruda.bsky.social/post/3n4b2qlb3rc25
-   one of my favorite parts about old PC games is the weird ass problems they have
-16. @agp.transgender.quest (Charlie Kirk Burguer Tão Sloppy Que Já V) · 20h · likes 5 · replies 0 · classicPC
-   https://bsky.app/profile/agp.transgender.quest/post/3n4aztvfdbs2s
-   disco elysium o trendsetter mais pauzudo da historia dos games
-   [quotes @wario64.bsky.social: Twin Peaks game announced from Observer Interactive, takes place between seasons 2 and 3, features full cast of the TV show]
-17. @asteriondeltoro.bsky.social (Asterion Del Toro) · 20h · likes 0 · replies 0 · question · retroTalk
-   https://bsky.app/profile/asteriondeltoro.bsky.social/post/3n4ayvfjgcs2b
-   It was 1996, and the critics were snobby or outright hostile to casual games. Quickly-made PC games like You Don't Know Jack or Deer Hunter were dominating sales charts. Some feared a shovelware apocalypse a la '84. (Others were edgy 90s kids in their sneering, fun-hating grimdar
-18. @tedrick85.bsky.social (tedrick85) · 21h · likes 0 · replies 0 · question · retroFeed
-   https://bsky.app/profile/tedrick85.bsky.social/post/3n4avrtro4k2u
-   Hey, what's up everyone? 🙂 On this week's episode of Retro Wednesday on my YT channel, I will be playing Rollerball on the NES for the very first time! This pinball game was made in 1988 by HAL Laboratory, the same company who gave us the Kirby franchise! I hope you enjoy and ha
+1. @carodjah.bsky.social (synergize your backwards overflow) · 1h · likes 1 · replies 1 · question · classicPC
+   https://bsky.app/profile/carodjah.bsky.social/post/3n4esgpe5tp3j
+   Wonder what mine had. It was used, given to grandma by a coworker at the care home. DOS, took floppies, and the ones it came with were Win, Lose, or Draw, and Hollywood Squares (there was a third game but don’t remember it).
+2. @justbeefly.blacksky.app (BeeFly🐝🐝🐝) · 4h · likes 1 · replies 0 · question · classicPC
+   https://bsky.app/profile/justbeefly.blacksky.app/post/3n4ekyub3tk2x
+   New Ace Attorney?! I’m being fed. Paralives, GTA 6, and this backlog of PC games. Thirteen year old me is looking like 😮
+3. @notthattomgreen.bsky.social (Tom.) · 5h · likes 17 · replies 0 · question · classicPC
+   https://bsky.app/profile/notthattomgreen.bsky.social/post/3n4ege7eibc2x
+   Have they played the trailer for the LA Law MS-DOS game remaster for PS5 at The Game Awards yet?
+4. @galaxieflora.bsky.social (Galaxieflora) · 2h · likes 0 · replies 1 · question · childhood
+   https://bsky.app/profile/galaxieflora.bsky.social/post/3n4eron77uc2x
+   Texted my sister the game was getting a remake (this is one of our childhood games) only to crush her dreams by telling her she'll need an XBox Series X/S, Switch 2 or PS5 to play it lol. (Yes I know it's on PC too but we prefer console gaming and we don't have a gaming PC anyway
+5. @ravenmercdenton.bsky.social (DeltaFlightDenton) · 2h · likes 0 · replies 0 · question · classicPC
+   https://bsky.app/profile/ravenmercdenton.bsky.social/post/3n4eoo2iuuc2z
+   Honestly with all the games out that I want to play and one game I'm excited for. It just reminds me that I'm going to need a better PC than the old piece of shit laptop I have for years now. But that's a hope and a prayer for me, considering the current PC market prices.
+6. @civildisorder.bsky.social (Civil Disorder) · 4h · likes 1 · replies 1 · question · nostalgia
+   https://bsky.app/profile/civildisorder.bsky.social/post/3n4ek5xov6k2e
+   Hey Ocarina of Time Remake fans. Can we talk for a second? Just, make an honest assessment of what that game did for original OoT. Now make an honest assessment of gameplay strides GTA6 made over 5. Come on guys. It's okay to have nostalgic love, but rein it in. Zelda is tied my 
+7. @gamerminimap.bsky.social (Gamer Minimap) · 4h · likes 0 · replies 0 · question · childhood
+   https://bsky.app/profile/gamerminimap.bsky.social/post/3n4ehy7vqjg2n
+   Which would you rather see first: the Black Lodge or the town? Want more? Full story: https://gamerminimap.com/en/twin-peaks-the-game/news/twin-peaks-the-game-announced-consoles-pc/ #TwinPeaks #gaming
+   [link card: Twin Peaks: The Game brings Agent Cooper to consoles, PC | GamerMinimap]
+8. @darianotter.bsky.social (Darian Otter) · 5h · likes 0 · replies 0 · question · classicPC
+   https://bsky.app/profile/darianotter.bsky.social/post/3n4ehjyltak2m
+   Freind: "What person game are we on, 5? We have 5 right so it'll be 6? or do we have 6 and it'll be 7?" Me: "Porque no los dos?" Freind: "...no..."
+9. @beepbeepster.bsky.social (Daz) · 5h · likes 9 · replies 0 · question · nostalgia
+   https://bsky.app/profile/beepbeepster.bsky.social/post/3n4ef6o3mts2n
+   Ad: Remember nostalgia? Video game trailer literally the next second: Remember when we were kids…?
+10. @glitchxcity.bsky.social (Glitch) · 7h · likes 21 · replies 0 · question · classicPC
+   https://bsky.app/profile/glitchxcity.bsky.social/post/3n4e6luujgc22
+   Sabotage Studios coming out with ANOTHER game most likely taking place in The Messenger/Sea of Stars Universe? Ovates of the Wheel is giving N64 and old school PC game vibes. SIGN. ME. UP.
+11. @efritz.bsky.social (Evan Fritz) · 9h · likes 1 · replies 1 · question · childhood
+   https://bsky.app/profile/efritz.bsky.social/post/3n4dxqzr3rs2e
+   Is it weird that I don't get excited about remakes of video games from my childhood? I mean, yeah, the graphics are better, but like, those blocky visuals were the foundation upon what those childhood memories were built on. It wouldn't be the same game without them.
+12. @checkpointretro.bsky.social (Checkpoint Retro) · 14h · likes 2 · replies 2 · question · askRetro
+   https://bsky.app/profile/checkpointretro.bsky.social/post/3n4dhh5oyc62f
+   The best retro gaming gift might be the thing that gets an old console out of the closet. A wireless pad can put an SNES back within reach of the couch. A scaler can make a modern TV part of the setup again. #CheckpointRetro #RetroGaming #ClassicGaming 1/2
+   [4 images: Give their old games another turn. Start with the way they already play. AI illustration • from the original article / Bring the SNES back to the couch. A 2.4 GHz controller for the original SNES or Super Famicom removes the cable across the room. Check that the gift includes t… / Make room for a modern TV. An external scaler can connect analogue consoles to an HDMI display. Match its inputs to the recipient's existing cables and include… / Buy for the way they play. For someone who plays on the move, a handheld can make more sense than a console accessory. Check the games they want and the comple…]
+13. @mondaymoon.bsky.social (Monday Moon!) · 18h · likes 2 · replies 0 · question · childhood
+   https://bsky.app/profile/mondaymoon.bsky.social/post/3n4d3pcqzlk2t
+   Happy Thursday! I hope it’s comfy! Today’s reminder is to do something kid you would have loved! Can you draw with sidewalk chalk or play your favorite childhood video game or just sing silly songs? Because it’s always worth connecting with our child selves and it's fun! Yeah!
+14. @spacedog500.bsky.social (SpaceDog) · 2h · likes 0 · replies 1 · question · gogOld
+   https://bsky.app/profile/spacedog500.bsky.social/post/3n4ertmordk2a
+   I never played any of legend of spyro games, but from what I heard the 3th game was pretty good and had lots of fans? It is a odd choice tho to make a TLoS esk game after the last one was a remake of the old games, which are very different. I'm still excited tho.
+15. @rachaelt.bsky.social (Rachael) · 6h · likes 20 · replies 0 · question · retroAsk
+   https://bsky.app/profile/rachaelt.bsky.social/post/3n4edaranzs25
+   I only play girlie video games like Diablo III and GTA
+16. @androidparanoide.bsky.social (Alquimista do Vacilo) · 6h · likes 0 · replies 0 · question · classicPC
+   https://bsky.app/profile/androidparanoide.bsky.social/post/3n4eb6vkpjk2i
+   Sentei só agora no pc, o que teve de bom no oscar dos games?
+   [link card: Josef Fares' Iconic 'F*** The Oscars' at The Game Awards]
+17. @driftkaiser.bsky.social (Drift Kaiser) · 10h · likes 0 · replies 1 · question · childhood
+   https://bsky.app/profile/driftkaiser.bsky.social/post/3n4dvisn3yc2a
+   That's cute. Disc: Physical licence of a game covered by First Sale Doctrine. Remember EULA. ❌ PC: Monopoly under Steam, Digital Licenses, Game Delisting, DRM and kernel level anti cheat engine to combat pirating and cheating/hacking ❌ PS Digital: Digital Licences, game delisting
+18. @laurenredhead.bsky.social (Lauren Redhead ☮️) · 15m · likes 1 · replies 0 · classicPC
+   https://bsky.app/profile/laurenredhead.bsky.social/post/3n4ew3lp5uc25
+   You can still play Bert: dosgames.com/game/bert-an...
+   [link card: Bert and the Snake: Free DOS game play online & download | DOSGames.com]
+19. @spoonshiro.com (spoonshiro) · 1h · likes 1 · replies 1 · classicPC
+   https://bsky.app/profile/spoonshiro.com/post/3n4erxtidjc2m
+   That really did just become the era of "Here's a dumbed down version of a classic PC game" and everyone praising it as genius because they were console fanboys who never played anything like it before Mass Effect, Dead Space, Halo, Dragon Age, Bioshock, Dishonored...
+20. @borodda.bsky.social (borodda) · 3h · likes 5 · replies 0 · classicPC
+   https://bsky.app/profile/borodda.bsky.social/post/3n4enmiad2k2f
+   So my first introduction to RAM was playing Wing Commander 1 on my family’s IBM 386+ DOS machine. The game required 600kb to run but with no in cockpit animations . I learned to edit the config.sys and autoexec.bat system files to spoof the game to believe I had more RAM than I d
+   [image: Image of cockpit from Wing Commander 1]
+21. @jdubswokeaf.bsky.social (JDubs) · 3h · likes 1 · replies 1 · classicPC
+   https://bsky.app/profile/jdubswokeaf.bsky.social/post/3n4empfvlxs2v
+   Im a GenXer & played old school games but I don’t play the newer games. My son & brother are into games. My brother help create a pc game called Funnel Runners.
+22. @maximummary.bsky.social (Maximum Mary) · 4h · likes 4 · replies 2 · classicPC
+   https://bsky.app/profile/maximummary.bsky.social/post/3n4ekic5uls2w
+   Bought a luggable, suitcase sized, PC they were getting rid of at work. Two 5 1/4” floppy drives. One had the MS-DOS that ran the thing, the other held the files you were working on. There was a dance of swapping disks in and out to run WordPerfect (pour one out) or a game.
+   [quotes @dustin.nz: bwhahahah]
+23. @randyorlando.bsky.social (Randy Orlando) · 4h · likes 1 · replies 0 · classicPC
+   https://bsky.app/profile/randyorlando.bsky.social/post/3n4ejwycnzc2n
+   Ohh, I see! For me, I’ve been getting into arcade rhythm games and I somehow got too hooked to it I’ve been yearning to get my dose of old school PC games but I’m not paying Gamehouse or Playfirst for that LOL
+24. @xmrnuttyx.bsky.social (xMRNUTTYx) · 4h · likes 2 · replies 1 · classicPC
+   https://bsky.app/profile/xmrnuttyx.bsky.social/post/3n4eiaz7gb22d
+   I had to read a DOS manual on how to create boot disks to reallocate the 4MB RAM to play SIMCITY 2000 and the worst fucking Star Trek game, and also talk to my therapist, Dr. Sbaitso.
+   [quotes @dustin.nz: bwhahahah]
+25. @djregular.tech (Ronald AKA DJ Regularity) · 4h · likes 2 · replies 0 · childhood
+   https://bsky.app/profile/djregular.tech/post/3n4ehxx3las2n
+   Finally my time to shine in the Resident Evil remake renaissance. Code Veronica was my first RE game on a console I actually owned. (I did play RE 2's PC port, though.)
+26. @birdrun.bsky.social · 5h · likes 1 · replies 0 · classicPC
+   https://bsky.app/profile/birdrun.bsky.social/post/3n4ef4chpds25
+   There's a really cool disassembly project for this that has very in depth documentation on how everything works. I read from it quite heavily in the DOS game jam I was just in
+27. @daveasini.bsky.social (Ian D) · 11h · likes 0 · replies 0 · question · gogOld
+   https://bsky.app/profile/daveasini.bsky.social/post/3n4drr3jx2s2t
+   Leicester City v Sheffield Wednesday Wow, grim old game! 0-0 good for #OUFC I guess? Going to defect to watch some Euro games...
+28. @tayaerindra.bsky.social (Tail (Taya) Erindra) · 3m · likes 0 · replies 0 · classicPC
+   https://bsky.app/profile/tayaerindra.bsky.social/post/3n4ewqch64c2j
+   Hell yea!! I still wish they out the old games on pc xD
+29. @laurenredhead.bsky.social (Lauren Redhead ☮️) · 16m · likes 0 · replies 1 · classicPC
+   https://bsky.app/profile/laurenredhead.bsky.social/post/3n4evz2rhqk25
+   I think mine was less! Late 80s laptop (reject from my Dad’s work) that ran on a DOS disc. Everything on floppy. Could only do basic word processing and an excellent game called Bert and the Snake
+   [quotes @dustin.nz: bwhahahah]
+30. @michaelhart.bsky.social (Michael H Art) · 36m · likes 9 · replies 1 · nostalgia
+   https://bsky.app/profile/michaelhart.bsky.social/post/3n4euw4ncvk2y
+   Mmmmm... Nostalgic Video Game Remakes (Drools) #simpsonshitandrun
+   [image: Homer Simpson holding a doughnut in one hand and a copy of simpsons hit and run for the gamecube with a cartoonish bite taken out of it in the other]
+31. @shadowbutterfly214.bsky.social (ShadowButterfly 2.1.4) · 52m · likes 0 · replies 0 · childhood
+   https://bsky.app/profile/shadowbutterfly214.bsky.social/post/3n4etzxncus2j
+   I cannot believe it! It’s finally happening at long last! My number one dream video game has officially come true! The second I saw the wasp camera, was the second that dream of mine became reality. I’m very happy and crying tears of joy from a piece of my childhood that’ll alway
    [image, no description]
-19. @matchateauwu.blacksky.app (Matcha ☭ 🇵🇸) · 21h · likes 6 · replies 0 · classicPC
-   https://bsky.app/profile/matchateauwu.blacksky.app/post/3n4avroxnfs2n
-   he last worked on a game for fucking DOS, his comprehension of modern gaming is essentially "line go up"
-20. @videogamesnewyork.bsky.social (Videogamesnewyork) · 21h · likes 0 · replies 0 · question · retroFeed
-   https://bsky.app/profile/videogamesnewyork.bsky.social/post/3n4atu26xew2z
-   Looking for a gift that'll bring back some childhood memories? Or perhaps you're curious about what gaming was like before the internet? Take a trip down memory lane with our NES selection, featuring one of the most iconic systems in gaming history! Stop by and explore our retro 
+32. @wonkyjonty.bsky.social (🧎‍♂️ 🙇 Slave to 🐈) · 2h · likes 0 · replies 0 · classicPC
+   https://bsky.app/profile/wonkyjonty.bsky.social/post/3n4epjeriss27
+   I first played with a Sinclair Spectrum using DOS and loading from a cassette tape. Then I bought a used ICL CL386S in 1986, running Win 3.1 with a maximum RAM of 16kb. It was a sweet little thing inside a metal carcass and one mini floppy drive. I could play Monkey Island on it 
    [image, no description]
-21. @wildweasel486.bsky.social (Weasel ⛳🏌️) · 22h · likes 4 · replies 1 · classicPC
-   https://bsky.app/profile/wildweasel486.bsky.social/post/3n4atej3uus2e
-   the other was a mid 90s DOS RPG, set in some alternate WW2, with a very unusual character creation quiz. Among other things, this game asks you what game you feel you are the best at, and offers a full color catalog to pick from, many never released outside Japan. I chose Pebble 
-22. @sapphichazard.bsky.social (Sapphic Hazard) · 22h · likes 30 · replies 1 · classicPC
-   https://bsky.app/profile/sapphichazard.bsky.social/post/3n4as7i67nc2c
-   I've been avoiding the trailers for this, and am still doing so, but I am *very* psyched for it. Neuromancer, and, more, Burning Chrome were formative works as a kid for me (not the least due to the excellent Neuromancer CGA DOS game, even its aesthetic may not survive here). :)
-23. @gamerbait.bsky.social (GamerBait) · 22h · likes 3 · replies 0 · childhood
-   https://bsky.app/profile/gamerbait.bsky.social/post/3n4arul6hfr2i
-   Hard Drivin' was the first time I ever saw 3D polygon graphics, and the first time a video game made me motion sick. I loved it anyway. Atari's 1989 cabinet had a clutch you could stall, a stunt track with a full loop, and an instant replay of every crash. #RetroGaming
-   [4 images, no description]
-24. @1upmendez.bsky.social (JM Mendez / 1UP Vault 🎄🎅🏻) · 23h · likes 5 · replies 0 · childhood
-   https://bsky.app/profile/1upmendez.bsky.social/post/3n4apvoxlo225
-   The late 70s and early 80s was when the game industry started cooking with gas as Miyamoto changed Nintendo forever and Atari became the first major platform to enter the home. Part 3 of my History of Video Games series 👇🏽 #history #videogames #retro
-   [link card: The History of Video Games - Have You Played Atari Today?]
-25. @angryocelot.bsky.social (Adam @Home) · 24h · likes 2 · replies 0 · childhood
-   https://bsky.app/profile/angryocelot.bsky.social/post/3n4akvrjro22h
-   im 32 and i learned the song in 2002, most of my musical taste comes from my parents who are now in their 60s..but also from my childhood video games that tended to have great soundtracks
-26. @noticiastelemundo.com (Noticias Telemundo) · 18m · likes 0 · replies 0 · question · retroFeed
-   https://bsky.app/profile/noticiastelemundo.com/post/3n4d2iookhr25
-   Jueves de inmigración: ¿Quiénes deben notificar a USCIS sus cambios de dirección? https://tlmdo.co/3Wgxwbu
-   [link card: Jueves de inmigración: ¿Quiénes deben notificar a USCIS sus cambios de dirección?]
-27. @theechostandard.bsky.social (The Etandard) · 3h · likes 0 · replies 0 · question · retroFeed
-   https://bsky.app/profile/theechostandard.bsky.social/post/3n4cr2pxbfw2z
-   This is prefix ➡️ ¿Qué reúne a El Rubius, Jordi Wild y HiClavero en Buenos Aires? Los creadores llegarán a la Argentina para un festival de streamers que tendrá encuentros y shows especiales. Entrá a la nota y descubrí quiénes más vienen y cuándo será. ⬅️ This is suffix
-   [link card: De El Rubius a Jordi Wild y HiClavero: qué youtubers llegan a la Argentina y por qué vienen]
-28. @actualidadrt.bsky.social (RT en Español ) · 6h · likes 0 · replies 0 · question · retroFeed
-   https://bsky.app/profile/actualidadrt.bsky.social/post/3n4ciymmsm52l
-   ¿Quiénes estarán a cargo de Israel?: Gadi Eisenkot presenta su futuro gabinete
-   [link card: ¿Quiénes estarán a cargo de Israel?: Gadi Eisenkot presenta su futuro gabinete]
-29. @steamplaytests.com · 8h · likes 2 · replies 0 · retroBuying
-   https://bsky.app/profile/steamplaytests.com/post/3n4c7ojsdxo2a
-   New Steam playtest: Deep Nebula Mission Request access, for free. Deep Nebula Mission is a retro top down shmup: blast through 10 nebula stages, dodge bullet-hell and defeat bosses. Synthwave style, hidden features unlocked as game progresses, 20 trophies, keyboard or… #playtest 
-   [link card: Deep Nebula Mission playtest]
-30. @chrispirillo.mastodon.social.ap.brid.gy (Chris Pirillo) · 9h · likes 0 · replies 1 · classicPC
-   https://bsky.app/profile/chrispirillo.mastodon.social.ap.brid.gy/post/3n4c52zw5h6c2
-   That Norton Commander blue is burned into my retinas. Files on the left, files on the right, and me in the middle of MS-DOS, feeling like an air traffic controller for a folder of shareware games. #MSDOS #NortonCommander #RetroComputing #VintageSoftware
-   [image: Peter Norton Computing MS-DOS with Norton Commander (1990)]
-31. @chrispirillo.bsky.social (Chris Pirillo) · 9h · likes 0 · replies 0 · classicPC
-   https://bsky.app/profile/chrispirillo.bsky.social/post/3n4c4bn2n22id
-   That Norton Commander blue is burned into my retinas. Files on the left, files on the right, and me in the middle of MS-DOS, feeling like an air traffic controller for a folder of shareware games. #MSDOS #NortonCommander #RetroComputing #VintageSoftware
-   [image: Peter Norton Computing MS-DOS with Norton Commander (1990)]
-32. @fredo.bsky.social (Fredo Fabrucci: The Poster's Poster™) · 11h · likes 15 · replies 3 · childhood
-   https://bsky.app/profile/fredo.bsky.social/post/3n4bxk6scq222
-   Hey folks, I know I am doing the MUCH BELOVED classic fredo feature video game advent calendar, I ALSO got a Lego marvel advent calendar as a gift this year and I wanted to share it cuz it kinda rocks. I'll show the first 9 days here: Day 1: iron man
-   [image: An iron man minifig holding a blue popsicle]
-33. @sphynn.bsky.social (Sphynn 🏳️‍🌈) · 12h · likes 0 · replies 0 · childhood
-   https://bsky.app/profile/sphynn.bsky.social/post/3n4brxkv22c2l
-   I mostly enjoyed the first three Sonic movies - shockingly good for video game movies! - except for the scenes with Jim Carrey. We escaped the 1990s; we were free from his lolrandom overacting.
-34. @sirraidax.bsky.social (Sir Raidax, 🐺 Knight of the Realm ⚔️ (C) · 13h · likes 0 · replies 0 · childhood
-   https://bsky.app/profile/sirraidax.bsky.social/post/3n4bqmz4sls2z
-   You know, I've found myself thinking of an old game from my childhood that I both loved and loathed. I miss the simpler times.
-   [image, no description]
-35. @jefftroidvania.com (Jefftroidvania 🎮) · 13h · likes 8 · replies 2 · retroBuying
-   https://bsky.app/profile/jefftroidvania.com/post/3n4bp4eojss2t
-   The developer sent me a playtest code for this game via email a while back and I LOVED my time with it They emailed me again to let me know that there’s now a public demo. I highly recommend that you check this one out store.steampowered.com/app/2402500/...
-   [link card: Hayaku! Island of Darkness on Steam]
-36. @sonickick.bsky.social (Sonickick) · 14h · likes 0 · replies 1 · classicPC
-   https://bsky.app/profile/sonickick.bsky.social/post/3n4bo25vqyc2q
-   WE ARE PLAYING TWO GAMES TODAY! THAT'S RIGHT! DOS VIDEOJUEGOS! Today we checking out Creature Creation Station, and the HYPERYuki Demo that just came out! Link in Replies! #JingleJam
-   [image, no description]
-37. @thetrin.blacksky.app (Nayan Ramachandran) · 14h · likes 2 · replies 0 · nostalgia
-   https://bsky.app/profile/thetrin.blacksky.app/post/3n4bloxlfs32i
-   VERY much so. The whole contract UI is so 90's PC game coded, and I find it so cozy and nostalgic. I sincerely hope they never remove it, and whatever new narrative they add to the game in March is just placed on top of the existing UI.
-38. @myabandonware.com (My Abandonware) · 16h · likes 56 · replies 2 · classicPC
-   https://bsky.app/profile/myabandonware.com/post/3n4bazj36572v
-   New release: Hades (1996 - DOS) - https://www.myabandonware.com/game/hades-11sp #abandonware
-   [4 images: Hades in game screenshot / Hades in game screenshot / Hades in game screenshot / Hades in game screenshot]
-39. @troublebrew666.bsky.social (Ruxy Emilia) · 19h · likes 1 · replies 0 · nostalgia
-   https://bsky.app/profile/troublebrew666.bsky.social/post/3n4b4jknpzc2d
-   it needs to periodically leave your jaw hanging open thinking "how are they even pulling this off in a video game" and also it's a quirky nostalgic marketable ps1 mystery adventure about - ultimately - rape, incest, and femicide. tall order. i guess i hope it's good
-40. @sibblank.bsky.social (sibblank) · 20h · likes 1 · replies 1 · nostalgia
-   https://bsky.app/profile/sibblank.bsky.social/post/3n4axese5zs2e
-   Idk if it's because it's a review of (a version of) an old game, but this one feels oddly nostalgic
-   [quotes @yahtzeecroshaw.bsky.social: Did a video about a thing www.youtube.com/watch?v=A7AA...]
+33. @senpaiyuri.bsky.social (Senpai Yuri) · 3h · likes 0 · replies 0 · askRetro
+   https://bsky.app/profile/senpaiyuri.bsky.social/post/3n4eohqpqwk2b
+   The Old Republic series is EASILY the BEST Star Wars content there is hands down, if you think you like star wars, this shit will make you LOVE the universe. Everything cool about Star Wars is in these games. PLEASE play them, theyre like 10 dollars on steam and the MMO is FREE
+   [3 images, no description]
+34. @melancholiholic.bsky.social (Mel) · 3h · likes 4 · replies 1 · gogOld
+   https://bsky.app/profile/melancholiholic.bsky.social/post/3n4eo3js7bc2k
+   Final Fantasy VI has untapped sequel potential tbh. I'm not as anti remake as some people but it would be funny if we went back to making mixed-reception sequels to old games and I think it's a good candidate
+35. @omegaultima.bsky.social (OmegaUltima) · 3h · likes 2 · replies 1 · retroBuying
+   https://bsky.app/profile/omegaultima.bsky.social/post/3n4enscsixc2j
+   If you're into retro-revivals, you might want to be particularly wary of this one. This is a wild response to make when simply being asked whether or not you have the license. The likelihood of this being a legitimately released title seems very minimal, but this is the state of 
+   [image: The comment from "hiroshinizujp" (the developer) reads: "Look, man, we're working hard towards the launch. I'm not going to let you sow doubt with loaded quest…; quotes @kaly.myatproto.social: wow it's almost definitely actual theft, why are the credits ripped out - isn't this IP literally owned by Sony shouldn't they be mentioned…]
+36. @dsick.bsky.social (Dave Sick) · 3h · likes 0 · replies 0 · classicPC
+   https://bsky.app/profile/dsick.bsky.social/post/3n4enrrmu3k23
+   TI - 99/4A - 2 16kb for a grand total of 32 kb. Floppy drives and dos. Had a great video game parsec that I played for days.
+37. @jordanalix.bsky.social (Jordan A. Wruck) · 4h · likes 0 · replies 1 · classicPC
+   https://bsky.app/profile/jordanalix.bsky.social/post/3n4ekbxum2s2x
+   I honestly have no clue because I was a kid, but my first computer (the family computer) was DOS-based, used the 5.25-inch floppy disks and a dot-matrix printer. My first computer game was a Sesame Street one on floppy disk. Used that printer to do homework before I could even to
+   [quotes @dustin.nz: bwhahahah]
+38. @owlsong74.nekoweb.org (ollie🦉) · 4h · likes 0 · replies 0 · childhood
+   https://bsky.app/profile/owlsong74.nekoweb.org/post/3n4ek3vwhf22v
+   having a very surreal moment as a long time haunted mansion nerd who just recruited vincent in their first ffvii playthrough a couple weeks ago childhood interest meets current new to me video game
+39. @batsdingersatk.bsky.social (alex (˙𐃷˙) pizza/tacos/bats/dingers 🍕�) · 4h · likes 1 · replies 0 · question · retroFeed
+   https://bsky.app/profile/batsdingersatk.bsky.social/post/3n4ek2ddsj22m
+   Someone posted a New York Loterry NES cart on FB too. is there an 8-bit Yolanda Vega?
+   [quotes @batsdingersatk.bsky.social: gamehistory.org/lotto/]
+40. @feed.igeek.gamer-geek-news.com.ap.brid.gy (input) · 4h · likes 0 · replies 0 · childhood
+   https://bsky.app/profile/feed.igeek.gamer-geek-news.com.ap.brid.gy/post/3n4ekqrbxqdl2
+   📰 **New Ace Attorney: Next Chapter Game Appears at TGA 2026** Ace Attorney 7 is real as Capcom announced a new Switch 2 game in the series at the September 2026 Nintendo Direct. 📰 Source: Siliconera 🔗 Link: www.siliconera.com/new-ace-atto… #NintendoSwitch #Nintendo
+   [link card: New Ace Attorney: Next Chapter Game Appears at TGA 2026]
 
 ## Heated topics (AI debates etc.): reply only neutrally, with facts
-1. @boostmixmusic.bsky.social (Boost Mix Music - game music remastering) · 2h · likes 1 · replies 0 · childhood
+1. @boostmixmusic.bsky.social (Boost Mix Music - game music remastering) · 19h · likes 1 · replies 0 · childhood
    https://bsky.app/profile/boostmixmusic.bsky.social/post/3n4cvs3n77c2e
    First time in a long time YouTube video upload seems completely stuck on one of the checks, tried deleting the video and re-uploading but no luck...they probably have some data queue/stream that is stuck (because they are investing all their resources into AI and not their core b
    [image: What my stuck upload looks like right now stuck on "copyright check" (and this obscure Super Famicom game definitely will not have a copyright problem...)]
-2. @slurmsmackenzie.bsky.social (Slurms MacChristmas) · 29h · likes 91 · replies 8 · childhood
-   https://bsky.app/profile/slurmsmackenzie.bsky.social/post/3n4a3wf2syk2f
-   Re. the Harry Potter series, I think it would be helpful to not pay attention to "success" or viewing figures to be honest. It will probably, at least at first, get a lot of viewers. That doesn't mean that it's a "failed boycott" or anything, and we saw that narrative with the do
