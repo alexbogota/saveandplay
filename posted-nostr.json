@@ -4582,6 +4582,60 @@
             "sig": "cb31bb58c5c937d562894a8d7322d87b5dc9292fc5d5303cb5ab1d4101fdd41ebc86cb8129dcc4a48c929261593cfc62f2ec83306b76e04b68fea388b5b2fdcc"
           }
         }
+      },
+      "2026-12-11": {
+        "article": {
+          "status": "done",
+          "kind": "article",
+          "id": "28c3754f02854ca66813390bcd690b5e115e21ec044af8adcb4736af9ff08704",
+          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
+          "article": "steam-controller-support-labels",
+          "postedAt": "2026-12-11T08:19:20.000Z",
+          "accepted": [
+            "wss://nos.lol",
+            "wss://relay.primal.net",
+            "wss://offchain.pub",
+            "wss://nostr.mom"
+          ],
+          "failed": [
+            {
+              "url": "wss://relay.damus.io",
+              "reason": "connection failed"
+            }
+          ],
+          "event": {
+            "kind": 1,
+            "created_at": 1796977160,
+            "tags": [
+              [
+                "t",
+                "saveandplay"
+              ],
+              [
+                "t",
+                "saveandplay-article"
+              ],
+              [
+                "t",
+                "pcgaming"
+              ],
+              [
+                "t",
+                "gamedeals"
+              ],
+              [
+                "imeta",
+                "url https://saveandplay.com/og/steam-controller-support-labels.png",
+                "m image/png",
+                "alt Four Steam games read on December 10, 2026 and their controller label. No Man's Sky: Full controller support. Thronebreaker: The Witcher Tales: Full controller support. This War of Mine: Partial controller support. SimCity 4 Deluxe Edition: no controller line."
+              ]
+            ],
+            "content": "Steam controller support: what Full, Partial and no label mean before you buy\n\nPlanning to play with a gamepad on a PC? Here is how to read the controller line on a Steam page, with four real games and what Valve's own rules say.\n\n#pcgaming #gamedeals\n\nhttps://saveandplay.com/og/steam-controller-support-labels.png\n\nhttps://saveandplay.com/guides/steam-controller-support-labels/?utm_source=nostr-prices&utm_medium=social&utm_campaign=steam-controller-support-labels",
+            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
+            "id": "28c3754f02854ca66813390bcd690b5e115e21ec044af8adcb4736af9ff08704",
+            "sig": "ab4b1caeced6fd4fe5d7ca7bbb68f2b41a8fec239359872915c79f06091841177112dd2f7a730739c4854319df79aff9e3fff6c3fb73c1cd5465a13e83a3297d"
+          }
+        }
       }
     }
   },
@@ -4710,6 +4764,10 @@
       "steam-language-support-table": {
         "day": "2026-12-08",
         "id": "94fbc40a9ec4f570e94f237cc89464d75a3427bd24ac07cf462dc64023781b9a"
+      },
+      "steam-controller-support-labels": {
+        "day": "2026-12-11",
+        "id": "28c3754f02854ca66813390bcd690b5e115e21ec044af8adcb4736af9ff08704"
       }
     }
   },
