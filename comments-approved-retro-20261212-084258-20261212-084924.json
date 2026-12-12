@@ -1,0 +1,19 @@
+{
+  "account": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-retro-20261212-084258.json",
+  "approvedAt": "2026-12-12T08:49:24.038Z",
+  "items": [
+    {
+      "n": 2,
+      "uri": "at://did:plc:7pnz5l2ubwnzfpk7kfc6kyog/app.bsky.feed.post/3n4fvai2rk22j",
+      "url": "https://bsky.app/profile/vilegentleman.bsky.social/post/3n4fvai2rk22j",
+      "author": "vilegentleman.bsky.social",
+      "context": "And the graphics? I still vividly remember all those shitty DOS games I used to play that got me addicted to gaming in the first place. And I remember the first time I saw the original Doom and how blown away I was",
+      "text": "Seeing the original Doom for the first time was a jaw-dropper. It still runs fine on a modern PC today, and GOG sells the classic Doom games DRM-free.",
+      "edited": false,
+      "verify": "Проверьте, что оригинальные Doom (The Ultimate Doom / Doom II) продаются на GOG."
+    }
+  ]
+}

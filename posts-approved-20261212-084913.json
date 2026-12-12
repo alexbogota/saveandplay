@@ -1,0 +1,65 @@
+{
+  "approvedAt": "2026-12-12T08:49:13.086Z",
+  "items": [
+    {
+      "n": 1,
+      "kind": "deal",
+      "platform": "bluesky",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "text": "This War of Mine: -85% at GOG\n$2.99 (was $19.99)\nPrice checked Dec 12. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-12\n\n#PCGaming #GameDeals #PCGames #GOG #Gaming\nAd",
+      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-12",
+      "day": "2026-12-12",
+      "key": "prices|2026-12-12|/deals/gog/this-war-of-mine/",
+      "notBefore": "2026-12-12T08:49:13.086Z"
+    },
+    {
+      "n": 2,
+      "kind": "deal",
+      "platform": "bluesky",
+      "account": "prices-2",
+      "handle": "saveandplay.com",
+      "text": "SimCity 4 Deluxe Edition: -75% at GOG\n$4.99 (was $19.99)\nPrice checked Dec 12. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-12\n\n#PCGaming #GameDeals #SimCity4DeluxeEdition #Games #DRMFree\nAd",
+      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-12",
+      "day": "2026-12-12",
+      "key": "prices-2|2026-12-12|/deals/gog/simcity-4-deluxe-edition/",
+      "notBefore": "2026-12-12T10:49:13.086Z"
+    },
+    {
+      "n": 6,
+      "kind": "article",
+      "platform": "bluesky",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "text": "Steam's agreement lets Valve change its terms by email, at least 30 days ahead. Not cancelling before the date counts as accepting. Our 5-minute routine for when that email arrives:\nhttps://saveandplay.com/guides/steam-agreement-changes-30-day-notice/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=guide-agreement-changes\n#PCGaming #GameDeals #Steam",
+      "link": "https://saveandplay.com/guides/steam-agreement-changes-30-day-notice/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=guide-agreement-changes",
+      "day": null,
+      "key": "prices|article|/guides/steam-agreement-changes-30-day-notice/",
+      "notBefore": "2026-12-12T12:49:13.086Z"
+    },
+    {
+      "n": 7,
+      "kind": "coop",
+      "platform": "bluesky",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "text": "American Truck Simulator has online co-op on Steam.\nA rented server keeps your world online when the host logs off.\n\nhttps://saveandplay.com/servers/american-truck-simulator/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=coop-2026-12-12\n\n#PCGaming #AmericanTruckSimulator\nAd",
+      "link": "https://saveandplay.com/servers/american-truck-simulator/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=coop-2026-12-12",
+      "day": "2026-12-12",
+      "key": "prices|coop-2026-12-12|/servers/american-truck-simulator/",
+      "notBefore": "2026-12-12T14:49:13.086Z"
+    },
+    {
+      "n": 8,
+      "kind": "coop",
+      "platform": "bluesky",
+      "account": "cozy",
+      "handle": "cozygame.bsky.social",
+      "text": "Want a shared Core Keeper world that is always there? The game supports dedicated servers.\nHere is what a Core Keeper server gives you, in plain words.\n\nhttps://saveandplay.com/servers/core-keeper/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=coop-2026-12-12\n\n#CozyGames #CoreKeeper\nAd",
+      "link": "https://saveandplay.com/servers/core-keeper/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=coop-2026-12-12",
+      "day": "2026-12-12",
+      "key": "cozy|coop-2026-12-12|/servers/core-keeper/",
+      "notBefore": "2026-12-12T08:49:13.086Z"
+    }
+  ]
+}
