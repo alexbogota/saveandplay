@@ -1,0 +1,39 @@
+{
+  "madeAt": "2026-12-12T08:49:55.782Z",
+  "run": "48954334426",
+  "private": false,
+  "entries": [
+    {
+      "key": "prices|2026-12-12|/deals/gog/this-war-of-mine/",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "n": 1,
+      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-12",
+      "text": "This War of Mine: -85% at GOG\n$2.99 (was $19.99)\nPrice checked Dec 12. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-12\n\n#PCGaming #GameDeals #PCGames #GOG #Gaming\nAd",
+      "approvedFile": "posts-approved-20261212-084913.json",
+      "approvedAt": "2026-12-12T08:49:13.086Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-12T08:49:57.864Z",
+      "postUri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n4hjmeumwi2x",
+      "postUrl": "https://bsky.app/profile/saveandplay.com/post/3n4hjmeumwi2x",
+      "picture": true
+    },
+    {
+      "key": "cozy|coop-2026-12-12|/servers/core-keeper/",
+      "account": "cozy",
+      "handle": "cozygame.bsky.social",
+      "n": 8,
+      "link": "https://saveandplay.com/servers/core-keeper/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=coop-2026-12-12",
+      "text": "Want a shared Core Keeper world that is always there? The game supports dedicated servers.\nHere is what a Core Keeper server gives you, in plain words.\n\nhttps://saveandplay.com/servers/core-keeper/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=coop-2026-12-12\n\n#CozyGames #CoreKeeper\nAd",
+      "approvedFile": "posts-approved-20261212-084913.json",
+      "approvedAt": "2026-12-12T08:49:13.086Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-12T08:49:58.884Z",
+      "postUri": "at://did:plc:hetuk3i3qgtst7ck7zzjszq5/app.bsky.feed.post/3n4hjmftayx23",
+      "postUrl": "https://bsky.app/profile/cozygame.bsky.social/post/3n4hjmftayx23",
+      "picture": true
+    }
+  ]
+}
