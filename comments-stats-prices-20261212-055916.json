@@ -1,0 +1,67 @@
+{
+  "block": "prices",
+  "handle": "saveandplay.com",
+  "madeAt": "2026-12-12T05:59:16.074Z",
+  "days": 14,
+  "total": 25,
+  "mature": {
+    "count": 20,
+    "withLike": 9,
+    "withReply": 3,
+    "likes": 10,
+    "replies": 3,
+    "byProgram": 20
+  },
+  "top": [
+    {
+      "uri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n45kykpcpf2h",
+      "url": "https://bsky.app/profile/saveandplay.com/post/3n45kykpcpf2h",
+      "text": "That \"will I even look at this again?\" check is a good filter. Keeping a game on a wishlist for a few weeks shows whether it still tugs at you.",
+      "at": "2026-12-08T09:48:02.775Z",
+      "likes": 2,
+      "replies": 1,
+      "reposts": 0,
+      "to": "elfherself.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n3lw3brjz42k",
+      "url": "https://bsky.app/profile/saveandplay.com/post/3n3lw3brjz42k",
+      "text": "Hope the recovery goes smoothly. For couch or bed days, Slay the Spire and Stardew Valley are easy to pick up and put down. Each Steam page shows how a game rates on Deck.",
+      "at": "2026-12-01T09:18:29.941Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "stoveboy22.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n3eaiv4ekb2g",
+      "url": "https://bsky.app/profile/saveandplay.com/post/3n3eaiv4ekb2g",
+      "text": "Feel better soon! Your wishlist is the quick place to look, since Steam shows which of those games are on sale. Pick one and get back to resting.",
+      "at": "2026-11-28T08:03:46.129Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "keepercgc.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n4bcdm4pe32x",
+      "url": "https://bsky.app/profile/saveandplay.com/post/3n4bcdm4pe32x",
+      "text": "Run-based games suit short bursts. Vampire Survivors, Slay the Spire and Into the Breach all have quick sessions, and all three are on Switch too.",
+      "at": "2026-12-09T21:23:48.795Z",
+      "likes": 1,
+      "replies": 0,
+      "reposts": 0,
+      "to": "xcrossbite.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n3ycmq5wqs2f",
+      "url": "https://bsky.app/profile/saveandplay.com/post/3n3ycmq5wqs2f",
+      "text": "Whichever you pick, Steam's refund rule (14 days, under 2 hours played) makes the PC version a low-risk try. A wishlist and its price history help you buy at a good moment.",
+      "at": "2026-12-06T07:34:57.385Z",
+      "likes": 1,
+      "replies": 0,
+      "reposts": 0,
+      "to": "thepixelphantom.bsky.social"
+    }
+  ]
+}
