@@ -1,66 +1,51 @@
 # Comment candidates: mastodon-prices (@saveandplay@mastodon.social)
-Made 2026-12-12T05:49Z. Searched: deck: handheldgaming | deck: steamdecklife | deck: steamdeckoled | deck: steamdeck | deck: steamos | practical: linuxgaming | practical: drmfree | practical: gog | practical: protondb | genres: coopgames | genres: citybuilder | genres: strategygames | genres: survivalgames | genres: horrorgaming | genres: cozygaming | genres: puzzlegames | genres: roguelike | genres: cozygames | genres: metroidvania | seasonal: halloweengames | seasonal: horrorgames | seasonal: spooktober | broadPlaying: videogames | broadPlaying: currentlyplaying | broadPlaying: indiegames | broadPlaying: indiegame | broadPlaying: pcgames | broadPlaying: steamgames | broadPlaying: gamer | broadPlaying: games | broadPlaying: rpg | broadPlaying: jrpg | broadPlaying: pcgaming | broadPlaying: gaming | broadPlaying: steam | broadAsk: recommendmeagame | broadAsk: gamerecommendation | broadAsk: recommendagame | broadAsk: whattoplay | broadAsk: gamesuggestion | broadAsk: hiddengem | broadAsk: underratedgames | broadAsk: gamesuggestions | backlog: gamingbacklog | backlog: backlog | backlog: pileofshame | backlog: whatshouldiplay | backlog: gamerecommendations | backlog: gamerecs.
-Posts below: 12 + 1 heated. Dropped in this run: too old 1264, other language 198, promo (link and hashtags) 142, skip word 217, bot, shop or studio 871, link post, not a question 15, not about games 32, other language (text) 137, hidden from search 1, low score 17, already shown 8, own post 3, empty 3, profile says no bots or promo 10, too long 5, console only 17, content warning 7, many links 4, earlier finds: low score 11.
+Made 2026-12-12T22:01Z. Searched: deck: handheldgaming | deck: steamdecklife | deck: steamdeckoled | deck: steamdeck | deck: steamos | practical: linuxgaming | practical: drmfree | practical: gog | practical: protondb | genres: coopgames | genres: citybuilder | genres: strategygames | genres: survivalgames | genres: horrorgaming | genres: cozygaming | genres: puzzlegames | genres: roguelike | genres: cozygames | genres: metroidvania | seasonal: halloweengames | seasonal: horrorgames | seasonal: spooktober | broadPlaying: videogames | broadPlaying: currentlyplaying | broadPlaying: indiegames | broadPlaying: indiegame | broadPlaying: pcgames | broadPlaying: steamgames | broadPlaying: gamer | broadPlaying: games | broadPlaying: rpg | broadPlaying: jrpg | broadPlaying: pcgaming | broadPlaying: gaming | broadPlaying: steam | broadAsk: recommendmeagame | broadAsk: gamerecommendation | broadAsk: recommendagame | broadAsk: whattoplay | broadAsk: gamesuggestion | broadAsk: hiddengem | broadAsk: underratedgames | broadAsk: gamesuggestions | backlog: gamingbacklog | backlog: backlog | backlog: pileofshame | backlog: whatshouldiplay | backlog: gamerecommendations | backlog: gamerecs.
+Posts below: 12. Dropped in this run: too old 1279, other language 202, bot, shop or studio 772, profile says no bots or promo 15, link post, not a question 17, promo (link and hashtags) 119, skip word 202, not about games 26, other language (text) 154, content warning 15, low score 19, many links 9, hidden from search 1, already shown 10, own post 3, empty 3, too long 9, console only 8, earlier finds: low score 1.
 
 ## Posts
-1. @slott56@fosstodon.org (S. Lott) · 5h · likes 3 · replies 2 · question · broadPlaying
-   https://mastodon.social/@slott56@fosstodon.org/117770597734596902
-   original: https://fosstodon.org/@slott56/117770597622062118
-   #cribbage #cardgames #games What do you put in the opponent’s crib? I hate to give them points. But. Break up the 12-point 3339?
-   [image: Cribbage hand with 33395X. Suits are a mixture of spades, clubs, and hearts.]
-2. @NanoBookReview@zirk.us (Birds Books and Bullshit) · 4h · likes 0 · replies 0 · question · broadPlaying
-   https://mastodon.social/@NanoBookReview@zirk.us/117770736450226349
-   original: https://zirk.us/@NanoBookReview/117770736233724679
-   I missed the target time by 0.77 seconds. Can you believe that?? #Videogames #Racing #BeamNG #Games #Screenshots
-   [image: A screenshot of a racing game, BeamNG.Drive where I am driving a hatchback up a dirt road towards an old radio tower, which is the end of the race. My back lef…]
-3. @frenchfrynoob@lemmy.world · 4h · likes 0 · replies 0 · question · broadPlaying
-   https://mastodon.social/@frenchfrynoob@lemmy.world/117770730562920216
-   original: https://lemmy.world/post/55550769
-   Thoughts on the abxylute M5/M6? Finally a pocketable gamepad? https://lemmy.world/post/55550769
+1. @coffe@social.piewpiew.se (coffe☕) · 1m · likes 0 · replies 0 · question · broadPlaying
+   https://mastodon.social/@coffe@social.piewpiew.se/117775589585247583
+   original: https://social.piewpiew.se/@coffe/117775589088148493
+   I only really have time to play video games over the Christmas holidays. Last year I played Diablo 4, which worked pretty well since I usually have an hour at most to play at a time. But this year, both WoW Forever and PoE2 are on the table. Which one should a casual player like 
+2. @darkghosthunter@mastodon.social (.:\dGh/:.) · 7h · likes 3 · replies 0 · question · broadPlaying
+   https://mastodon.social/@darkghosthunter/117774024209587747
+   To quote a friend: “You know you’re in front of a good piece of entertainment when you start to care for shit that doesn’t even exist.” What has been that “shit” for you? #Videogames #Gaming #Games #Movies #Movie #TV #TVShows #TVShow #TVSeries #Comics #Comic #Manga #Anime #Novel 
+3. @underseamonkey@fosstodon.org (libUnderseaMonkey.so 🇪🇺) · 4h · likes 2 · replies 1 · practical
+   https://mastodon.social/@underseamonkey@fosstodon.org/117774720496943618
+   original: https://fosstodon.org/@underseamonkey/117774720442642666
+   I ended up having to backup my entire #Steam directory tree, delete it and start over. And still no joy with #007FirstLight but at least I've revived everything else. #LinuxGaming
+4. @jitsumi@mastodon.social (Jitsumi) · 10h · likes 0 · replies 0 · question · broadPlaying
+   https://mastodon.social/@jitsumi/117773227763395796
+   bro: "last game, I work at 7" *we win one* bro: "queue again" what time did your "last game" actually end last night? #GamingMemes #PCGaming #Gaming
+   [video: Meme. Text: Bro: last game, I work at 7. We win. Bro: Then a man at a microphone says "I'm not leaving" twice and a whole office crowd cheers.]
+5. @paulwes@mastodon.social (Paul Wes) · 12h · likes 0 · replies 0 · question · genres
+   https://mastodon.social/@paulwes/117772754014849738
+   How coups work in Outgovern, and why they're harder than rebellions: A rebellion is bottom-up: any citizen can file one, but must prove people (3 supporters, 150 wellness) and money (500 gold) within 48 hours. A coup is top-down. Only an organized body can file: a party of 10+ or
+   [link card: Outgovern | Free Geopolitical Strategy Game]
+6. @nexthorizonspace@mastodon.social (Next Horizon | Science & Technology) · 4h · likes 3 · replies 0 · broadPlaying
+   https://mastodon.social/@nexthorizonspace/117774562711707473
+   What made The Witcher 3 special was that even a random side quest could tell a better story than some entire video games. That's what I really want from The Witcher 4. Not necessarily a bigger world, just one worth exploring. #TheWitcher4 #Witcher #Gaming #TheGameAwards
+7. @ChrisJagged@mastodon.social (Chris Jags) · 5h · likes 2 · replies 0 · broadPlaying
+   https://mastodon.social/@ChrisJagged/117774480587771751
+   I wonder how many problems video games would've solved in the ancient past. Like, no way Genghis Khan would've slaughtered half the world if he'd just had Minecraft #gaming
+8. @underseamonkey@fosstodon.org (libUnderseaMonkey.so 🇪🇺) · 6h · likes 0 · replies 1 · practical
+   https://mastodon.social/@underseamonkey@fosstodon.org/117774203497427308
+   original: https://fosstodon.org/@underseamonkey/117774203454534143
+   And now somehow I've just broken launching other games with Proton within Steam. Terrific. #LinuxGaming
+9. @pitcrewgg@mastodon.social (PitCrew) · 9h · likes 1 · replies 1 · practical
+   https://mastodon.social/@pitcrewgg/117773363284877441
+   🔄 American Truck Simulator - Terre Haute, Indiana The Indiana DLC for American Truck Simulator previews Terre Haute, featuring the Vigo County Courthouse, Indiana State University, and other local landmarks. 1/2 #AmericanTruckSimulator #ATS #BestCommunityEver #Linux #LinuxGaming
    [image, no description]
-4. @justinwaldenvoice@mastodon.social (Justin Walden) · 5h · likes 0 · replies 0 · question · broadPlaying
-   https://mastodon.social/@justinwaldenvoice/117770634239337555
-   Do I want my Lucia to be a goth muscle mommy or goth 'n' curvy? 🤔 #GTAVI #GTA #VideoGames #Gaming
-5. @BigJackBrass@vivaldi.net (Jon Hancock) · 7h · likes 2 · replies 0 · question · broadPlaying
-   https://mastodon.social/@BigJackBrass@vivaldi.net/117770106321377607
-   original: https://social.vivaldi.net/@BigJackBrass/117770106182954771
-   "Murder & Mischief - A role-playing game where you play dimension-hopping corvids." That sounds so tailor made for me that I can hardly believe it, but I also can't seem to find anything about the game mechanics. Definitely need to track down more info before I can consider getti
-   [link card: Murder & Mischief - Quick Start]
-6. @algebraicterror@witter.cz (Moravian Kaleidoscopy Ltd🇪🇺🇺🇦) · 16h · likes 2 · replies 0 · question · broadPlaying
-   https://mastodon.social/@algebraicterror@witter.cz/117767909499246975
-   original: https://witter.cz/@algebraicterror/117767909114560814
-   is this a taxable event? #steam #stonks #accounting
-   [image: An item you listed in the Community Market has been sold. Your Steam Wallet has been credited 0.02 EUR.]
-7. @ami_angelwings@urusai.social (Ami Angelwings) · 7h · likes 1 · replies 10 · question · broadPlaying
-   https://mastodon.social/@ami_angelwings@urusai.social/117770203881297995
-   original: https://urusai.social/@ami_angelwings/117770203345540024
-   #Gaming #QuestionOfTheDay for a game (card game, video game, board game, ttrpg, sport, etc) what's your least favorite style of play/player that's "not playing the same game as everybody else"? (e.g..mill/lockdown decks in Magic are sometimes accused of this) #videogames #sports 
-8. @renwillis@mstdn.social (ren (a they/them) 🌈🎶) · 13h · likes 2 · replies 8 · question · broadPlaying
-   https://mastodon.social/@renwillis@mstdn.social/117768681399251989
-   original: https://mstdn.social/@renwillis/117768681294928916
-   Now that the Game Awards are over.... What were your favorite games your played this year? They could be from any year. #gaming #videogames #question #qotd
-   [image: QUESTION: What were your favorite games you played this year? They could be from any year! What did you play that really really connected with you??]
-9. @Doubleaa@gamepad.club (Double AA) · 4h · likes 1 · replies 0 · broadPlaying
-   https://mastodon.social/@Doubleaa@gamepad.club/117770868539202088
-   original: https://gamepad.club/@Doubleaa/117770868377110470
-   I’m usually a mouse & keyboard kinda gamer but the controller support in Path of Exile 2 is… #PCGaming #PathOfExile2 #PoE2
-   [video: Stick Around Bob Ross GIF by Originals]
-10. @zeratul2099@mastodon.online (zeratul2099) · 5h · likes 5 · replies 0 · broadPlaying
-   https://mastodon.social/@zeratul2099@mastodon.online/117770617924655279
-   original: https://mastodon.online/@zeratul2099/117770617856131866
-   Nice. Steam now accepts Wero. And it works smooth. #did #digitalindependenceday #digitalindependence #steam #videogames #wero
-11. @pitcrewgg@mastodon.social (PitCrew) · 14h · likes 2 · replies 1 · deck
+10. @pitcrewgg@mastodon.social (PitCrew) · 16h · likes 1 · replies 1 · practical
+   https://mastodon.social/@pitcrewgg/117771839528899280
+   🚨 War Thunder - Streets of History Screenshot Competition War Thunder’s 254th screenshot contest invites vehicle-and-architecture shots tagged #WTscreen254 by Dec. 18. Six winners will receive 300 GE. 1/2 #WarThunder #Linux #LinuxGaming #PCGaming #FlightSim #FreeTrack #HeadTrack
+   [image, no description]
+11. @pitcrewgg@mastodon.social (PitCrew) · 30h · likes 2 · replies 1 · deck
    https://mastodon.social/@pitcrewgg/117768569979335005
    🔄 SteamOS - Version 3.9 SteamOS 3.9.8 improves frame pacing and fixes display, crash, refresh-rate, Remote Play, touchscreen and backlight issues, with added security updates. 1/2 #Linux #LinuxGaming #PCGaming #Steam #ValveSoftware #LegionGo2 #LegionGoS #SteamDeck #SteamFrame #S
    [image, no description]
-12. @FlashMobOfOne@mstdn.social (Flash Mob Of One) · 4h · likes 0 · replies 0 · broadPlaying
-   https://mastodon.social/@FlashMobOfOne@mstdn.social/117770783633760862
-   original: https://mstdn.social/@FlashMobOfOne/117770783599311497
-   BIOSHOCK IS GETTING A REMASTER. Oh boy oh boy oh boy!!! #VideoGames #Gaming #Bioshock
-
-## Heated topics (AI debates etc.): reply only neutrally, with facts
-1. @TheSixthAxis@mastodonapp.uk (TheSixthAxis) · 14h · likes 0 · replies 0 · question · broadPlaying
-   https://mastodon.social/@TheSixthAxis@mastodonapp.uk/117768580536632043
-   original: https://mastodonapp.uk/@TheSixthAxis/117768580015130210
-   Want a round up of our #gaming reviews from the last week? We've got you covered with our very own video round up, and no AI was used! #videogames #gamenews
-   [video, no description]
+12. @jupitersigh@sunny.garden (Jupiter Sigh) · 10m · likes 0 · replies 0 · broadPlaying
+   https://mastodon.social/@jupitersigh@sunny.garden/117775551520422388
+   original: https://sunny.garden/@jupitersigh/117775551340388510
+   Killing time playing games. This old guy, wow we had trouble guessing his name as kids! It could very well be an age thing, but it feels like games were much trickier then. We had to make our own map for this as well (before the days of maps being included in games). It was on ol
+   [image: Close up of a small handheld gaming device leaning against its case. It shows an image of an old pixel game being played with trees and a little structure in a…]
