@@ -1,0 +1,50 @@
+{
+  "account": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "platform": "bluesky",
+  "stamp": "20261212-084258",
+  "madeAt": "2026-12-12T08:43:44.368Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:vjegdnn2aww3dnphbyjiukry/app.bsky.feed.post/3n4gd2m6ra22k",
+      "url": "https://bsky.app/profile/bimbofoxvixen.com/post/3n4gd2m6ra22k",
+      "author": "bimbofoxvixen.com",
+      "context": "Commadore 64 was both first I used and owned. My dad had a few interim systems but I wasn't allowed to touch. First family PC was win 3.1 with dos 6.5 I don't remember the memory that system had. But I do remember making many boot disks for game config requirements. Autoexe.bat and config.sys ftw",
+      "text": "Boot disks for every game's memory settings, so many people remember that. Good news is many DOS classics on GOG now come pre-configured, so they just launch.",
+      "group": "childhood",
+      "heated": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:7pnz5l2ubwnzfpk7kfc6kyog/app.bsky.feed.post/3n4fvai2rk22j",
+      "url": "https://bsky.app/profile/vilegentleman.bsky.social/post/3n4fvai2rk22j",
+      "author": "vilegentleman.bsky.social",
+      "context": "And the graphics? I still vividly remember all those shitty DOS games I used to play that got me addicted to gaming in the first place. And I remember the first time I saw the original Doom and how blown away I was",
+      "text": "Seeing the original Doom for the first time was a jaw-dropper. It still runs fine on a modern PC today, and GOG sells the classic Doom games DRM-free.",
+      "verify": "Проверьте, что оригинальные Doom (The Ultimate Doom / Doom II) продаются на GOG.",
+      "group": "classicPC",
+      "heated": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:va5ggwfwsa3uz5dul6qume62/app.bsky.feed.post/3n4ftjgudss2p",
+      "url": "https://bsky.app/profile/guamdon.jawn.wtf/post/3n4ftjgudss2p",
+      "author": "guamdon.jawn.wtf",
+      "context": "The first one I remember using, I have no idea of specs, but it was an old IBM DOS machine my dad had. He left us a piece of paper with the commands we needed to start the games (I remember Bomberman and an awesome one based on Home Alone II).",
+      "text": "A piece of paper with the startup commands from your dad is a lovely detail. Bomberman on an old DOS machine was a classic way to start.",
+      "group": "classicPC",
+      "heated": false
+    },
+    {
+      "n": 4,
+      "uri": "at://did:plc:65xjaij3z6gyxnmo2zo5pk4e/app.bsky.feed.post/3n4frmttgf22g",
+      "url": "https://bsky.app/profile/synthminded.bsky.social/post/3n4frmttgf22g",
+      "author": "synthminded.bsky.social",
+      "context": "I have no idea how much ram our first OC had just that fucker ran DOS and I distinctly remember it having the OG Duke Nukem on it among its games You know This one\nimage: The original Duke Nukem, a 2D side scrolling shooter; quotes @dustin.nz: bwhahahah",
+      "text": "The original 2D Duke Nukem is a fun one to remember. Those early platformers were easy to pick up and hard to put down.",
+      "group": "classicPC",
+      "heated": false
+    }
+  ]
+}

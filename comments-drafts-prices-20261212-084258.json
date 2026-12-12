@@ -1,0 +1,20 @@
+{
+  "account": "prices",
+  "handle": "saveandplay.com",
+  "platform": "bluesky",
+  "stamp": "20261212-084258",
+  "madeAt": "2026-12-12T08:43:44.147Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:ukg2arw25unephxzr6zkiobo/app.bsky.feed.post/3n4goszqaus2p",
+      "url": "https://bsky.app/profile/littledarkshade.bsky.social/post/3n4goszqaus2p",
+      "author": "littledarkshade.bsky.social",
+      "context": ":... :2HAT DO YOU MEAN :MY STEAM DECK IS A COMPUTER?!?! :THERES A WHOLE LINOX COMPUTER UNDER THI S THING? THAT I CAN JUST SWITCH TO?? :I DONT KNOW HOW A LINIX WORKS AND I DONT HAVE CONTACT WITH THE ONLY PERSON I KNEW WHO DOES :theres a whole fuckikg pc in my lap!!?!",
+      "text": "It really is a full PC! Press the Steam button, open Power and pick Switch to Desktop. On the desktop there is a Return to Gaming Mode icon when you want to go back.",
+      "verify": "Проверьте на Steam Deck: кнопка Steam, Power, Switch to Desktop; на рабочем столе есть значок Return to Gaming Mode.",
+      "group": "deck",
+      "heated": false
+    }
+  ]
+}
