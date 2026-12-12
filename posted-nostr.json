@@ -1,57 +1,6 @@
 {
   "accounts": {
     "nostr": {
-      "2026-10-13": {
-        "deal": {
-          "status": "done",
-          "kind": "deal",
-          "id": "71f421fdc5275b634ce0a220f566fceea69d5c579c51b6daff53112bc250406b",
-          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
-          "deal": "gog-prince-of-persia-the-sands-of-time",
-          "title": "Prince of Persia: The Sands of Time",
-          "postedAt": "2026-10-13T11:45:20.000Z",
-          "accepted": [
-            "wss://relay.damus.io",
-            "wss://nos.lol",
-            "wss://relay.primal.net",
-            "wss://offchain.pub",
-            "wss://nostr.mom"
-          ],
-          "failed": [],
-          "event": {
-            "kind": 1,
-            "created_at": 1791891920,
-            "tags": [
-              [
-                "t",
-                "saveandplay"
-              ],
-              [
-                "t",
-                "saveandplay-deal"
-              ],
-              [
-                "t",
-                "pcgaming"
-              ],
-              [
-                "t",
-                "gamedeals"
-              ],
-              [
-                "imeta",
-                "url https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/13600/header.jpg?t=1720535333",
-                "m image/jpeg",
-                "alt Cover art for Prince of Persia: The Sands of Time"
-              ]
-            ],
-            "content": "Prince of Persia: The Sands of Time: -80% at GOG\n$1.99 (was $9.99)\nPrice checked 2026-10-13 09:49 UTC. Sale ends 2026-10-18 06:59 UTC.\nWhy today: 1 news site wrote about the game in the last 48 h.\nAd: we may earn a commission if you buy.\n\n#pcgaming #gamedeals\n\nhttps://shared.akamai.steamstatic.com/store_item_assets/steam/apps/13600/header.jpg?t=1720535333\n\nhttps://saveandplay.com/deals/gog/prince-of-persia-the-sands-of-time/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-10-13",
-            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
-            "id": "71f421fdc5275b634ce0a220f566fceea69d5c579c51b6daff53112bc250406b",
-            "sig": "4156fe62fef2debe0e8f63a07ddcec93f707cea564a51530de87b70f6cf27fbc3ebe18470afb8f297cc5e85aab9cf635a43a065e9f6eb01d9762118379ac0505"
-          }
-        }
-      },
       "2026-10-14": {
         "deal": {
           "status": "done",
@@ -4634,6 +4583,59 @@
             "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
             "id": "28c3754f02854ca66813390bcd690b5e115e21ec044af8adcb4736af9ff08704",
             "sig": "ab4b1caeced6fd4fe5d7ca7bbb68f2b41a8fec239359872915c79f06091841177112dd2f7a730739c4854319df79aff9e3fff6c3fb73c1cd5465a13e83a3297d"
+          }
+        },
+        "deal": {
+          "status": "done",
+          "kind": "deal",
+          "id": "977db03afed4f8b4e2ea5a8b454a4bc283c6e78d94b9a9e3bd7ad01f7f4bf1ae",
+          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
+          "deal": "gog-this-war-of-mine",
+          "title": "This War of Mine",
+          "postedAt": "2026-12-12T04:24:23.000Z",
+          "accepted": [
+            "wss://nos.lol",
+            "wss://relay.primal.net",
+            "wss://offchain.pub",
+            "wss://nostr.mom"
+          ],
+          "failed": [
+            {
+              "url": "wss://relay.damus.io",
+              "reason": "connection failed"
+            }
+          ],
+          "event": {
+            "kind": 1,
+            "created_at": 1797049463,
+            "tags": [
+              [
+                "t",
+                "saveandplay"
+              ],
+              [
+                "t",
+                "saveandplay-deal"
+              ],
+              [
+                "t",
+                "pcgaming"
+              ],
+              [
+                "t",
+                "gamedeals"
+              ],
+              [
+                "imeta",
+                "url https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/26fb8c9bb7b9e3a17469d8026ee3fa510ee7f8f5/header.jpg?t=1792057984",
+                "m image/jpeg",
+                "alt Cover art for This War of Mine"
+              ]
+            ],
+            "content": "This War of Mine: -85% at GOG\n$2.99 (was $19.99)\nPrice checked 2026-12-12 02:45 UTC. Sale ends 2027-01-03 07:59 UTC.\nWhy today: deepest-discount rank 1 of 1.\nAd: we may earn a commission if you buy.\n\n#pcgaming #gamedeals\n\nhttps://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/26fb8c9bb7b9e3a17469d8026ee3fa510ee7f8f5/header.jpg?t=1792057984\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-12",
+            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
+            "id": "977db03afed4f8b4e2ea5a8b454a4bc283c6e78d94b9a9e3bd7ad01f7f4bf1ae",
+            "sig": "bd6596ba31e372e27497ccf6582ee085263b24c09fde981e1490560dc6692e5db28252e1fd6a00cbdc2cd71e56df655819866a1fb8d83fc8c55268cf82a43604"
           }
         }
       }
