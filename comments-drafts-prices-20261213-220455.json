@@ -1,0 +1,30 @@
+{
+  "account": "prices",
+  "handle": "saveandplay.com",
+  "platform": "bluesky",
+  "stamp": "20261213-220455",
+  "madeAt": "2026-12-13T22:08:54.962Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:vlrj4bnczg3fv7blofbglo2z/app.bsky.feed.post/3n4ld2rdexk2q",
+      "url": "https://bsky.app/profile/radiogenes.bsky.social/post/3n4ld2rdexk2q",
+      "author": "radiogenes.bsky.social",
+      "context": "guys do any of you have recommendations of a game i can play over the holidays",
+      "text": "It depends on the mood, but holidays suit games you can drop in and out of between family stuff. Stardew Valley is great for that, and Hades is a good pick if you want something with a bit more bite.",
+      "group": "backlog",
+      "heated": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:2x4egfcu4j4fhmqegcbwu436/app.bsky.feed.post/3n4iq7elqbc2d",
+      "url": "https://bsky.app/profile/laeti.bsky.social/post/3n4iq7elqbc2d",
+      "author": "laeti.bsky.social",
+      "context": "surely if a game goes on sale that ends the exact day Steam Winter sale starts doesn't mean it won't be on Winter sale, right? ....right??...",
+      "text": "Not a sure thing, since publishers choose whether to join the seasonal sale. If the current price is one you'd be happy with, that's the safe move. Otherwise check the game's price history first.",
+      "verify": "Проверьте: издатели сами решают, участвовать ли в сезонной распродаже Steam (в Steamworks участие добровольное).",
+      "group": "waitForSale",
+      "heated": false
+    }
+  ]
+}
