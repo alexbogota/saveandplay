@@ -1,109 +1,6 @@
 {
   "accounts": {
     "nostr": {
-      "2026-10-14": {
-        "deal": {
-          "status": "done",
-          "kind": "deal",
-          "id": "34c0c51148b97b20110189b52b3dc85de124e9fbb2acddede2a820c231003ccc",
-          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
-          "deal": "gog-prince-of-persia-warrior-within",
-          "title": "Prince of Persia: Warrior Within",
-          "postedAt": "2026-10-14T11:57:58.000Z",
-          "accepted": [
-            "wss://relay.damus.io",
-            "wss://nos.lol",
-            "wss://relay.primal.net",
-            "wss://offchain.pub",
-            "wss://nostr.mom"
-          ],
-          "failed": [],
-          "event": {
-            "kind": 1,
-            "created_at": 1791979078,
-            "tags": [
-              [
-                "t",
-                "saveandplay"
-              ],
-              [
-                "t",
-                "saveandplay-deal"
-              ],
-              [
-                "t",
-                "pcgaming"
-              ],
-              [
-                "t",
-                "gamedeals"
-              ],
-              [
-                "imeta",
-                "url https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/13500/header.jpg?t=1720535324",
-                "m image/jpeg",
-                "alt Cover art for Prince of Persia: Warrior Within"
-              ]
-            ],
-            "content": "Prince of Persia: Warrior Within: -80% at GOG\n$1.99 (was $9.99)\nPrice checked 2026-10-14 10:03 UTC. Sale ends 2026-10-18 06:59 UTC.\nWhy today: 1 news site wrote about the game in the last 48 h.\nAd: we may earn a commission if you buy.\n\n#pcgaming #gamedeals\n\nhttps://shared.akamai.steamstatic.com/store_item_assets/steam/apps/13500/header.jpg?t=1720535324\n\nhttps://saveandplay.com/deals/gog/prince-of-persia-warrior-within/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-10-14",
-            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
-            "id": "34c0c51148b97b20110189b52b3dc85de124e9fbb2acddede2a820c231003ccc",
-            "sig": "3be7985e1fedca20b23e447e35bfa6c584596e1e650a5bcb9d00a80fa7bb12956cb0a49c97a758fbde27d09cf082f93718747913f1d38936a6994d7f0d9efa1d"
-          }
-        },
-        "article": {
-          "status": "done",
-          "kind": "article",
-          "id": "7211d900f05b2fbc0cb93ee48abecf72d6bd2b739f936a263b85bbd13df30c6b",
-          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
-          "article": "is-a-game-bundle-worth-it",
-          "postedAt": "2026-10-14T17:22:04.000Z",
-          "accepted": [
-            "wss://relay.damus.io",
-            "wss://nos.lol",
-            "wss://relay.primal.net",
-            "wss://offchain.pub",
-            "wss://nostr.mom"
-          ],
-          "failed": [],
-          "event": {
-            "kind": 1,
-            "created_at": 1791998524,
-            "tags": [
-              [
-                "t",
-                "saveandplay"
-              ],
-              [
-                "t",
-                "saveandplay-article"
-              ],
-              [
-                "t",
-                "pcgaming"
-              ],
-              [
-                "t",
-                "gamedeals"
-              ],
-              [
-                "t",
-                "bundles"
-              ],
-              [
-                "imeta",
-                "url https://saveandplay.com/og/is-a-game-bundle-worth-it.png",
-                "m image/png",
-                "alt Diagram of one bundle with three tiers: $8 for 2 games ($4.00 each), $10 for 5 games ($2.00 each), $13 for 8 games ($1.63 each). The step up from tier 1 to 2 adds 3 games for $2, and from tier 2 to 3 adds 3 games for $3."
-              ]
-            ],
-            "content": "Is a game bundle worth it? Five checks before you pay\n\nA bundle's \"worth $149\" figure is only a sum of list prices. Here is how to work out the real price per game, what the keys come with, and when to skip it.\n\n#pcgaming #gamedeals #bundles\n\nhttps://saveandplay.com/og/is-a-game-bundle-worth-it.png\n\nhttps://saveandplay.com/guides/is-a-game-bundle-worth-it/?utm_source=nostr-prices&utm_medium=social&utm_campaign=is-a-game-bundle-worth-it",
-            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
-            "id": "7211d900f05b2fbc0cb93ee48abecf72d6bd2b739f936a263b85bbd13df30c6b",
-            "sig": "582282d89b68cf5509e90069d0ebf5de428525816927c2b54ef714a67f4ba11390fea446a2a5986850bb4aa0a4eeaf563b26384d65e82ab181d67d96f3eceb2a"
-          }
-        }
-      },
       "2026-10-15": {
         "deal": {
           "status": "done",
@@ -4636,6 +4533,57 @@
             "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
             "id": "977db03afed4f8b4e2ea5a8b454a4bc283c6e78d94b9a9e3bd7ad01f7f4bf1ae",
             "sig": "bd6596ba31e372e27497ccf6582ee085263b24c09fde981e1490560dc6692e5db28252e1fd6a00cbdc2cd71e56df655819866a1fb8d83fc8c55268cf82a43604"
+          }
+        }
+      },
+      "2026-12-12": {
+        "deal": {
+          "status": "done",
+          "kind": "deal",
+          "id": "227464b95e4ca8cc62072039fe4b2041416c78932c176fe2ef5598c60758188e",
+          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
+          "deal": "gog-this-war-of-mine",
+          "title": "This War of Mine",
+          "postedAt": "2026-12-13T03:06:15.000Z",
+          "accepted": [
+            "wss://relay.damus.io",
+            "wss://nos.lol",
+            "wss://relay.primal.net",
+            "wss://offchain.pub",
+            "wss://nostr.mom"
+          ],
+          "failed": [],
+          "event": {
+            "kind": 1,
+            "created_at": 1797131175,
+            "tags": [
+              [
+                "t",
+                "saveandplay"
+              ],
+              [
+                "t",
+                "saveandplay-deal"
+              ],
+              [
+                "t",
+                "pcgaming"
+              ],
+              [
+                "t",
+                "gamedeals"
+              ],
+              [
+                "imeta",
+                "url https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/26fb8c9bb7b9e3a17469d8026ee3fa510ee7f8f5/header.jpg?t=1792057984",
+                "m image/jpeg",
+                "alt Cover art for This War of Mine"
+              ]
+            ],
+            "content": "This War of Mine: -85% at GOG\n$2.99 (was $19.99)\nPrice checked 2026-12-13 01:25 UTC. Sale ends 2027-01-03 07:59 UTC.\nWhy today: deepest-discount rank 1 of 1.\nAd: we may earn a commission if you buy.\n\n#pcgaming #gamedeals\n\nhttps://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/26fb8c9bb7b9e3a17469d8026ee3fa510ee7f8f5/header.jpg?t=1792057984\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-13",
+            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
+            "id": "227464b95e4ca8cc62072039fe4b2041416c78932c176fe2ef5598c60758188e",
+            "sig": "ab735fa19dfe2cbd9597b3dd02d38717be4e85b2a0dd23d902ff5321fc9accbdeecdd65765e3584d9a7440fd8dc43842db9378ea009a46aca0e51afbdce1c917"
           }
         }
       }
