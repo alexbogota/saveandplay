@@ -1,8 +1,8 @@
 {
   "account": "Honest prices",
-  "generatedAt": "2026-12-12T03:58:10.465Z",
-  "builtBy": "commit 4fe8355, schedule, run #72 attempt 1",
-  "pricesCheckedAt": "2026-12-12T02:45:16.774Z",
+  "generatedAt": "2026-12-13T02:34:59.399Z",
+  "builtBy": "commit 16a3768, schedule, run #73 attempt 1",
+  "pricesCheckedAt": "2026-12-13T01:25:54.151Z",
   "warnings": [],
   "candidates": [
     {
@@ -14,8 +14,8 @@
       "was": 19.99,
       "discount": 85,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 532,
-      "priceCheckedAt": "2026-12-12T02:45:16.774Z",
+      "endsInHours": 509,
+      "priceCheckedAt": "2026-12-13T01:25:54.151Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/26fb8c9bb7b9e3a17469d8026ee3fa510ee7f8f5/header.jpg?t=1792057984",
       "drminfo": null,
       "coverAlt": "Cover art for This War of Mine",
@@ -53,12 +53,12 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 53,
+        "days": 54,
         "lowest": false,
         "since": "2026-10-19"
       },
-      "offeredOn": "2026-12-10",
-      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-12",
+      "offeredOn": "2026-12-12",
+      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-13",
       "linkKind": "link to our site",
       "whyToday": [
         "deepest-discount rank 1 of 2"
@@ -73,8 +73,8 @@
       "was": 19.99,
       "discount": 75,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 532,
-      "priceCheckedAt": "2026-12-12T02:45:16.774Z",
+      "endsInHours": 509,
+      "priceCheckedAt": "2026-12-13T01:25:54.151Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24780/header.jpg?t=1777484586",
       "drminfo": null,
       "coverAlt": "Cover art for SimCity 4 Deluxe Edition",
@@ -106,15 +106,15 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 62,
+        "days": 63,
         "lowest": true,
         "since": "2026-10-07"
       },
       "offeredOn": "2026-12-11",
-      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-12",
+      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-13",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (62 days of data)",
+        "lowest price we've tracked (63 days of data)",
         "deepest-discount rank 2 of 2"
       ]
     }
@@ -127,25 +127,33 @@
       "newsLink": "http://www.gog.com/news/hollow_knight_silksong_sea_of_sorrow_now_available_for_free",
       "t": 1796958694000,
       "link": "https://qwpeg.com/g/q2orumsnydc9990a3d590704a7278f/?subid=bluesky-prices&ulp=https%3A%2F%2Fwww.gog.com%2Fen%2Fgame%2Fhollow_knight_silksong"
-    },
-    {
-      "title": "Coming soon: The Witcher 4",
-      "game": "the_witcher_4",
-      "url": "https://www.gog.com/en/game/the_witcher_4",
-      "newsLink": "http://www.gog.com/news/coming_soon_the_witcher_4",
-      "t": 1796952551000,
-      "link": "https://qwpeg.com/g/q2orumsnydc9990a3d590704a7278f/?subid=bluesky-prices&ulp=https%3A%2F%2Fwww.gog.com%2Fen%2Fgame%2Fthe_witcher_4"
-    },
-    {
-      "title": "Three FINAL FANTASY adventures arrive on GOG, kickstarting the GOG Winter Sale!",
-      "game": "final_fantasy_xx2_hd_remaster",
-      "url": "https://www.gog.com/en/game/final_fantasy_xx2_hd_remaster",
-      "newsLink": "http://www.gog.com/news/three_final_fantasy_adventures_arrive_on_gog_kickstarting_the_gog_nbsp_winter_sale",
-      "t": 1796952410000,
-      "link": "https://qwpeg.com/g/q2orumsnydc9990a3d590704a7278f/?subid=bluesky-prices&ulp=https%3A%2F%2Fwww.gog.com%2Fen%2Fgame%2Ffinal_fantasy_xx2_hd_remaster"
     }
   ],
   "topical": [
+    {
+      "title": "Before Queen's Domain, its devs released a free, cursed, scatological Legend of Zelda parody⁠—and there's weirdly a lot here for QD fans",
+      "source": "PC Gamer",
+      "link": "https://www.pcgamer.com/games/rpg/before-queens-domain-its-devs-released-a-free-cursed-scatological-legend-of-zelda-parody-and-theres-weirdly-a-lot-here-for-qd-fans/",
+      "t": 1797109338000,
+      "keyword": "free",
+      "summary": "Weird Weekend Weird Weekend is our regular Saturday column where we celebrate PC gaming oddities: peculiar games, strange bits of trivia, forgotten history. Po…"
+    },
+    {
+      "title": "007 First Light tops 5 million sales",
+      "source": "Eurogamer",
+      "link": "https://www.eurogamer.net/007-first-light-5-million-copies-sold",
+      "t": 1797073450000,
+      "keyword": "sales",
+      "summary": "007 First Light has sold more than 5 million copies. Read more"
+    },
+    {
+      "title": "New FREE games this weekend (December 12-13, 2026): your comprehensive roundup",
+      "source": "gg.deals Freebies",
+      "link": "https://gg.deals/freebie/new-free-games-this-weekend-december-12-13-2026/",
+      "t": 1797069660000,
+      "keyword": "free",
+      "summary": "This roundup is everything freebie hunters need!"
+    },
     {
       "title": "Humble 15th Anniversary Indie Icons Showcase Returns – 6 Indie Classics for $10",
       "source": "Indie Game Bundles",
@@ -153,72 +161,9 @@
       "t": 1797021642000,
       "keyword": "humble",
       "summary": "Featuring Bloodstained: Ritual of the Night, Celeste, Citizen Sleeper, SUPERHOT, and more, this collection offers a great opportunity to pick up some indie fav…"
-    },
-    {
-      "title": "GOG's Winter Sale has more than 600 games on sale for less than $2",
-      "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/games/gogs-winter-sale-has-more-than-600-games-on-sale-for-less-than-usd2/",
-      "t": 1797019580000,
-      "keyword": "sale",
-      "summary": "If you ever hear a Canadian mention a \" toonie ,\" they're talking about our $2 coin, a common piece of currency that's so named for two reasons: First, because…"
-    },
-    {
-      "title": "FREE Path of Exile 2 Twitch Drops are now live to celebrate the full release (updated)",
-      "source": "gg.deals Freebies",
-      "link": "https://gg.deals/freebie/path-of-exile-2-full-release-twitch-drops/",
-      "t": 1797018600000,
-      "keyword": "free",
-      "summary": "PoE2&rsquo;s Early Access journey has come to and end."
-    },
-    {
-      "title": "Humble’s Lo-Fi & Heart Beast Bundle gets you nine visual novels for $15",
-      "source": "gg.deals News",
-      "link": "https://gg.deals/bundle/humbles-lo-fi-heart-beast-bundle-gets-you-nine-visual-novels-for-15/",
-      "t": 1797018078000,
-      "keyword": "bundle",
-      "summary": "For mature eyes only."
-    },
-    {
-      "title": "Path of Exile 2 hits 1.0 and is now FREE to play for everybody!",
-      "source": "gg.deals Freebies",
-      "link": "https://gg.deals/freebie/path-of-exile-2-hits-10-and-is-now-free-to-play-for-everybody/",
-      "t": 1797015720000,
-      "keyword": "free",
-      "summary": "The game is now fully out after two years in Early Access."
     }
   ],
   "topics": [
-    {
-      "headline": "Lady Gaga is in The Witcher 4! The new trailer reveals a star-studded cast",
-      "score": 9,
-      "sites": [
-        "gg.deals",
-        "pcgamer.com",
-        "eurogamer.net"
-      ],
-      "keywords": [],
-      "games": [],
-      "items": [
-        {
-          "source": "gg.deals News",
-          "title": "Lady Gaga is in The Witcher 4! The new trailer reveals a star-studded cast",
-          "link": "https://gg.deals/gaming-news/lady-gaga-is-in-the-witcher-4-the-new-trailer-reveals-a-star-studded-cast/",
-          "published": "2026-12-11T10:59:31.000Z"
-        },
-        {
-          "source": "PC Gamer",
-          "title": "Yep, Lady frickin' Gaga is in The Witcher 4",
-          "link": "https://www.pcgamer.com/games/the-witcher/lady-gaga-the-witcher-4/",
-          "published": "2026-12-11T01:27:46.000Z"
-        },
-        {
-          "source": "Eurogamer",
-          "title": "Move aside Keanu Reeves, megastar Lady Gaga is in The Witcher 4 - and it looks like she's the baddie",
-          "link": "https://www.eurogamer.net/lady-gaga-witcher-4-cd-projekt-red",
-          "published": "2026-12-11T01:33:10.000Z"
-        }
-      ]
-    },
     {
       "headline": "Hollow Knight: Silksong's FREE Sea of Sorrow DLC is available now for all players!",
       "score": 8,
@@ -258,44 +203,6 @@
       ]
     },
     {
-      "headline": "Dying Light Hellraid DLC is up for grabs for FREE on Steam & PlayStation for a limited time!",
-      "score": 8,
-      "sites": [
-        "gamerpower.com",
-        "gg.deals"
-      ],
-      "keywords": [
-        "free"
-      ],
-      "games": [],
-      "items": [
-        {
-          "source": "GamerPower (PC)",
-          "title": "Dying Light: The Beast - Action Hero Essentials (Epic Games) Giveaway",
-          "link": "https://www.gamerpower.com/dying-light-the-beast-action-hero-essentials-epic-games-giveaway",
-          "published": "2026-12-11T00:35:46.000Z"
-        },
-        {
-          "source": "GamerPower (PC)",
-          "title": "Dying Light - Hellraid (Epic Games) Giveaway",
-          "link": "https://www.gamerpower.com/dying-light-hellraid-epic-games-giveaway",
-          "published": "2026-12-11T00:30:20.000Z"
-        },
-        {
-          "source": "gg.deals Freebies",
-          "title": "Dying Light Hellraid DLC is up for grabs for FREE on Steam & PlayStation for a limited time!",
-          "link": "https://gg.deals/freebie/dying-light-hellraid-dlc-is-up-for-grabs-for-free/",
-          "published": "2026-12-11T12:03:27.000Z"
-        },
-        {
-          "source": "gg.deals News",
-          "title": "Dying Light Hellraid DLC is up for grabs for FREE on Steam & PlayStation for a limited time!",
-          "link": "https://gg.deals/freebie/dying-light-hellraid-dlc-is-up-for-grabs-for-free/",
-          "published": "2026-12-11T12:03:27.000Z"
-        }
-      ]
-    },
-    {
       "headline": "Untitled Goose Game and Big Walk developer calls for an Xbox boycott on stage at The Game Awards: \"Free Palestine\"",
       "score": 8,
       "sites": [
@@ -322,28 +229,68 @@
       ]
     },
     {
-      "headline": "Skull and Bones Deluxe Edition is FREE on Epic Games Store",
-      "score": 8,
+      "headline": "Humble Late-Night Visual Novels Bundle – 9 Story-Rich Games for $15",
+      "score": 7,
       "sites": [
-        "gamerpower.com",
         "indiegamebundles.com"
       ],
       "keywords": [
-        "free"
+        "bundle",
+        "humble"
       ],
       "games": [],
       "items": [
         {
-          "source": "GamerPower (PC)",
-          "title": "Skull and Bones Deluxe Edition (Epic Games) Giveaway",
-          "link": "https://www.gamerpower.com/skull-and-bones-deluxe-edition-epic-games-giveaway",
-          "published": "2026-12-10T16:04:49.000Z"
+          "source": "Indie Game Bundles",
+          "title": "Humble Late-Night Visual Novels Bundle – 9 Story-Rich Games for $15",
+          "link": "https://www.indiegamebundles.com/humble-late-night-visual-novels-bundle/",
+          "published": "2026-12-12T18:23:01.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "Humble’s Lo-Fi & Heart Beast Bundle gets you nine visual novels for $15",
+      "score": 7,
+      "sites": [
+        "gg.deals"
+      ],
+      "keywords": [
+        "bundle",
+        "humble"
+      ],
+      "games": [],
+      "items": [
+        {
+          "source": "gg.deals News",
+          "title": "Humble’s Lo-Fi & Heart Beast Bundle gets you nine visual novels for $15",
+          "link": "https://gg.deals/bundle/humbles-lo-fi-heart-beast-bundle-gets-you-nine-visual-novels-for-15/",
+          "published": "2026-12-11T19:41:18.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "Path of Exile 2 hits 1.0 and is now FREE to play for everybody!",
+      "score": 7,
+      "sites": [
+        "gg.deals"
+      ],
+      "keywords": [
+        "free",
+        "free to play"
+      ],
+      "games": [],
+      "items": [
+        {
+          "source": "gg.deals Freebies",
+          "title": "Path of Exile 2 hits 1.0 and is now FREE to play for everybody!",
+          "link": "https://gg.deals/freebie/path-of-exile-2-hits-10-and-is-now-free-to-play-for-everybody/",
+          "published": "2026-12-11T19:02:00.000Z"
         },
         {
-          "source": "Indie Game Bundles",
-          "title": "Skull and Bones Deluxe Edition is FREE on Epic Games Store",
-          "link": "https://www.indiegamebundles.com/skull-and-bones-deluxe-edition-is-free-on-epic-games-store/",
-          "published": "2026-12-10T16:20:08.000Z"
+          "source": "gg.deals News",
+          "title": "Path of Exile 2 hits 1.0 and is now FREE to play for everybody!",
+          "link": "https://gg.deals/freebie/path-of-exile-2-hits-10-and-is-now-free-to-play-for-everybody/",
+          "published": "2026-12-11T19:02:00.000Z"
         }
       ]
     }
@@ -366,24 +313,24 @@
   },
   "posts": {
     "x": {
-      "text": "This War of Mine: -85% at GOG\n$2.99 (was $19.99)\nPrice checked Dec 12. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-12\n\n#PCGaming #GOG\nAd",
-      "length": 131,
+      "text": "This War of Mine: -85% at GOG\n$2.99 (was $19.99)\nPrice checked Dec 13. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-13\n\n#PCGaming #ThisWarOfMine\nAd",
+      "length": 141,
       "max": 270,
-      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-12",
+      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-13",
       "deal": "gog-this-war-of-mine"
     },
     "bluesky": {
-      "text": "This War of Mine: -85% at GOG\n$2.99 (was $19.99)\nPrice checked Dec 12. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-12\n\n#PCGaming #GameDeals #PCGames #GOG #Gaming\nAd",
-      "length": 161,
+      "text": "This War of Mine: -85% at GOG\n$2.99 (was $19.99)\nPrice checked Dec 13. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-13\n\n#PCGaming #GameDeals #ThisWarOfMine #VideoGames #DRMFree\nAd",
+      "length": 175,
       "max": 300,
-      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-12",
+      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-13",
       "deal": "gog-this-war-of-mine"
     },
     "mastodon": {
-      "text": "This War of Mine: -85% at GOG\n$2.99 (was $19.99)\nYou save $17.00\nDRM-free\nPrice checked Dec 12. Sale ends Jan 3.\nWhy today: deepest-discount rank 1 of 2.\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-12\n\n#GameDeals #PCGaming #GOG #DRMFree #ThisWarOfMine\nAd",
-      "length": 232,
+      "text": "This War of Mine: -85% at GOG\n$2.99 (was $19.99)\nYou save $17.00\nDRM-free\nPrice checked Dec 13. Sale ends Jan 3.\nWhy today: deepest-discount rank 1 of 2.\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-13\n\n#GameDeals #PCGaming #GOG #DRMFree #Gaming\nAd",
+      "length": 225,
       "max": 500,
-      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-12",
+      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-13",
       "deal": "gog-this-war-of-mine"
     }
   }
