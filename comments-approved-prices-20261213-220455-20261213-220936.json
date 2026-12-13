@@ -1,0 +1,18 @@
+{
+  "account": "prices",
+  "handle": "saveandplay.com",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-prices-20261213-220455.json",
+  "approvedAt": "2026-12-13T22:09:36.759Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:vlrj4bnczg3fv7blofbglo2z/app.bsky.feed.post/3n4ld2rdexk2q",
+      "url": "https://bsky.app/profile/radiogenes.bsky.social/post/3n4ld2rdexk2q",
+      "author": "radiogenes.bsky.social",
+      "context": "guys do any of you have recommendations of a game i can play over the holidays",
+      "text": "It depends on the mood, but holidays suit games you can drop in and out of between family stuff. Stardew Valley is great for that, and Hades is a good pick if you want something with a bit more bite.",
+      "edited": false
+    }
+  ]
+}

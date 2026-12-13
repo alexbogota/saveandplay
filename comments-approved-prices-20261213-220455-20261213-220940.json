@@ -1,0 +1,19 @@
+{
+  "account": "prices",
+  "handle": "saveandplay.com",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-prices-20261213-220455.json",
+  "approvedAt": "2026-12-13T22:09:40.648Z",
+  "items": [
+    {
+      "n": 2,
+      "uri": "at://did:plc:2x4egfcu4j4fhmqegcbwu436/app.bsky.feed.post/3n4iq7elqbc2d",
+      "url": "https://bsky.app/profile/laeti.bsky.social/post/3n4iq7elqbc2d",
+      "author": "laeti.bsky.social",
+      "context": "surely if a game goes on sale that ends the exact day Steam Winter sale starts doesn't mean it won't be on Winter sale, right? ....right??...",
+      "text": "Not a sure thing, since publishers choose whether to join the seasonal sale. If the current price is one you'd be happy with, that's the safe move. Otherwise check the game's price history first.",
+      "edited": false,
+      "verify": "Проверьте: издатели сами решают, участвовать ли в сезонной распродаже Steam (в Steamworks участие добровольное)."
+    }
+  ]
+}

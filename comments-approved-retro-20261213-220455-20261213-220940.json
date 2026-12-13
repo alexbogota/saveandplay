@@ -1,0 +1,19 @@
+{
+  "account": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-retro-20261213-220455.json",
+  "approvedAt": "2026-12-13T22:09:40.768Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:lsgovr3zibthhj3j5waen3mo/app.bsky.feed.post/3n4l237a3tk2x",
+      "url": "https://bsky.app/profile/packbawky.bsky.social/post/3n4l237a3tk2x",
+      "author": "packbawky.bsky.social",
+      "context": "Linz? You know what this makes me think of, is a really old DOS game called \"Darklands,\" which had a sort of ancient/mythological Germanic setting, and you had to pray to saints to get things like healing/magic armour.",
+      "text": "Darklands is such a memorable one. A medieval Germany setting where you pray to saints was really unusual for its time, and GOG sells it DRM-free if anyone wants to revisit it.",
+      "edited": false,
+      "verify": "Проверьте, что Darklands продаётся на GOG."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "account": "cozy",
+  "handle": "cozygame.bsky.social",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-cozy-20261213-220455.json",
+  "approvedAt": "2026-12-13T22:09:36.888Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:ro3kovce3aknve5qaapizvh6/app.bsky.feed.post/3n4jrpp5pls2r",
+      "url": "https://bsky.app/profile/illegallyelliot.bsky.social/post/3n4jrpp5pls2r",
+      "author": "illegallyelliot.bsky.social",
+      "context": "I didn't think Stardew Valley could make me cry, but then Harvey took me on a fucking HOT AIR BALLOON RIDE!? That shit was so fucking cute!",
+      "text": "Stardew has a way of sneaking up on you with those quiet scenes. The balloon ride is a sweet one.",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:7nj3mtrfrcvl7pozj6c2evgh/app.bsky.feed.post/3n4jsbmupus2w",
+      "url": "https://bsky.app/profile/yanaeden.bsky.social/post/3n4jsbmupus2w",
+      "author": "yanaeden.bsky.social",
+      "context": "Streaming or let's play videos for story games/life sim games challenges? Opinions?",
+      "text": "I'd lean toward edited videos for story games, since you can trim the slow parts and keep the moments that land. Life sims suit streaming well: the pace is relaxed and chat can help with the choices.",
+      "edited": false
+    }
+  ]
+}
