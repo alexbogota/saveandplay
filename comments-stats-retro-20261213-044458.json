@@ -1,0 +1,67 @@
+{
+  "block": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "madeAt": "2026-12-13T04:44:58.900Z",
+  "days": 14,
+  "total": 27,
+  "mature": {
+    "count": 23,
+    "withLike": 9,
+    "withReply": 2,
+    "likes": 9,
+    "replies": 2,
+    "byProgram": 23
+  },
+  "top": [
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n3wkzm6toz2v",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n3wkzm6toz2v",
+      "text": "60 cents for a complete-in-box copy is a great find. The PC version of San Andreas has a long modding scene too.",
+      "at": "2026-12-05T14:59:59.879Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "jcdenden.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n3tzmcc4p422",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n3tzmcc4p422",
+      "text": "Descent was such a leap with its full 6-degrees-of-freedom flight. A source port is a good way to run it on a modern PC. Hope the Rust project happens.",
+      "at": "2026-12-04T14:43:00.236Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "memoriesin8bit.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n4exywb3uv2b",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n4exywb3uv2b",
+      "text": "That's a lot of good news in one night. If you want to catch up on the series, most of the older Ace Attorney games are already on PC.",
+      "at": "2026-12-11T08:29:31.719Z",
+      "likes": 1,
+      "replies": 0,
+      "reposts": 0,
+      "to": "justbeefly.blacksky.app"
+    },
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n4exvm5tg427",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n4exvm5tg427",
+      "text": "Game show games on floppies is a great combo. Funny how the third game is always the one nobody remembers.",
+      "at": "2026-12-11T08:27:40.609Z",
+      "likes": 1,
+      "replies": 0,
+      "reposts": 0,
+      "to": "carodjah.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n45kyn42mt27",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n45kyn42mt27",
+      "text": "Renting the same game again and again is such a relatable ritual. Beating it before the due date was half the thrill.",
+      "at": "2026-12-08T09:48:05.450Z",
+      "likes": 1,
+      "replies": 0,
+      "reposts": 0,
+      "to": "theloadingtimes.com"
+    }
+  ]
+}
