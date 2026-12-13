@@ -1,0 +1,55 @@
+{
+  "madeAt": "2026-12-13T04:18:08.716Z",
+  "run": "49065892108",
+  "private": false,
+  "entries": [
+    {
+      "key": "prices-2|2026-12-12|/deals/gog/simcity-4-deluxe-edition/",
+      "account": "prices-2",
+      "handle": "saveandplay.com",
+      "n": 2,
+      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-12",
+      "text": "SimCity 4 Deluxe Edition: -75% at GOG\n$4.99 (was $19.99)\nPrice checked Dec 12. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-12\n\n#PCGaming #GameDeals #SimCity4DeluxeEdition #Games #DRMFree\nAd",
+      "approvedFile": "posts-approved-20261212-084913.json",
+      "approvedAt": "2026-12-12T08:49:13.086Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-13T04:18:11.072Z",
+      "postUri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n4jkvcwnqu2h",
+      "postUrl": "https://bsky.app/profile/saveandplay.com/post/3n4jkvcwnqu2h",
+      "picture": true
+    },
+    {
+      "key": "prices|article|/guides/steam-agreement-changes-30-day-notice/",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "n": 6,
+      "link": "https://saveandplay.com/guides/steam-agreement-changes-30-day-notice/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=guide-agreement-changes",
+      "text": "Steam's agreement lets Valve change its terms by email, at least 30 days ahead. Not cancelling before the date counts as accepting. Our 5-minute routine for when that email arrives:\nhttps://saveandplay.com/guides/steam-agreement-changes-30-day-notice/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=guide-agreement-changes\n#PCGaming #GameDeals #Steam",
+      "approvedFile": "posts-approved-20261212-084913.json",
+      "approvedAt": "2026-12-12T08:49:13.086Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-13T04:19:21.929Z",
+      "postUri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n4jkxfxhkj2x",
+      "postUrl": "https://bsky.app/profile/saveandplay.com/post/3n4jkxfxhkj2x",
+      "picture": true
+    },
+    {
+      "key": "prices|coop-2026-12-12|/servers/american-truck-simulator/",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "n": 7,
+      "link": "https://saveandplay.com/servers/american-truck-simulator/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=coop-2026-12-12",
+      "text": "American Truck Simulator has online co-op on Steam.\nA rented server keeps your world online when the host logs off.\n\nhttps://saveandplay.com/servers/american-truck-simulator/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=coop-2026-12-12\n\n#PCGaming #AmericanTruckSimulator\nAd",
+      "approvedFile": "posts-approved-20261212-084913.json",
+      "approvedAt": "2026-12-12T08:49:13.086Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-13T04:20:49.686Z",
+      "postUri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n4jkzzqu222o",
+      "postUrl": "https://bsky.app/profile/saveandplay.com/post/3n4jkzzqu222o",
+      "picture": true
+    }
+  ]
+}
