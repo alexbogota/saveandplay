@@ -4586,6 +4586,56 @@
             "sig": "ab735fa19dfe2cbd9597b3dd02d38717be4e85b2a0dd23d902ff5321fc9accbdeecdd65765e3584d9a7440fd8dc43842db9378ea009a46aca0e51afbdce1c917"
           }
         }
+      },
+      "2026-12-13": {
+        "article": {
+          "status": "done",
+          "kind": "article",
+          "id": "b190c42d523630fc18665e9c0369a6ad588a22accc9451fbb74aedfef94cdc12",
+          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
+          "article": "steam-agreement-changes-30-day-notice",
+          "postedAt": "2026-12-13T06:42:58.000Z",
+          "accepted": [
+            "wss://relay.damus.io",
+            "wss://nos.lol",
+            "wss://relay.primal.net",
+            "wss://offchain.pub",
+            "wss://nostr.mom"
+          ],
+          "failed": [],
+          "event": {
+            "kind": 1,
+            "created_at": 1797144178,
+            "tags": [
+              [
+                "t",
+                "saveandplay"
+              ],
+              [
+                "t",
+                "saveandplay-article"
+              ],
+              [
+                "t",
+                "pcgaming"
+              ],
+              [
+                "t",
+                "gamedeals"
+              ],
+              [
+                "imeta",
+                "url https://saveandplay.com/og/steam-agreement-changes-30-day-notice.png",
+                "m image/png",
+                "alt Timeline from Steam's Subscriber Agreement, section 8.B: Valve emails you about a change at least 30 days before it takes effect. If you do not cancel your Account before the effective date, that counts as acceptance. Your only remedy is to cancel your Account or stop using the affected Subscription."
+              ]
+            ],
+            "content": "Valve changes the Steam agreement: the 30-day notice and what you can do\n\nSteam's Subscriber Agreement lets Valve change its terms. Here is what the agreement says about the notice, your choices and refunds, and a five-minute routine for when the email arrives.\n\n#pcgaming #gamedeals\n\nhttps://saveandplay.com/og/steam-agreement-changes-30-day-notice.png\n\nhttps://saveandplay.com/guides/steam-agreement-changes-30-day-notice/?utm_source=nostr-prices&utm_medium=social&utm_campaign=steam-agreement-changes-30-day-notice",
+            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
+            "id": "b190c42d523630fc18665e9c0369a6ad588a22accc9451fbb74aedfef94cdc12",
+            "sig": "aced1eba12f5d1cbdcacc6ffd7a617d389b37bf57dd36e2be7f527ba1474cd6331579951863bee79c9b90826e8b13827ff7c289a39205945ba1182ea962f0e53"
+          }
+        }
       }
     }
   },
@@ -4718,6 +4768,10 @@
       "steam-controller-support-labels": {
         "day": "2026-12-11",
         "id": "28c3754f02854ca66813390bcd690b5e115e21ec044af8adcb4736af9ff08704"
+      },
+      "steam-agreement-changes-30-day-notice": {
+        "day": "2026-12-13",
+        "id": "b190c42d523630fc18665e9c0369a6ad588a22accc9451fbb74aedfef94cdc12"
       }
     }
   },
