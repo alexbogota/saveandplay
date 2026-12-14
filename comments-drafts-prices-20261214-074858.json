@@ -1,0 +1,40 @@
+{
+  "account": "prices",
+  "handle": "saveandplay.com",
+  "platform": "bluesky",
+  "stamp": "20261214-074858",
+  "madeAt": "2026-12-14T07:54:08.319Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:slcgzh2txnfrmjuij7r2pzb4/app.bsky.feed.post/3n4lk7rd76c2a",
+      "url": "https://bsky.app/profile/silchasruinme.bsky.social/post/3n4lk7rd76c2a",
+      "author": "silchasruinme.bsky.social",
+      "context": "guys, is a steam deck worth it? I don't want to get a new gaming laptop",
+      "text": "It's worth it if you like playing on the couch or in bed and most of your library is on Steam. Before buying, check the Deck Verified labels on the games you care about most. Games that need a mouse and keyboard are the weak spot.",
+      "group": "deck",
+      "heated": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:uuqqs3jsolyqygt2t2ltkd3h/app.bsky.feed.post/3n4lxsinems2x",
+      "url": "https://bsky.app/profile/applepecan.bsky.social/post/3n4lxsinems2x",
+      "author": "applepecan.bsky.social",
+      "context": "when bluetooth paired to my steam deck, my xbox series s controller constantly disconnects but my ps3 controller works perfectly fine for hours why does a 20 year old piece of technology work better than current technology? what were they THINKING",
+      "text": "Bluetooth Xbox controllers do have a reputation for being fussy on the Deck. Updating the controller's firmware from an Xbox or Windows PC is worth a try, and a USB cable avoids the problem completely.",
+      "verify": "Проверьте: обновление прошивки геймпада Xbox Series через Xbox или Windows помогает при обрывах Bluetooth на Steam Deck, и проводное USB-подключение решает проблему.",
+      "group": "deck",
+      "heated": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:paokb3fkd6m4yceumey7uqqg/app.bsky.feed.post/3n4lwtjopg22a",
+      "url": "https://bsky.app/profile/rasamuraix.bsky.social/post/3n4lwtjopg22a",
+      "author": "rasamuraix.bsky.social",
+      "context": "Did you wonderful folks know that THIS game is on sale right now? I couldn't believe my luck, and you better believe I'll be hunkering down with this bad boy after the holidays. Another one of those that I played every chance I could but never finished. *sigh* #eldergamer #summoner\nlink card: Save 75% on Summoner on Steam",
+      "text": "Nice find. A 75% price and a holiday break is a good combination for finally finishing it.",
+      "group": "waitForSale",
+      "heated": false
+    }
+  ]
+}
