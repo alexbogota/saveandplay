@@ -1,6 +1,6 @@
 # Comment candidates: mastodon-prices-wide (@saveandplay@mastodon.social)
-Made 2026-12-14T07:49Z. Searched: moreGaming: videogame | moreGaming: gamingcommunity | moreGaming: gamenight | moreGaming: fps | moreGaming: openworld | moreGaming: simulationgames | moreGaming: strategygame | moreGaming: mmorpg | moreAsk: gamehelp | moreAsk: gamingquestion | moreAsk: whatgameshouldiplay | moreAsk: gamingrecommendations | moreAsk: steamrecommendations | moreRetro: retrogaming | moreRetro: retrogames | moreRetro: dosgames | moreRetro: classicgames | moreRetro: oldgames | morePlaying: nowplayinggame | morePlaying: justfinishedgame | morePlaying: gamingtonight | morePlaying: currentlygaming | morePlaying: steamlibrary.
-Posts below: 28 + 3 heated. Dropped in this run: other language 40, promo (link and hashtags) 11, skip word 42, too old 459, not about games 11, other language (text) 4, bot, shop or studio 81, too long 5, console only 14, many links 10, link post, not a question 1, profile says no bots or promo 1, already shown 1.
+Made 2026-12-14T07:51Z. Searched: moreGaming: videogame | moreGaming: gamingcommunity | moreGaming: gamenight | moreGaming: fps | moreGaming: openworld | moreGaming: simulationgames | moreGaming: strategygame | moreGaming: mmorpg | moreAsk: gamehelp | moreAsk: gamingquestion | moreAsk: whatgameshouldiplay | moreAsk: gamingrecommendations | moreAsk: steamrecommendations | moreRetro: retrogaming | moreRetro: retrogames | moreRetro: dosgames | moreRetro: classicgames | moreRetro: oldgames | morePlaying: nowplayinggame | morePlaying: justfinishedgame | morePlaying: gamingtonight | morePlaying: currentlygaming | morePlaying: steamlibrary.
+Posts below: 28 + 3 heated. Dropped in this run: other language 41, promo (link and hashtags) 11, skip word 42, too old 459, not about games 11, other language (text) 4, bot, shop or studio 81, too long 5, console only 14, many links 10, link post, not a question 1, profile says no bots or promo 1, already shown 1.
 
 ## Posts
 1. @mwenge@mastodon.social (Rob Hogan) · 17h · likes 2 · replies 2 · question · moreRetro
@@ -21,7 +21,7 @@ Posts below: 28 + 3 heated. Dropped in this run: other language 40, promo (link 
    https://mastodon.social/@Retromags@mstdn.plus/117780884269630932
    original: https://mstdn.plus/@Retromags/117780884201709671
    We’re over halfway there! 🎉 The Retromags community has raised $1,535 toward our $3,000 fundraiser! Since 2005, volunteers have preserved video game magazines and strategy guides for everyone to enjoy. Donations help cover hosting, storage, software and infrastructure. Every don
-5. @ChrisPirillo@mastodon.social (Chris Pirillo) · 2h · likes 2 · replies 0 · moreRetro
+5. @ChrisPirillo@mastodon.social (Chris Pirillo) · 3h · likes 2 · replies 0 · moreRetro
    https://mastodon.social/@ChrisPirillo/117782982993314912
    Nobody ever looked cool gripping a joystick. Sega's 1976 solution: a Fonz arcade game with a motorcycle cabinet, and a flyer with Henry Winkler aboard to show you how it's done. #RetroGaming #Arcade #Sega #TheFonz
    [image: Sega Fonz Arcade Flyer (1976)]
@@ -87,21 +87,21 @@ Posts below: 28 + 3 heated. Dropped in this run: other language 40, promo (link 
    original: https://oldbytes.space/@tschak/117782299747462648
    The #Astrocade version of FujiBlast for #FujiNet turned out gorgeous. :) #retrocomputing #retrogaming
    [image, no description]
-21. @louisrcouture@jasette.facil.services (Louis Couture 🇨🇦🇸🇪🏳️‍🌈🏗️🌐) · 12h · likes 0 · replies 0 · moreGaming
+21. @louisrcouture@jasette.facil.services (Louis Couture 🇨🇦🇸🇪🏳️‍🌈🏗️🌐) · 13h · likes 0 · replies 0 · moreGaming
    https://mastodon.social/@louisrcouture@jasette.facil.services/117780622806862011
    original: https://jasette.facil.services/@louisrcouture/117780622737427482
    Violent video games are great actually! See, I think I speak for a lot of people when I say that we are fundamentally good. We do not want to cause harm to others. But having this perfect, morally good life, working a 9-5, not stealing, murdering is boring. So violent games is so
-22. @atomjack@pixelfed.social (@Om*) · 12h · likes 0 · replies 0 · moreGaming
+22. @atomjack@pixelfed.social (@Om*) · 13h · likes 0 · replies 0 · moreGaming
    https://mastodon.social/@atomjack@pixelfed.social/117780620842271727
    original: https://pixelfed.social/p/atomjack/1037808554387886771
    press the number... #press #number #multiplechoice #videogame #emotions #screenshot #animatedgif
    [video, no description]
-23. @atomjack@mastodon.cloud (@Om*) · 12h · likes 0 · replies 0 · moreGaming
+23. @atomjack@mastodon.cloud (@Om*) · 13h · likes 0 · replies 0 · moreGaming
    https://mastodon.social/@atomjack@mastodon.cloud/117780619208272609
    original: https://mastodon.cloud/@atomjack/117780619040472737
    press the number... #press #number #multiplechoice #videogame #emotions #screenshot #animatedgif
    [video, no description]
-24. @atomjack604@mastodon.social (@Om) · 12h · likes 0 · replies 0 · moreGaming
+24. @atomjack604@mastodon.social (@Om) · 13h · likes 0 · replies 0 · moreGaming
    https://mastodon.social/@atomjack604/117780618726271284
    press the number... #press #number #multiplechoice #videogame #emotions #screenshot #animatedgif
    [video, no description]

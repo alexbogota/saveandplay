@@ -1,12 +1,12 @@
 {
   "cursor": 0,
   "next": {
-    "childhood": 3,
-    "classicPC": 3,
+    "childhood": 1,
+    "classicPC": 1,
     "holdUp": 3,
     "gogOld": 3,
     "nostalgia": 3,
-    "askRetro": 1,
+    "askRetro": 6,
     "retroBuying": 5,
     "retroPlaying": 5,
     "retroAsk": 5,
@@ -14,113 +14,113 @@
   },
   "sources": {
     "childhood": {
-      "runs": 745,
-      "posts": 21853,
-      "fit": 6327,
+      "runs": 750,
+      "posts": 21931,
+      "fit": 6344,
       "last": {
-        "posts": 100,
-        "fit": 31,
-        "at": "2026-12-14T07:49:39.866Z"
+        "posts": 3,
+        "fit": 0,
+        "at": "2026-12-14T07:52:23.911Z"
       }
     },
     "classicPC": {
-      "runs": 745,
-      "posts": 8540,
-      "fit": 3303,
+      "runs": 750,
+      "posts": 8584,
+      "fit": 3323,
       "last": {
-        "posts": 1,
-        "fit": 0,
-        "at": "2026-12-14T07:49:39.866Z"
+        "posts": 12,
+        "fit": 7,
+        "at": "2026-12-14T07:52:23.911Z"
       }
     },
     "holdUp": {
-      "runs": 447,
-      "posts": 620,
-      "fit": 112,
+      "runs": 450,
+      "posts": 625,
+      "fit": 113,
       "last": {
         "posts": 0,
         "fit": 0,
-        "at": "2026-12-14T07:49:39.866Z"
+        "at": "2026-12-14T07:52:23.911Z"
       }
     },
     "gogOld": {
-      "runs": 447,
-      "posts": 4402,
-      "fit": 1305,
+      "runs": 450,
+      "posts": 4429,
+      "fit": 1312,
       "last": {
         "posts": 1,
         "fit": 1,
-        "at": "2026-12-14T07:49:39.866Z"
+        "at": "2026-12-14T07:52:23.911Z"
       }
     },
     "nostalgia": {
-      "runs": 447,
-      "posts": 5041,
-      "fit": 1072,
+      "runs": 450,
+      "posts": 5065,
+      "fit": 1076,
       "last": {
         "posts": 2,
         "fit": 0,
-        "at": "2026-12-14T07:49:39.866Z"
+        "at": "2026-12-14T07:52:23.911Z"
       }
     },
     "askRetro": {
-      "runs": 745,
-      "posts": 2424,
-      "fit": 596,
+      "runs": 750,
+      "posts": 2442,
+      "fit": 601,
       "last": {
         "posts": 2,
         "fit": 0,
-        "at": "2026-12-14T07:49:39.866Z"
+        "at": "2026-12-14T07:52:23.911Z"
       }
     },
     "retroBuying": {
-      "runs": 745,
-      "posts": 2818,
-      "fit": 1047,
+      "runs": 750,
+      "posts": 2828,
+      "fit": 1048,
       "last": {
         "posts": 0,
         "fit": 0,
-        "at": "2026-12-14T07:49:39.866Z"
+        "at": "2026-12-14T07:52:23.911Z"
       }
     },
     "retroPlaying": {
-      "runs": 745,
-      "posts": 6816,
-      "fit": 1316,
+      "runs": 750,
+      "posts": 6850,
+      "fit": 1328,
       "last": {
         "posts": 0,
         "fit": 0,
-        "at": "2026-12-14T07:49:39.866Z"
+        "at": "2026-12-14T07:52:23.911Z"
       }
     },
     "retroAsk": {
-      "runs": 745,
-      "posts": 530,
-      "fit": 143,
+      "runs": 750,
+      "posts": 536,
+      "fit": 144,
       "last": {
         "posts": 0,
         "fit": 0,
-        "at": "2026-12-14T07:49:39.866Z"
+        "at": "2026-12-14T07:52:23.911Z"
       }
     },
     "retroTalk": {
-      "runs": 745,
-      "posts": 4942,
-      "fit": 1252,
+      "runs": 750,
+      "posts": 4974,
+      "fit": 1260,
       "last": {
         "posts": 26,
         "fit": 6,
-        "at": "2026-12-14T07:49:39.866Z"
+        "at": "2026-12-14T07:52:23.911Z"
       }
     },
     "retroFeed": {
-      "runs": 149,
-      "posts": 14672,
-      "fit": 603,
+      "runs": 150,
+      "posts": 14772,
+      "fit": 608,
       "last": {
         "posts": 100,
         "fit": 5,
-        "at": "2026-12-14T07:49:39.866Z"
+        "at": "2026-12-14T07:52:23.911Z"
       }
     }
   },
@@ -258,8 +258,8 @@
       "name": "Lady Emily ☄️",
       "text": "Catching up on GTA 6 pirating discussions and, I’m sorry, but it’ll never not be funny how Redditors will talk about vibe coding a console game because they don’t want to wait for the inevitable PC release with the same level of gravitas as a Shonen character going into battle",
       "createdAt": "2026-12-13T07:17:59.396Z",
-      "likes": 1026,
-      "replies": 36,
+      "likes": 1087,
+      "replies": 38,
       "group": "childhood",
       "query": "first pc game",
       "score": 3,
@@ -278,9 +278,9 @@
       "createdAt": "2026-12-13T05:06:08.208Z",
       "likes": 2,
       "replies": 1,
-      "group": "retroTalk",
+      "group": "childhood",
       "query": "first pc game",
-      "score": 5,
+      "score": 7,
       "question": false,
       "heated": false,
       "isReply": true,
@@ -296,9 +296,9 @@
       "createdAt": "2026-12-13T04:32:25.949Z",
       "likes": 94,
       "replies": 2,
-      "group": "retroTalk",
+      "group": "childhood",
       "query": "first pc game",
-      "score": 4,
+      "score": 6,
       "question": false,
       "heated": false,
       "isReply": false,
@@ -314,9 +314,9 @@
       "createdAt": "2026-12-13T04:02:54.000Z",
       "likes": 0,
       "replies": 1,
-      "group": "retroTalk",
+      "group": "childhood",
       "query": "first pc game",
-      "score": 4,
+      "score": 6,
       "question": false,
       "heated": false,
       "isReply": true,
@@ -332,9 +332,9 @@
       "createdAt": "2026-12-13T02:47:25.819Z",
       "likes": 0,
       "replies": 0,
-      "group": "retroTalk",
+      "group": "childhood",
       "query": "first pc game",
-      "score": 4,
+      "score": 6,
       "question": false,
       "heated": false,
       "isReply": false,
@@ -351,7 +351,7 @@
       "likes": 44,
       "replies": 0,
       "group": "classicPC",
-      "query": "old pc games",
+      "query": "old pc game",
       "score": 6,
       "question": false,
       "heated": false,
@@ -782,9 +782,9 @@
       "createdAt": "2026-12-13T14:16:14.458Z",
       "likes": 7,
       "replies": 0,
-      "group": "retroTalk",
+      "group": "childhood",
       "query": "first pc game",
-      "score": 5,
+      "score": 7,
       "question": false,
       "heated": false,
       "isReply": false,
@@ -801,7 +801,7 @@
       "likes": 4,
       "replies": 0,
       "group": "classicPC",
-      "query": "old pc games",
+      "query": "old pc game",
       "score": 7,
       "question": false,
       "heated": false,
@@ -855,7 +855,7 @@
       "likes": 2,
       "replies": 1,
       "group": "classicPC",
-      "query": "old pc games",
+      "query": "old pc game",
       "score": 7,
       "question": false,
       "heated": false,
@@ -978,8 +978,8 @@
       "name": "Megatron187",
       "text": "I scored this awesome PC Engine from Japan at an amazing price! It’s the Japanese equivalent of the NEC TurboGrafx-16, which I’ve always loved. The TurboGrafx-16 has a fantastic lineup of games, and I’ll be a retro gaming enthusiast for life!🤓",
       "createdAt": "2026-12-13T21:39:43.685Z",
-      "likes": 1,
-      "replies": 0,
+      "likes": 3,
+      "replies": 1,
       "group": "classicPC",
       "query": "retro pc gaming",
       "score": 7,
@@ -1720,7 +1720,7 @@
       "replies": 0,
       "group": "classicPC",
       "query": "dos games",
-      "score": 7,
+      "score": 6,
       "question": false,
       "heated": false,
       "isReply": false,
@@ -1934,9 +1934,9 @@
       "createdAt": "2026-12-14T06:27:15.204Z",
       "likes": 1,
       "replies": 1,
-      "group": "retroTalk",
+      "group": "childhood",
       "query": "first pc game",
-      "score": 6,
+      "score": 8,
       "question": false,
       "heated": false,
       "isReply": true,
@@ -2032,6 +2032,60 @@
       "isReply": false,
       "media": null,
       "firstSeen": "2026-12-14T07:49:39.866Z"
+    },
+    "at://did:plc:odbffkdvvppeumatsje5iokr/app.bsky.feed.post/3n4lxynmqn22a": {
+      "uri": "at://did:plc:odbffkdvvppeumatsje5iokr/app.bsky.feed.post/3n4lxynmqn22a",
+      "url": "https://bsky.app/profile/m0rtarp0d.bsky.social/post/3n4lxynmqn22a",
+      "handle": "m0rtarp0d.bsky.social",
+      "name": "M0RTARP0D // GUTSUKA",
+      "text": "In light of, well… *motions to the hollowed out husk of modern gaming*: I am seriously considering buying a Steam Machine to replace my long-in-the-tooth PC and exclusively playing retro titles or games from trusted indie devs going forward.",
+      "createdAt": "2026-12-14T03:18:01.018Z",
+      "likes": 0,
+      "replies": 1,
+      "group": "classicPC",
+      "query": "retro pc gaming",
+      "score": 7,
+      "question": false,
+      "heated": false,
+      "isReply": false,
+      "media": null,
+      "firstSeen": "2026-12-14T07:52:23.911Z"
+    },
+    "at://did:plc:vq2jb3himteiry4asakfnm72/app.bsky.feed.post/3n4mh6t7s6c2n": {
+      "uri": "at://did:plc:vq2jb3himteiry4asakfnm72/app.bsky.feed.post/3n4mh6t7s6c2n",
+      "url": "https://bsky.app/profile/cyfluencer.bsky.social/post/3n4mh6t7s6c2n",
+      "handle": "cyfluencer.bsky.social",
+      "name": "",
+      "text": "Turns out the best defense against AI hackers might just be retro gaming. Researchers found that planting Tetris and Breakout traps inside networks can get autonomous AI agents so hooked on playing that they completely forget their attack goals. www.bleepingcomputer.com/news/securit... #InfoSec",
+      "createdAt": "2026-12-14T07:49:54.339Z",
+      "likes": 0,
+      "replies": 0,
+      "group": "askRetro",
+      "query": "best retro games",
+      "score": 7,
+      "question": false,
+      "heated": true,
+      "isReply": false,
+      "media": "link card: AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "firstSeen": "2026-12-14T07:52:23.911Z"
+    },
+    "at://did:plc:6kpwvwxna6je7mr5dujqo3qh/app.bsky.feed.post/3n4lnct6lszls": {
+      "uri": "at://did:plc:6kpwvwxna6je7mr5dujqo3qh/app.bsky.feed.post/3n4lnct6lszls",
+      "url": "https://bsky.app/profile/crewless.bsky.social/post/3n4lnct6lszls",
+      "handle": "crewless.bsky.social",
+      "name": "Chance Shirley",
+      "text": "I was just at my local library today and saw that they loan out little Atari and Sega retro video games. That’s on top of all the books, movies, and music! Libraries are the best.",
+      "createdAt": "2026-12-14T00:06:51.232Z",
+      "likes": 7,
+      "replies": 1,
+      "group": "askRetro",
+      "query": "best retro games",
+      "score": 7,
+      "question": false,
+      "heated": false,
+      "isReply": false,
+      "media": "quotes @scalzi.com: WHO ARE THESE FOOLS WHO HATE THE PUBLIC LIBRARIES I WILL STRIKE DOWN UPON THEE WITH GREAT VENGEANCE AND FURIOUS ANGER",
+      "firstSeen": "2026-12-14T07:52:23.911Z"
     }
   }
 }

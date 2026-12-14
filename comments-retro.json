@@ -1,5 +1,5 @@
 {
-  "madeAt": "2026-12-14T07:49:33.871Z",
+  "madeAt": "2026-12-14T07:52:17.080Z",
   "normal": [
     {
       "uri": "at://did:plc:kpepsgq534a4rli2r553occy/app.bsky.feed.post/3n4m5vagr322g",
@@ -54,6 +54,42 @@
       "isReply": false,
       "media": null,
       "firstSeen": "2026-12-14T07:49:33.871Z"
+    },
+    {
+      "uri": "at://did:plc:dl5k4s4ql4uoajzxmockulgs/app.bsky.feed.post/3n4mcl3t3om2q",
+      "url": "https://bsky.app/profile/ienzo.bsky.social/post/3n4mcl3t3om2q",
+      "handle": "ienzo.bsky.social",
+      "name": "ANGEL 🍏",
+      "text": "the puzzles are fun but i feel like they werent the best a lot of time and had a lot of unclear wording or instructions, which is probably a combination of the first mainline layton game to be on a single screen console (switch / pc)",
+      "createdAt": "2026-12-14T06:27:15.204Z",
+      "likes": 1,
+      "replies": 1,
+      "group": "childhood",
+      "query": "first pc game",
+      "score": 8,
+      "question": false,
+      "heated": false,
+      "isReply": true,
+      "media": null,
+      "firstSeen": "2026-12-14T07:52:17.080Z"
+    },
+    {
+      "uri": "at://did:plc:p2pwgtslgzebhin6sxt22s5c/app.bsky.feed.post/3n4m5jk4lcs2g",
+      "url": "https://bsky.app/profile/spottyroo.bsky.social/post/3n4m5jk4lcs2g",
+      "handle": "spottyroo.bsky.social",
+      "name": "Spottyroo⛽️🐆 ",
+      "text": "Oh my god I shouldn’t have taken edibles and started watching old obscure SNES game playthroughs - my childhood ❤️",
+      "createdAt": "2026-12-14T04:56:56.478Z",
+      "likes": 4,
+      "replies": 0,
+      "group": "childhood",
+      "query": "childhood game",
+      "score": 8,
+      "question": false,
+      "heated": false,
+      "isReply": false,
+      "media": null,
+      "firstSeen": "2026-12-14T07:52:17.080Z"
     },
     {
       "uri": "at://did:plc:fu3xgimfp2w3dqqjjthm5fip/app.bsky.feed.post/3n4m2ranlzc2y",
@@ -180,42 +216,6 @@
       "isReply": false,
       "media": null,
       "firstSeen": "2026-12-13T22:07:43.103Z"
-    },
-    {
-      "uri": "at://did:plc:mvj6lm4czgtilkf377h4bwub/app.bsky.feed.post/3n4m2ysflrk2s",
-      "url": "https://bsky.app/profile/mushroomboy.bsky.social/post/3n4m2ysflrk2s",
-      "handle": "mushroomboy.bsky.social",
-      "name": "Mush",
-      "text": "My wife saw an NES cart for the first time this weekend. She said \"What is THAT for? It's huge!\" I didn't realize she'd never seen one before. It was a hoot!",
-      "createdAt": "2026-12-14T04:11:47.255Z",
-      "likes": 1,
-      "replies": 0,
-      "group": "retroFeed",
-      "query": "feed",
-      "score": 7,
-      "question": true,
-      "heated": false,
-      "isReply": false,
-      "media": null,
-      "firstSeen": "2026-12-14T07:49:33.871Z"
-    },
-    {
-      "uri": "at://did:plc:4xmgkpvxvszzflv2oap3wfif/app.bsky.feed.post/3n4ltexoeks23",
-      "url": "https://bsky.app/profile/saffyink.bsky.social/post/3n4ltexoeks23",
-      "handle": "saffyink.bsky.social",
-      "name": "saffy 🌈✨ @ vibing",
-      "text": "If this is about the onsen thing I'm personally ok with all of the weird comments Peony made toward the girls and the serial harassment Tear dealt with turned down/eliminated tbh. She was 16. It's a 20 year old game and not all of it aged well, same as p4.",
-      "createdAt": "2026-12-14T01:55:25.503Z",
-      "likes": 2,
-      "replies": 1,
-      "group": "holdUp",
-      "query": "aged well game",
-      "score": 7,
-      "question": false,
-      "heated": false,
-      "isReply": true,
-      "media": null,
-      "firstSeen": "2026-12-14T07:49:33.871Z"
     }
   ],
   "heated": [
@@ -236,6 +236,24 @@
       "isReply": false,
       "media": null,
       "firstSeen": "2026-12-14T07:49:33.871Z"
+    },
+    {
+      "uri": "at://did:plc:bvzwzbvwkyxkbl63n64p6mei/app.bsky.feed.post/3n4ltd2djzc2k",
+      "url": "https://bsky.app/profile/memoriesin8bit.bsky.social/post/3n4ltd2djzc2k",
+      "handle": "memoriesin8bit.bsky.social",
+      "name": "8Bit",
+      "text": "Funny. Back when I was working on a source port of an old DOS game, I couldn't GPL licensed libraries because they weren't compatible with the game's non-commercial license. Folks were downright dogmatic about it. Now half the FOSS space embraced LLMs that make licenses essentially obsolete.",
+      "createdAt": "2026-12-14T01:54:21.186Z",
+      "likes": 3,
+      "replies": 0,
+      "group": "classicPC",
+      "query": "dos game",
+      "score": 8,
+      "question": false,
+      "heated": true,
+      "isReply": false,
+      "media": null,
+      "firstSeen": "2026-12-14T07:52:17.080Z"
     }
   ]
 }
