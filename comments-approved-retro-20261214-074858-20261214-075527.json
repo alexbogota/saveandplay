@@ -1,0 +1,18 @@
+{
+  "account": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-retro-20261214-074858.json",
+  "approvedAt": "2026-12-14T07:55:27.012Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:wd3uyfucfjxuiggvqafqscjy/app.bsky.feed.post/3n4lwvthffs2a",
+      "url": "https://bsky.app/profile/stellagold.bsky.social/post/3n4lwvthffs2a",
+      "author": "stellagold.bsky.social",
+      "context": "Spent the evening playing Doom II, UT GOTY Edition, and Worms Armageddon with my dad and my brother. Hilarity ensued. Love old PC games!",
+      "text": "Doom II, Unreal Tournament and Worms Armageddon with your dad and brother sounds like a perfect evening. Worms is still chaos in the best way when the whole family is around one screen.",
+      "edited": false
+    }
+  ]
+}

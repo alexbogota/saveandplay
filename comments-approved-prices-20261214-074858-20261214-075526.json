@@ -1,0 +1,27 @@
+{
+  "account": "prices",
+  "handle": "saveandplay.com",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-prices-20261214-074858.json",
+  "approvedAt": "2026-12-14T07:55:26.752Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:slcgzh2txnfrmjuij7r2pzb4/app.bsky.feed.post/3n4lk7rd76c2a",
+      "url": "https://bsky.app/profile/silchasruinme.bsky.social/post/3n4lk7rd76c2a",
+      "author": "silchasruinme.bsky.social",
+      "context": "guys, is a steam deck worth it? I don't want to get a new gaming laptop",
+      "text": "It's worth it if you like playing on the couch or in bed and most of your library is on Steam. Before buying, check the Deck Verified labels on the games you care about most. Games that need a mouse and keyboard are the weak spot.",
+      "edited": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:paokb3fkd6m4yceumey7uqqg/app.bsky.feed.post/3n4lwtjopg22a",
+      "url": "https://bsky.app/profile/rasamuraix.bsky.social/post/3n4lwtjopg22a",
+      "author": "rasamuraix.bsky.social",
+      "context": "Did you wonderful folks know that THIS game is on sale right now? I couldn't believe my luck, and you better believe I'll be hunkering down with this bad boy after the holidays. Another one of those that I played every chance I could but never finished. *sigh* #eldergamer #summoner\nlink card: Save 75% on Summoner on Steam",
+      "text": "Nice find. A 75% price and a holiday break is a good combination for finally finishing it.",
+      "edited": false
+    }
+  ]
+}
