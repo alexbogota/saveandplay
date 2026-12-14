@@ -1,5 +1,5 @@
-# Brief: Honest prices (saveandplay.tumblr.com), 2026-12-13 02:34 UTC
-Prices checked 2026-12-13 01:25 UTC (1 h ago). News: 11 of 11 sources read, 122 items from the last 48 h, 0 of 1 offered deals mentioned.
+# Brief: Honest prices (saveandplay.tumblr.com), 2026-12-14 02:21 UTC
+Prices checked 2026-12-14 01:16 UTC (1 h ago). News: 11 of 11 sources read, 56 items from the last 48 h, 0 of 1 offered deals mentioned.
 
 Write ONE post about the first item below (take another one only if it looks wrong, and say why).
 Rules:
@@ -11,38 +11,36 @@ Rules:
 - The post is made by scripts/post-tumblr.mjs from a template, without AI. This account is automated and some links are affiliate links; the blog description says so.
 
 ## 1. This War of Mine: GOG $2.99 (was $19.99, -85%)
-Sale ends 2027-01-03 07:59 UTC (in 21 days). Price checked 2026-12-13 01:25 UTC. Score 1.5.
+Sale ends 2027-01-03 07:59 UTC (in 20 days). Price checked 2026-12-14 01:16 UTC. Score 1.5.
 Why today: deepest-discount rank 1 of 1.
-Note: suggested on 2026-12-12, already used recently.
-Link for the post (link to our site): https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-13
+Note: suggested on 2026-12-13, already used recently.
+Link for the post (link to our site): https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-14
 Cover image: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/26fb8c9bb7b9e3a17469d8026ee3fa510ee7f8f5/header.jpg?t=1792057984
 Alt text: Cover art for This War of Mine
 
 ## News on the topic (no deal)
+- gg.deals News, Dec 13: "50 best Steam deals this week (December 7-13) worth catching before they end" https://gg.deals/deal/50-best-steam-deals-this-week-december-7-13-worth-catching-before-they-end/ | Fell behind on Steam sales? Catch up with a handy roundup.
 - PC Gamer, Dec 12: "Before Queen's Domain, its devs released a free, cursed, scatological Legend of Zelda parody⁠—and t…" https://www.pcgamer.com/games/rpg/before-queens-domain-its-devs-released-a-free-cursed-scatological-legend-of-zelda-parody-and-theres-weirdly-a-lot-here-for-qd-fans/ | Weird Weekend Weird Weekend is our regular Saturday column where we celebrate PC gaming oddities: peculiar games, strange bits of trivia, forgotten history. Po…
-- Eurogamer, Dec 12: "007 First Light tops 5 million sales" https://www.eurogamer.net/007-first-light-5-million-copies-sold | 007 First Light has sold more than 5 million copies. Read more
-- gg.deals Freebies, Dec 12: "New FREE games this weekend (December 12-13, 2026): your comprehensive roundup" https://gg.deals/freebie/new-free-games-this-weekend-december-12-13-2026/ | This roundup is everything freebie hunters need!
-- Indie Game Bundles, Dec 11: "Humble 15th Anniversary Indie Icons Showcase Returns – 6 Indie Classics for $10" https://www.indiegamebundles.com/humble-15th-anniversary-indie-icons-showcase-returns/ | Featuring Bloodstained: Ritual of the Night, Celeste, Citizen Sleeper, SUPERHOT, and more, this collection offers a great opportunity to pick up some indie fav…
 
 ## Topics for articles (stories without a deal; headlines and links only. Write an article only if the owner asks)
-1. Hollow Knight: Silksong's FREE Sea of Sorrow DLC is available now for all players! (score 8)
-Why now: 2 sites wrote about it in the last 48 h (gg.deals, pcgamer.com); matches keywords: free; newest Dec 11.
-- PC Gamer, Dec 11: "Sea of Sorrow sends Silksong back up the Steam charts with over 250,000 concurrent patch day players" https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/
-- gg.deals Freebies, Dec 11: "Hollow Knight: Silksong's FREE Sea of Sorrow DLC is available now for all players!" https://gg.deals/freebie/hollow-knight-silksongs-free-sea-of-sorrow-dlc-is-available-now-for-all-players/
-2. Untitled Goose Game and Big Walk developer calls for an Xbox boycott on stage at The Game Awards: "Free Pales… (score 8)
-Why now: 2 sites wrote about it in the last 48 h (pcgamer.com, eurogamer.net); matches keywords: free; newest Dec 11.
-- Eurogamer, Dec 11: "Untitled Goose Game and Big Walk developer calls for an Xbox boycott on stage at The Game Awards: "…" https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine
-- PC Gamer, Dec 11: "Big Walk developer sounds off at The Game Awards: 'Free Palestine. Cancel your Game Pass subscripti…" https://www.pcgamer.com/games/puzzle/big-walk-developer-sounds-off-at-the-game-awards-free-palestine-cancel-your-game-pass-subscription-boycott-xbox-games/
-3. Humble Late-Night Visual Novels Bundle – 9 Story-Rich Games for $15 (score 7)
+1. Humble Full Throttle Racing Bundle – 11 Racing Games for Just $13 (score 7)
+Why now: 1 site wrote about it in the last 48 h (indiegamebundles.com); matches keywords: bundle, humble; newest Dec 13.
+- Indie Game Bundles, Dec 13: "Humble Full Throttle Racing Bundle – 11 Racing Games for Just $13" https://www.indiegamebundles.com/humble-full-throttle-racing-bundle/
+2. Humble Late-Night Visual Novels Bundle – 9 Story-Rich Games for $15 (score 7)
 Why now: 1 site wrote about it in the last 48 h (indiegamebundles.com); matches keywords: bundle, humble; newest Dec 12.
 - Indie Game Bundles, Dec 12: "Humble Late-Night Visual Novels Bundle – 9 Story-Rich Games for $15" https://www.indiegamebundles.com/humble-late-night-visual-novels-bundle/
-4. Humble’s Lo-Fi & Heart Beast Bundle gets you nine visual novels for $15 (score 7)
-Why now: 1 site wrote about it in the last 48 h (gg.deals); matches keywords: bundle, humble; newest Dec 11.
-- gg.deals News, Dec 11: "Humble’s Lo-Fi & Heart Beast Bundle gets you nine visual novels for $15" https://gg.deals/bundle/humbles-lo-fi-heart-beast-bundle-gets-you-nine-visual-novels-for-15/
-5. Path of Exile 2 hits 1.0 and is now FREE to play for everybody! (score 7)
-Why now: 1 site wrote about it in the last 48 h (gg.deals); matches keywords: free, free to play; newest Dec 11.
-- gg.deals Freebies, Dec 11: "Path of Exile 2 hits 1.0 and is now FREE to play for everybody!" https://gg.deals/freebie/path-of-exile-2-hits-10-and-is-now-free-to-play-for-everybody/
+3. Roger Craig Smith will play Batman in Injustice 3 and reportedly in Rocksteady's next Arkham game, too (score 6)
+Why now: 2 sites wrote about it in the last 48 h (pcgamer.com, eurogamer.net); newest Dec 13.
+- PC Gamer, Dec 13: "Roger Craig Smith will play Batman in Injustice 3 and reportedly in Rocksteady's next Arkham game, …" https://www.pcgamer.com/games/adventure/roger-craig-smith-will-play-batman-in-injustice-3-and-reportedly-in-rocksteadys-next-arkham-game-too/
+- Eurogamer, Dec 13: "Injustice 3's new Batman, Roger Craig Smith, will reportedly voice the Dark Knight in Rocksteady's …" https://www.eurogamer.net/roger-craig-smith-batman-arkham-rocksteady-injustice-3
+4. Sega wants you to vote on which classic series it brings "back into the spotlight" in 2027 (score 6)
+Why now: 2 sites wrote about it in the last 48 h (pcgamer.com, eurogamer.net); newest Dec 13.
+- Eurogamer, Dec 13: "Sega wants you to vote on which classic series it brings "back into the spotlight" in 2027" https://www.eurogamer.net/sega-universe-2027-vote-classic-series
+- PC Gamer, Dec 13: "Sega wants you to vote on which games will be brought 'back into the spotlight' in the 'Sega Univer…" https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/
+5. Streamer finally free from her torment after 799 consecutive days of trashing the same Armored Core 6 boss (score 5)
+Why now: 1 site wrote about it in the last 48 h (pcgamer.com); matches keywords: free; newest Dec 13.
+- PC Gamer, Dec 13: "Streamer finally free from her torment after 799 consecutive days of trashing the same Armored Core…" https://www.pcgamer.com/games/rpg/streamer-finally-free-from-her-torment-after-799-consecutive-days-of-trashing-the-same-armored-core-6-boss/
 
 Left out: 0 other-store deals, 0 hidden duplicates, 0 under 50%, 0 ended, 0 ending within 6 h, 0 old prices, 1 taken by another account today.
 Sources not read: none.
-Built by: commit 16a3768, schedule, run #73 attempt 1.
+Built by: commit 9d35228, schedule, run #74 attempt 1.
