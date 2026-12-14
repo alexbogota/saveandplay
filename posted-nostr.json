@@ -1,57 +1,6 @@
 {
   "accounts": {
     "nostr": {
-      "2026-10-15": {
-        "deal": {
-          "status": "done",
-          "kind": "deal",
-          "id": "f29d02a04a3deffaa0c2f018d39fe958e39b5b42e71660f4fac52f7b4d68b14c",
-          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
-          "deal": "indiegala-monster-hunter-rise",
-          "title": "MONSTER HUNTER RISE",
-          "postedAt": "2026-10-15T11:57:41.000Z",
-          "accepted": [
-            "wss://relay.damus.io",
-            "wss://nos.lol",
-            "wss://relay.primal.net",
-            "wss://offchain.pub",
-            "wss://nostr.mom"
-          ],
-          "failed": [],
-          "event": {
-            "kind": 1,
-            "created_at": 1792065461,
-            "tags": [
-              [
-                "t",
-                "saveandplay"
-              ],
-              [
-                "t",
-                "saveandplay-deal"
-              ],
-              [
-                "t",
-                "pcgaming"
-              ],
-              [
-                "t",
-                "gamedeals"
-              ],
-              [
-                "imeta",
-                "url https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/header.jpg?t=1768870444",
-                "m image/jpeg",
-                "alt Cover art for MONSTER HUNTER RISE"
-              ]
-            ],
-            "content": "MONSTER HUNTER RISE: -90% at IndieGala\n$3.99 (was $39.99)\nPrice checked 2026-10-15 10:03 UTC. Sale ends 2026-10-16 23:59 UTC.\nWhy today: sale ends in 37 h.\nAd: we may earn a commission if you buy.\n\n#pcgaming #gamedeals\n\nhttps://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/header.jpg?t=1768870444\n\nhttps://saveandplay.com/deals/indiegala/monster-hunter-rise/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-10-15",
-            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
-            "id": "f29d02a04a3deffaa0c2f018d39fe958e39b5b42e71660f4fac52f7b4d68b14c",
-            "sig": "0a7fe28720241cf5b611522251c2714393002d1489ae8f4d078112a9f690a42cdee3178e701641858c9ae2f83284bda5caa1262c927f4c9b2a40cc11852e87f7"
-          }
-        }
-      },
       "2026-10-16": {
         "deal": {
           "status": "done",
@@ -4634,6 +4583,59 @@
             "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
             "id": "b190c42d523630fc18665e9c0369a6ad588a22accc9451fbb74aedfef94cdc12",
             "sig": "aced1eba12f5d1cbdcacc6ffd7a617d389b37bf57dd36e2be7f527ba1474cd6331579951863bee79c9b90826e8b13827ff7c289a39205945ba1182ea962f0e53"
+          }
+        },
+        "deal": {
+          "status": "done",
+          "kind": "deal",
+          "id": "ad7b595faff6efe9c5deed3510055b1d1bec2b7f788edeb6fcebe8f00be6179b",
+          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
+          "deal": "gog-this-war-of-mine",
+          "title": "This War of Mine",
+          "postedAt": "2026-12-14T02:35:23.000Z",
+          "accepted": [
+            "wss://nos.lol",
+            "wss://relay.primal.net",
+            "wss://offchain.pub",
+            "wss://nostr.mom"
+          ],
+          "failed": [
+            {
+              "url": "wss://relay.damus.io",
+              "reason": "connection failed"
+            }
+          ],
+          "event": {
+            "kind": 1,
+            "created_at": 1797215723,
+            "tags": [
+              [
+                "t",
+                "saveandplay"
+              ],
+              [
+                "t",
+                "saveandplay-deal"
+              ],
+              [
+                "t",
+                "pcgaming"
+              ],
+              [
+                "t",
+                "gamedeals"
+              ],
+              [
+                "imeta",
+                "url https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/26fb8c9bb7b9e3a17469d8026ee3fa510ee7f8f5/header.jpg?t=1792057984",
+                "m image/jpeg",
+                "alt Cover art for This War of Mine"
+              ]
+            ],
+            "content": "This War of Mine: -85% at GOG\n$2.99 (was $19.99)\nPrice checked 2026-12-14 01:16 UTC. Sale ends 2027-01-03 07:59 UTC.\nWhy today: deepest-discount rank 1 of 1.\nAd: we may earn a commission if you buy.\n\n#pcgaming #gamedeals\n\nhttps://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/26fb8c9bb7b9e3a17469d8026ee3fa510ee7f8f5/header.jpg?t=1792057984\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-14",
+            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
+            "id": "ad7b595faff6efe9c5deed3510055b1d1bec2b7f788edeb6fcebe8f00be6179b",
+            "sig": "ed79099573a9259ed2b0ba4d2e5c5883e639755d686c59c9d7fb91def9ef5dfd00893108663d7111f996ece6084bb43bf9e52717640382848c3ad4540c1258ee"
           }
         }
       }
