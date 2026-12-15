@@ -1,0 +1,46 @@
+{
+  "madeAt": "2026-12-15T09:58:58.938Z",
+  "run": "49513462287",
+  "private": false,
+  "entries": [
+    {
+      "key": "prices-2|2026-12-14|/deals/gog/simcity-4-deluxe-edition/",
+      "account": "prices-2",
+      "handle": "saveandplay.com",
+      "n": 2,
+      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-14",
+      "text": "SimCity 4 Deluxe Edition: -75% at GOG\n$4.99 (was $19.99)\nPrice checked Dec 14. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-14\n\n#PCGaming #GameDeals #Gaming #SimCity4DeluxeEdition #Games\nAd",
+      "approvedFile": "posts-approved-20261214-075524.json",
+      "approvedAt": "2026-12-14T07:55:24.492Z",
+      "status": "skipped",
+      "reason": "approval older than 20 h",
+      "at": "2026-12-15T09:58:59.590Z"
+    },
+    {
+      "key": "prices|article|/guides/steam-system-requirements-minimum-recommended/",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "n": 6,
+      "link": "https://saveandplay.com/guides/steam-system-requirements-minimum-recommended/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=guide-system-requirements",
+      "text": "On Steam, This War of Mine lists 2 GB RAM as Minimum and 4 GB as Recommended. SimCity 4 Deluxe Edition has no PC Recommended line at all. How to read the box before you buy:\nhttps://saveandplay.com/guides/steam-system-requirements-minimum-recommended/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=guide-system-requirements\n#PCGaming #GameDeals #Steam",
+      "approvedFile": "posts-approved-20261214-075524.json",
+      "approvedAt": "2026-12-14T07:55:24.492Z",
+      "status": "skipped",
+      "reason": "approval older than 20 h",
+      "at": "2026-12-15T09:58:59.590Z"
+    },
+    {
+      "key": "prices|coop-2026-12-14|/servers/assetto-corsa/",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "n": 7,
+      "link": "https://saveandplay.com/servers/assetto-corsa/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=coop-2026-12-14",
+      "text": "Assetto Corsa is a multiplayer game on Steam.\nA rented server keeps your own world or community online around the clock.\n\nhttps://saveandplay.com/servers/assetto-corsa/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=coop-2026-12-14\n\n#PCGaming #AssettoCorsa\nAd",
+      "approvedFile": "posts-approved-20261214-075524.json",
+      "approvedAt": "2026-12-14T07:55:24.492Z",
+      "status": "skipped",
+      "reason": "approval older than 20 h",
+      "at": "2026-12-15T09:58:59.591Z"
+    }
+  ]
+}
