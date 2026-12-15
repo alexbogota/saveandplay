@@ -1,0 +1,27 @@
+{
+  "account": "cozy",
+  "handle": "cozygame.bsky.social",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-cozy-20261215-153026.json",
+  "approvedAt": "2026-12-15T15:32:13.805Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:mpwzrcptlc5yljlkhhb3d6bt/app.bsky.feed.post/3n4o7eijvys26",
+      "url": "https://bsky.app/profile/fangzv.bsky.social/post/3n4o7eijvys26",
+      "author": "fangzv.bsky.social",
+      "context": "Scrolled through a ton of steam games and much as I still want to play many of them, none of them are what I really *need* right now. I'm not a \"cozy games\" person but I need something like Dressmaker or Fields of Mistria that's a low-friction, low-brain, simple loop.",
+      "text": "For a simple, calming loop, PowerWash Simulator is hard to beat: point, spray, watch it get clean. Dorfromantik is another low-pressure one if you like placing tiles and watching a landscape grow.",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:gmbdw5x2xntumknmv5uoknmg/app.bsky.feed.post/3n4o6logpsc2o",
+      "url": "https://bsky.app/profile/feanor1138.bsky.social/post/3n4o6logpsc2o",
+      "author": "feanor1138.bsky.social",
+      "context": "It took me over 150 hours, but i finally rolled credits on Dune: Awakening. The story was a bit convoluted, and took some weird turns, but it was definitely interesting. I think i might be getting tired of games where you fight and kill, though. I might need something cozy after this!",
+      "text": "150 hours is quite the journey. For a break from fighting, Unpacking and Spiritfarer are both gentle and have no combat at all.",
+      "edited": false
+    }
+  ]
+}

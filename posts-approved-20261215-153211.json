@@ -1,0 +1,41 @@
+{
+  "approvedAt": "2026-12-15T15:32:11.306Z",
+  "items": [
+    {
+      "n": 1,
+      "kind": "deal",
+      "platform": "bluesky",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "text": "This War of Mine: -85% at GOG\n$2.99 (was $19.99)\nPrice checked Dec 15. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-15\n\n#PCGaming #GameDeals #Gaming #ThisWarOfMine #VideoGames\nAd",
+      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-15",
+      "day": "2026-12-15",
+      "key": "prices|2026-12-15|/deals/gog/this-war-of-mine/",
+      "notBefore": "2026-12-15T15:32:11.306Z"
+    },
+    {
+      "n": 2,
+      "kind": "deal",
+      "platform": "bluesky",
+      "account": "prices-2",
+      "handle": "saveandplay.com",
+      "text": "SimCity 4 Deluxe Edition: -75% at GOG\n$4.99 (was $19.99)\nPrice checked Dec 15. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-15\n\n#PCGaming #GameDeals #DRMFree #PCGames #GOG\nAd",
+      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-15",
+      "day": "2026-12-15",
+      "key": "prices-2|2026-12-15|/deals/gog/simcity-4-deluxe-edition/",
+      "notBefore": "2026-12-15T15:32:11.306Z"
+    },
+    {
+      "n": 6,
+      "kind": "article",
+      "platform": "bluesky",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "text": "On Steam, This War of Mine lists 2 GB RAM as Minimum and 4 GB as Recommended. SimCity 4 Deluxe Edition has no PC Recommended line at all. How to read the box before you buy:\nhttps://saveandplay.com/guides/steam-system-requirements-minimum-recommended/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=guide-system-requirements\n#PCGaming #GameDeals #Steam",
+      "link": "https://saveandplay.com/guides/steam-system-requirements-minimum-recommended/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=guide-system-requirements",
+      "day": null,
+      "key": "prices|article|/guides/steam-system-requirements-minimum-recommended/",
+      "notBefore": "2026-12-15T15:32:11.306Z"
+    }
+  ]
+}

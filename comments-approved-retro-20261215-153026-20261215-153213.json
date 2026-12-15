@@ -1,0 +1,36 @@
+{
+  "account": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-retro-20261215-153026.json",
+  "approvedAt": "2026-12-15T15:32:13.919Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:lxj6fo7atoir35pvn3idij42/app.bsky.feed.post/3n4oerzj25c2a",
+      "url": "https://bsky.app/profile/sharkabytes.bsky.social/post/3n4oerzj25c2a",
+      "author": "sharkabytes.bsky.social",
+      "context": "You still get installers with GOG and some itchio games, so they're still around. It's worth keeping in mind top that characterful installers were very much the exception then and not the rule. For both DOS and Windows games, 90% of the time, it's just a plain OS native UI installer with no pizzazz.",
+      "text": "Agreed, and a nice side effect of GOG's DRM-free installers is you can keep a copy and reinstall whenever you like, no launcher needed.",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:soqpf5z73ernquv5yv3yuncp/app.bsky.feed.post/3n4ns3m5lr22x",
+      "url": "https://bsky.app/profile/bearsona11.bsky.social/post/3n4ns3m5lr22x",
+      "author": "bearsona11.bsky.social",
+      "context": "Yard sales are neat. Haven't gone to one in a long time, but I remember finding some treasure and making sweet deals. Back in early 2010s, I picked up my copy of Legend Of Dragoon for $1 in good condition. The person selling them was an elderly gentleman and thought it was \"Just an old PC game\"",
+      "text": "Finding Legend of Dragoon in good condition for a dollar is a real win. Yard sales are great for that kind of luck.",
+      "edited": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:t5jkdthpx2ipb53esl3ok26m/app.bsky.feed.post/3n4nwcr2fys2d",
+      "url": "https://bsky.app/profile/retrofreakreviews.com/post/3n4nwcr2fys2d",
+      "author": "retrofreakreviews.com",
+      "context": "At least you can find some Christmas decorations at the start of this game. I don’t remember seeing any Christmas decorations in the Die Hard DOS version, but since Die Hard is considered a Christmas movie, all its adaptations are Christmas games",
+      "text": "If Die Hard counts as a Christmas movie, it's only fair that its games get to be Christmas games too. Spotting seasonal details in old DOS games is half the fun.",
+      "edited": false
+    }
+  ]
+}
