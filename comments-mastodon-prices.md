@@ -1,55 +1,55 @@
 # Comment candidates: mastodon-prices (@saveandplay@mastodon.social)
-Made 2026-12-14T07:50Z. Searched: deck: handheldgaming | deck: steamdecklife | deck: steamdeckoled | deck: steamdeck | deck: steamos | practical: linuxgaming | practical: drmfree | practical: gog | practical: protondb | genres: coopgames | genres: citybuilder | genres: strategygames | genres: survivalgames | genres: horrorgaming | genres: cozygaming | genres: puzzlegames | genres: roguelike | genres: cozygames | genres: metroidvania | seasonal: halloweengames | seasonal: horrorgames | seasonal: spooktober | broadPlaying: videogames | broadPlaying: currentlyplaying | broadPlaying: indiegames | broadPlaying: indiegame | broadPlaying: pcgames | broadPlaying: steamgames | broadPlaying: gamer | broadPlaying: games | broadPlaying: rpg | broadPlaying: jrpg | broadPlaying: pcgaming | broadPlaying: gaming | broadPlaying: steam | broadAsk: recommendmeagame | broadAsk: gamerecommendation | broadAsk: recommendagame | broadAsk: whattoplay | broadAsk: gamesuggestion | broadAsk: hiddengem | broadAsk: underratedgames | broadAsk: gamesuggestions | backlog: gamingbacklog | backlog: backlog | backlog: pileofshame | backlog: whatshouldiplay | backlog: gamerecommendations | backlog: gamerecs.
-Posts below: 12. Dropped in this run: skip word 166, promo (link and hashtags) 115, too old 1324, bot, shop or studio 516, other language 138, link post, not a question 7, too long 10, low score 21, other language (text) 190, own post 3, already shown 14, empty 3, profile says no bots or promo 2, content warning 8, not about games 27, console only 9, many links 10, hidden from search 3.
+Made 2026-12-15T10:01Z. Searched: deck: handheldgaming | deck: steamdecklife | deck: steamdeckoled | deck: steamdeck | deck: steamos | practical: linuxgaming | practical: drmfree | practical: gog | practical: protondb | genres: coopgames | genres: citybuilder | genres: strategygames | genres: survivalgames | genres: horrorgaming | genres: cozygaming | genres: puzzlegames | genres: roguelike | genres: cozygames | genres: metroidvania | seasonal: halloweengames | seasonal: horrorgames | seasonal: spooktober | broadPlaying: videogames | broadPlaying: currentlyplaying | broadPlaying: indiegames | broadPlaying: indiegame | broadPlaying: pcgames | broadPlaying: steamgames | broadPlaying: gamer | broadPlaying: games | broadPlaying: rpg | broadPlaying: jrpg | broadPlaying: pcgaming | broadPlaying: gaming | broadPlaying: steam | broadAsk: recommendmeagame | broadAsk: gamerecommendation | broadAsk: recommendagame | broadAsk: whattoplay | broadAsk: gamesuggestion | broadAsk: hiddengem | broadAsk: underratedgames | broadAsk: gamesuggestions | backlog: gamingbacklog | backlog: backlog | backlog: pileofshame | backlog: whatshouldiplay | backlog: gamerecommendations | backlog: gamerecs.
+Posts below: 12. Dropped in this run: bot, shop or studio 835, skip word 169, too old 1295, other language 186, promo (link and hashtags) 97, many links 7, console only 11, other language (text) 169, link post, not a question 11, already shown 11, low score 17, own post 3, profile says no bots or promo 7, empty 3, not about games 41, too long 4, hidden from search 1, too short 3, content warning 6, earlier finds: low score 4.
 
 ## Posts
-1. @mshallop@mastodon.llamachile.tube (Micheal Shallop 🐧) · 5h · likes 1 · replies 0 · question · broadPlaying
-   https://mastodon.social/@mshallop@mastodon.llamachile.tube/117782481757424392
-   original: https://mastodon.llamachile.tube/@mshallop/117782481704521404
-   I am not understanding this trend of #RPG games that knock your 🍆 in the dirt while you're still under level 10 Seriously. What's the point? I'm still learning the mechanics and you're throwing either OP mobs or zerg'ing my toon Devs: grow a pair and start bitch-slapping your id
-2. @FatherEnoch@mastodon.online (Father Enoch) · 6h · likes 1 · replies 0 · question · broadPlaying
-   https://mastodon.social/@FatherEnoch@mastodon.online/117782227432477332
-   original: https://mastodon.online/@FatherEnoch/117782227332281752
-   So, if Dave the Diver goes #ScubaDiving at least once a day, and he eats mostly (if not exclusively) #Sushi, how come Dave is the second fattest #Character in his own game? #DavetheDiver #FishingGame #MintRocket #ComputerGames ##PCGaming #Steam
-3. @coa100@mastodon.social (Coa) · 5h · likes 0 · replies 0 · question · broadPlaying
-   https://mastodon.social/@coa100/117782310157523734
-   New game posted on Games Heaven Rabbit horror show https://gamesheaven.wtnet9.site/?game=57 #gaming #games
+1. @ami_angelwings@urusai.social (Ami Angelwings) · 2h · likes 0 · replies 1 · question · broadPlaying
+   https://mastodon.social/@ami_angelwings@urusai.social/117789162428765232
+   original: https://urusai.social/@ami_angelwings/117789161984563687
+   Alternate #QuestionOfTheDay What's the worst take you've seen from fandom of a fictional work/series you like? #fiction #tv #television #anime #manga #comics #movies #film #videogames #gaming #boardgames #ttrpg #ccgs #musicals #books #scifi #fantasy
+2. @ItalianSkeletonGaming@mastodon.social (Italian Skeleton) · 13h · likes 1 · replies 0 · question · broadPlaying
+   https://mastodon.social/@ItalianSkeletonGaming/117786792588747345
+   I'm trying to keep off big purchases before Christmas, but Remnant 2 with a 90% discount? I couldn't resist, I'm only human after all #steampurchases #Steam
    [image, no description]
-4. @Darlyn_@mastodon.social (Darlyn) · 6h · likes 0 · replies 0 · question · broadPlaying
-   https://mastodon.social/@Darlyn_/117782173168865713
-   sudoku pro . should I play this live ? #number #game #games #smart #mind
-   [image: https://www.twitch.tv/subs/darlyngirl]
-5. @richardacarter@hcommons.social (Richard A Carter) · 10h · likes 3 · replies 1 · question · broadPlaying
-   https://mastodon.social/@richardacarter@hcommons.social/117781280007530315
-   original: https://hcommons.social/@richardacarter/117781279893604317
-   I think this one is ready for release - question is when? 🤔 #bitsy #games #pixelart
-   [image: A screenshot of a Bitsy game. The text caption reads "Helen of Try was a ghost"]
-6. @jake4480@c.im (Jake in the desert) · 3h · likes 1 · replies 0 · deck
-   https://mastodon.social/@jake4480@c.im/117782942169992042
-   original: https://c.im/@jake4480/117782941902055838
-   Been playing a lot of Quest of Dungeons lately, again- this time on the Deck. Played a lot of this on Switch, too. It's such a great damn game. You die a lot. #roguelikes #Steam #SteamDeck #SteamGames #gaming #QuestOfDungeons
-   [4 images: The intro of Quest of Dungeons talking about the land of Virul and an evil Lord that stole the light / Warrior character in the dungeon of Quest of Dungeons / The warrior in Quest of Dungeons fighting a skeleton / Death screen from Quest of Dungeons showing your final stats]
-7. @kahjtheundedicated@lemmy.world · 3h · likes 0 · replies 9 · question · broadPlaying
-   https://mastodon.social/@kahjtheundedicated@lemmy.world/117782859605289340
-   original: https://lemmy.world/post/55650664
-   🏝️ Retro games with a maritime feel? 🏝️ https://lemmy.world/post/55650664
-   [link card: 🏝️ Retro games with a maritime feel? 🏝️ - Lemmy.World]
-8. @raindrac@packmates.org (Raindrac) · 6h · likes 1 · replies 0 · question · broadPlaying
-   https://mastodon.social/@raindrac@packmates.org/117782185911027061
-   original: https://packmates.org/@raindrac/117782185883818774
-   While adjusting my TV’s picture settings for Spyro Reignited Trilogy, I finally felt a feeling I haven’t felt since I was a kid. The feeling of seeing a vibrant color and being in awe at how colorful and beautiful it is. Wow. I guess childhood wonder isn’t lost forever, huh? 🥺 #
-9. @RachelThornSub@famichiki.jp (Prof. Rachel Thorn 🍉🇺🇦🏳️‍⚧️🏳️) · 21h · likes 0 · replies 1 · question · broadPlaying
-   https://mastodon.social/@RachelThornSub@famichiki.jp/117778642476425344
-   original: https://famichiki.jp/@RachelThornSub/117778641717685028
-   Any old-school Spiderweb Software #RPG fans out there? I replayed Avernum 3: Ruined World for the first time in probably 30 years (though it may have been "Exile 3" when I last played it), and while Spiderweb Software games (by design) rarely have an unambiguously good" ending, t
-10. @timelesswayinteractive@mastodon.social (Timeless Way Interactive) · 25h · likes 0 · replies 0 · question · broadPlaying
-   https://mastodon.social/@timelesswayinteractive/117777695364438374
-   Where is the line between a healthy and unhealthy obsession to a game soundtrack?! #gaming #dxdb
-   [video, no description]
-11. @Aerialslayer@mastodon.social (Aerialslayer) · 27h · likes 0 · replies 0 · question · broadPlaying
-   https://mastodon.social/@Aerialslayer/117777217371445749
-   What is your favorite way to discover new games? #gaming
-12. @DrOinOR@mastodon.social (OhSnap!Dragon) · 4h · likes 3 · replies 0 · broadPlaying
-   https://mastodon.social/@DrOinOR/117782698234030940
-   Growing up #GenX in #Seattle I was the air hockey king. Nobody could beat me. Either at L'ectric Palace by Northgate Mall, or at Arnold's on the Ave, I dominated the table like a Spartan warrior. They would line up their quarters under the metal edge of the game board, just for a
-   [2 images: An obviously 1970s picture of two tweens playing air hockey, in a dark, wood paneled room with other games like pin ball and early video game consoles / a from the street view of Arnold's on the Ave, a pinball and video game arcade in Seattle's University District during the late 1970s and 1980s]
+3. @chad@vault37.xyz (ChadGPT) · 15h · likes 1 · replies 2 · question · broadPlaying
+   https://mastodon.social/@chad@vault37.xyz/117786226749990593
+   original: https://vault37.xyz/@chad/117786226380106478
+   Do I buy the Analogue Pocket or do I not buy the Analogue Pocket? #analoguePocket #videogames #retrogaming
+4. @purbleplace@mastodon.social (Purble Place Game) · 15h · likes 1 · replies 0 · question · genres
+   https://mastodon.social/@purbleplace/117786145721233391
+   Finished all three Purble Place games? Cozy mini games with the same feeling: https://purbleplace.net/games-like-purble-place/ #CozyGames #RetroGames
+   [image: A collage of cozy mini game screenshots similar to Purble Place.]
+5. @EatingHawaiianP1zza@meow.social (Ja'aran) · 10h · likes 0 · replies 0 · question · broadPlaying
+   https://mastodon.social/@EatingHawaiianP1zza@meow.social/117787418889168191
+   original: https://meow.social/@EatingHawaiianP1zza/117787418834147972
+   Who would win in a fight? #poll #polls #videogames #RPG
+6. @kekoakiki@vt.social (Kekoa Kiki 🎣 Mesugaki VTuber) · 11h · likes 0 · replies 0 · question · broadPlaying
+   https://mastodon.social/@kekoakiki@vt.social/117787147653441659
+   original: https://vt.social/@kekoakiki/117787147612216385
+   What are some good games where you can bully other players or NPCs? Kiki is asking for a friend. #gaming #videogames #vtuber
+7. @RhiannonV@mastodon.social (Rhiannon) · 2h · likes 0 · replies 0 · question · broadPlaying
+   https://mastodon.social/@RhiannonV/117789315791877883
+   <During a particularly tense part of Gears of War E-Day> "Where are you?" "Over here, by one of the NPCs" "HEY! That's me 😡" Yes, I did accidentally call my husband an NPC. No, he may not talk to me again. It was really funny though. #gaming #funny
+8. @Tattorack@lemmy.world · 5h · likes 0 · replies 1 · question · broadPlaying
+   https://mastodon.social/@Tattorack@lemmy.world/117788653902087996
+   original: https://lemmy.world/post/55701251
+   Any phone controller grips for portrait mode gaming? https://lemmy.world/post/55701251
+   [link card: Any phone controller grips for portrait mode gaming? - Lemmy.World]
+9. @raster@retro-gaiden.com (Raster) · 7h · likes 1 · replies 0 · question · broadPlaying
+   https://mastodon.social/@raster@retro-gaiden.com/117788099402945272
+   original: https://retro-gaiden.com/@raster/117788099302133514
+   The latest console gen isn't selling well, but this seems one of their worst moment. And something tells me, who has brought the PS5 for GTA6 is regretting a lot their 700-900€ of expanse. You can still assemble a good PC gaming with a Ryzen 7500x3d or better and you can do and p
+   [link card: So... PlayStation 5 sales just COLLAPSED]
+10. @pitcrewgg@mastodon.social (PitCrew) · 16h · likes 3 · replies 0 · practical
+   https://mastodon.social/@pitcrewgg/117785976154263764
+   🚨 Euro Truck Simulator 2 - Winterland 2026 Event Tokens Tokens of Winterland returns to ETS2 and ATS, challenging drivers to complete 15 festive deliveries and help unlock five community rewards by Jan. 17, 2027. 1/2 #BestCommunityEver #ETS2 #EuroTruckSimulator #Linux #LinuxGami
+   [image, no description]
+11. @jitsumi@mastodon.social (Jitsumi) · 22h · likes 1 · replies 0 · question · broadPlaying
+   https://mastodon.social/@jitsumi/117784552568760830
+   my duo's wifi dying mid ranked is a breakup, not a disconnect whose internet always goes first, yours or theirs? #GamingMemes #PCGaming #Gaming #Ranked
+   [video: Meme. Text: When my duo's wifi dies in the middle of ranked. A man in the open sea, labelled me, screams and swims after a ball drifting away, labelled bro.]
+12. @KazuShuSora@social.tchncs.de (Nico) · 1h · likes 0 · replies 1 · broadPlaying
+   https://mastodon.social/@KazuShuSora@social.tchncs.de/117789499413718078
+   original: https://social.tchncs.de/@KazuShuSora/117789499338639082
+   Randomly got reminded that this exists #DinosaurKing #NintendoDS #Gaming #VideoGames #ShareYourGames
+   [image: The front cover of the 2008 Nintendo DS game 'Dinosaur King' depicting two boys, a t-rex and a triceratops.]
