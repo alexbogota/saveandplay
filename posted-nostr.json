@@ -4589,6 +4589,54 @@
             "id": "85a4aa8f7f1f1471bfef97609f4127731acc545edcbc06edc8887f4677809e09",
             "sig": "d73adb9c6840b8bc6076a34de7fc7b9575f1b8db23242459f400e3ad1a9a22ea3d377b3e6aa10a723841d374bec89125c29445feae7855d2f5fcb614ca9f2a22"
           }
+        },
+        "article": {
+          "status": "done",
+          "kind": "article",
+          "id": "6766d6a1c6540cb3527d762e197bc6f69209091cbf1e555194044e44ec3a5a6f",
+          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
+          "article": "steam-system-requirements-minimum-recommended",
+          "postedAt": "2026-12-15T13:08:29.000Z",
+          "accepted": [
+            "wss://relay.damus.io",
+            "wss://nos.lol",
+            "wss://relay.primal.net",
+            "wss://offchain.pub",
+            "wss://nostr.mom"
+          ],
+          "failed": [],
+          "event": {
+            "kind": 1,
+            "created_at": 1797340109,
+            "tags": [
+              [
+                "t",
+                "saveandplay"
+              ],
+              [
+                "t",
+                "saveandplay-article"
+              ],
+              [
+                "t",
+                "pcgaming"
+              ],
+              [
+                "t",
+                "gamedeals"
+              ],
+              [
+                "imeta",
+                "url https://saveandplay.com/og/steam-system-requirements-minimum-recommended.png",
+                "m image/png",
+                "alt Two Steam games read on December 14, 2026. This War of Mine: minimum 2 GB RAM, recommended 4 GB RAM. SimCity 4 Deluxe Edition: minimum 256 MB RAM, no recommended line for PC."
+              ]
+            ],
+            "content": "Steam system requirements: what Minimum and Recommended tell you before you buy\n\nWill a game run on your PC? How to read the Minimum and Recommended lines on a Steam page, with two real games and what Valve's own pages say.\n\n#pcgaming #gamedeals\n\nhttps://saveandplay.com/og/steam-system-requirements-minimum-recommended.png\n\nhttps://saveandplay.com/guides/steam-system-requirements-minimum-recommended/?utm_source=nostr-prices&utm_medium=social&utm_campaign=steam-system-requirements-minimum-recommended",
+            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
+            "id": "6766d6a1c6540cb3527d762e197bc6f69209091cbf1e555194044e44ec3a5a6f",
+            "sig": "b158d5c03ebaf18fd85ed6c86d2c5180fbebd47cfe69e8ecfe9cabd64b72f36cb8e74d31e6b87c580d23ab787fb28f4bca1c2182c1cbc737761e943929fa859c"
+          }
         }
       }
     }
@@ -4726,6 +4774,10 @@
       "steam-agreement-changes-30-day-notice": {
         "day": "2026-12-13",
         "id": "b190c42d523630fc18665e9c0369a6ad588a22accc9451fbb74aedfef94cdc12"
+      },
+      "steam-system-requirements-minimum-recommended": {
+        "day": "2026-12-15",
+        "id": "6766d6a1c6540cb3527d762e197bc6f69209091cbf1e555194044e44ec3a5a6f"
       }
     }
   },
