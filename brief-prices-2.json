@@ -1,8 +1,8 @@
 {
   "account": "Honest prices (second deal of the day)",
-  "generatedAt": "2026-12-14T02:21:16.799Z",
-  "builtBy": "commit 9d35228, schedule, run #74 attempt 1",
-  "pricesCheckedAt": "2026-12-14T01:16:38.314Z",
+  "generatedAt": "2026-12-15T08:19:24.665Z",
+  "builtBy": "commit dcac46d, schedule, run #75 attempt 1",
+  "pricesCheckedAt": "2026-12-15T06:56:45.935Z",
   "warnings": [],
   "candidates": [
     {
@@ -14,8 +14,8 @@
       "was": 19.99,
       "discount": 75,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 486,
-      "priceCheckedAt": "2026-12-14T01:16:38.314Z",
+      "endsInHours": 456,
+      "priceCheckedAt": "2026-12-15T06:56:45.935Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24780/header.jpg?t=1777484586",
       "drminfo": null,
       "coverAlt": "Cover art for SimCity 4 Deluxe Edition",
@@ -47,15 +47,15 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 64,
+        "days": 65,
         "lowest": true,
         "since": "2026-10-07"
       },
-      "offeredOn": "2026-12-13",
-      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-14",
+      "offeredOn": "2026-12-14",
+      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-15",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (64 days of data)",
+        "lowest price we've tracked (65 days of data)",
         "deepest-discount rank 1 of 1"
       ]
     }
@@ -81,17 +81,17 @@
   },
   "posts": {
     "x": {
-      "text": "SimCity 4 Deluxe Edition: -75% at GOG\n$4.99 (was $19.99)\nPrice checked Dec 14. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-14\n\n#PCGaming #GameDeals\nAd",
-      "length": 173,
+      "text": "SimCity 4 Deluxe Edition: -75% at GOG\n$4.99 (was $19.99)\nPrice checked Dec 15. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-15\n\n#PCGaming #GOG\nAd",
+      "length": 167,
       "max": 270,
-      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-14",
+      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-15",
       "deal": "gog-simcity-4-deluxe-edition"
     },
     "bluesky": {
-      "text": "SimCity 4 Deluxe Edition: -75% at GOG\n$4.99 (was $19.99)\nPrice checked Dec 14. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-14\n\n#PCGaming #GameDeals #Gaming #SimCity4DeluxeEdition #Games\nAd",
-      "length": 213,
+      "text": "SimCity 4 Deluxe Edition: -75% at GOG\n$4.99 (was $19.99)\nPrice checked Dec 15. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-15\n\n#PCGaming #GameDeals #DRMFree #PCGames #GOG\nAd",
+      "length": 198,
       "max": 300,
-      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-14",
+      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-15",
       "deal": "gog-simcity-4-deluxe-edition"
     }
   }

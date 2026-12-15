@@ -1,8 +1,8 @@
 {
   "account": "Honest prices",
-  "generatedAt": "2026-12-14T02:21:16.799Z",
-  "builtBy": "commit 9d35228, schedule, run #74 attempt 1",
-  "pricesCheckedAt": "2026-12-14T01:16:38.314Z",
+  "generatedAt": "2026-12-15T08:19:24.665Z",
+  "builtBy": "commit dcac46d, schedule, run #75 attempt 1",
+  "pricesCheckedAt": "2026-12-15T06:56:45.935Z",
   "warnings": [],
   "candidates": [
     {
@@ -14,8 +14,8 @@
       "was": 19.99,
       "discount": 85,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 486,
-      "priceCheckedAt": "2026-12-14T01:16:38.314Z",
+      "endsInHours": 456,
+      "priceCheckedAt": "2026-12-15T06:56:45.935Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/26fb8c9bb7b9e3a17469d8026ee3fa510ee7f8f5/header.jpg?t=1792057984",
       "drminfo": null,
       "coverAlt": "Cover art for This War of Mine",
@@ -53,12 +53,12 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 55,
+        "days": 56,
         "lowest": false,
         "since": "2026-10-19"
       },
-      "offeredOn": "2026-12-13",
-      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-14",
+      "offeredOn": "2026-12-14",
+      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-15",
       "linkKind": "link to our site",
       "whyToday": [
         "deepest-discount rank 1 of 2"
@@ -73,8 +73,8 @@
       "was": 19.99,
       "discount": 75,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 486,
-      "priceCheckedAt": "2026-12-14T01:16:38.314Z",
+      "endsInHours": 456,
+      "priceCheckedAt": "2026-12-15T06:56:45.935Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24780/header.jpg?t=1777484586",
       "drminfo": null,
       "coverAlt": "Cover art for SimCity 4 Deluxe Edition",
@@ -106,43 +106,135 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 64,
+        "days": 65,
         "lowest": true,
         "since": "2026-10-07"
       },
       "offeredOn": "2026-12-11",
-      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-14",
+      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-15",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (64 days of data)",
+        "lowest price we've tracked (65 days of data)",
         "deepest-discount rank 2 of 2"
       ]
     }
   ],
-  "gogNews": [],
-  "topical": [
+  "gogNews": [
     {
-      "title": "50 best Steam deals this week (December 7-13) worth catching before they end",
-      "source": "gg.deals News",
-      "link": "https://gg.deals/deal/50-best-steam-deals-this-week-december-7-13-worth-catching-before-they-end/",
-      "t": 1797156900000,
-      "keyword": "deals",
-      "summary": "Fell behind on Steam sales? Catch up with a handy roundup."
+      "title": "Release: Frostpunk 2: The Surge",
+      "game": "frostpunk_2_the_surge",
+      "url": "https://www.gog.com/en/game/frostpunk_2_the_surge",
+      "newsLink": "http://www.gog.com/news/release_frostpunk_2_the_surge",
+      "t": 1797208974000,
+      "link": "https://qwpeg.com/g/q2orumsnydc9990a3d590704a7278f/?subid=bluesky-prices&ulp=https%3A%2F%2Fwww.gog.com%2Fen%2Fgame%2Ffrostpunk_2_the_surge"
     },
     {
-      "title": "Before Queen's Domain, its devs released a free, cursed, scatological Legend of Zelda parody⁠—and there's weirdly a lot here for QD fans",
-      "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/games/rpg/before-queens-domain-its-devs-released-a-free-cursed-scatological-legend-of-zelda-parody-and-theres-weirdly-a-lot-here-for-qd-fans/",
-      "t": 1797109338000,
+      "title": "Release: Alphadia F and Shelterra the Skyworld",
+      "game": "alphadia_f",
+      "url": "https://www.gog.com/en/game/alphadia_f",
+      "newsLink": "http://www.gog.com/news/release_alphadia_f_and_shelterra_the_skyworld",
+      "t": 1797208759000,
+      "link": "https://qwpeg.com/g/q2orumsnydc9990a3d590704a7278f/?subid=bluesky-prices&ulp=https%3A%2F%2Fwww.gog.com%2Fen%2Fgame%2Falphadia_f"
+    },
+    {
+      "title": "Release: Mayday: The Survival Island and Crown of Hispania",
+      "game": "mayday_the_survival_island",
+      "url": "https://www.gog.com/en/game/mayday_the_survival_island",
+      "newsLink": "http://www.gog.com/news/release_mayday_the_survival_island_and_crown_of_hispania",
+      "t": 1797207284000,
+      "link": "https://qwpeg.com/g/q2orumsnydc9990a3d590704a7278f/?subid=bluesky-prices&ulp=https%3A%2F%2Fwww.gog.com%2Fen%2Fgame%2Fmayday_the_survival_island"
+    }
+  ],
+  "topical": [
+    {
+      "title": "Get Brimstone Brawlers FREE on Steam ahead of its full release later this week!",
+      "source": "gg.deals Freebies",
+      "link": "https://gg.deals/freebie/get-brimstone-brawlers-free-on-steam-ahead-of-its-full-release-later-this-week/",
+      "t": 1797280200000,
       "keyword": "free",
-      "summary": "Weird Weekend Weird Weekend is our regular Saturday column where we celebrate PC gaming oddities: peculiar games, strange bits of trivia, forgotten history. Po…"
+      "summary": "The game leaves Steam Early Access very soon, and will start charging a one-off fee for new players. Grab it now to keep it for free."
+    },
+    {
+      "title": "The Sims 4's December 14 FREE Maker Drop lights up the holidays with a cozy armchair",
+      "source": "gg.deals Freebies",
+      "link": "https://gg.deals/freebie/the-sims-4s-december-14-free-maker-drop-lights-up-the-holidays-with-a-cozy-armchair/",
+      "t": 1797276938000,
+      "keyword": "free",
+      "summary": "More furniture for your Sims to enjoy."
     }
   ],
   "topics": [
     {
-      "headline": "Humble Full Throttle Racing Bundle – 11 Racing Games for Just $13",
-      "score": 7,
+      "headline": "FREE Letter Quest: Grimm's Journey Remastered Steam keys return to Fanatical for a limited time",
+      "score": 11,
       "sites": [
+        "gamerpower.com",
+        "gg.deals",
+        "indiegamebundles.com"
+      ],
+      "keywords": [
+        "free"
+      ],
+      "games": [],
+      "items": [
+        {
+          "source": "GamerPower (PC)",
+          "title": "Letter Quest: Grimm's Journey Remastered Steam Key Giveaway",
+          "link": "https://www.gamerpower.com/letter-quest-grimm-s-journey-remastered-steam-key-giveaway",
+          "published": "2026-12-14T14:06:46.000Z"
+        },
+        {
+          "source": "gg.deals Freebies",
+          "title": "FREE Letter Quest: Grimm's Journey Remastered Steam keys return to Fanatical for a limited time",
+          "link": "https://gg.deals/freebie/free-letter-quest-grimms-journey-remastered-steam-keys-return-to-fanatical-for-a-limited-time/",
+          "published": "2026-12-14T18:38:01.000Z"
+        },
+        {
+          "source": "gg.deals News",
+          "title": "FREE Letter Quest: Grimm's Journey Remastered Steam keys return to Fanatical for a limited time",
+          "link": "https://gg.deals/freebie/free-letter-quest-grimms-journey-remastered-steam-keys-return-to-fanatical-for-a-limited-time/",
+          "published": "2026-12-14T18:38:01.000Z"
+        },
+        {
+          "source": "Indie Game Bundles",
+          "title": "FREE AGAIN – Get a FREE STEAM KEY for Letter Quest: Grimm’s Journey Remastered",
+          "link": "https://www.indiegamebundles.com/get-a-free-steam-key-for-letter-quest-grimms-journey-remastered/",
+          "published": "2026-12-14T17:28:00.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "Path of Exile 2 leaps to a new Steam player peak with its 1.0 free-to-play launch",
+      "score": 10,
+      "sites": [
+        "gg.deals",
+        "eurogamer.net"
+      ],
+      "keywords": [
+        "free",
+        "free to play"
+      ],
+      "games": [],
+      "items": [
+        {
+          "source": "gg.deals News",
+          "title": "Path of Exile 2 leaps to a new Steam player peak with its 1.0 free-to-play launch",
+          "link": "https://gg.deals/gaming-news/path-of-exile-2-leaps-to-a-new-steam-player-peak-with-its-10-free-to-play-launch/",
+          "published": "2026-12-14T16:51:00.000Z"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "Path of Exile 2 breaks player records as full 1.0 launch arrives, reaching nearly 1 million concurrent players across all platforms",
+          "link": "https://www.eurogamer.net/path-of-exile-poe-2-launch-player-numbers-steam",
+          "published": "2026-12-14T10:13:20.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "Get your adrenaline fix with Humble's Full Throttle Racing Bundle, starting at $6",
+      "score": 10,
+      "sites": [
+        "gg.deals",
         "indiegamebundles.com"
       ],
       "keywords": [
@@ -151,6 +243,12 @@
       ],
       "games": [],
       "items": [
+        {
+          "source": "gg.deals News",
+          "title": "Get your adrenaline fix with Humble's Full Throttle Racing Bundle, starting at $6",
+          "link": "https://gg.deals/bundle/humble-full-throttle-racing-bundle/",
+          "published": "2026-12-14T09:51:00.000Z"
+        },
         {
           "source": "Indie Game Bundles",
           "title": "Humble Full Throttle Racing Bundle – 11 Racing Games for Just $13",
@@ -160,89 +258,42 @@
       ]
     },
     {
-      "headline": "Humble Late-Night Visual Novels Bundle – 9 Story-Rich Games for $15",
+      "headline": "Clean up with Steam's House Flipper Franchise Sale, offering big discounts on games & DLC!",
       "score": 7,
       "sites": [
-        "indiegamebundles.com"
+        "gg.deals"
       ],
       "keywords": [
-        "bundle",
-        "humble"
+        "sale",
+        "discounts"
       ],
       "games": [],
       "items": [
         {
-          "source": "Indie Game Bundles",
-          "title": "Humble Late-Night Visual Novels Bundle – 9 Story-Rich Games for $15",
-          "link": "https://www.indiegamebundles.com/humble-late-night-visual-novels-bundle/",
-          "published": "2026-12-12T18:23:01.000Z"
+          "source": "gg.deals News",
+          "title": "Clean up with Steam's House Flipper Franchise Sale, offering big discounts on games & DLC!",
+          "link": "https://gg.deals/deal/clean-up-with-steams-house-flipper-franchise-sale-offering-big-discounts-on-games-dlc/",
+          "published": "2026-12-14T19:14:02.000Z"
         }
       ]
     },
     {
-      "headline": "Roger Craig Smith will play Batman in Injustice 3 and reportedly in Rocksteady's next Arkham game, too",
-      "score": 6,
+      "headline": "Capcom’s Holiday Sale hits Nintendo eShop with deals on Resident Evil, PRAGMATA, and more",
+      "score": 7,
       "sites": [
-        "pcgamer.com",
-        "eurogamer.net"
-      ],
-      "keywords": [],
-      "games": [],
-      "items": [
-        {
-          "source": "PC Gamer",
-          "title": "Roger Craig Smith will play Batman in Injustice 3 and reportedly in Rocksteady's next Arkham game, too",
-          "link": "https://www.pcgamer.com/games/adventure/roger-craig-smith-will-play-batman-in-injustice-3-and-reportedly-in-rocksteadys-next-arkham-game-too/",
-          "published": "2026-12-13T22:58:37.000Z"
-        },
-        {
-          "source": "Eurogamer",
-          "title": "Injustice 3's new Batman, Roger Craig Smith, will reportedly voice the Dark Knight in Rocksteady's next Arkham game, too",
-          "link": "https://www.eurogamer.net/roger-craig-smith-batman-arkham-rocksteady-injustice-3",
-          "published": "2026-12-13T15:46:00.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "Sega wants you to vote on which classic series it brings \"back into the spotlight\" in 2027",
-      "score": 6,
-      "sites": [
-        "pcgamer.com",
-        "eurogamer.net"
-      ],
-      "keywords": [],
-      "games": [],
-      "items": [
-        {
-          "source": "PC Gamer",
-          "title": "Sega wants you to vote on which games will be brought 'back into the spotlight' in the 'Sega Universe'",
-          "link": "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/",
-          "published": "2026-12-13T04:00:56.000Z"
-        },
-        {
-          "source": "Eurogamer",
-          "title": "Sega wants you to vote on which classic series it brings \"back into the spotlight\" in 2027",
-          "link": "https://www.eurogamer.net/sega-universe-2027-vote-classic-series",
-          "published": "2026-12-13T13:04:20.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "Streamer finally free from her torment after 799 consecutive days of trashing the same Armored Core 6 boss",
-      "score": 5,
-      "sites": [
-        "pcgamer.com"
+        "gg.deals"
       ],
       "keywords": [
-        "free"
+        "sale",
+        "deals"
       ],
       "games": [],
       "items": [
         {
-          "source": "PC Gamer",
-          "title": "Streamer finally free from her torment after 799 consecutive days of trashing the same Armored Core 6 boss",
-          "link": "https://www.pcgamer.com/games/rpg/streamer-finally-free-from-her-torment-after-799-consecutive-days-of-trashing-the-same-armored-core-6-boss/",
-          "published": "2026-12-13T16:00:00.000Z"
+          "source": "gg.deals News",
+          "title": "Capcom’s Holiday Sale hits Nintendo eShop with deals on Resident Evil, PRAGMATA, and more",
+          "link": "https://gg.deals/deal/capcoms-holiday-sale-2026/",
+          "published": "2026-12-14T18:07:00.000Z"
         }
       ]
     }
@@ -265,24 +316,24 @@
   },
   "posts": {
     "x": {
-      "text": "This War of Mine: -85% at GOG\n$2.99 (was $19.99)\nPrice checked Dec 14. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-14\n\n#PCGaming #GameDeals\nAd",
-      "length": 137,
+      "text": "This War of Mine: -85% at GOG\n$2.99 (was $19.99)\nPrice checked Dec 15. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-15\n\n#PCGaming #GOG\nAd",
+      "length": 131,
       "max": 270,
-      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-14",
+      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-15",
       "deal": "gog-this-war-of-mine"
     },
     "bluesky": {
-      "text": "This War of Mine: -85% at GOG\n$2.99 (was $19.99)\nPrice checked Dec 14. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-14\n\n#PCGaming #GameDeals #Games #PCGames #GOG\nAd",
-      "length": 160,
+      "text": "This War of Mine: -85% at GOG\n$2.99 (was $19.99)\nPrice checked Dec 15. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-15\n\n#PCGaming #GameDeals #Gaming #ThisWarOfMine #VideoGames\nAd",
+      "length": 174,
       "max": 300,
-      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-14",
+      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-15",
       "deal": "gog-this-war-of-mine"
     },
     "mastodon": {
-      "text": "This War of Mine: -85% at GOG\n$2.99 (was $19.99)\nYou save $17.00\nDRM-free\nPrice checked Dec 14. Sale ends Jan 3.\nWhy today: deepest-discount rank 1 of 2.\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-14\n\n#GameDeals #PCGaming #GOG #DRMFree #VideoGames\nAd",
-      "length": 229,
+      "text": "This War of Mine: -85% at GOG\n$2.99 (was $19.99)\nYou save $17.00\nDRM-free\nPrice checked Dec 15. Sale ends Jan 3.\nWhy today: deepest-discount rank 1 of 2.\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-15\n\n#GameDeals #PCGaming #GOG #DRMFree #ThisWarOfMine\nAd",
+      "length": 232,
       "max": 500,
-      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-14",
+      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-15",
       "deal": "gog-this-war-of-mine"
     }
   }
