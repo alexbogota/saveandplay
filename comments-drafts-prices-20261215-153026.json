@@ -1,0 +1,19 @@
+{
+  "account": "prices",
+  "handle": "saveandplay.com",
+  "platform": "bluesky",
+  "stamp": "20261215-153026",
+  "madeAt": "2026-12-15T15:31:13.098Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:be2xffbl7l2p4hg4zvlyjdum/app.bsky.feed.post/3n4owhol4es2h",
+      "url": "https://bsky.app/profile/a-linking-ion.bsky.social/post/3n4owhol4es2h",
+      "author": "a-linking-ion.bsky.social",
+      "context": "“Takes a look around, it’s one hour after midnight, there a beer (half of it remains) and a steam deck with VA-Hall-A playing” Ehh, it’s good enough. How’s that for an endorsement?",
+      "text": "A low-key game on a handheld at that hour is a pretty good endorsement. Hope the beer lasted through the credits.",
+      "group": "deck",
+      "heated": false
+    }
+  ]
+}
