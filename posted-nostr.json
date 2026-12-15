@@ -1,109 +1,6 @@
 {
   "accounts": {
     "nostr": {
-      "2026-10-16": {
-        "deal": {
-          "status": "done",
-          "kind": "deal",
-          "id": "55b53fd5a74ce91f9f5b7801e687066b5bdc73a12eee7b2528fbb4a1bd84179a",
-          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
-          "deal": "gog-deponia",
-          "title": "Deponia",
-          "postedAt": "2026-10-16T11:56:53.000Z",
-          "accepted": [
-            "wss://nos.lol",
-            "wss://relay.primal.net",
-            "wss://offchain.pub",
-            "wss://nostr.mom"
-          ],
-          "failed": [
-            {
-              "url": "wss://relay.damus.io",
-              "reason": "connection failed"
-            }
-          ],
-          "event": {
-            "kind": 1,
-            "created_at": 1792151813,
-            "tags": [
-              [
-                "t",
-                "saveandplay"
-              ],
-              [
-                "t",
-                "saveandplay-deal"
-              ],
-              [
-                "t",
-                "pcgaming"
-              ],
-              [
-                "t",
-                "gamedeals"
-              ],
-              [
-                "imeta",
-                "url https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214340/header.jpg?t=1789381815",
-                "m image/jpeg",
-                "alt Cover art for Deponia"
-              ]
-            ],
-            "content": "Deponia: -90% at GOG\n$0.99 (was $9.99)\nPrice checked 2026-10-16 10:02 UTC. Sale ends 2026-10-18 06:59 UTC.\nWhy today: sale ends in 44 h.\nAd: we may earn a commission if you buy.\n\n#pcgaming #gamedeals\n\nhttps://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214340/header.jpg?t=1789381815\n\nhttps://saveandplay.com/deals/gog/deponia/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-10-16",
-            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
-            "id": "55b53fd5a74ce91f9f5b7801e687066b5bdc73a12eee7b2528fbb4a1bd84179a",
-            "sig": "f6fe1ba509b2697f2a09a8bef283ef45b9437b63a123d0f9d804a1315b8763be0b12861fff3f82defb916427958464f4a83e0f3f1b9b61904aa2e584e73bb874"
-          }
-        },
-        "article": {
-          "status": "done",
-          "kind": "article",
-          "id": "a35b08f5f7109f24143f40b777e64fc80b842499d191f474668e84d456582354",
-          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
-          "article": "why-game-prices-differ-by-country",
-          "postedAt": "2026-10-16T17:19:02.000Z",
-          "accepted": [
-            "wss://relay.damus.io",
-            "wss://nos.lol",
-            "wss://relay.primal.net",
-            "wss://offchain.pub",
-            "wss://nostr.mom"
-          ],
-          "failed": [],
-          "event": {
-            "kind": 1,
-            "created_at": 1792171142,
-            "tags": [
-              [
-                "t",
-                "saveandplay"
-              ],
-              [
-                "t",
-                "saveandplay-article"
-              ],
-              [
-                "t",
-                "pcgaming"
-              ],
-              [
-                "t",
-                "gamedeals"
-              ],
-              [
-                "imeta",
-                "url https://saveandplay.com/og/why-game-prices-differ-by-country.png",
-                "m image/png",
-                "alt Diagram: a developer sets a price in each of 37 Steam currencies, with 4 region groups of discounted USD prices for countries without a local currency, and a 30-day pause on discounts after a price increase."
-              ]
-            ],
-            "content": "Why a PC game costs a different amount in each country\n\nSteam shows prices in 37 currencies and developers set each one. Here is how regional pricing works, what it means for you, and what the rules say about buying across borders.\n\n#pcgaming #gamedeals\n\nhttps://saveandplay.com/og/why-game-prices-differ-by-country.png\n\nhttps://saveandplay.com/guides/why-game-prices-differ-by-country/?utm_source=nostr-prices&utm_medium=social&utm_campaign=why-game-prices-differ-by-country",
-            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
-            "id": "a35b08f5f7109f24143f40b777e64fc80b842499d191f474668e84d456582354",
-            "sig": "957666ef7287a56280012d6f0a678399028e00746954f08289427e68b3c622deda17c60a0fbe7c684a3310c57cf3a1a987a62482dee82343e0b2b2237ec9f7b4"
-          }
-        }
-      },
       "2026-10-17": {
         "deal": {
           "status": "done",
@@ -4636,6 +4533,61 @@
             "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
             "id": "ad7b595faff6efe9c5deed3510055b1d1bec2b7f788edeb6fcebe8f00be6179b",
             "sig": "ed79099573a9259ed2b0ba4d2e5c5883e639755d686c59c9d7fb91def9ef5dfd00893108663d7111f996ece6084bb43bf9e52717640382848c3ad4540c1258ee"
+          }
+        }
+      },
+      "2026-12-15": {
+        "deal": {
+          "status": "done",
+          "kind": "deal",
+          "id": "85a4aa8f7f1f1471bfef97609f4127731acc545edcbc06edc8887f4677809e09",
+          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
+          "deal": "gog-this-war-of-mine",
+          "title": "This War of Mine",
+          "postedAt": "2026-12-15T08:50:32.000Z",
+          "accepted": [
+            "wss://nos.lol",
+            "wss://relay.primal.net",
+            "wss://offchain.pub",
+            "wss://nostr.mom"
+          ],
+          "failed": [
+            {
+              "url": "wss://relay.damus.io",
+              "reason": "connection failed"
+            }
+          ],
+          "event": {
+            "kind": 1,
+            "created_at": 1797324632,
+            "tags": [
+              [
+                "t",
+                "saveandplay"
+              ],
+              [
+                "t",
+                "saveandplay-deal"
+              ],
+              [
+                "t",
+                "pcgaming"
+              ],
+              [
+                "t",
+                "gamedeals"
+              ],
+              [
+                "imeta",
+                "url https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/26fb8c9bb7b9e3a17469d8026ee3fa510ee7f8f5/header.jpg?t=1792057984",
+                "m image/jpeg",
+                "alt Cover art for This War of Mine"
+              ]
+            ],
+            "content": "This War of Mine: -85% at GOG\n$2.99 (was $19.99)\nPrice checked 2026-12-15 06:56 UTC. Sale ends 2027-01-03 07:59 UTC.\nWhy today: deepest-discount rank 1 of 1.\nAd: we may earn a commission if you buy.\n\n#pcgaming #gamedeals\n\nhttps://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/26fb8c9bb7b9e3a17469d8026ee3fa510ee7f8f5/header.jpg?t=1792057984\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-15",
+            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
+            "id": "85a4aa8f7f1f1471bfef97609f4127731acc545edcbc06edc8887f4677809e09",
+            "sig": "d73adb9c6840b8bc6076a34de7fc7b9575f1b8db23242459f400e3ad1a9a22ea3d377b3e6aa10a723841d374bec89125c29445feae7855d2f5fcb614ca9f2a22"
           }
         }
       }
