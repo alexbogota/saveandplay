@@ -292,5 +292,189 @@
   ],
   "mature": false,
   "at": "2026-12-16"
+ },
+ "gog-baldur-s-gate-enhanced-edition": {
+  "source": "gog",
+  "year": 2013,
+  "genres": [
+   "Role-playing",
+   "Real-time",
+   "Fantasy"
+  ],
+  "tags": [
+   "Fantasy",
+   "Story Rich",
+   "Atmospheric",
+   "Role-playing",
+   "Classic",
+   "Multiplayer",
+   "Real-Time",
+   "Magic",
+   "Isometric",
+   "CRPG",
+   "Remake"
+  ],
+  "mature": false,
+  "at": "2026-12-16"
+ },
+ "gog-icewind-dale-enhanced-edition": {
+  "source": "gog",
+  "year": 2014,
+  "genres": [
+   "Role-playing",
+   "Real-time",
+   "Fantasy"
+  ],
+  "tags": [
+   "Fantasy",
+   "Story Rich",
+   "Role-playing",
+   "Classic",
+   "Tactical",
+   "Open World",
+   "Real-Time",
+   "Magic",
+   "Isometric",
+   "Dungeon Crawler",
+   "Tactical RPG",
+   "CRPG"
+  ],
+  "mature": false,
+  "at": "2026-12-16"
+ },
+ "gog-planescape-torment-enhanced-edition": {
+  "source": "gog",
+  "year": 2017,
+  "genres": [
+   "Role-playing",
+   "Real-time",
+   "Fantasy"
+  ],
+  "tags": [
+   "Fantasy",
+   "Role-playing",
+   "Choices Matter",
+   "Real-Time",
+   "Isometric",
+   "Dungeon Crawler",
+   "Tactical RPG",
+   "CRPG",
+   "Philosophical"
+  ],
+  "mature": false,
+  "at": "2026-12-16"
+ },
+ "gog-fallout-new-vegas-ultimate-edition": {
+  "source": "gog",
+  "year": 2010,
+  "genres": [
+   "Role-playing",
+   "Action",
+   "Open World"
+  ],
+  "tags": [
+   "Action",
+   "Story Rich",
+   "Atmospheric",
+   "Role-playing",
+   "Exploration",
+   "Sci-fi",
+   "Classic",
+   "First-Person",
+   "Choices Matter",
+   "Great Soundtrack",
+   "Third Person",
+   "Open World",
+   "Gore",
+   "FPS",
+   "Post-apocalyptic",
+   "Modern",
+   "Good Old Game",
+   "Western"
+  ],
+  "mature": true,
+  "at": "2026-12-16"
+ },
+ "gog-anachronox": {
+  "source": "gog",
+  "year": 2001,
+  "genres": [
+   "Role-playing",
+   "Action",
+   "Sci-fi"
+  ],
+  "tags": [
+   "Action",
+   "Story Rich",
+   "Role-playing",
+   "Sci-fi",
+   "Classic",
+   "Science",
+   "Funny",
+   "Third Person",
+   "Tactical RPG"
+  ],
+  "mature": false,
+  "at": "2026-12-16"
+ },
+ "gog-tomb-raider-legend": {
+  "source": "gog",
+  "year": 2006,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Platformer"
+  ],
+  "tags": [
+   "Adventure",
+   "Action",
+   "Classic",
+   "Platformer",
+   "Good Old Game"
+  ],
+  "mature": false,
+  "at": "2026-12-16"
+ },
+ "gog-wizardry-8": {
+  "source": "gog",
+  "year": 2001,
+  "genres": [
+   "Role-playing",
+   "Turn-based",
+   "Fantasy"
+  ],
+  "tags": [
+   "Fantasy",
+   "Atmospheric",
+   "Role-playing",
+   "Exploration",
+   "Turn-Based",
+   "Classic",
+   "First-Person",
+   "Science",
+   "Dungeon Crawler",
+   "CRPG"
+  ],
+  "mature": false,
+  "at": "2026-12-16"
+ },
+ "gog-system-shock-enhanced-edition": {
+  "source": "gog",
+  "year": 1994,
+  "genres": [
+   "Shooter",
+   "FPP",
+   "Sci-fi"
+  ],
+  "tags": [
+   "Sci-fi",
+   "Classic",
+   "First-Person",
+   "Science",
+   "FPS",
+   "Shooter"
+  ],
+  "mature": false,
+  "at": "2026-12-16"
  }
 }
