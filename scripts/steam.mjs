@@ -75,12 +75,30 @@ async function details(appid) {
   return app;
 }
 
+// Review score of one app: number of reviews, % positive and Steam's own label, all languages.
+// Since about November 2026 the old address /appreviews/<id>?json=1 sends every request to the store's front page,
+// so every new game failed this check and the site slowly ran out of deals (found 16 Dec 2026). Now we ask the
+// store's own API, IStoreBrowseService/GetItems (public, no key; the same numbers the store page shows).
+export const reviewsUrl = (appids) =>
+  'https://api.steampowered.com/IStoreBrowseService/GetItems/v1/?input_json=' +
+  encodeURIComponent(JSON.stringify({ ids: appids.map((a) => ({ appid: Number(a) })), context: { language: 'english', country_code: 'US', steam_realm: 1 }, data_request: { include_reviews: true } }));
+
+// One store item of that answer -> { pos, total, pct, desc }, or null when Steam does not know the app (success is not 1).
+export function reviewsOf(item) {
+  if (!item || item.success !== 1) return null;
+  const s = item.reviews?.summary_filtered;
+  const total = Number(s?.review_count) || 0;
+  const pct = Number(s?.percent_positive) || 0;
+  return { pos: Math.round((total * pct) / 100), total, pct, desc: s?.review_score_label ?? null };
+}
+
 async function reviews(appid) {
-  const app = cache.apps[appid];
-  if (app?.total !== undefined && fresh(app.reviewsAt)) return app;
-  const q = (await getJson(`https://store.steampowered.com/appreviews/${appid}?json=1&language=all&purchase_type=all&num_per_page=0`))?.query_summary;
-  if (!q) return app;
-  Object.assign(app, { pos: q.total_positive, total: q.total_reviews, desc: q.review_score_desc, reviewsAt: today() });
+  const app = (cache.apps[appid] ??= {});
+  if (app.total !== undefined && fresh(app.reviewsAt)) return app;
+  const items = (await getJson(reviewsUrl([appid])))?.response?.store_items ?? [];
+  const r = reviewsOf(items.find((i) => String(i.id) === String(appid)));
+  if (!r) return app;
+  Object.assign(app, r, { reviewsAt: today() });
   return app;
 }
 
@@ -121,7 +139,7 @@ export async function steamInfo(title, hint) {
     if (!appid) return null;
     const app = await reviews(appid);
     if (!app?.total) return null;
-    return { appid, name: app.name, pct: Math.round((100 * app.pos) / app.total), total: app.total, desc: app.desc, age: app.age, descriptors: app.descriptors };
+    return { appid, name: app.name, pct: app.pct ?? Math.round((100 * app.pos) / app.total), total: app.total, desc: app.desc, age: app.age, descriptors: app.descriptors };
   } finally {
     await writeFile(CACHE_FILE, JSON.stringify(cache, null, 1) + '\n');
   }
