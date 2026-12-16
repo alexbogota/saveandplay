@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#0D1117"/>
+<rect x="56" y="22" width="1088" height="586" rx="28" fill="#161B22" stroke="#262D38" stroke-width="2"/>
+<text x="100" y="105" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="46" font-weight="800" fill="#FFFFFF">Standard or Deluxe?</text>
+<text x="100" y="152" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="30" fill="#9AA5B4">Steam page, December 16, 2026</text>
+<text x="100" y="235" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="30" font-weight="700" fill="#E8ECF1">Base game</text>
+<rect x="100" y="255" width="360" height="64" rx="12" fill="none" stroke="#3DDC97" stroke-width="4"/>
+<text x="480" y="299" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF">$29.99</text>
+<text x="100" y="385" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="30" font-weight="700" fill="#E8ECF1">Starter Deluxe Edition (6 items)</text>
+<rect x="100" y="405" width="600" height="64" rx="12" fill="#FFB454"/>
+<text x="720" y="449" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF">$49.99</text>
+<text x="100" y="545" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="34" font-weight="700" fill="#3DDC97">Gap $20.00: read what is inside</text>
+</svg>
