@@ -53,6 +53,7 @@ function fake(script) {
 const ok = (out) => ({ code: 0, out });
 const base = (extra = {}) => ({
   'bash scripts/comments-branch.sh load': ok('Loaded 137 files from the comments branch.\n'),
+  'node scripts/health.mjs': ok('HEALTH: OK, nothing to tell the owner.\n(checked: 12 deals on the site)\n'),
   'node scripts/post-bluesky.mjs show': ok(SHOW),
   'node scripts/comments-drafts.mjs status': ok(STATUS),
   'node scripts/comments-show.mjs --all': ok(COMMENTS),
@@ -96,11 +97,13 @@ test('a normal morning: four commands, one section each, nothing else started', 
   assert.equal(code, 0);
   assert.deepEqual(f.calls, [
     'bash scripts/comments-branch.sh load',
+    'node scripts/health.mjs',
     'node scripts/post-bluesky.mjs show',
     'node scripts/comments-drafts.mjs status',
     'node scripts/comments-show.mjs --all --record-new-all S1',
   ]);
-  for (const title of ['LOAD', 'POSTS', 'SENDING STATUS', 'COMMENTS', 'NEXT (the chat)']) assert.ok(text.includes(`===== ${title} =====`), title);
+  for (const title of ['HEALTH', 'LOAD', 'POSTS', 'SENDING STATUS', 'COMMENTS', 'NEXT (the chat)']) assert.ok(text.includes(`===== ${title} =====`), title);
+  assert.ok(text.indexOf('===== HEALTH =====') < text.indexOf('===== LOAD ====='), 'HEALTH is the first section');
   assert.ok(text.includes('POSTS: 1 can be approved'));
   assert.ok(text.includes('bash scripts/comments-branch.sh save drafts/comments-shown-prices-S.json'));
   assert.ok(!/\bgh (run|workflow)/.test(text));
@@ -195,4 +198,21 @@ test('a failing branch load is reported with a warning', async () => {
   const { text, code } = await morning(['--stamp', 'S7'], { run: f.run, sleep: noSleep });
   assert.equal(code, 1);
   assert.ok(text.includes('the old state could not be loaded'));
+});
+
+test('the alarm is the first section, after the branch is loaded; a failed check is said and gives exit code 1', async () => {
+  const alarm = 'HEALTH: 1 problem. ALERT: tell the owner these FIRST, at the very top of the message, in Russian, before the posts:\n- На сайте 2 скидки, а должно быть не меньше 8.';
+  const f = fake(base({ 'node scripts/health.mjs': ok(alarm) }));
+  const { text, code } = await morning(['--stamp', 'S8'], { run: f.run, sleep: noSleep });
+  assert.equal(code, 0);
+  assert.ok(f.calls.indexOf('node scripts/health.mjs') > f.calls.indexOf('bash scripts/comments-branch.sh load'), 'the sent posts are loaded before the check');
+  const sections = [...text.matchAll(/^===== (.+) =====$/gm)].map((m) => m[1]);
+  assert.equal(sections[0], 'HEALTH');
+  assert.ok(text.includes('- На сайте 2 скидки'));
+
+  const g = fake(base({ 'node scripts/health.mjs': { code: 1, out: 'HEALTH: the check could not run: cannot read data/deals.json' } }));
+  const bad = await morning(['--stamp', 'S9'], { run: g.run, sleep: noSleep });
+  assert.equal(bad.code, 1);
+  assert.ok(bad.text.includes('FAILED (exit 1): the alarm could not run'));
+  assert.ok(bad.text.includes('===== POSTS ====='), 'the rest still runs');
 });

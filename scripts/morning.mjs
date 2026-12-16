@@ -7,6 +7,7 @@
 //
 // It does what used to be 4-6 commands with long output:
 //   1. bash scripts/comments-branch.sh load                 (one line is kept)
+//   1a. node scripts/health.mjs                             (the alarm, 16 Dec 2026: printed FIRST, before LOAD; it needs the sent posts that load brings)
 //   2. node scripts/post-bluesky.mjs show                   (the posts exactly as printed; the repeated "link:" lines and the hint are dropped)
 //   3. node scripts/comments-drafts.mjs status              (only the sending lines and QUALITY; the TOP replies are in the skill)
 //   4. node scripts/comments-show.mjs --all [--wide] --record-new-all STAMP
@@ -124,6 +125,12 @@ export async function morning(argv = [], deps = {}) {
 
   // 1. the state of earlier runs from the comments branch
   const load = run('bash', ['scripts/comments-branch.sh', 'load']);
+
+  // 1a. the alarm (docs/health.md): what is broken goes to the top of the owner's message, so a breakage never runs for weeks unseen again
+  const health = run('node', ['scripts/health.mjs']);
+  part('HEALTH', health.code ? `FAILED (exit ${health.code}): the alarm could not run, tell the owner in one line.\n${health.out.trim()}` : health.out.trim());
+  if (health.code) code = 1;
+
   part('LOAD', trimLoad(load.out) + (load.code ? `\nFAILED (exit ${load.code}): the old state could not be loaded; the posts below may repeat earlier ones.` : ''));
   if (load.code) code = 1;
 

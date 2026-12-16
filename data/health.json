@@ -1,0 +1,11 @@
+{
+  "_doc": "Limits of the morning alarm (scripts/health.mjs, section HEALTH at the top of node scripts/morning.mjs, docs/health.md). Change a number here, no code change. Decided 16 Dec 2026 (docs/decisions.md).",
+  "minDeals": 8,
+  "maxUpdateAgeHours": 48,
+  "maxKinguinAgeHours": 48,
+  "steamMinChecked": 5,
+  "steamMaxNoAnswerShare": 0.5,
+  "repeatDays": 7,
+  "maxSameGame": 1,
+  "silentDays": 4
+}

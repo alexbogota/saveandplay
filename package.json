@@ -58,7 +58,9 @@
     "niche:test": "node scripts/test-niche.mjs",
     "bskyposts:test": "node --test scripts/test-post-bluesky.mjs",
     "mastodonposts:test": "node --test scripts/test-post-mastodon.mjs",
-    "morning:test": "node --test scripts/test-morning.mjs"
+    "morning:test": "node --test scripts/test-morning.mjs",
+    "health": "node scripts/health.mjs",
+    "health:test": "node --test scripts/test-health.mjs"
   },
   "dependencies": {
     "astro": "^7.3.5",
