@@ -19,6 +19,8 @@
 
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { commentAccounts } from './lib/comments.mjs';
+import { sendSettings } from './lib/comments-send.mjs';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const REPO = 'alexbogota/saveandplay';
@@ -94,6 +96,17 @@ export async function startAndWait({ run, sleep, log, waitSeconds = 360, pollSec
   return { ok: false, why: `the workflow did not end in ${Math.round(waitSeconds / 60)} minutes` };
 }
 
+// Which accounts the program sends the replies of (from data/comments-accounts.json), so the chat never tells the owner to paste them by hand.
+// Mastodon is one of them since 16 Dec 2026 (an older skill text may still say "by hand": this line wins).
+function sendingLine() {
+  try {
+    const all = commentAccounts().filter(({ account }) => account.enabled !== false && !account.onDemand);
+    const program = all.filter(({ account }) => sendSettings(account).enabled).map(({ id }) => id);
+    const hand = all.filter(({ account }) => !sendSettings(account).enabled).map(({ id }) => id);
+    return `The program sends the approved replies of: ${program.join(', ') || 'no account'} (the same «ок», the wide modes too; Mastodon included since 16 Dec 2026). ${hand.length ? `By hand (new answers exit 4): ${hand.join(', ')}.` : 'Nothing is sent by hand.'}`;
+  } catch (e) { return `(could not read data/comments-accounts.json: ${e.message})`; }
+}
+
 // The whole morning. Returns { text, code }; deps can be replaced in tests.
 export async function morning(argv = [], deps = {}) {
   const run = deps.run ?? realRun;
@@ -141,6 +154,7 @@ export async function morning(argv = [], deps = {}) {
 
   log('\n===== NEXT (the chat) =====');
   log('Write the replies of each account that has new posts (drafts through `node scripts/comments-drafts.mjs new --account ACCOUNT --stamp ' + stamp + ' --in FILE`), run the SAVE command above with the drafts files added, then ONE message to the owner.');
+  log(sendingLine());
   return { text: lines.join('\n'), code };
 }
 

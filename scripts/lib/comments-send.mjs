@@ -28,6 +28,7 @@ export const SEND_DEFAULTS = {
   enabled: false,
   handle: null,                // the account these settings belong to. A block that inherits "send" from another account without its own handle (Mastodon extends prices) does not send; Cozy and Retro add their own handle and password with "send+".
   passwordEnv: null,           // the secret with the app password of THIS account (never the search login of another account)
+  tokenEnv: null,              // Mastodon (16 Dec 2026): the secret with the access token of THIS account (no password there; passwordEnv stays null)
   dailyLimit: 20,              // replies in 24 hours (a rolling day), both modes of the account together
   maxPerRun: 25,
   gapSeconds: [60, 180],       // pause between two replies while the repository is public (GitHub minutes are free there)
@@ -48,7 +49,7 @@ export const SEND_DEFAULTS = {
 export function sendSettings(account) {
   const s = { ...SEND_DEFAULTS, ...(account?.send ?? {}) };
   const own = !!s.handle && lc(s.handle) === lc(account?.handle);
-  return { ...s, enabled: s.enabled === true && own, inherited: !!account?.send && !own };
+  return { ...s, platform: account?.platform ?? 'bluesky', enabled: s.enabled === true && own, inherited: !!account?.send && !own };
 }
 
 export function sendProblems(account) {
@@ -56,9 +57,13 @@ export function sendProblems(account) {
   const s = sendSettings(account);
   if (!raw || raw.enabled !== true || s.inherited) return [];
   const p = [];
-  if ((account.platform ?? 'bluesky') !== 'bluesky') p.push('sending works only for Bluesky accounts for now');
-  if (!s.passwordEnv) p.push('send.passwordEnv is missing (the secret with the app password of this account)');
-  if (account.loginAs && s.passwordEnv === account.passwordEnv) p.push('send.passwordEnv must be the app password of this account itself: its search uses the login of another account (loginAs)');
+  if (s.platform === 'mastodon') {
+    if (!s.tokenEnv) p.push('send.tokenEnv is missing (the secret with the access token of this Mastodon account)');
+    if (s.passwordEnv) p.push('send.passwordEnv must be null for Mastodon: it sends with the access token (send.tokenEnv), never with a Bluesky password');
+  } else if (s.platform === 'bluesky') {
+    if (!s.passwordEnv) p.push('send.passwordEnv is missing (the secret with the app password of this account)');
+    if (account.loginAs && s.passwordEnv === account.passwordEnv) p.push('send.passwordEnv must be the app password of this account itself: its search uses the login of another account (loginAs)');
+  } else p.push(`sending works only for Bluesky and Mastodon accounts, not "${s.platform}"`);
   for (const k of ['dailyLimit', 'maxPerRun']) if (!Number.isInteger(s[k]) || s[k] < 1) p.push(`send.${k} must be a whole number above 0`);
   for (const k of ['maxPostAgeHours', 'maxApprovalAgeHours', 'maxDraftAgeHours', 'maxChars']) if (!(Number(s[k]) > 0)) p.push(`send.${k} must be a number above 0`);
   if (!(Number(s.perAuthorHours) >= 0)) p.push('send.perAuthorHours must be 0 or more');
@@ -127,8 +132,9 @@ export function replyProblems(text, { s, context = '', earlier = [], batch = [] 
   if (/^(reply|draft|answer)\s*:/i.test(t)) p.push('starts with a label ("Reply:"): give only the reply itself');
   if (/\p{Script=Cyrillic}/u.test(t)) p.push('has Russian letters: the reply must be in English');
   else if (looksNotEnglish(t)) p.push('does not look like English');
-  if (t.startsWith('@')) p.push('starts with @name: a reply needs no @name');
-  else if (/(^|[\s(])@[a-z0-9][a-z0-9.-]*\.[a-z]{2,}/iu.test(t)) p.push('mentions someone with @: that sends them a notification, leave it out');
+  if (t.startsWith('@')) p.push(`starts with @name: a reply needs no @name${s.platform === 'mastodon' ? ' (the program puts the @name of the author in front by itself)' : ''}`);
+  // Bluesky: @name.bsky.social; Mastodon: @name@server, and on Mastodon a plain @name too (it means someone on our own server).
+  else if (/(^|[\s(])@[a-z0-9][a-z0-9.-]*\.[a-z]{2,}/iu.test(t) || /(^|[\s(])@[\p{L}\p{N}_.-]+@[\p{L}\p{N}.-]+\.[\p{L}]{2,}/iu.test(t) || (s.platform === 'mastodon' && /(^|[\s(])@[\p{L}\p{N}_]+/u.test(t))) p.push('mentions someone with @: that sends them a notification, leave it out');
   const ctx = lc(context);
   if (!s.allowLinks) {
     if (URL_RE.test(t)) p.push('has a link: replies of this account have no links');

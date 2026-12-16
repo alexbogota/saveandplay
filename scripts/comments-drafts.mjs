@@ -1,5 +1,5 @@
 // The chat's step for the replies that the program sends (accounts with their own "send" settings in data/comments-accounts.json:
-// the main Bluesky account, Cozy and Retro). The other accounts (Mastodon) are sent by hand as before.
+// the main Bluesky account, Cozy, Retro and, since 16 Dec 2026, Mastodon). An account without its own sending is sent by hand (exit 4).
 //
 //   node scripts/comments-drafts.mjs new --account prices --stamp STAMP --in FILE.json
 //        FILE.json: [{ "post": "<the post link from the list>", "text": "<the reply>", "verify": "<what the owner must check; leave out if nothing>" }, ...]
@@ -106,7 +106,7 @@ function cmdNew() {
   if (problems.length) done(['PROBLEMS: nothing was saved. Fix these drafts (or leave the post out) and run the same command again:', ...problems.map((p) => `- ${p}`)].join('\n'), 1);
 
   mkdirSync(file('drafts'), { recursive: true });
-  writeFileSync(file('drafts', name), JSON.stringify({ account: block, handle: account.handle, platform: 'bluesky', stamp, madeAt: new Date(now).toISOString(), items }, null, 2));
+  writeFileSync(file('drafts', name), JSON.stringify({ account: block, handle: account.handle, platform: account.platform ?? 'bluesky', stamp, madeAt: new Date(now).toISOString(), items }, null, 2));
   const r = room(account.handle, s);
   const out = [
     `DRAFTS of ${block} (@${account.handle}): ${items.length}, saved as drafts/${name}.`,
@@ -177,7 +177,7 @@ function cmdApprove() {
   const r = room(account.handle, s);
   const name = uniqueName(`comments-approved-${block}-${drafts.data.stamp}-${stampOf(now)}`);
   mkdirSync(file('drafts'), { recursive: true });
-  writeFileSync(file('drafts', name), JSON.stringify({ account: block, handle: account.handle, platform: 'bluesky', drafts: drafts.name, approvedAt: new Date(now).toISOString(), items }, null, 2));
+  writeFileSync(file('drafts', name), JSON.stringify({ account: block, handle: account.handle, platform: account.platform ?? 'bluesky', drafts: drafts.name, approvedAt: new Date(now).toISOString(), items }, null, 2));
   const out = [`APPROVED ${items.length} of ${drafts.data.items.length} (${block}, @${account.handle}): ${items.map((x) => `${x.n}${x.edited ? ' (his text)' : ''}`).join(', ')}. Saved as drafts/${name}.`];
   const skipped = drafts.data.items.filter((it) => !items.some((x) => x.n === it.n)).map((it) => it.n);
   if (skipped.length) out.push(`Not approved: ${skipped.join(', ')}.${leftVerify.length ? ` Among them VERIFY drafts the owner did not name: ${leftVerify.join(', ')}.` : ''}`);
@@ -208,7 +208,7 @@ function cmdCancel() {
     `STOPPED: ${affected.length} approved repl${affected.length === 1 ? 'y' : 'ies'} of @${account.handle} that ${affected.length === 1 ? 'was' : 'were'} not sent yet will never be sent${keys ? ` (numbers ${arg('--n')})` : ''}. Saved as drafts/${name}.`,
     `NEXT, ONE command (saves it, then stops a run that is going now; the run also checks for a "стоп" before every reply):`,
     `bash scripts/comments-branch.sh save drafts/${name} && for st in in_progress queued; do gh run list -R ${REPO} --workflow "Send comments" --status $st --json databaseId -q '.[].databaseId'; done | xargs -r -n1 gh run cancel -R ${REPO}`,
-    'Replies that already went out stay: the owner can delete one in the Bluesky app (the three dots under it, Delete post).',
+    `Replies that already went out stay: the owner can delete one in ${account.platform === 'mastodon' ? 'Mastodon (the three dots under it, Delete)' : 'the Bluesky app (the three dots under it, Delete post)'}.`,
   ].join('\n'));
 }
 

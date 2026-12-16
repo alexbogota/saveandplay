@@ -13,14 +13,17 @@
 //   node scripts/comments-send.mjs --account prices
 //
 // Secrets: send.passwordEnv of the account (BSKY_APP_PASSWORD for the main one). Exit code 1 when an account could not log in or a run had to stop.
+// Mastodon (16 Dec 2026): the same rules and checks; the account sends with its access token (send.tokenEnv, MASTODON_ACCESS_TOKEN), the reply starts
+// with @author like the Reply button writes it, is as visible as the post it answers and keeps its content warning.
 
 import { appendFileSync, mkdirSync, writeFileSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
-import { commentAccounts, file, loadPassword } from './lib/comments.mjs';
+import { commentAccounts, file, loadPassword, postKey, htmlToText } from './lib/comments.mjs';
 import {
   sendSettings, sendProblems, replyProblems, repoIsPrivate, gapMs, stampOf, brief, linkFacets, replyUrl, createPoster,
   loadApprovedFiles, loadCancelFiles, loadSent, pendingItems, sentWithin, earlierTexts, isCancelled,
 } from './lib/comments-send.mjs';
+import { createMastodon, withMention } from './lib/mastodon-posts.mjs';
 
 const args = process.argv.slice(2);
 const arg = (name) => (args.includes(name) ? args[args.indexOf(name) + 1] : null);
@@ -63,6 +66,8 @@ const RU = {
   'the author blocks us (or we block them)': 'автор заблокировал нас (или мы его)',
   'we already answered this post': 'мы уже ответили на этот пост',
   'dry run: everything is fine, nothing was posted': 'проверка: всё в порядке, ничего не отправлено',
+  'the post is not public (followers only or a direct message)': 'пост не публичный (только для подписчиков или личное сообщение)',
+  'not a Mastodon post link': 'это не ссылка на пост Mastodon',
 };
 const ru = (reason) => RU[reason]
   ?? reason.replace(/^approval older than (\d+) h$/, 'одобрение старше $1 ч')
@@ -71,22 +76,26 @@ const ru = (reason) => RU[reason]
     .replace(/^we replied to @(\S+) less than (\d+) h ago$/, 'этому человеку (@$1) уже отвечали меньше $2 ч назад')
     .replace(/^the post is older than (\d+) h$/, 'пост старше $1 ч')
     .replace(/^could not read the (post|thread) \((.*)\): the next run tries again$/, (m, what, why) => `не удалось прочитать ${what === 'post' ? 'пост' : 'ветку'} (${why}), следующий запуск попробует снова`)
-    .replace(/^Bluesky asked to slow down \(429\): the next run tries again$/, 'Bluesky попросил притормозить (429), следующий запуск попробует снова')
+    .replace(/^(Bluesky|Mastodon) asked to slow down \(429\): the next run tries again$/, '$1 попросил притормозить (429), следующий запуск попробует снова')
+    .replace(/^Mastodon refused it: /, 'Mastodon не принял ответ: ')
     .replace(/^the login stopped working: the next run tries again$/, 'вход перестал работать, следующий запуск попробует снова')
     .replace(/^network or server problem \((.*)\): .*$/, 'сбой сети или сервера ($1), следующий запуск сначала проверит ветку, потом попробует снова')
     .replace(/^Bluesky refused it: /, 'Bluesky не принял ответ: ')
     .replace(/^text: /, 'текст не прошёл проверку: ');
 
+// What happened to one approved reply: written to the report right away (the workflow saves it even when the run is stopped).
+const makeMark = (handle) => (it, status, reason, extra = {}) => {
+  const e = { block: it.block, handle, n: it.n, uri: it.uri, url: it.url, author: it.author, text: it.text, approvedFile: it.approvedFile, approvedAt: it.approvedAt, status, reason, at: new Date().toISOString(), ...extra };
+  entries.push(e);
+  save();
+  console.log(`  ${it.n}. @${it.author}: ${status}${status === 'sent' ? ` ${extra.replyUrl}` : ` (${reason})`}`);
+  return e;
+};
+
 async function sendFor(handle, items, sent) {
   const say = (l) => console.log(l);
   const first = blockOf(items[0].block);
-  const mark = (it, status, reason, extra = {}) => {
-    const e = { block: it.block, handle, n: it.n, uri: it.uri, url: it.url, author: it.author, text: it.text, approvedFile: it.approvedFile, approvedAt: it.approvedAt, status, reason, at: new Date().toISOString(), ...extra };
-    entries.push(e);
-    save();
-    say(`  ${it.n}. @${it.author}: ${status}${status === 'sent' ? ` ${extra.replyUrl}` : ` (${reason})`}`);
-    return e;
-  };
+  const mark = makeMark(handle);
   const s0 = first ? sendSettings(first) : null;
   if (!first || !s0.enabled) { for (const it of items) mark(it, 'skipped', 'sending is off for this account'); return 0; }
   const problems = sendProblems(first);
@@ -158,6 +167,82 @@ async function sendFor(handle, items, sent) {
   return 0;
 }
 
+// ---- Mastodon (16 Dec 2026): the same rules, limits and checks; the client is scripts/lib/mastodon-posts.mjs ------------------------
+// The post is known by its id on OUR server: the last part of the link in the list (https://mastodon.social/@name@server/<id>).
+async function sendMastodonFor(handle, items, sent) {
+  const say = (l) => console.log(l);
+  const first = blockOf(items[0].block);
+  const mark = makeMark(handle);
+  const s0 = first ? sendSettings(first) : null;
+  if (!first || !s0.enabled) { for (const it of items) mark(it, 'skipped', 'sending is off for this account'); return 0; }
+  const problems = sendProblems(first);
+  if (problems.length) { say(`PROBLEM: data/comments-accounts.json, "${items[0].block}" send: ${problems.join('; ')}. Nothing was sent for @${handle}.`); return 1; }
+  const token = loadPassword(s0.tokenEnv);
+  if (!token) { say(`PROBLEM: no secret ${s0.tokenEnv} (the access token of @${first.handle}). Nothing was sent for @${handle}.`); summary.push(`**@${handle}: ничего не отправлено, нет секрета ${s0.tokenEnv}.**`); return 1; }
+  const [acct, instance] = String(first.handle).split('@');
+  const api = createMastodon({ instance, token });
+  let me;
+  try { me = await api.login(); } catch (e) {
+    say(`PROBLEM: login to ${instance} failed: ${e.message}. Check the token in the secret ${s0.tokenEnv} (rights read:accounts, read:statuses and write:statuses). Nothing was sent.`);
+    summary.push(`**@${handle}: вход в Mastodon не удался, ничего не отправлено.** Проверьте токен в секрете ${s0.tokenEnv} (права read:accounts, read:statuses и write:statuses).`);
+    return 1;
+  }
+  if (me.acct !== lc(acct)) { say(`PROBLEM: the token belongs to @${me.acct}, not @${acct}: nothing was sent (a wrong token in ${s0.tokenEnv}?).`); summary.push(`**Токен чужого аккаунта (@${me.acct}), ничего не отправлено.**`); return 1; }
+
+  // Our real replies of the last day from Mastodon itself, so the limits also count the replies the owner sent by hand.
+  let feed = null;
+  try { feed = await api.recentReplies(Math.max(24, ...items.map((it) => sendSettings(blockOf(it.block) ?? first).perAuthorHours))); } catch (e) {
+    say(`Note: could not read our own recent replies (${e.message})${e.code === 'auth' ? ' (the token has no right read:statuses?)' : ''}, so the limits count only the replies sent by the program.`);
+  }
+  let lastSentAt = 0;
+  let sentNow = 0;
+  const checked = () => entries.filter((e) => e.status === 'checked' && e.handle === handle);
+  const repliesIn = (all, hours, t) => checked().length + Math.max(sentWithin(all, handle, hours, t).length, feed ? feed.filter((r) => t - Date.parse(r.at) < hours * 36e5).length + sentNow : 0);
+  const answered = (all, author, hours, t) => sentWithin(all, handle, hours, t).some((e) => lc(e.author) === lc(author)) || (feed ?? []).some((r) => r.to === lc(author) && t - Date.parse(r.at) < hours * 36e5) || checked().some((e) => lc(e.author) === lc(author));
+  for (const it of items) {
+    const block = blockOf(it.block) ?? first;
+    const s = sendSettings(block);
+    const all = [...sent, ...entries];
+    const t = Date.now();
+    if (it.cancelled) { mark(it, 'skipped', 'cancelled by the owner'); continue; }
+    if (!s.enabled) { mark(it, 'skipped', 'sending is off for this account'); continue; }
+    if (t - Date.parse(it.approvedAt) > s.maxApprovalAgeHours * 36e5) { mark(it, 'skipped', `approval older than ${s.maxApprovalAgeHours} h`); continue; }
+    if (repliesIn(all, 24, t) >= s.dailyLimit) { mark(it, 'waiting', `daily limit (${s.dailyLimit} in 24 h)`); continue; }
+    if (sentNow + checked().length >= s.maxPerRun) { mark(it, 'waiting', `the run limit (${s.maxPerRun}): waits for the next run`); continue; }
+    if (s.perAuthorHours > 0 && answered(all, it.author, s.perAuthorHours, t)) { mark(it, 'skipped', `we replied to @${it.author} less than ${s.perAuthorHours} h ago`); continue; }
+    const id = postKey(it.uri);
+    if (!/^\d+$/.test(id)) { mark(it, 'skipped', 'not a Mastodon post link'); continue; }
+    let post;
+    try { post = await api.status(id); } catch (e) { mark(it, 'failed', `could not read the post (${e.message}): the next run tries again`); continue; }
+    if (!post || !post.account?.acct) { mark(it, 'skipped', 'the post is deleted or hidden'); continue; }
+    if (!['public', 'unlisted'].includes(post.visibility)) { mark(it, 'skipped', 'the post is not public (followers only or a direct message)'); continue; }
+    const context = [it.context, htmlToText(post.content)].filter(Boolean).join('\n');
+    const tp = replyProblems(it.text, { s, context, earlier: earlierTexts({ approved: [], sent: all, handle, now: t, exceptKeys: new Set([it.key]) }) });
+    if (tp.length) { mark(it, 'skipped', `text: ${tp.join('; ')}`); continue; }
+    const created = Date.parse(post.created_at ?? '');
+    if (Number.isFinite(created) && t - created > s.maxPostAgeHours * 36e5) { mark(it, 'skipped', `the post is older than ${s.maxPostAgeHours} h`); continue; }
+    let replied;
+    try { replied = await api.repliedBy(id); } catch (e) { mark(it, 'failed', `could not read the thread (${e.message}): the next run tries again`); continue; }
+    if (replied) { mark(it, 'skipped', 'we already answered this post'); continue; }
+    if (dryRun) { mark(it, 'checked', 'dry run: everything is fine, nothing was posted'); continue; }
+    const wait = lastSentAt ? Math.max(0, lastSentAt + gapMs(s, isPrivate) - Date.now()) : 0;
+    if (wait) { say(`  pause ${Math.round(wait / 1000)} s`); await sleep(wait); }
+    if (stoppedNow(it)) { mark(it, 'skipped', 'cancelled by the owner'); continue; }
+    try {
+      const r = await api.reply({ text: withMention(it.text, post.account.acct), inReplyToId: id, visibility: post.visibility, spoiler: post.spoiler_text, key: it.key });
+      lastSentAt = Date.now();
+      sentNow++;
+      mark(it, 'sent', 'sent', { replyUri: r.id, replyUrl: r.url });
+    } catch (e) {
+      if (e.code === 'rate') { mark(it, 'failed', 'Mastodon asked to slow down (429): the next run tries again'); say('Stopping this account: Mastodon asked to slow down.'); return 1; }
+      if (e.code === 'auth') { mark(it, 'failed', 'the login stopped working: the next run tries again'); return 1; }
+      if (e.code === 'network' || /^http-5/.test(String(e.code))) { mark(it, 'failed', `network or server problem (${e.message}): the next run checks the thread first, then tries again`); continue; }
+      mark(it, 'skipped', `Mastodon refused it: ${e.message}`);
+    }
+  }
+  return 0;
+}
+
 function writeSummary() {
   const out = [`## Отправка ответов${dryRun ? ' (проверка, ничего не отправлено)' : ''}`, ''];
   if (!entries.length && !summary.length) out.push('Ничего не ждёт отправки: одобренных и ещё не отправленных ответов нет.');
@@ -189,7 +274,9 @@ async function main() {
   let code = 0;
   for (const handle of [...new Set(pending.map((p) => lc(p.handle)))]) {
     console.log(`@${handle}:`);
-    try { code = Math.max(code, await sendFor(handle, pending.filter((p) => lc(p.handle) === handle), sent)); } catch (e) {
+    const items = pending.filter((p) => lc(p.handle) === handle);
+    const sender = blockOf(items[0].block)?.platform === 'mastodon' ? sendMastodonFor : sendFor;
+    try { code = Math.max(code, await sender(handle, items, sent)); } catch (e) {
       console.log(`ERROR (@${handle}): ${e.message}`);
       code = 1;
     }

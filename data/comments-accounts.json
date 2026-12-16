@@ -411,7 +411,7 @@
       "showLimit": 15,
       "queriesPerGroup": 4,
       "send": {
-        "note": "Отправка ответов через API Bluesky после «ок» владельца в чате (20 октября 2026): scripts/comments-drafts.mjs (черновики и одобрение), scripts/comments-send.mjs (отправка, workflow «Send comments»). Без «ок» не уходит ничего. handle должен совпадать с аккаунтом блока: Mastodon, Cozy и Retro наследуют эти настройки (extends), но не отправляют. Выключить: enabled false (тогда ответы снова отправляет владелец).",
+        "note": "Отправка ответов через API Bluesky после «ок» владельца в чате (20 октября 2026): scripts/comments-drafts.mjs (черновики и одобрение), scripts/comments-send.mjs (отправка, workflow «Send comments»). Без «ок» не уходит ничего. handle должен совпадать с аккаунтом блока: Cozy, Retro и Mastodon наследуют эти настройки (extends) и отправляют только со своим send+ (свой handle и свой секрет). Выключить: enabled false (тогда ответы снова отправляет владелец).",
         "enabled": true,
         "handle": "saveandplay.com",
         "passwordEnv": "BSKY_APP_PASSWORD",
@@ -581,6 +581,15 @@
       "platform": "mastodon",
       "handle": "saveandplay@mastodon.social",
       "passwordEnv": null,
+      "send+": {
+        "note": "Отправка ответов Mastodon (решение владельца 16 декабря 2026): программа после «ок» владельца, те же правила и проверки, что у основного аккаунта (send этого блока дополняет send блока prices). Токен приложения Mastodon в секрете MASTODON_ACCESS_TOKEN (тот же, что у постов; права read:accounts, read:statuses, write:statuses). Ответ начинается с @автора (так пишет сама кнопка «Ответить», иначе автор не получит уведомления), видимость как у поста, предупреждение о содержании (CW) переносится. Потолок 10 ответов в сутки (правило владельца для Mastodon); широкий режим mastodon-prices-wide делит этот лимит. Выключить: enabled false (тогда ответы снова отправляет владелец).",
+        "enabled": true,
+        "handle": "saveandplay@mastodon.social",
+        "passwordEnv": null,
+        "tokenEnv": "MASTODON_ACCESS_TOKEN",
+        "dailyLimit": 10,
+        "maxPerRun": 10
+      },
       "queriesPerRun": 9,
       "maxCandidates": 12,
       "feeds": [],

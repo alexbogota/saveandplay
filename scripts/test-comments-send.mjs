@@ -11,6 +11,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { commentAccounts, file } from './lib/comments.mjs';
 import { sendSettings, sendProblems, replyProblems, graphemes, similarity, linkFacets, gapMs, stampOf, pendingItems, itemKey } from './lib/comments-send.mjs';
+import { fullAcct, withMention } from './lib/mastodon-posts.mjs';
 
 const PASSWORD = 'test-password-not-real';
 const ME = { did: 'did:plc:me', handle: 'saveandplay.com' };
@@ -18,7 +19,7 @@ const main = commentAccounts('prices')[0].account;
 const S = sendSettings(main);
 
 // ---- the text rules -----------------------------------------------------------------------------------------------
-test('settings: Bluesky accounts send with their own password; Mastodon inherits the settings but never sends', () => {
+test('settings: Bluesky accounts send with their own password; Mastodon sends with its own token (16 Dec 2026)', () => {
   const by = Object.fromEntries(commentAccounts().map(({ id, account }) => [id, sendSettings(account)]));
   assert.equal(by.prices.enabled, true);
   assert.equal(by['prices-wide'].enabled, true, 'the wide mode is the same account');
@@ -32,8 +33,14 @@ test('settings: Bluesky accounts send with their own password; Mastodon inherits
     assert.ok(by[id].blockNames.includes('gg.deals'), `${id} keeps the list of names that are never written`);
   }
   for (const id of ['mastodon-prices', 'mastodon-prices-wide']) {
-    assert.equal(by[id].enabled, false, `${id} does not send`);
-    assert.equal(by[id].inherited, true, `${id} only inherited the settings`);
+    assert.equal(by[id].enabled, true, `${id} sends`);
+    assert.equal(by[id].platform, 'mastodon');
+    assert.equal(by[id].tokenEnv, 'MASTODON_ACCESS_TOKEN', `${id} sends with the Mastodon token`);
+    assert.equal(by[id].passwordEnv, null, `${id} never uses a Bluesky password`);
+    assert.equal(by[id].dailyLimit, 10, `${id}: the owner's ceiling for Mastodon is 10 a day`);
+    assert.equal(by[id].allowLinks, false, `${id} keeps the text rules of the main account`);
+    assert.equal(by[id].allowHashtags, false, `${id}: no hashtags in replies`);
+    assert.ok(by[id].blockNames.includes('gg.deals'), `${id} keeps the list of names that are never written`);
   }
   for (const { id, account } of commentAccounts()) assert.deepEqual(sendProblems(account), [], id);
   assert.equal(S.passwordEnv, 'BSKY_APP_PASSWORD');
@@ -45,7 +52,11 @@ test('settings: a niche account that searches under the main login cannot send w
   const bad = { ...cozy, send: { enabled: true, handle: cozy.handle, passwordEnv: cozy.passwordEnv } };
   assert.match(sendProblems(bad).join(' '), /app password of this account itself/);
   assert.deepEqual(sendProblems({ ...bad, send: { ...bad.send, passwordEnv: 'BSKY_APP_PASSWORD_COZY' } }), []);
-  assert.match(sendProblems({ ...main, platform: 'mastodon', send: { ...main.send, handle: main.handle } }).join(' '), /only for Bluesky/);
+  const m = { ...main, platform: 'mastodon', send: { ...main.send, handle: main.handle } };
+  assert.match(sendProblems(m).join(' '), /tokenEnv is missing/);
+  assert.match(sendProblems(m).join(' '), /passwordEnv must be null for Mastodon/);
+  assert.deepEqual(sendProblems({ ...m, send: { ...m.send, passwordEnv: null, tokenEnv: 'MASTODON_ACCESS_TOKEN' } }), []);
+  assert.match(sendProblems({ ...main, platform: 'nostr', send: { ...main.send, handle: main.handle } }).join(' '), /only for Bluesky and Mastodon/);
 });
 
 test('reply rules: good replies pass', () => {
@@ -231,9 +242,13 @@ test('drafts: one reply per person, and an account without its own sending is se
   const r = await drafts(root, ['new', '--account', 'prices', '--stamp', '20261020-150002', '--in', join(root, 'two.json')]);
   assert.equal(r.code, 1);
   assert.match(r.out, /2: a second draft for @author\d+\.bsky\.social in this batch/);
-  const mastodon = await drafts(root, ['new', '--account', 'mastodon-prices', '--stamp', '20261020-150003', '--in', join(root, 'two.json')]);
-  assert.equal(mastodon.code, 4);
-  assert.match(mastodon.out, /SENT BY HAND/);
+  // an account without its own sending (here Mastodon with its "send+" taken out) is still sent by hand
+  const cfg = JSON.parse(readFileSync(join(root, 'data', 'comments-accounts.json'), 'utf8'));
+  delete cfg.accounts['mastodon-prices']['send+'];
+  writeFileSync(join(root, 'data', 'comments-accounts.json'), JSON.stringify(cfg));
+  const byHand = await drafts(root, ['new', '--account', 'mastodon-prices', '--stamp', '20261020-150003', '--in', join(root, 'two.json')]);
+  assert.equal(byHand.code, 4);
+  assert.match(byHand.out, /SENT BY HAND/);
 });
 
 test('approve: "ок" takes every draft except VERIFY ones; numbers, skips and the owner\'s own texts work', async () => {
@@ -588,6 +603,199 @@ test('stats: likes and replies of our replies; reposts, own posts, old and fresh
   }
 });
 
+// ---- Mastodon (16 Dec 2026): the same drafts, "ок" and checks; the program sends with the access token ------------------------
+const MTOKEN = 'test-mastodon-token-not-real';
+const MS = sendSettings(commentAccounts('mastodon-prices')[0].account);
+let mseq = 1000;
+// A status as mastodon.social shows it. `acct` without @server = an account on mastodon.social itself.
+function mkStatus(o = {}) {
+  const id = `${++mseq}0000000000000`;
+  const acct = o.acct ?? `author${mseq}@other.example`;
+  const [user, host] = acct.split('@');
+  return {
+    id,
+    account: { id: `a${mseq}`, acct, url: host ? `https://${host}/@${user}` : `https://mastodon.social/@${user}` },
+    content: `<p>${o.text ?? `Should I buy game number ${mseq} on Steam now or wait for a sale?`}</p>`,
+    created_at: new Date(Date.now() - (o.ageH ?? 3) * 36e5).toISOString(),
+    visibility: o.visibility ?? 'public',
+    spoiler_text: o.spoiler ?? '',
+    in_reply_to_id: null,
+  };
+}
+const mUrl = (st) => `https://mastodon.social/@${st.account.acct}/${st.id}`;
+const mItem = (n, st, text) => ({ n, uri: mUrl(st), url: mUrl(st), author: fullAcct(st.account.acct, st.account.url, 'mastodon.social'), context: st.content.replace(/<[^>]+>/g, ''), text, edited: false });
+function mApproved(root, items, { agoMin = 1, stamp = '20261216-100000' } = {}) {
+  const at = Date.now() - agoMin * 60000;
+  const name = `comments-approved-mastodon-prices-${stamp}-${stampOf(at)}.json`;
+  put(root, name, { account: 'mastodon-prices', handle: 'saveandplay@mastodon.social', platform: 'mastodon', drafts: `comments-drafts-mastodon-prices-${stamp}.json`, approvedAt: new Date(at).toISOString(), items });
+  return name;
+}
+// One of our own statuses: a reply to the status `to` of someone else, `agoH` hours ago (by hand).
+const myReply = (to, agoH = 1) => { const id = `9${++mseq}`; return { id, created_at: new Date(Date.now() - agoH * 36e5).toISOString(), in_reply_to_id: to.id, in_reply_to_account_id: to.account.id, mentions: [{ id: to.account.id, acct: to.account.acct, url: to.account.url }], url: `https://mastodon.social/@saveandplay/${id}` }; };
+
+function fakeMastodon({ statuses = [], replied = [], mine = [], acct = 'saveandplay' } = {}) {
+  const created = [];
+  const byId = new Map(statuses.map((st) => [st.id, st]));
+  const server = createServer((req, res) => {
+    const url = new URL(req.url, 'http://x');
+    let body = '';
+    req.on('data', (d) => (body += d));
+    req.on('end', () => {
+      const send = (code, obj) => { res.writeHead(code, { 'content-type': 'application/json' }); res.end(JSON.stringify(obj)); };
+      if (req.headers.authorization !== `Bearer ${MTOKEN}`) return send(401, { error: 'The access token is invalid' });
+      const p = url.pathname;
+      if (p === '/api/v1/accounts/verify_credentials') return send(200, { id: '42', acct, url: `https://mastodon.social/@${acct}` });
+      if (p === '/api/v1/accounts/42/statuses') return send(200, mine);
+      let m = p.match(/^\/api\/v1\/statuses\/(\d+)\/context$/);
+      if (m) return byId.has(m[1]) ? send(200, { ancestors: [], descendants: replied.includes(m[1]) ? [{ id: '77', account: { id: '42' }, in_reply_to_id: m[1] }] : [] }) : send(404, { error: 'Record not found' });
+      m = p.match(/^\/api\/v1\/statuses\/(\d+)$/);
+      if (m && req.method === 'GET') return byId.has(m[1]) ? send(200, byId.get(m[1])) : send(404, { error: 'Record not found' });
+      if (p === '/api/v1/statuses' && req.method === 'POST') {
+        created.push({ ...JSON.parse(body), idem: req.headers['idempotency-key'] });
+        return send(200, { id: String(500 + created.length), url: `https://mastodon.social/@${acct}/${500 + created.length}` });
+      }
+      return send(404, { error: 'NotFound' });
+    });
+  });
+  return { server, created, base: () => `http://127.0.0.1:${server.address().port}` };
+}
+const mEnv = (base, extra = {}) => ({ MASTODON_API_BASE: base, MASTODON_ACCESS_TOKEN: MTOKEN, REPO_PRIVATE: 'false', ...extra });
+
+test('Mastodon helpers: a name always with its server; the reply starts with @author; a plain @name is a mention on Mastodon only', () => {
+  assert.equal(fullAcct('coa100', 'https://mastodon.social/@coa100', 'mastodon.social'), 'coa100@mastodon.social');
+  assert.equal(fullAcct('Violet@Sunny.Garden', 'https://sunny.garden/@violet', 'mastodon.social'), 'violet@sunny.garden');
+  assert.equal(withMention('  Nice find.', 'violet@sunny.garden'), '@violet@sunny.garden Nice find.');
+  assert.match(replyProblems('Ask @mod about it, they know the rules.', { s: MS }).join(' '), /mentions someone with @/);
+  assert.deepEqual(replyProblems('Ask @mod about it, they know the rules.', { s: S }).filter((p) => /mentions/.test(p)), [], 'on Bluesky a plain @word mentions nobody');
+  assert.match(replyProblems('Ask @violet@sunny.garden about it.', { s: S }).join(' '), /mentions someone with @/);
+  assert.match(replyProblems('@violet Nice find.', { s: MS }).join(' '), /the program puts the @name of the author in front by itself/);
+  assert.deepEqual(replyProblems(T[0], { s: MS, context: 'Should I buy it on Steam now or wait?' }), [], 'a good reply passes on Mastodon too');
+});
+
+test('Mastodon drafts: checked, saved and approved like Bluesky; the program sends them (not "sent by hand")', async () => {
+  const root = tempRoot();
+  const a = mkStatus({ acct: 'violet@sunny.garden' });
+  const b = mkStatus({ acct: 'coa100' });
+  const cand = (st) => ({ uri: mUrl(st), url: mUrl(st), handle: fullAcct(st.account.acct, st.account.url, 'mastodon.social'), name: '', text: st.content.replace(/<[^>]+>/g, ''), createdAt: st.created_at, likes: 0, replies: 0, group: 'broadAsk', question: true, heated: false, media: null });
+  put(root, 'comments-mastodon-prices.json', { madeAt: new Date().toISOString(), normal: [cand(a), cand(b)], heated: [] });
+  writeFileSync(join(root, 'bad.json'), JSON.stringify([{ post: mUrl(a), text: `@violet ${T[0]}` }, { post: mUrl(b), text: T[1] }]));
+  let r = await drafts(root, ['new', '--account', 'mastodon-prices', '--stamp', '20261216-150000', '--in', join(root, 'bad.json')]);
+  assert.equal(r.code, 1, r.out);
+  assert.match(r.out, /1: starts with @name: a reply needs no @name \(the program puts the @name of the author in front by itself\)/);
+  writeFileSync(join(root, 'in.json'), JSON.stringify([{ post: mUrl(a), text: T[0] }, { post: mUrl(b), text: T[1] }]));
+  r = await drafts(root, ['new', '--account', 'mastodon-prices', '--stamp', '20261216-150001', '--in', join(root, 'in.json')]);
+  assert.equal(r.code, 0, r.out);
+  const d = read(root, 'comments-drafts-mastodon-prices-20261216-150001.json');
+  assert.equal(d.platform, 'mastodon');
+  assert.equal(d.handle, 'saveandplay@mastodon.social');
+  assert.deepEqual(d.items.map((x) => x.author), ['violet@sunny.garden', 'coa100@mastodon.social']);
+  assert.match(r.out, /Room now: 10/);
+  r = await drafts(root, ['approve', '--account', 'mastodon-prices', '--ok', 'all']);
+  assert.equal(r.code, 0, r.out);
+  const [name] = files(root, 'comments-approved-mastodon-prices-');
+  const ap = read(root, name);
+  assert.equal(ap.platform, 'mastodon');
+  assert.deepEqual(ap.items.map((x) => x.text), [T[0], T[1]]);
+  assert.match(r.out, /gh workflow run "Send comments"/);
+});
+
+test('Mastodon sender: sends exactly the approved text after @author, in reply to the post, as visible as it, and skips what must not go', async () => {
+  const root = tempRoot();
+  const remote = mkStatus({ acct: 'violet@sunny.garden' });
+  const local = mkStatus({ acct: 'coa100', visibility: 'unlisted', spoiler: 'Game spoilers' });
+  const followersOnly = mkStatus({ visibility: 'private' });
+  const deleted = mkStatus();
+  const answered = mkStatus();
+  const old = mkStatus({ ageH: 60 });
+  const sameAuthor = mkStatus({ acct: 'violet@sunny.garden' });
+  const mention = mkStatus();
+  const fake = fakeMastodon({ statuses: [remote, local, followersOnly, answered, old, sameAuthor, mention], replied: [answered.id] });
+  const summaryFile = join(root, 'summary.md');
+  mApproved(root, [mItem(1, remote, T[0]), mItem(2, local, T[1]), mItem(3, followersOnly, T[2]), mItem(4, deleted, T[3]), mItem(5, answered, T[4]), mItem(6, old, T[5]), mItem(7, sameAuthor, T[6]), mItem(8, mention, 'Ask @mod there, they know the rules of that server well.')]);
+  await withServer(fake, async (base) => {
+    const r = await run('comments-send.mjs', root, { env: mEnv(base, { GITHUB_STEP_SUMMARY: summaryFile }) });
+    assert.equal(r.code, 0, r.out);
+    assert.ok(!r.out.includes(MTOKEN), 'the token is never printed');
+    assert.equal(fake.created.length, 2, r.out);
+    const [a, b] = fake.created;
+    assert.equal(a.status, `@violet@sunny.garden ${T[0]}`, 'the approved text, after the @name of the author');
+    assert.equal(a.in_reply_to_id, remote.id);
+    assert.equal(a.visibility, 'public');
+    assert.equal(a.language, 'en');
+    assert.equal(a.spoiler_text, undefined, 'no content warning when the post has none');
+    assert.match(a.idem, /^[0-9a-f]{32}$/);
+    assert.equal(b.status, `@coa100 ${T[1]}`, 'an account of our own server is written without the server');
+    assert.equal(b.visibility, 'unlisted', 'as visible as the post it answers');
+    assert.equal(b.spoiler_text, 'Game spoilers', 'the content warning of the post is kept');
+    assert.notEqual(a.idem, b.idem);
+    const [name] = files(root, 'comments-sent-');
+    const es = read(root, name).entries;
+    const status = Object.fromEntries(es.map((e) => [e.n, `${e.status}: ${e.reason}`]));
+    assert.equal(status[1], 'sent: sent');
+    assert.equal(status[2], 'sent: sent');
+    assert.equal(status[3], 'skipped: the post is not public (followers only or a direct message)');
+    assert.equal(status[4], 'skipped: the post is deleted or hidden');
+    assert.equal(status[5], 'skipped: we already answered this post');
+    assert.equal(status[6], 'skipped: the post is older than 48 h');
+    assert.equal(status[7], 'skipped: we replied to @violet@sunny.garden less than 24 h ago');
+    assert.match(status[8], /^skipped: text: mentions someone with @/);
+    assert.equal(es[0].replyUrl, 'https://mastodon.social/@saveandplay/501');
+    assert.equal(es[0].handle, 'saveandplay@mastodon.social');
+    const sum = readFileSync(summaryFile, 'utf8');
+    assert.match(sum, /### @saveandplay@mastodon\.social/);
+    assert.match(sum, /Отправлено 2, пропущено 6/);
+    assert.match(sum, /пост не публичный/);
+  });
+});
+
+test('Mastodon sender: replies sent by hand count too (the daily limit of 10, one reply per person); our own threads do not', async () => {
+  const root = tempRoot();
+  const first = mkStatus({ acct: 'pat@games.example' });
+  const second = mkStatus();
+  const third = mkStatus();
+  const others = Array.from({ length: 8 }, () => mkStatus());
+  const ownThread = { id: '9111', created_at: new Date(Date.now() - 36e5).toISOString(), in_reply_to_id: '9000', in_reply_to_account_id: '42', mentions: [] };
+  // by hand today: 1 to the author of the first post + 8 others = 9; a reply in our own thread and one from yesterday do not count
+  const mine = [myReply(first, 2), ...others.map((o) => myReply(o, 3)), ownThread, myReply(mkStatus(), 30)];
+  const fake = fakeMastodon({ statuses: [first, second, third], mine });
+  mApproved(root, [mItem(1, first, T[0]), mItem(2, second, T[1]), mItem(3, third, T[2])]);
+  await withServer(fake, async (base) => {
+    const r = await run('comments-send.mjs', root, { env: mEnv(base) });
+    assert.equal(r.code, 0, r.out);
+    const [name] = files(root, 'comments-sent-');
+    const es = read(root, name).entries;
+    assert.equal(es[0].reason, 'we replied to @pat@games.example less than 24 h ago', 'a reply by hand to the same person counts');
+    assert.equal(es[1].status, 'sent', '9 by hand + this one = 10');
+    assert.equal(es[2].status, 'waiting');
+    assert.equal(es[2].reason, 'daily limit (10 in 24 h)');
+    assert.equal(fake.created.length, 1);
+  });
+});
+
+test('Mastodon sender: no token, a token of another account, a dry run: nothing is posted', async () => {
+  const st = mkStatus();
+  const root = tempRoot();
+  mApproved(root, [mItem(1, st, T[0])]);
+  let fake = fakeMastodon({ statuses: [st] });
+  await withServer(fake, async (base) => {
+    let r = await run('comments-send.mjs', root, { env: mEnv(base, { MASTODON_ACCESS_TOKEN: '' }) });
+    assert.equal(r.code, 1);
+    assert.match(r.out, /no secret MASTODON_ACCESS_TOKEN/);
+    r = await run('comments-send.mjs', root, { env: mEnv(base, { DRY_RUN: 'true' }) });
+    assert.equal(r.code, 0, r.out);
+    assert.match(r.out, /1\. @author\d+@other\.example: checked/);
+    assert.deepEqual(files(root, 'comments-sent-'), [], 'a dry run saves nothing');
+    assert.equal(fake.created.length, 0);
+  });
+  fake = fakeMastodon({ statuses: [st], acct: 'someoneelse' });
+  await withServer(fake, async (base) => {
+    const r = await run('comments-send.mjs', root, { env: mEnv(base) });
+    assert.equal(r.code, 1);
+    assert.match(r.out, /the token belongs to @someoneelse, not @saveandplay/);
+    assert.equal(fake.created.length, 0);
+  });
+});
+
 // ---- the workflow ------------------------------------------------------------------------------------------------
 test('the workflow: started by the chat or by hand (with a dry run), one at a time, saves what was sent even when stopped', () => {
   const wf = readFileSync(fileURLToPath(new URL('./comments-send-workflow.yml', import.meta.url)), 'utf8');
@@ -595,6 +803,7 @@ test('the workflow: started by the chat or by hand (with a dry run), one at a ti
   assert.match(wf, /workflow_dispatch:\n\s+inputs:\n\s+dry_run:/);
   assert.match(wf, /group: send-comments\n\s+cancel-in-progress: false/);
   assert.match(wf, /BSKY_APP_PASSWORD: \$\{\{ secrets\.BSKY_APP_PASSWORD \}\}/);
+  assert.match(wf, /MASTODON_ACCESS_TOKEN: \$\{\{ secrets\.MASTODON_ACCESS_TOKEN \}\}/);
   assert.match(wf, /REPO_PRIVATE: \$\{\{ github\.event\.repository\.private \}\}/);
   assert.match(wf, /COMMENTS_CANCEL_FROM_GIT: '1'/);
   assert.match(wf, /if: \$\{\{ always\(\) \}\}\n\s+run: \|\n\s+if \[ -s drafts\/\.comments-new-files \]/);

@@ -4,6 +4,8 @@
 //
 // Settings: accounts.<id>.channels.mastodon.publish = { enabled, tokenEnv, instance, acct } in data/accounts.json.
 // The access token is a GitHub secret (tokenEnv, now MASTODON_ACCESS_TOKEN); it is never printed and never written to a file.
+// The same client sends the replies under other people's posts that the owner approved (16 Dec 2026, scripts/comments-send.mjs).
+// Rights of the token: read:accounts (whose token), read:statuses (our feed, a post, its replies), write:statuses (posts and replies).
 // For tests: MASTODON_API_BASE (a fake server instead of https://<instance>).
 
 import { readAccounts, PUBLISH_DEFAULTS } from './bsky-posts.mjs';
@@ -58,6 +60,18 @@ export function countedLength(text, linkChars = 23) {
 
 // The key Mastodon remembers for an hour: the same approved post sent twice (a retry after a network error) is one status.
 export const idempotencyKey = (itemKey) => createHash('sha256').update(String(itemKey)).digest('hex').slice(0, 32);
+
+// A Mastodon name always as name@server (an account on our own server has no "@server" in its acct), like the list of posts writes it.
+export function fullAcct(acct, url, home) {
+  const a = lc(String(acct ?? '').replace(/^@/, ''));
+  if (!a || a.includes('@')) return a;
+  let host = '';
+  try { host = new URL(url).hostname; } catch { /* no address */ }
+  return `${a}@${lc(host || home)}`;
+}
+
+// A reply starts with @author, the way Mastodon writes it when you press Reply: without it the reply sits in the thread but the author gets no notification.
+export const withMention = (text, acct) => `@${String(acct ?? '').replace(/^@/, '')} ${String(text ?? '').trim()}`;
 
 // ---- the Mastodon API -------------------------------------------------------------------------------------------
 export function createMastodon({ instance, token, fetchImpl = globalThis.fetch, base = process.env.MASTODON_API_BASE || `https://${instance}`, timeoutMs = Number(process.env.COMMENTS_TIMEOUT_MS) || 20000, retryMs = Number(process.env.COMMENTS_RETRY_MS) || 5000 }) {
@@ -121,6 +135,49 @@ export function createMastodon({ instance, token, fetchImpl = globalThis.fetch, 
     // Posts a public status in English. The server makes the link card from the og: tags of our page by itself.
     async createStatus({ text, key }) {
       const j = await call('/api/v1/statuses', { method: 'POST', body: { status: text, visibility: 'public', language: 'en' }, headers: { 'idempotency-key': idempotencyKey(key) } });
+      return { id: j?.id ?? null, url: j?.url ?? j?.uri ?? null };
+    },
+
+    // ---- replies under other people's posts (16 Dec 2026) ----------------------------------------------------------------------
+    // One post by its id on OUR server (the id in the links of the list), or null when it is gone or hidden from us (404: deleted, or its author blocks us).
+    async status(id) {
+      try { return await call(`/api/v1/statuses/${encodeURIComponent(id)}`); } catch (e) {
+        if (e.status === 404) return null;
+        throw e;
+      }
+    },
+    // Did our account answer this post already (by hand or by an earlier run)?
+    async repliedBy(id) {
+      const j = await call(`/api/v1/statuses/${encodeURIComponent(id)}/context`);
+      return (j?.descendants ?? []).some((s) => String(s?.account?.id) === me.id && String(s?.in_reply_to_id) === String(id));
+    },
+    // Our replies to other people in the last `hours` hours, by hand or by the program (the daily limit and "one reply per person" count them all).
+    // [{ at, to, uri }], to = name@server of the person we answered ('' when the reply did not mention them).
+    async recentReplies(hours, maxPages = 3) {
+      const since = Date.now() - hours * 36e5;
+      const out = [];
+      let maxId = null;
+      for (let i = 0; i < maxPages; i++) {
+        const list = await call(`/api/v1/accounts/${me.id}/statuses`, { params: { limit: 40, exclude_reblogs: 'true', max_id: maxId } });
+        if (!Array.isArray(list)) throw Object.assign(new Error('unexpected answer from Mastodon'), { code: 'http-200' });
+        let older = false;
+        for (const s of list) {
+          const at = Date.parse(s.created_at ?? '');
+          if (!(at >= since)) { older = true; continue; }
+          if (!s.in_reply_to_id || String(s.in_reply_to_account_id) === me.id) continue; // a post, or a thread of our own
+          const m = (s.mentions ?? []).find((x) => String(x?.id) === String(s.in_reply_to_account_id));
+          out.push({ at: new Date(at).toISOString(), to: m ? fullAcct(m.acct, m.url, instance) : '', uri: s.url ?? s.uri ?? null });
+        }
+        maxId = list.at(-1)?.id ?? null;
+        if (older || list.length < 40 || !maxId) break;
+      }
+      return out;
+    },
+    // One reply, in English, as visible as the post it answers (public or unlisted, like the Reply button) and under the same content warning.
+    // The Idempotency-Key makes a retry after a network error the same reply, never a second one.
+    async reply({ text, inReplyToId, visibility = 'public', spoiler = '', key }) {
+      const body = { status: text, in_reply_to_id: String(inReplyToId), visibility, language: 'en', ...(spoiler ? { spoiler_text: spoiler } : {}) };
+      const j = await call('/api/v1/statuses', { method: 'POST', body, headers: { 'idempotency-key': idempotencyKey(key) } });
       return { id: j?.id ?? null, url: j?.url ?? j?.uri ?? null };
     },
   };
