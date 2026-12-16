@@ -236,6 +236,14 @@ test('the whole program on a file: writes deals, history and a report', () => {
   assert.equal(Object.keys(history).length, 5);
   const md = readFileSync(join(dir, 'deals-update.md'), 'utf8');
   assert.match(md, /## Kinguin: обновлено 0, добавлено 5, убрано 0/);
+  // the record for the morning alarm (scripts/health.mjs) is written next to deals.json, never into the real data/ folder
+  const health = JSON.parse(readFileSync(join(dir, 'deals-health.json'), 'utf8'));
+  assert.equal(health.deals, 5);
+  assert.deepEqual(health.byStore, { Kinguin: 5 });
+  assert.equal(health.kinguin.inFile, 8);
+  assert.equal(health.kinguin.generatedAt, items.generatedAt);
+  assert.deepEqual(health.errors, []);
+  assert.equal(health.steam, null, 'GOG was off, so Steam was not asked');
 });
 
 console.log(`\n${ran} tests passed.`);

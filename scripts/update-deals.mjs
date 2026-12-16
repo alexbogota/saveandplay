@@ -32,7 +32,7 @@ import { readFile, writeFile, mkdir, rm } from 'node:fs/promises';
 import { appendFileSync } from 'node:fs';
 import { spawn } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { resolve } from 'node:path';
+import { resolve, dirname } from 'node:path';
 import { makeClient, lookup, topDiscounted, endDate } from './lib/gog.mjs';
 import { updateKinguin } from './lib/kinguin.mjs';
 import { updateLoaded, affiliateLink as loadedLink } from './lib/loaded.mjs';
@@ -348,6 +348,27 @@ export function snapshot(history, deals, today) {
   return history;
 }
 
+// ---------- the health file ----------
+
+// What the morning check needs to know about this run (scripts/health.mjs, section HEALTH of scripts/morning.mjs).
+// Saved next to data/deals.json as deals-health.json and committed with it by the workflow. Only facts, no verdicts:
+// the limits live in data/health.json, so they can change without a new run.
+export function healthOf({ now, deals, gog, kinguinFile, errors }) {
+  const byStore = {};
+  for (const d of deals) byStore[d.store] = (byStore[d.store] ?? 0) + 1;
+  const sum = (o, leave = []) => Object.entries(o ?? {}).reduce((n, [k, v]) => (leave.includes(k) ? n : n + (Number(v) || 0)), 0);
+  const o = gog?.out;
+  return {
+    ranAt: new Date(now).toISOString(),
+    deals: deals.length,
+    byStore,
+    errors,
+    // new games asked in Steam (main and niche pass) and how many of them got no answer
+    steam: o ? { checked: o.added.length + sum(o.skipped) + o.addedNiche.length + sum(o.skippedNiche, ['notNiche']), noAnswer: (o.skipped.steamError ?? 0) + (o.skippedNiche.steamError ?? 0) } : null,
+    kinguin: kinguinFile ? { generatedAt: kinguinFile.generatedAt ?? null, inFile: Array.isArray(kinguinFile.deals) ? kinguinFile.deals.length : null } : null,
+  };
+}
+
 // ---------- the report ----------
 
 export function report({ now, dry, before, after, ig, gog, kg, ld, removed, errors }) {
@@ -408,6 +429,7 @@ async function main() {
   const dry = process.argv.includes('--dry-run');
   const dealsFile = path('DEALS_FILE', '../data/deals.json');
   const historyFile = path('HISTORY_FILE', '../data/history.json');
+  const healthFile = process.env.HEALTH_FILE ? resolve(process.env.HEALTH_FILE) : resolve(dirname(dealsFile), 'deals-health.json');
   const rules = await readJson(path('RULES_FILE', '../data/deals-rules.json'));
   const accounts = await readJson(path('ACCOUNTS_FILE', '../data/accounts.json'), {});
   const original = await readJson(dealsFile);
@@ -421,6 +443,7 @@ async function main() {
   let gog = null;
   let kg = null;
   let ld = null;
+  let kinguinFile = null;
   let updatedStores = 0;
 
   if (rules.indiegala?.enabled) {
@@ -468,6 +491,7 @@ async function main() {
   if (rules.kinguin?.enabled) {
     try {
       const file = await loadKinguin(rules.kinguin);
+      kinguinFile = file;
       const r = updateKinguin({ deals, rules, now, file, isExcluded });
       if (r.ok) {
         deals = r.deals;
@@ -519,7 +543,8 @@ async function main() {
   if (dry) return;
   await writeFile(dealsFile, JSON.stringify(finalDeals, null, 2) + '\n');
   await writeFile(historyFile, JSON.stringify(snapshot(history, finalDeals, today), null, 2) + '\n');
-  console.log(`Записано: ${dealsFile}, ${historyFile} (${nowIso.slice(0, 16)} UTC).`);
+  await writeFile(healthFile, JSON.stringify(healthOf({ now, deals: finalDeals, gog, kinguinFile, errors }), null, 2) + '\n');
+  console.log(`Записано: ${dealsFile}, ${historyFile}, ${healthFile} (${nowIso.slice(0, 16)} UTC).`);
 }
 
 // Running the file always updates. Only the tests set this variable, to import the functions without running it.
