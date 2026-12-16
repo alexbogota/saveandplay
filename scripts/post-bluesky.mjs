@@ -351,8 +351,8 @@ async function sendMastodonFor(handle, items, sent) {
   const api = createMastodon({ instance: first.instance, token });
   let me;
   try { me = await api.login(); } catch (e) {
-    say(`PROBLEM: login to ${first.instance} failed: ${e.message}. Check the token in the secret ${env} (scopes read:accounts and write:statuses). Nothing was posted.`);
-    summary.push(`**@${handle}: вход не удался, ничего не опубликовано.** Проверьте токен в секрете ${env} (права read:accounts и write:statuses).`);
+    say(`PROBLEM: login to ${first.instance} failed: ${e.message}. Check the token in the secret ${env} (scopes read:accounts, read:statuses and write:statuses). Nothing was posted.`);
+    summary.push(`**@${handle}: вход не удался, ничего не опубликовано.** Проверьте токен в секрете ${env} (права read:accounts, read:statuses и write:statuses).`);
     return 1;
   }
   if (me.acct !== lc(first.acct)) { say(`PROBLEM: the token belongs to @${me.acct}, not @${first.acct}: nothing was posted (a wrong token in ${env}?).`); summary.push(`**Токен чужого аккаунта (@${me.acct}), ничего не опубликовано.** Проверьте секрет ${env}.`); return 1; }
@@ -360,7 +360,10 @@ async function sendMastodonFor(handle, items, sent) {
   const deals = readDeals();
   let feed = null;
   try { feed = await api.recentPosts(Math.max(...items.map((it) => accOf(it.account)?.settings.duplicateHours ?? 36))); } catch (e) {
-    say(`Note: could not read our own recent Mastodon posts (${e.message}); only the program's own records protect against a double post.`);
+    // Mastodon refuses to show the feed to a token without read:statuses (403). The post still goes, but the owner must see that the feed was not checked.
+    const scope = e.code === 'auth' ? ' (the token has no right read:statuses?)' : '';
+    say(`Note: could not read our own recent Mastodon posts (${e.message})${scope}; only the program's own records protect against a double post.`);
+    summary.push(`**@${handle}: лента Mastodon не прочиталась (${e.message})${e.code === 'auth' ? ', у токена нет права read:statuses?' : ''}.** Пост, выложенный руками, программа не увидит; от повтора защищают только её записи.`);
   }
   let lastAt = 0;
   for (const it of items) {
@@ -396,24 +399,38 @@ async function sendMastodonFor(handle, items, sent) {
   return 0;
 }
 
-// The chat or the workflow (dry run): is the Mastodon token right? Logs in and says whose it is. Posts nothing.
+// The chat or the workflow (dry run): is the Mastodon token right? Logs in, says whose it is and reads the account's feed (the sender's check
+// for a post made by hand needs it). Posts nothing. Checks every account with publish settings, switched on or not: a new token is tested
+// BEFORE publishing is switched on (16 Dec 2026).
 async function cmdCheckMastodon() {
   const handles = new Map();
-  for (const acc of mastodonAccounts(only)) if (acc.settings.enabled && !handles.has(acc.handle)) handles.set(acc.handle, acc);
-  if (!handles.size) done('Mastodon is not switched on: no account has channels.mastodon.publish.enabled in data/accounts.json.', 1);
+  for (const acc of mastodonAccounts(only)) {
+    const h = handles.get(acc.handle) ?? { acc, on: [] };
+    if (acc.settings.enabled) h.on.push(acc.id);
+    handles.set(acc.handle, h);
+  }
+  if (!handles.size) done('No Mastodon account to check: no account has channels.mastodon.publish in data/accounts.json.', 1);
   let code = 0;
   const lines = ['## Проверка входа в Mastodon', ''];
-  for (const [handle, acc] of handles) {
-    const bad = mastodonSettingsProblems(acc);
+  for (const [handle, { acc, on }] of handles) {
+    const bad = mastodonSettingsProblems({ ...acc, settings: { ...acc.settings, enabled: true } });
     const token = process.env[acc.settings.tokenEnv ?? ''];
     let line;
     if (bad.length) line = `settings: ${bad.join('; ')}`;
     else if (!token) line = `no secret ${acc.settings.tokenEnv} (the access token is not set on GitHub)`;
     else {
-      try { const me = await createMastodon({ instance: acc.instance, token }).login(); line = me.acct === lc(acc.acct) ? `OK: the token is of @${me.acct}@${acc.instance}` : `WRONG ACCOUNT: the token is of @${me.acct}, expected @${acc.acct}`; if (me.acct !== lc(acc.acct)) code = 1; }
-      catch (e) { line = `LOGIN FAILED: ${e.message}`; }
+      const api = createMastodon({ instance: acc.instance, token });
+      try {
+        const me = await api.login();
+        if (me.acct !== lc(acc.acct)) line = `WRONG ACCOUNT: the token is of @${me.acct}, expected @${acc.acct}`;
+        else {
+          try { const feed = await api.recentPosts(36, 1); line = `OK: the token is of @${me.acct}@${acc.instance} and can read its posts (${feed.length} in the last 36 h)`; }
+          catch (e) { line = `CANNOT READ ITS POSTS: ${e.message}${e.code === 'auth' ? '. The token needs the right read:statuses: on Mastodon open Preferences, Development, the app, tick read:statuses, save, and put the NEW token into the secret' : ''}`; }
+        }
+      } catch (e) { line = `LOGIN FAILED: ${e.message}`; }
     }
-    if (!/^OK/.test(line)) code = 1;
+    if (/^OK/.test(line)) line += on.length ? `; publishing is ON for ${on.join(', ')}` : '; publishing is OFF (channels.mastodon.publish.enabled is false): nothing is posted';
+    else code = 1;
     console.log(`@${handle}: ${line}`);
     lines.push(`- @${handle}: ${/^OK/.test(line) ? '✅ ' : '❌ '}${line}`);
   }

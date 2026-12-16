@@ -14,8 +14,9 @@ name: Post to Bluesky
 # Secrets: BSKY_APP_PASSWORD (@saveandplay.com, already there), BSKY_APP_PASSWORD_COZY, BSKY_APP_PASSWORD_RETRO (the app passwords of those accounts,
 # the same ones the reply sender uses); a missing secret is simply empty and that account is skipped with a clear message.
 # Mastodon (25 Oct 2026): the same road for the posts of @saveandplay@mastodon.social: the same "ок", the same hours, the same checks; the secret
-# MASTODON_ACCESS_TOKEN (an access token of the Mastodon account with the rights read:accounts and write:statuses). It only works after
-# channels.mastodon.publish.enabled is true in data/accounts.json. "Check the Mastodon login" below tests the token and posts nothing.
+# MASTODON_ACCESS_TOKEN (an access token of the Mastodon account with the rights read:accounts, read:statuses and write:statuses; without
+# read:statuses Mastodon does not show the feed and the check for a post made by hand is off). It only works after
+# channels.mastodon.publish.enabled is true in data/accounts.json. "Check the Mastodon login" below tests the token (switched on or not) and posts nothing.
 # The workflow keeps its old name on purpose: the chat and the morning command start it by that name.
 on:
   schedule:
@@ -27,7 +28,7 @@ on:
         type: boolean
         default: false
       check_mastodon:
-        description: 'Only check that the Mastodon token works (says whose it is): post nothing'
+        description: 'Only check that the Mastodon token works (whose it is, can it read the feed): post nothing'
         type: boolean
         default: false
 

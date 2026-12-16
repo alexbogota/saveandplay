@@ -53,7 +53,8 @@ function run(args, root, env = {}) {
 }
 
 // ---- a fake Mastodon and a fake site -------------------------------------------------------------------------------
-function fakeWorld({ acct = 'saveandplay', statuses = [], pages = {}, failCreate = null } = {}) {
+// feedForbidden: answer the feed like the real Mastodon answers a token without the right read:statuses (403).
+function fakeWorld({ acct = 'saveandplay', statuses = [], pages = {}, failCreate = null, feedForbidden = false } = {}) {
   const created = [];
   const server = createServer((req, res) => {
     const url = new URL(req.url, 'http://x');
@@ -71,7 +72,7 @@ function fakeWorld({ acct = 'saveandplay', statuses = [], pages = {}, failCreate
       }
       if (req.headers.authorization !== `Bearer ${TOKEN}`) return json(401, { error: 'The access token is invalid' });
       if (url.pathname === '/api/v1/accounts/verify_credentials') return json(200, { id: '42', acct, url: `https://mastodon.social/@${acct}` });
-      if (url.pathname === '/api/v1/accounts/42/statuses') return json(200, statuses);
+      if (url.pathname === '/api/v1/accounts/42/statuses') return feedForbidden ? json(403, { error: 'This action is outside the authorized scopes' }) : json(200, statuses);
       if (url.pathname === '/api/v1/statuses' && req.method === 'POST') {
         if (failCreate) return json(failCreate.status, { error: failCreate.error });
         const b = JSON.parse(body);
@@ -282,13 +283,14 @@ test('sender: our page that does not open waits for the next run; Mastodon refus
   });
 });
 
-test('check-mastodon: says whose token it is, posts nothing', async () => {
+test('check-mastodon: says whose token it is and that it can read the feed, posts nothing; works before publishing is switched on', async () => {
   const world = fakeWorld({ pages: pages() });
   await withWorld(world, async (base) => {
     const root = tempRoot();
     let r = await run(['check-mastodon'], root, env(base));
     assert.equal(r.code, 0, r.out);
-    assert.match(r.out, /@saveandplay@mastodon\.social: OK: the token is of @saveandplay@mastodon\.social/);
+    assert.match(r.out, /@saveandplay@mastodon\.social: OK: the token is of @saveandplay@mastodon\.social and can read its posts \(0 in the last 36 h\); publishing is ON for prices, prices-kinguin/);
+    assert.equal((r.out.match(/@saveandplay@mastodon\.social: /g) ?? []).length, 1, 'one line for the one account, not one per block');
     r = await run(['check-mastodon'], root, env(base, { MASTODON_ACCESS_TOKEN: 'bad' }));
     assert.equal(r.code, 1);
     assert.match(r.out, /LOGIN FAILED/);
@@ -297,8 +299,31 @@ test('check-mastodon: says whose token it is, posts nothing', async () => {
     assert.match(r.out, /no secret MASTODON_ACCESS_TOKEN/);
     assert.equal(world.created.length, 0);
     r = await run(['check-mastodon'], tempRoot({ enabled: false }), env(base));
-    assert.equal(r.code, 1);
-    assert.match(r.out, /not switched on/);
+    assert.equal(r.code, 0, r.out);
+    assert.match(r.out, /OK: the token is of @saveandplay@mastodon\.social and can read its posts.*publishing is OFF/);
+    assert.equal(world.created.length, 0);
+  });
+});
+
+test('check-mastodon: a token without the right read:statuses is red and names the right', async () => {
+  const world = fakeWorld({ pages: pages(), feedForbidden: true });
+  await withWorld(world, async (base) => {
+    const r = await run(['check-mastodon'], tempRoot({ enabled: false }), env(base));
+    assert.equal(r.code, 1, r.out);
+    assert.match(r.out, /CANNOT READ ITS POSTS: This action is outside the authorized scopes\. The token needs the right read:statuses/);
+    assert.doesNotMatch(r.out, /: OK:/);
+    assert.equal(world.created.length, 0);
+  });
+});
+
+test('sender: a token without read:statuses still posts, and says the feed was not checked', async () => {
+  const root = await approvedRoot();
+  const world = fakeWorld({ pages: pages(), feedForbidden: true });
+  await withWorld(world, async (base) => {
+    const r = await run(['send'], root, env(base));
+    assert.equal(r.code, 0, r.out);
+    assert.equal(world.created.length, 1, r.out);
+    assert.match(r.out, /could not read our own recent Mastodon posts \(This action is outside the authorized scopes\) \(the token has no right read:statuses\?\)/);
   });
 });
 
