@@ -47,6 +47,7 @@
           "enabled": true,
           "publish": { "enabled": true, "passwordEnv": "BSKY_APP_PASSWORD" },
           "coop": { "enabled": true, "anyTags": ["*"], "everyDays": 2, "baseTags": ["PCGaming"], "template": ["{text}", "{link}", "{tags}\n{disclosure}"] },
+          "free": { "enabled": true, "maxPerDay": 2, "baseTags": ["PCGaming", "FreeGames"], "storeTags": { "Epic Games Store": "EpicGames", "Steam": "Steam", "GOG": "GOG" }, "template": ["{line}", "{link}", "{tags}"] },
           "subid": "bluesky-prices",
           "utmSource": "bluesky-prices",
           "maxChars": 300,

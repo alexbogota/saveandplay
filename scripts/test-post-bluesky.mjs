@@ -503,3 +503,41 @@ test('an expired approval closes only itself: a fresh approval of the same post 
   assert.equal(pendingPosts({ approved, sent: [expired, { key: item.key, status: 'sent' }], cancels: [] }).length, 0, 'posted is posted');
   assert.equal(pendingPosts({ approved, sent: [{ key: item.key, status: 'skipped', reason: 'cancelled by the owner' }], cancels: [] }).length, 0, 'other skips still close the post');
 });
+
+test('free game: shown with no Ad line, goes first in the hours, posted with the card of our page; each giveaway once; an ended one is never posted', async () => {
+  const root = tempRoot();
+  put(root, 'brief', 'post-prices-bluesky.md', brief('Frostpunk', 'GOG', '4.49', '29.99', FROST));
+  const ends = new Date(Date.now() + 5 * 864e5).toISOString().slice(0, 10);
+  const giveaway = (slug, title, extra = {}) => ({ id: title.length, slug, title, store: 'Epic Games Store', storeUrl: `https://store.epicgames.com/p/${slug}`, image: null, endsOn: ends, publishedAt: '2026-12-14T00:00:00.000Z', firstSeenAt: '2026-12-15T00:00:00.000Z', ...extra });
+  put(root, 'data', 'free-games.json', { games: [giveaway('bunnyhop', 'Bunnyhop'), giveaway('over', 'Over', { endedAt: '2026-12-15T00:00:00.000Z' })] });
+  const FREE = '/free/bunnyhop/';
+  const freeLink = `https://saveandplay.com${FREE}?utm_source=bluesky-prices&utm_medium=social&utm_campaign=free-${DAY}`;
+  let r = await run(['show'], root);
+  assert.equal(r.code, 0, r.out);
+  const m = r.out.match(/## (\d+)\. FREE GAME: Bunnyhop \(giveaway page, no affiliate link, no Ad line\) of prices \(@saveandplay\.com\)\n([\s\S]*?)\n\n/);
+  assert.ok(m, r.out);
+  assert.match(m[2], /\| Bunnyhop is free on Epic Games Store until \w{3} \d+\.[\s\S]*OK: can be approved/);
+  assert.ok(!/\| Ad$/m.test(m[2]), 'no Ad line');
+  assert.ok(!r.out.includes('Over'), 'an ended giveaway is never offered');
+  r = await run(['approve', '--ok', 'all'], root);
+  assert.equal(r.code, 0, r.out);
+  const items = read(root, files(root, 'posts-approved-')[0]).items;
+  const free = items.find((i) => i.kind === 'free');
+  assert.equal(free.key, `prices|free-${DAY}|${FREE}`);
+  assert.ok(Date.parse(free.notBefore) < Date.parse(items.find((i) => i.account === 'prices' && i.kind === 'deal').notBefore), 'the giveaway goes first, the deal after it');
+  const world = fakeWorld({ pages: { ...pages(), [FREE]: PAGE('Bunnyhop is free on Epic Games Store', 'Free to claim') } });
+  await withWorld(world, async (base) => {
+    r = await run(['send'], root, env(base));
+    assert.equal(r.code, 0, r.out);
+    assert.equal(world.created.length, 1, r.out);
+    const post = world.created[0].record;
+    assert.equal(post.text, shortenForPost(free.text, freeLink));
+    assert.ok(post.text.endsWith('#PCGaming #FreeGames #EpicGames'), 'no Ad line at the end');
+    assert.equal(post.embed.external.uri, freeLink);
+    assert.equal(post.embed.external.title, 'Bunnyhop is free on Epic Games Store');
+    // the next morning the same giveaway is not offered again
+    r = await run(['show'], root);
+    assert.match(r.out, /FREE GAME \(giveaway page[^\n]* of prices \(@saveandplay\.com\)\n   NO POST TODAY: today's free game posts are already approved or sent \(1\)/);
+  });
+});
+

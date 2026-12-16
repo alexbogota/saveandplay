@@ -219,7 +219,7 @@ export async function loadCard(link, { fetchImpl = globalThis.fetch, timeoutMs =
 // The owner approves everything at once in the morning; the posts of ONE Bluesky account go out one after another, spacingHours apart
 // (first now, then +3 h, +6 h ...), in the order of "order" (account ids; "article" = the post about a guide). The sender (GitHub, every hour)
 // posts what is due. Each approved post carries its own "notBefore".
-export const SCHEDULE_DEFAULTS = { spacingHours: 2, order: ['prices', 'prices-2', 'article', 'coop:prices', 'prices-kinguin', 'mastodon:prices', 'mastodon:article', 'mastodon:prices-kinguin'] };
+export const SCHEDULE_DEFAULTS = { spacingHours: 2, order: ['free:prices', 'prices', 'prices-2', 'article', 'coop:prices', 'prices-kinguin', 'mastodon:prices', 'mastodon:article', 'mastodon:prices-kinguin'] };
 
 export function readSchedule() {
   let raw = {};
@@ -234,9 +234,10 @@ export function scheduleProblems(sch) {
   return p;
 }
 
-// A play-together post has its own place per account: "coop:<account>" (an account that is not in the order list goes after its own deal posts).
+// A play-together post has its own place per account: "coop:<account>", a free game post "free:<account>" (an account that is not in the order
+// list goes after its own deal posts).
 const slotOf = (it) => {
-  const slot = it.kind === 'article' ? 'article' : it.kind === 'coop' ? `coop:${it.account}` : it.account;
+  const slot = it.kind === 'article' ? 'article' : it.kind === 'coop' || it.kind === 'free' ? `${it.kind}:${it.account}` : it.account;
   return it.platform === 'mastodon' ? `mastodon:${slot}` : slot;
 };
 
