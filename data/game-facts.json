@@ -530,5 +530,96 @@
   ],
   "mature": false,
   "at": "2026-12-16"
+ },
+ "gog-syberia-ii": {
+  "source": "gog",
+  "year": 2004,
+  "genres": [
+   "Adventure",
+   "Point-and-click",
+   "Detective-mystery"
+  ],
+  "tags": [
+   "Adventure",
+   "Story Rich",
+   "Atmospheric",
+   "Exploration",
+   "Puzzle",
+   "Classic",
+   "Female Protagonist",
+   "Great Soundtrack",
+   "Third Person",
+   "Mystery",
+   "Point&Click",
+   "Logic",
+   "Emotional",
+   "Investigation",
+   "Detective-mystery",
+   "Hidden Object",
+   "Steampunk"
+  ],
+  "mature": false,
+  "at": "2026-12-16"
+ },
+ "kinguin-euro-truck-simulator-2": {
+  "source": "steam",
+  "year": 2012,
+  "genres": [
+   "Indie",
+   "Simulation"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-16"
+ },
+ "kinguin-hollow-knight": {
+  "source": "steam",
+  "year": 2017,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Indie"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-16"
+ },
+ "kinguin-don-t-starve-together": {
+  "source": "steam",
+  "year": 2016,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Indie",
+   "RPG",
+   "Simulation",
+   "Strategy"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-16"
+ },
+ "kinguin-no-man-s-sky": {
+  "source": "steam",
+  "year": 2016,
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-16"
+ },
+ "kinguin-ultrakill": {
+  "source": "steam",
+  "year": 2020,
+  "genres": [
+   "Action",
+   "Indie",
+   "Early Access"
+  ],
+  "tags": [],
+  "mature": true,
+  "at": "2026-12-16"
  }
 }
