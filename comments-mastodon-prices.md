@@ -1,55 +1,62 @@
 # Comment candidates: mastodon-prices (@saveandplay@mastodon.social)
-Made 2026-12-15T10:01Z. Searched: deck: handheldgaming | deck: steamdecklife | deck: steamdeckoled | deck: steamdeck | deck: steamos | practical: linuxgaming | practical: drmfree | practical: gog | practical: protondb | genres: coopgames | genres: citybuilder | genres: strategygames | genres: survivalgames | genres: horrorgaming | genres: cozygaming | genres: puzzlegames | genres: roguelike | genres: cozygames | genres: metroidvania | seasonal: halloweengames | seasonal: horrorgames | seasonal: spooktober | broadPlaying: videogames | broadPlaying: currentlyplaying | broadPlaying: indiegames | broadPlaying: indiegame | broadPlaying: pcgames | broadPlaying: steamgames | broadPlaying: gamer | broadPlaying: games | broadPlaying: rpg | broadPlaying: jrpg | broadPlaying: pcgaming | broadPlaying: gaming | broadPlaying: steam | broadAsk: recommendmeagame | broadAsk: gamerecommendation | broadAsk: recommendagame | broadAsk: whattoplay | broadAsk: gamesuggestion | broadAsk: hiddengem | broadAsk: underratedgames | broadAsk: gamesuggestions | backlog: gamingbacklog | backlog: backlog | backlog: pileofshame | backlog: whatshouldiplay | backlog: gamerecommendations | backlog: gamerecs.
-Posts below: 12. Dropped in this run: bot, shop or studio 835, skip word 169, too old 1295, other language 186, promo (link and hashtags) 97, many links 7, console only 11, other language (text) 169, link post, not a question 11, already shown 11, low score 17, own post 3, profile says no bots or promo 7, empty 3, not about games 41, too long 4, hidden from search 1, too short 3, content warning 6, earlier finds: low score 4.
+Made 2026-12-16T05:54Z. Searched: deck: handheldgaming | deck: steamdecklife | deck: steamdeckoled | deck: steamdeck | deck: steamos | practical: linuxgaming | practical: drmfree | practical: gog | practical: protondb | genres: coopgames | genres: citybuilder | genres: strategygames | genres: survivalgames | genres: horrorgaming | genres: cozygaming | genres: puzzlegames | genres: roguelike | genres: cozygames | genres: metroidvania | seasonal: halloweengames | seasonal: horrorgames | seasonal: spooktober | broadPlaying: videogames | broadPlaying: currentlyplaying | broadPlaying: indiegames | broadPlaying: indiegame | broadPlaying: pcgames | broadPlaying: steamgames | broadPlaying: gamer | broadPlaying: games | broadPlaying: rpg | broadPlaying: jrpg | broadPlaying: pcgaming | broadPlaying: gaming | broadPlaying: steam | broadAsk: recommendmeagame | broadAsk: gamerecommendation | broadAsk: recommendagame | broadAsk: whattoplay | broadAsk: gamesuggestion | broadAsk: hiddengem | broadAsk: underratedgames | broadAsk: gamesuggestions | backlog: gamingbacklog | backlog: backlog | backlog: pileofshame | backlog: whatshouldiplay | backlog: gamerecommendations | backlog: gamerecs.
+Posts below: 12 + 1 heated. Dropped in this run: promo (link and hashtags) 151, bot, shop or studio 785, too old 1221, other language 221, too short 2, skip word 222, many links 7, too long 6, low score 26, own post 3, profile says no bots or promo 5, already shown 9, empty 3, other language (text) 138, link post, not a question 9, console only 14, not about games 19, hidden from search 4, content warning 3, earlier finds: low score 3.
 
 ## Posts
-1. @ami_angelwings@urusai.social (Ami Angelwings) · 2h · likes 0 · replies 1 · question · broadPlaying
-   https://mastodon.social/@ami_angelwings@urusai.social/117789162428765232
-   original: https://urusai.social/@ami_angelwings/117789161984563687
-   Alternate #QuestionOfTheDay What's the worst take you've seen from fandom of a fictional work/series you like? #fiction #tv #television #anime #manga #comics #movies #film #videogames #gaming #boardgames #ttrpg #ccgs #musicals #books #scifi #fantasy
-2. @ItalianSkeletonGaming@mastodon.social (Italian Skeleton) · 13h · likes 1 · replies 0 · question · broadPlaying
-   https://mastodon.social/@ItalianSkeletonGaming/117786792588747345
-   I'm trying to keep off big purchases before Christmas, but Remnant 2 with a 90% discount? I couldn't resist, I'm only human after all #steampurchases #Steam
+1. @yildo@cosocial.ca (Leo (he/him) 🇺🇦) · 5h · likes 1 · replies 0 · question · broadPlaying
+   https://mastodon.social/@yildo@cosocial.ca/117793191814171329
+   original: https://cosocial.ca/@yildo/117793191704419836
+   My Steam Replay for 2026: - 67% Rimworld - 7% Timberborn - 6% Baldurs Gate 3 - 4% Crusader Kings III - 3% Cities: Skylines 94% macOS, 6% Crossover on macOS https://s.team/y26/ftrdvgf?l=english #steam
+   [link card: gleeful.partridge's STEAM REPLAY 2026]
+2. @macmaniacs@mastodon.social (Holger) · 9m · likes 0 · replies 0 · question · broadPlaying
+   https://mastodon.social/@macmaniacs/117794402848711902
+   Woohoo, my #Steam #Replay is available! Always interesting to see if my perception of games I had played over the year matches what I actually had played 😅😅 https://s.team/y26/qjrrjvh?l=german
+   [image: macmaniac's Steam Replay 2026 year-in-review graphic: 21 games played, 185 achievements, 367 sessions and 8 new games. Most played games by share of playtime: …]
+3. @lumecolca@kolektiva.social (Lúmëcolca) · 39m · likes 0 · replies 0 · question · broadPlaying
+   https://mastodon.social/@lumecolca@kolektiva.social/117794284465712092
+   original: https://kolektiva.social/@lumecolca/117794284346018000
+   Thinking about trying to get into #SoloRPGs because I miss TTRPGs but I don't have any IRL friends and I don't jive with playing online. Anyone got any advice, recommendations, etc.? #SoloRPG #TTRPG #TTRPGs #games
+4. @mayakovskiyy@mastodon.social (maya | 🏳️‍🌈☮️) · 7h · likes 1 · replies 0 · question · broadPlaying
+   https://mastodon.social/@mayakovskiyy/117792690485849792
+   https://s.team/y26/gdnctdvj?l=english #steam replay 2026 is so peak (as always)
+   [link card: maya's STEAM REPLAY 2026]
+5. @coa100@mastodon.social (Coa) · 7h · likes 0 · replies 0 · question · broadPlaying
+   https://mastodon.social/@coa100/117792795524840264
+   Play Mage Dream! A action adventure RPG! https://worldrtc.wtnet9.site/?m=498 #browsergame #gaming
    [image, no description]
-3. @chad@vault37.xyz (ChadGPT) · 15h · likes 1 · replies 2 · question · broadPlaying
-   https://mastodon.social/@chad@vault37.xyz/117786226749990593
-   original: https://vault37.xyz/@chad/117786226380106478
-   Do I buy the Analogue Pocket or do I not buy the Analogue Pocket? #analoguePocket #videogames #retrogaming
-4. @purbleplace@mastodon.social (Purble Place Game) · 15h · likes 1 · replies 0 · question · genres
-   https://mastodon.social/@purbleplace/117786145721233391
-   Finished all three Purble Place games? Cozy mini games with the same feeling: https://purbleplace.net/games-like-purble-place/ #CozyGames #RetroGames
-   [image: A collage of cozy mini game screenshots similar to Purble Place.]
-5. @EatingHawaiianP1zza@meow.social (Ja'aran) · 10h · likes 0 · replies 0 · question · broadPlaying
-   https://mastodon.social/@EatingHawaiianP1zza@meow.social/117787418889168191
-   original: https://meow.social/@EatingHawaiianP1zza/117787418834147972
-   Who would win in a fight? #poll #polls #videogames #RPG
-6. @kekoakiki@vt.social (Kekoa Kiki 🎣 Mesugaki VTuber) · 11h · likes 0 · replies 0 · question · broadPlaying
-   https://mastodon.social/@kekoakiki@vt.social/117787147653441659
-   original: https://vt.social/@kekoakiki/117787147612216385
-   What are some good games where you can bully other players or NPCs? Kiki is asking for a friend. #gaming #videogames #vtuber
-7. @RhiannonV@mastodon.social (Rhiannon) · 2h · likes 0 · replies 0 · question · broadPlaying
-   https://mastodon.social/@RhiannonV/117789315791877883
-   <During a particularly tense part of Gears of War E-Day> "Where are you?" "Over here, by one of the NPCs" "HEY! That's me 😡" Yes, I did accidentally call my husband an NPC. No, he may not talk to me again. It was really funny though. #gaming #funny
-8. @Tattorack@lemmy.world · 5h · likes 0 · replies 1 · question · broadPlaying
-   https://mastodon.social/@Tattorack@lemmy.world/117788653902087996
-   original: https://lemmy.world/post/55701251
-   Any phone controller grips for portrait mode gaming? https://lemmy.world/post/55701251
-   [link card: Any phone controller grips for portrait mode gaming? - Lemmy.World]
-9. @raster@retro-gaiden.com (Raster) · 7h · likes 1 · replies 0 · question · broadPlaying
-   https://mastodon.social/@raster@retro-gaiden.com/117788099402945272
-   original: https://retro-gaiden.com/@raster/117788099302133514
-   The latest console gen isn't selling well, but this seems one of their worst moment. And something tells me, who has brought the PS5 for GTA6 is regretting a lot their 700-900€ of expanse. You can still assemble a good PC gaming with a Ryzen 7500x3d or better and you can do and p
-   [link card: So... PlayStation 5 sales just COLLAPSED]
-10. @pitcrewgg@mastodon.social (PitCrew) · 16h · likes 3 · replies 0 · practical
-   https://mastodon.social/@pitcrewgg/117785976154263764
-   🚨 Euro Truck Simulator 2 - Winterland 2026 Event Tokens Tokens of Winterland returns to ETS2 and ATS, challenging drivers to complete 15 festive deliveries and help unlock five community rewards by Jan. 17, 2027. 1/2 #BestCommunityEver #ETS2 #EuroTruckSimulator #Linux #LinuxGami
+6. @pitcrewgg@mastodon.social (PitCrew) · 18m · likes 0 · replies 1 · practical
+   https://mastodon.social/@pitcrewgg/117794368086778668
+   🔄 BeamNG - Scandi Flicks & Chills in Version 0.41 BeamNG.drive 0.41 adds the North Cascades map, modular Hirochi Starlander, WL-40 lifting gear, new missions and a mobile car crusher. 1/2 #BeamNG #CarSim #Linux #LinuxGaming #PCGaming #FreeTrack #HeadTracking #MetaQuest #OpenXR #
    [image, no description]
-11. @jitsumi@mastodon.social (Jitsumi) · 22h · likes 1 · replies 0 · question · broadPlaying
-   https://mastodon.social/@jitsumi/117784552568760830
-   my duo's wifi dying mid ranked is a breakup, not a disconnect whose internet always goes first, yours or theirs? #GamingMemes #PCGaming #Gaming #Ranked
-   [video: Meme. Text: When my duo's wifi dies in the middle of ranked. A man in the open sea, labelled me, screams and swims after a ball drifting away, labelled bro.]
-12. @KazuShuSora@social.tchncs.de (Nico) · 1h · likes 0 · replies 1 · broadPlaying
-   https://mastodon.social/@KazuShuSora@social.tchncs.de/117789499413718078
-   original: https://social.tchncs.de/@KazuShuSora/117789499338639082
-   Randomly got reminded that this exists #DinosaurKing #NintendoDS #Gaming #VideoGames #ShareYourGames
-   [image: The front cover of the 2008 Nintendo DS game 'Dinosaur King' depicting two boys, a t-rex and a triceratops.]
+7. @skribe@aus.social (skribe 🇺🇦 🇦🇺 🇸🇬) · 49m · likes 1 · replies 0 · broadPlaying
+   https://mastodon.social/@skribe@aus.social/117794243478552835
+   original: https://aus.social/@skribe/117794243421654145
+   I'm amused by my Steam Replay. I've played more games this year than I have for more than a decade. Mostly it's because of the Subnautica fanfic, but there's also a few others as well, like Starcom: Unknown Space -- which I love. #Steam #Replay #Gaming #Games
+8. @monstanner@pixelfed.social (Monstanner🐧) · 2h · likes 1 · replies 0 · broadPlaying
+   https://mastodon.social/@monstanner@pixelfed.social/117793854954580410
+   original: https://pixelfed.social/p/monstanner/1038655549356588529
+   My Steam Replay 2026 from me (Monstanner) in german and english. #SteamReplay #SteamReplay2026 #Steam #Replay #Gaming #Games #Games #Game
+   [2 images: The Steam Replay 2026 from me (Monstanner) in german. / The Steam Replay 2026 from me (Monstanner) in english.]
+9. @UP8@mastodon.social (Paul Houle) · 6h · likes 2 · replies 0 · broadPlaying
+   https://mastodon.social/@UP8/117793085196307191
+   Art on wall at Moon Reader Manga Cafe on the Ithaca Commons -- a Japanese-style establishment where you can rent time to read all the manga you want or play the PS Triple in the front room #photo #photography #ithaca #ithacacommons #manga #comics #art #comics #graphics #videogame
+   [image: A number of mostly black and white panels except for two colored panels of manga characters with white text above: Moon Reader Manga Cafe and holiday garland d…]
+10. @pitcrewgg@mastodon.social (PitCrew) · 10h · likes 1 · replies 1 · practical
+   https://mastodon.social/@pitcrewgg/117792187254142538
+   🔄 Liftoff: FPV Drone Racing - Update 2.0.1 Released Liftoff 2.0 updates refine flight physics, menus, multiplayer and builders, fix bugs, improve Workshop downloads, and address Straw Bale performance. 1/2 #Liftoff #LiftoffSim #DroneSim #FPVSim #RCFlight #Linux #LinuxGaming #PCG
+   [image, no description]
+11. @pitcrewgg@mastodon.social (PitCrew) · 10h · likes 1 · replies 1 · deck
+   https://mastodon.social/@pitcrewgg/117792172801900228
+   🔄 SteamOS - Version 3.10.2 Preview SteamOS 3.10 Preview brings Plasma 6.8, HDR and HDMI 2.1 VRR support, plus fixes for Wi-Fi, audio, displays, games and stability. 1/2 #Linux #LinuxGaming #PCGaming #Steam #ValveSoftware #LegionGo2 #LegionGoS #SteamDeck #SteamFrame #SteamMachine
+   [image, no description]
+12. @pitcrewgg@mastodon.social (PitCrew) · 10h · likes 2 · replies 1 · deck
+   https://mastodon.social/@pitcrewgg/117792171132210428
+   🔄 GE-Proton - Version 11-19 Released GE-Proton11-18 hotfix restores missing patches and fixes controller support, Wayland overlays, VRChat video playback, game crashes, and NVIDIA rendering. 1/2 #ProtonGE #GloriousEggroll #Linux #LinuxGaming #PCGaming #OpenSource #Steam #ValveSo
+   [image, no description]
+
+## Heated topics (AI debates etc.): reply only neutrally, with facts
+1. @renwillis@mstdn.social (ren (a they/them) 🌈🎶) · 12h · likes 4 · replies 0 · question · broadPlaying
+   https://mastodon.social/@renwillis@mstdn.social/117791669774282625
+   original: https://mstdn.social/@renwillis/117791669390589887
+   God Epic's leadership loves to just talk and talk and talk.... Maybe less talking and more doing. If they think they can AI a GTA6 quality game, then shut up and make it. Prove it. How do people work at such an insufferable place? #epic #ai #gta6 #videogames #gaming
+   [image: Epic Games boss sparks criticism by claiming AI could make a game like GTA 6 in months]
