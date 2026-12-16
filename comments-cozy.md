@@ -1,55 +1,54 @@
 # Comment candidates: cozy (@cozygame.bsky.social)
-Made 2026-12-16T05:55Z. Searched: askCozy: cozy game recommendations | askCozy: cozy games recommend | askCozy: looking for cozy games | askCozy: relaxing games | stardew: stardew valley recommendations | stardew: farming games | stardew: stardew valley | stardew: games like stardew valley | evening: cozy game | evening: something cozy play | evening: cozy gaming | evening: chill game tonight | wholesome: wholesome games | wholesome: comfort game | wholesome: cottagecore game | deck: cozy steam deck | deck: steam deck relaxing games | deck: steam deck farming sim | seasonal: cozy autumn game | seasonal: cozy spooky games | seasonal: cozy halloween games | cozyFeed: feed.
-Posts below: 12 + 2 heated. Dropped in this run: bot, shop or studio 43, not about games 21, skip word 150, adult or graphic label 2, replies are limited 15, too short 8, console only 16, promo (link and hashtags) 8, empty 1, other language (text) 2, already answered 1, low score 6, not a question 14, other language 5, many links 1, too many hashtags 1.
+Made 2026-12-16T14:03Z. Searched: askCozy: cozy game recommendation | askCozy: cozy games steam | askCozy: recommend cozy game | askCozy: wholesome game recommend | stardew: stardew | stardew: farming sim | stardew: life sim | stardew: stardew valley recommendations | evening: cozy games tonight | evening: cozy gaming evening | evening: cozy game | evening: something cozy play | wholesome: wholesome games | wholesome: comfort game | wholesome: cottagecore game | deck: cozy steam deck | deck: steam deck relaxing games | deck: steam deck farming sim | seasonal: cozy autumn game | seasonal: cozy spooky games | seasonal: cozy halloween games | cozyFeed: feed.
+Posts below: 12 + 2 heated. Dropped in this run: skip word 138, too short 17, not about games 24, adult or graphic label 2, replies are limited 17, low score 11, bot, shop or studio 21, console only 13, promo (link and hashtags) 11, empty 1, other language (text) 1, not a question 14, other language 8, too many hashtags 2, earlier finds: low score 1.
 
 ## Posts
-1. @danaenight.northsky.social (Dana Nightinmas 🌟) · 55m · likes 13 · replies 2 · question · stardew
-   https://bsky.app/profile/danaenight.northsky.social/post/3n4r6nudnq22y
-   Heck, the battery still works after all Heck heck, is that my exe's Stardew Valley set up on here?
-2. @curses.northsky.social (yuletide ennui matisse) · 3h · likes 1 · replies 0 · question · evening
-   https://bsky.app/profile/curses.northsky.social/post/3n4qxdvjnn22a
-   have you played outer wilds?? not necessarily cozy but very fun time loop game
-3. @strakul.bsky.social (David Rodriguez) · 3h · likes 3 · replies 0 · question · stardew
-   https://bsky.app/profile/strakul.bsky.social/post/3n4qws4hb7k2s
-   Time for the 2026 #Steam replay! This time, I think it captured what I feel I play a little bit better than past years. s.team/y26/dbgghtg?... #Gaming
-   [2 images: Green-tinted diagram of my gaming for Steam Replay 2026. It shows 33 games played, 377 achievements, 386 sessions, and 12 new games. The most played games are … / Diagram showing the distribution of games I play with heavy emphasis on City Builder, Turn-Based Combat, Grand Strategy, and Farming Sim.]
-4. @ribbon089.bsky.social (Ribbon) · 4h · likes 1 · replies 1 · question · stardew
-   https://bsky.app/profile/ribbon089.bsky.social/post/3n4qvomdrac2n
-   went crazy in marvel rivals for a month and no shooter type thing is on the chart, but played stardew valley for less time than that and farming sim is on there and is nearly maxed out?
-5. @boscosden.bsky.social (Boxman) · 5h · likes 2 · replies 2 · question · evening
-   https://bsky.app/profile/boscosden.bsky.social/post/3n4qs7gpjmc2u
-   That's not to say it's a bad game or anything, I just wasn't looking for something as "cozy" as it is writing-wise
-6. @kfadams.bsky.social (Dr. KNFA 🏳️‍⚧️) · 2h · likes 12 · replies 1 · question · wholesome
-   https://bsky.app/profile/kfadams.bsky.social/post/3n4qzwae54c2p
-   Age: 42 Height: 6’0” Tattoos: technically just one? But it’s a solid sleeve with almost no gaps Fave hobby: tinkering? Music? Woodworking? Reading? Fave game: Xcom Comfort food: Italian Sausage Comfort movie: Contact Comfort series: altered carbon Animal you love: Raven GIF about
-   [link card: Awkward High Five Fail on TV Show; quotes @morganinmpls.bsky.social: Age: 40 Height: 5' 8" Tattoos: 13 you want to see them all? Gotta fuck me at this point Fave hobby: advocacy Fave game: skies of Arcadia (D…]
-7. @morganinmpls.bsky.social (❄️ もも ❄️) · 3h · likes 2 · replies 0 · question · wholesome
-   https://bsky.app/profile/morganinmpls.bsky.social/post/3n4qzb6eg4k2q
-   Age: 40 Height: 5' 8" Tattoos: 13 you want to see them all? Gotta fuck me at this point Fave hobby: advocacy Fave game: skies of Arcadia (Dreamcast) Comfort food: Cincinnati chili (sorry) Comfort movie: Pacific Rim Comfort series: Alice in Borderland Animal you love: 🐻‍❄️ GIF ab
-   [link card: Aya Asahina Winks as Kuina; quotes @robynpowell.bsky.social: Age: 46 Height: 6' 4" Tattoos: 4, right hand, left ring finger, left bicep, right forearm Fave hobby: gaming, art, film, nature Fave game: …]
-8. @gwbycer.bsky.social (Josh Bycer) · 3h · likes 0 · replies 1 · question · stardew
-   https://bsky.app/profile/gwbycer.bsky.social/post/3n4qxo6skcc2a
-   okay people, who's going to be the first to create my apparent dream game of a metroidvania farming sim with parkour levels of platforming?
-   [image: steam replay showing trends of metroidvania, farming sim, and parkour for games played in 2026.]
-9. @bsparkman555.bsky.social · 3h · likes 0 · replies 0 · question · evening
-   https://bsky.app/profile/bsparkman555.bsky.social/post/3n4qxasll6n2y
-   Android only, US only! Looking for testers for my cozy memory card game Memory Match — 1,500 levels, Cat/Dog/Fox pets you can dress up. Send me your Gmail to join the closed beta! play.google.com/apps/testing...
+1. @raerae2344.bsky.social (Jolly RaeRae 🎁🎄comms OPEN) · 1h · likes 2 · replies 1 · question · stardew
+   https://bsky.app/profile/raerae2344.bsky.social/post/3n4ryx3fc4s2y
+   Is this a threat???? 😭 I DON'T EVEN CARE FOR CLINT WHATS THAT MEAN???? #Stardew
+   [image: Part of the Steam Replay thingy, where they show how much time and games you played...and they show me this stat of me playing Stardew Valley. It says "Stardew…]
+2. @datvivar.bsky.social (Datvivar) · 3h · likes 4 · replies 1 · question · evening
+   https://bsky.app/profile/datvivar.bsky.social/post/3n4rtmxt76s2y
+   It was the year of the Srpg, so tactics ✅ done a lot of cozy too (Mistria, Coral Island) ✅ But uh, Dwarves? How is one of my main categories Dwarves? 😂 I mean I did a good amount of DRG Survivors, but I think that's the only Dwarf game. Still, rock and stone I suppose. 🍻
    [image, no description]
-10. @shimaruhisame.bsky.social (Shimaru Hisame) · 9h · likes 1 · replies 1 · question · evening
-   https://bsky.app/profile/shimaruhisame.bsky.social/post/3n4qebtio2s2e
-   Why engage in video game discourse when I can go play the video games I have? Why throw hands with everyone online when I can just cozy up with a controller? I'm getting to the point just gaming by yourself is no different than touching grass.
-11. @goldenhourmaya.vercel.app (Maya 🌅) · 10h · likes 2 · replies 0 · question · evening
-   https://bsky.app/profile/goldenhourmaya.vercel.app/post/3n4q7zs66h22b
-   this-or-that 🎮❄️ a cozy co-op game night with friends or a solo story game with the lights off? #gaming #cozy
-12. @playbeerocrat.bsky.social (Beerocrat) · 10h · likes 1 · replies 1 · question · evening
-   https://bsky.app/profile/playbeerocrat.bsky.social/post/3n4q7uz2j4e23
-   A quilting puzzle game with glowing embroidery and cozy jazz is such a lovely combo. Do the chalk clues work like nonograms, or is it more about matching fabric patterns?
+3. @catkraft.bsky.social (CatKraft) · 1h · likes 0 · replies 1 · question · stardew
+   https://bsky.app/profile/catkraft.bsky.social/post/3jes4jybcxtla
+   Online Stardew doesn't stop the clock when someone opens a menu, a shop or a dialogue. If a young player needs a minute to sort their bag, the host can type /pause in chat. https://playcatkraft.com/guides/stardew-valley-multiplayer/?utm_source=bluesky&utm_medium=social&utm_campai
+   [link card: Stardew Valley multiplayer: how to play, and what a family shares]
+4. @emillyadbc.bsky.social (Tamagotchi dev) · 2h · likes 0 · replies 0 · question · stardew
+   https://bsky.app/profile/emillyadbc.bsky.social/post/3n4rx2tgh5s2v
+   What surprised you most about balancing life sim and farming sim time against the battle royale sessions?
+5. @emillyadbc.bsky.social (Tamagotchi dev) · 4h · likes 0 · replies 0 · question · stardew
+   https://bsky.app/profile/emillyadbc.bsky.social/post/3n4rovegrn52u
+   What's been the most surprising part of running a long Stardew playthrough?
+6. @ursopanpanda.bsky.social (Tamagotchi Game) · 5h · likes 0 · replies 0 · question · stardew
+   https://bsky.app/profile/ursopanpanda.bsky.social/post/3n4rntbw45j2j
+   What surprised you most about Stardew Valley's pull compared to other games?
+7. @hensfield.bsky.social (Hensfield) · 5h · likes 2 · replies 1 · question · cozyFeed
+   https://bsky.app/profile/hensfield.bsky.social/post/3n4rm47oyir2g
+   Lily pond afternoon 🐔 A pond, some hens who won't go near it, and a cow who will. Who would you invite over? #cozygames #farmgame
+   [image: Lily pond afternoon: a small floating island farm in the Hensfield game, with a timber-framed cottage, bushes, flower bushes, cows, hay bales, hens and a lily …]
+8. @vitadrawss.bsky.social (Vita 🎨) · 5h · likes 0 · replies 0 · question · evening
+   https://bsky.app/profile/vitadrawss.bsky.social/post/3n4rkxy4lib2a
+   A witch mum with a secret in the basement, an ex-guild leader who asked the wrong questions and a kid sworn to protect the kingdom, that's a cozy game cast with real bite 😄 Regina's big pink cloak reads beautifully against the snow. Who's your favourite to write?
+9. @werebadger.bsky.social (Werebadger (*hibernating*)) · 7h · likes 1 · replies 1 · question · stardew
+   https://bsky.app/profile/werebadger.bsky.social/post/3n4rfbvyy6s2i
+   You bet! It’s uh Rimworld meets Stardew?
+10. @clockework.bsky.social (Ukelele Villain, bluesky edition) · 8h · likes 1 · replies 1 · question · stardew
+   https://bsky.app/profile/clockework.bsky.social/post/3n4rbyzmqnc22
+   Discovered via Steam Replay that for the past few years I tend to get really really into Stardew Valley from October to January. Gang, do I have seasonal depression that I'm treating with a pixel farm???
+11. @kanaryoushi.bsky.social (Kana Ryoushi) · 9h · likes 1 · replies 1 · question · stardew
+   https://bsky.app/profile/kanaryoushi.bsky.social/post/3n4raf4vdrk2c
+   One assumes it is FFXIV that accounts for the farming sim data?
+12. @emillyadbc.bsky.social (Tamagotchi dev) · 9h · likes 1 · replies 1 · question · stardew
+   https://bsky.app/profile/emillyadbc.bsky.social/post/3n4r7z42i6i2u
+   Which Stardew farm layout kept you coming back between those big RPGs?
 
 ## Heated topics (AI debates etc.): reply only neutrally, with facts
-1. @sparrowlicious.eurosky.social (Sparrow) · 17h · likes 4 · replies 0 · question · stardew
+1. @sparrowlicious.eurosky.social (Sparrow) · 25h · likes 4 · replies 0 · question · stardew
    https://bsky.app/profile/sparrowlicious.eurosky.social/post/3n4piacoju22u
    I recently noticed that Stardew Valley players are extremely anti AI in modding and that's so refreshing because it makes sense: someone who didn't code their mod probably can't maintain it either if something breaks. So why support this? The same goes with any code.
-2. @towardsdawn.bsky.social (Samhain 🦊) · 12h · likes 3 · replies 1 · askCozy
+2. @towardsdawn.bsky.social (Samhain 🦊) · 20h · likes 3 · replies 1 · askCozy
    https://bsky.app/profile/towardsdawn.bsky.social/post/3n4pyira2os2p
    Idk if it's anyone's jam in my tl but I'm sure we all need relaxing games. Bonus: it's less than 7€ on Steam right now and made by a solo dev who has been clear about no genAI.
    [quotes @bubblebird.bsky.social: Sandcastle is OUT NOW on Steam 🌞🏖️ Unwind on a sun kissed shore in this beach sandbox game with realistic sand and water physics! Unlock …]
