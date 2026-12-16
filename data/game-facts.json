@@ -52,5 +52,245 @@
   ],
   "mature": false,
   "at": "2026-10-19"
+ },
+ "gog-disco-elysium-the-final-cut": {
+  "source": "gog",
+  "year": 2019,
+  "genres": [
+   "Role-playing",
+   "Fantasy",
+   "Point-and-click"
+  ],
+  "tags": [
+   "Indie",
+   "Fantasy",
+   "Story Rich",
+   "Atmospheric",
+   "Role-playing",
+   "Exploration",
+   "Choices Matter",
+   "Funny",
+   "Open World",
+   "Visual Novel",
+   "Sexual Content",
+   "Point&Click",
+   "Isometric",
+   "Investigation",
+   "Surreal",
+   "LGBTQ+",
+   "CRPG",
+   "Noir"
+  ],
+  "mature": true,
+  "at": "2026-12-16"
+ },
+ "gog-homeworld-remastered-collection": {
+  "source": "gog",
+  "year": 2015,
+  "genres": [
+   "Strategy",
+   "Real-time",
+   "Sci-fi"
+  ],
+  "tags": [
+   "Story Rich",
+   "Atmospheric",
+   "Strategy",
+   "Sci-fi",
+   "Classic",
+   "Science",
+   "Great Soundtrack",
+   "Tactical",
+   "Real-Time",
+   "Space",
+   "RTS",
+   "Remake"
+  ],
+  "mature": false,
+  "at": "2026-12-16"
+ },
+ "gog-the-saboteur": {
+  "source": "gog",
+  "year": 2009,
+  "genres": [
+   "Action",
+   "TPP",
+   "Stealth"
+  ],
+  "tags": [
+   "Action",
+   "Classic",
+   "Third Person",
+   "Stealth"
+  ],
+  "mature": false,
+  "at": "2026-12-16"
+ },
+ "gog-sleeping-dogs-definitive-edition": {
+  "source": "gog",
+  "year": 2014,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Open World"
+  ],
+  "tags": [
+   "Adventure",
+   "Action",
+   "Classic",
+   "Open World",
+   "Mature",
+   "Gore"
+  ],
+  "mature": true,
+  "at": "2026-12-16"
+ },
+ "gog-thronebreaker-the-witcher-tales": {
+  "source": "gog",
+  "year": 2018,
+  "genres": [
+   "Role-playing",
+   "Fantasy",
+   "Strategy"
+  ],
+  "tags": [
+   "Fantasy",
+   "Story Rich",
+   "Atmospheric",
+   "Strategy",
+   "Role-playing",
+   "Turn-Based",
+   "Puzzle",
+   "Female Protagonist",
+   "Choices Matter",
+   "Great Soundtrack",
+   "Open World",
+   "Multiplayer",
+   "Mature",
+   "Sexual Content",
+   "Isometric",
+   "Medieval",
+   "Card Game",
+   "GeForce NOW"
+  ],
+  "mature": true,
+  "at": "2026-12-16"
+ },
+ "gog-baldur-s-gate-ii-enhanced-edition": {
+  "source": "gog",
+  "year": 2013,
+  "genres": [
+   "Role-playing",
+   "Real-time",
+   "Fantasy"
+  ],
+  "tags": [
+   "Fantasy",
+   "Story Rich",
+   "Atmospheric",
+   "Role-playing",
+   "Classic",
+   "Choices Matter",
+   "Open World",
+   "Multiplayer",
+   "Real-Time",
+   "Magic",
+   "Isometric",
+   "CRPG",
+   "Tabletop"
+  ],
+  "mature": false,
+  "at": "2026-12-16"
+ },
+ "gog-deponia": {
+  "source": "gog",
+  "year": 2012,
+  "genres": [
+   "Modern",
+   "Adventure",
+   "Point-and-click"
+  ],
+  "tags": [
+   "Adventure",
+   "Indie",
+   "Story Rich",
+   "2D",
+   "Puzzle",
+   "Classic",
+   "Science",
+   "Great Soundtrack",
+   "Funny",
+   "Point&Click",
+   "Modern",
+   "Dystopian",
+   "Hidden Object",
+   "Steampunk"
+  ],
+  "mature": false,
+  "at": "2026-12-16"
+ },
+ "gog-hitman-2-silent-assassin": {
+  "source": "gog",
+  "year": 2002,
+  "genres": [
+   "Action",
+   "Simulation",
+   "Stealth"
+  ],
+  "tags": [
+   "Action",
+   "Simulation",
+   "Classic",
+   "Third Person",
+   "Gore",
+   "Stealth",
+   "Modern",
+   "Thriller"
+  ],
+  "mature": true,
+  "at": "2026-12-16"
+ },
+ "gog-hitman-blood-money": {
+  "source": "gog",
+  "year": 2006,
+  "genres": [
+   "Action",
+   "TPP",
+   "Stealth"
+  ],
+  "tags": [
+   "Action",
+   "Atmospheric",
+   "Puzzle",
+   "Classic",
+   "Dark",
+   "Great Soundtrack",
+   "Third Person",
+   "Sandbox",
+   "Difficult",
+   "Stealth",
+   "Crime"
+  ],
+  "mature": false,
+  "at": "2026-12-16"
+ },
+ "gog-tomb-raider-anniversary": {
+  "source": "gog",
+  "year": 2007,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Platformer"
+  ],
+  "tags": [
+   "Adventure",
+   "Action",
+   "2D",
+   "Classic",
+   "Platformer",
+   "Good Old Game"
+  ],
+  "mature": false,
+  "at": "2026-12-16"
  }
 }

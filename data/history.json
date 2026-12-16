@@ -417,6 +417,11 @@
       "date": "2026-10-17",
       "price": 1.99,
       "was": 19.99
+    },
+    {
+      "date": "2026-12-16",
+      "price": 1.99,
+      "was": 19.99
     }
   ],
   "gog-the-witcher-2-assassins-of-kings-enhanced-edition": [
@@ -1642,6 +1647,11 @@
       "date": "2026-10-26",
       "price": 5.25,
       "was": 34.99
+    },
+    {
+      "date": "2026-12-16",
+      "price": 5.25,
+      "was": 34.99
     }
   ],
   "gog-disco-elysium-the-final-cut": [
@@ -1687,6 +1697,11 @@
     },
     {
       "date": "2026-10-25",
+      "price": 9.99,
+      "was": 39.99
+    },
+    {
+      "date": "2026-12-16",
       "price": 9.99,
       "was": 39.99
     }
@@ -1890,6 +1905,11 @@
       "date": "2026-10-07",
       "price": 2.99,
       "was": 19.99
+    },
+    {
+      "date": "2026-12-16",
+      "price": 2.99,
+      "was": 19.99
     }
   ],
   "gog-thronebreaker-the-witcher-tales": [
@@ -2010,6 +2030,11 @@
     },
     {
       "date": "2026-11-04",
+      "price": 3.99,
+      "was": 19.99
+    },
+    {
+      "date": "2026-12-16",
       "price": 3.99,
       "was": 19.99
     }
@@ -2893,6 +2918,11 @@
     },
     {
       "date": "2026-10-17",
+      "price": 0.99,
+      "was": 9.99
+    },
+    {
+      "date": "2026-12-16",
       "price": 0.99,
       "was": 9.99
     }
@@ -5221,6 +5251,34 @@
       "date": "2026-10-24",
       "price": 9.09,
       "was": 29.99
+    }
+  ],
+  "gog-baldur-s-gate-ii-enhanced-edition": [
+    {
+      "date": "2026-12-16",
+      "price": 3.99,
+      "was": 19.99
+    }
+  ],
+  "gog-hitman-2-silent-assassin": [
+    {
+      "date": "2026-12-16",
+      "price": 0.89,
+      "was": 8.99
+    }
+  ],
+  "gog-hitman-blood-money": [
+    {
+      "date": "2026-12-16",
+      "price": 0.99,
+      "was": 9.99
+    }
+  ],
+  "gog-tomb-raider-anniversary": [
+    {
+      "date": "2026-12-16",
+      "price": 0.99,
+      "was": 8.99
     }
   ]
 }
