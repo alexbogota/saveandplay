@@ -1,1 +1,8 @@
-NO POST TODAY: No deal passes the rules today. NOTHING TO OFFER today. No game fits the niche today (1 fit the rule, 1 do not, 0 have no facts yet, 1 were taken by another account today, 0 offered in the last 7 days, 0 under 30%, 0 prices older than 48 h, 0 sales over or ending soon).
+Hitman: Blood Money: -90% at GOG
+$0.99 (was $9.99)
+Price checked Dec 16. Sale ends Jan 3.
+
+https://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-16
+
+#RetroGaming #GameDeals #PCGaming
+Ad

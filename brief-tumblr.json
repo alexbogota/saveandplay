@@ -1,97 +1,362 @@
 {
   "account": "Honest prices",
-  "generatedAt": "2026-12-16T04:56:34.589Z",
-  "builtBy": "commit 3400edb, schedule, run #76 attempt 1",
-  "pricesCheckedAt": "2026-12-16T04:30:14.983Z",
+  "generatedAt": "2026-12-16T20:10:03.206Z",
+  "builtBy": "commit 8f3bc34, schedule, run #77 attempt 1",
+  "pricesCheckedAt": "2026-12-16T19:44:06.960Z",
   "warnings": [],
   "candidates": [
     {
-      "id": "gog-this-war-of-mine",
+      "id": "gog-hitman-2-silent-assassin",
       "kind": "deal",
-      "title": "This War of Mine",
+      "title": "Hitman 2: Silent Assassin",
       "store": "GOG",
-      "price": 2.99,
-      "was": 19.99,
-      "discount": 85,
+      "price": 0.89,
+      "was": 8.99,
+      "discount": 90,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 435,
-      "priceCheckedAt": "2026-12-16T04:30:14.983Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/26fb8c9bb7b9e3a17469d8026ee3fa510ee7f8f5/header.jpg?t=1792057984",
+      "endsInHours": 420,
+      "priceCheckedAt": "2026-12-16T19:44:06.960Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6850/header.jpg?t=1732293077",
       "drminfo": null,
-      "coverAlt": "Cover art for This War of Mine",
+      "coverAlt": "Cover art for Hitman 2: Silent Assassin",
       "facts": {
-        "year": 2014,
+        "year": 2002,
         "genres": [
           "Action",
-          "Adventure",
-          "Survival"
+          "Simulation",
+          "Stealth"
         ],
         "tags": [
-          "Adventure",
           "Action",
-          "Indie",
-          "Story Rich",
-          "Atmospheric",
-          "Choices Matter",
-          "Management",
-          "Survival",
-          "Resource Management",
-          "Real-Time",
-          "War",
-          "Crafting",
-          "Base Building",
-          "Emotional",
-          "Post-apocalyptic",
+          "Simulation",
+          "Classic",
+          "Third Person",
+          "Gore",
           "Stealth",
-          "Psychological"
+          "Modern",
+          "Thriller"
         ]
       },
       "marketplace": false,
       "compareTo": null,
-      "score": 1.5,
+      "score": 10,
+      "discountRank": 2,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 1,
+        "lowest": false,
+        "since": "2026-12-16"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-16",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 2 of 19"
+      ]
+    },
+    {
+      "id": "gog-the-saboteur",
+      "kind": "deal",
+      "title": "The Saboteur",
+      "store": "GOG",
+      "price": 1.99,
+      "was": 19.99,
+      "discount": 90,
+      "endsAt": "2027-01-03T09:59:00+02:00",
+      "endsInHours": 420,
+      "priceCheckedAt": "2026-12-16T19:44:06.960Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24880/header.jpg?t=1777484749",
+      "drminfo": null,
+      "coverAlt": "Cover art for The Saboteur",
+      "facts": {
+        "year": 2009,
+        "genres": [
+          "Action",
+          "TPP",
+          "Stealth"
+        ],
+        "tags": [
+          "Action",
+          "Classic",
+          "Third Person",
+          "Stealth"
+        ]
+      },
+      "marketplace": false,
+      "compareTo": null,
+      "score": 10,
       "discountRank": 1,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 57,
+        "days": 13,
         "lowest": false,
-        "since": "2026-10-19"
+        "since": "2026-10-05"
       },
-      "offeredOn": "2026-12-15",
-      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-16",
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/gog/the-saboteur/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-16",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 1 of 1"
+        "deepest-discount rank 1 of 19"
+      ]
+    },
+    {
+      "id": "gog-thronebreaker-the-witcher-tales",
+      "kind": "deal",
+      "title": "Thronebreaker: The Witcher Tales",
+      "store": "GOG",
+      "price": 3.99,
+      "was": 19.99,
+      "discount": 80,
+      "endsAt": "2027-01-03T10:00:00+02:00",
+      "endsInHours": 420,
+      "priceCheckedAt": "2026-12-16T19:44:06.960Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/973760/f748e07df077bb0cf4c49d4bc0f6437f510c5251/header.jpg?t=1761829221",
+      "drminfo": null,
+      "coverAlt": "Cover art for Thronebreaker: The Witcher Tales",
+      "facts": {
+        "year": 2018,
+        "genres": [
+          "Role-playing",
+          "Fantasy",
+          "Strategy"
+        ],
+        "tags": [
+          "Fantasy",
+          "Story Rich",
+          "Atmospheric",
+          "Strategy",
+          "Role-playing",
+          "Turn-Based",
+          "Puzzle",
+          "Female Protagonist",
+          "Choices Matter",
+          "Great Soundtrack",
+          "Open World",
+          "Multiplayer",
+          "Mature",
+          "Sexual Content",
+          "Isometric",
+          "Medieval",
+          "Card Game",
+          "GeForce NOW"
+        ]
+      },
+      "marketplace": false,
+      "compareTo": null,
+      "score": 10,
+      "discountRank": 11,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 25,
+        "lowest": true,
+        "since": "2026-10-07"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-16",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "lowest price we've tracked (25 days of data)",
+        "deepest-discount rank 11 of 19"
+      ]
+    },
+    {
+      "id": "gog-tomb-raider-anniversary",
+      "kind": "deal",
+      "title": "Tomb Raider: Anniversary",
+      "store": "GOG",
+      "price": 0.99,
+      "was": 8.99,
+      "discount": 89,
+      "endsAt": "2027-01-03T09:59:00+02:00",
+      "endsInHours": 420,
+      "priceCheckedAt": "2026-12-16T19:44:06.960Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8000/header.jpg?t=1729009457",
+      "drminfo": null,
+      "coverAlt": "Cover art for Tomb Raider: Anniversary",
+      "facts": {
+        "year": 2007,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Platformer"
+        ],
+        "tags": [
+          "Adventure",
+          "Action",
+          "2D",
+          "Classic",
+          "Platformer",
+          "Good Old Game"
+        ]
+      },
+      "marketplace": false,
+      "compareTo": null,
+      "score": 9.9,
+      "discountRank": 3,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 1,
+        "lowest": false,
+        "since": "2026-12-16"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-16",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 3 of 19"
+      ]
+    },
+    {
+      "id": "gog-anachronox",
+      "kind": "deal",
+      "title": "Anachronox",
+      "store": "GOG",
+      "price": 0.99,
+      "was": 6.99,
+      "discount": 86,
+      "endsAt": "2027-01-03T09:59:00+02:00",
+      "endsInHours": 420,
+      "priceCheckedAt": "2026-12-16T19:44:06.960Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242940/header.jpg?t=1783003650",
+      "drminfo": null,
+      "coverAlt": "Cover art for Anachronox",
+      "facts": {
+        "year": 2001,
+        "genres": [
+          "Role-playing",
+          "Action",
+          "Sci-fi"
+        ],
+        "tags": [
+          "Action",
+          "Story Rich",
+          "Role-playing",
+          "Sci-fi",
+          "Classic",
+          "Science",
+          "Funny",
+          "Third Person",
+          "Tactical RPG"
+        ]
+      },
+      "marketplace": false,
+      "compareTo": null,
+      "score": 9.6,
+      "discountRank": 4,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 1,
+        "lowest": false,
+        "since": "2026-12-16"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/gog/anachronox/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-16",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 4 of 19"
       ]
     }
   ],
   "gogNews": [],
   "topical": [
     {
-      "title": "Claim Dig For Your Lives FREE on Steam before it leaves Early Access and becomes a paid-for title!",
-      "source": "gg.deals Freebies",
-      "link": "https://gg.deals/freebie/claim-dig-for-your-lives-free-on-steam-before-it-leaves-early-access-and-becomes-a-paid-for-title/",
-      "t": 1797368400000,
-      "keyword": "free",
-      "summary": "And don't forget to tell your friends to grab it, too."
+      "title": "The Playdate is being restocked, relaunched and, unlike most hardware, reducing its price, while getting eight new games in 'Season Zero'",
+      "source": "Rock Paper Shotgun",
+      "link": "https://www.rockpapershotgun.com/the-playdate-is-being-restocked-relaunched-and-unlike-most-hardware-reducing-its-price-while-getting-eight-new-games-in-season-zero",
+      "t": 1797447600000,
+      "keyword": "price",
+      "summary": "I can't believe that I just wrote that the price of a piece of tech has lowered, but it's the truth. Crank-featuring handheld console Playdate creators Panic h…"
     },
     {
-      "title": "Steam's Vampire Survivors 5th Anniversary Crossover Celebration unlocks a bunch of bundle savings!",
+      "title": "Red Dead Redemption and 300 more games get deep discounts in Nintendo’s latest sale (US)",
       "source": "gg.deals News",
-      "link": "https://gg.deals/deal/steams-vampire-survivors-5th-anniversary-crossover-content-celebration-unlocks-savings-on-a-bunch-of-bundles/",
-      "t": 1797361140000,
-      "keyword": "bundle",
-      "summary": "Hurry though, some of these discounts expire as soon as Steam's Winter Sale starts."
+      "link": "https://gg.deals/deal/red-dead-redemption-and-300-more-games-get-deep-discounts-in-nintendos-latest-sale/",
+      "t": 1797447340000,
+      "keyword": "sale",
+      "summary": "You&rsquo;ll also find titles like Civilization VII, L.A. Noire, and Risk of Rain 2 in the deal table."
     }
   ],
   "topics": [
     {
-      "headline": "FREE AGAIN – Get a FREE STEAM KEY for Letter Quest: Grimm’s Journey Remastered",
-      "score": 11,
+      "headline": "Star Citizen spinoff Squadron 42 and its budget-inflating cast of famous faces finally has a release date, almost a decade and a half after it was first announced",
+      "score": 12,
       "sites": [
-        "gamerpower.com",
         "gg.deals",
-        "indiegamebundles.com"
+        "pcgamer.com",
+        "rockpapershotgun.com",
+        "eurogamer.net"
+      ],
+      "keywords": [],
+      "games": [],
+      "items": [
+        {
+          "source": "gg.deals News",
+          "title": "Star Citizen’s single-player campaign Squadron 42 finally gets a release date in a new trailer",
+          "link": "https://gg.deals/gaming-news/star-citizens-single-player-campaign-squadron-42-finally-gets-a-release-date-in-a-new-trailer/",
+          "published": "2026-12-16T17:26:04.000Z"
+        },
+        {
+          "source": "PC Gamer",
+          "title": "Squadron 42, Star Citizen's singleplayer campaign, is finally set to launch in June 2027—15 years after it was announced",
+          "link": "https://www.pcgamer.com/games/sim/squadron-42-star-citizens-singleplayer-campaign-is-finally-set-to-launch-in-june-2027-15-years-after-it-was-announced/",
+          "published": "2026-12-16T16:06:15.000Z"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "Star Citizen spinoff Squadron 42 and its budget-inflating cast of famous faces finally has a release date, almost a decade and a half after it was first announced",
+          "link": "https://www.rockpapershotgun.com/star-citizen-spinoff-squadron-42-and-its-budget-inflating-cast-of-famous-faces-finally-has-a-release-date-almost-a-decade-and-a-half-after-it-was-first-announced",
+          "published": "2026-12-16T17:30:00.000Z"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "11 years later, Star Citizen spin-off Squadron 42 gets a release date, but it's struggling to hide its age",
+          "link": "https://www.eurogamer.net/star-citizen-squadron-42-release-date-hollywood-actors",
+          "published": "2026-12-16T16:56:40.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "Following its purchase, the Saudi Public Investment Fund is consolidating EA into their Savvy Games Group to form the merged Savvy Entertainment",
+      "score": 9,
+      "sites": [
+        "pcgamer.com",
+        "rockpapershotgun.com",
+        "eurogamer.net"
+      ],
+      "keywords": [],
+      "games": [],
+      "items": [
+        {
+          "source": "PC Gamer",
+          "title": "EA is merging with Saudi Arabia's Savvy Games Group to create Savvy Entertainment",
+          "link": "https://www.pcgamer.com/gaming-industry/ea-is-merging-with-saudi-arabias-savvy-games-group-to-create-savvy-entertainment/",
+          "published": "2026-12-16T15:30:34.000Z"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "Following its purchase, the Saudi Public Investment Fund is consolidating EA into their Savvy Games Group to form the merged Savvy Entertainment",
+          "link": "https://www.rockpapershotgun.com/following-its-purchase-the-saudi-public-investment-fund-is-consolidating-ea-into-their-savvy-games-group-to-form-the-merged-savvy-entertainment",
+          "published": "2026-12-16T16:45:20.000Z"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "Saudi Arabia's Public Investment Fund confirms EA merger with Savvy Games Group",
+          "link": "https://www.eurogamer.net/saudi-arabia-public-investment-fund-savvy-games-group-ea-merger",
+          "published": "2026-12-16T15:01:40.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "Marathon's Free Starter Edition launches next year and gives players an \"easy entry point,\" Bungie reveals",
+      "score": 8,
+      "sites": [
+        "gg.deals",
+        "eurogamer.net"
       ],
       "keywords": [
         "free"
@@ -99,108 +364,56 @@
       "games": [],
       "items": [
         {
-          "source": "GamerPower (PC)",
-          "title": "Letter Quest: Grimm's Journey Remastered Steam Key Giveaway",
-          "link": "https://www.gamerpower.com/letter-quest-grimm-s-journey-remastered-steam-key-giveaway",
-          "published": "2026-12-14T14:06:46.000Z"
-        },
-        {
-          "source": "gg.deals Freebies",
-          "title": "FREE Letter Quest: Grimm's Journey Remastered Steam keys return to Fanatical for a limited time",
-          "link": "https://gg.deals/freebie/free-letter-quest-grimms-journey-remastered-steam-keys-return-to-fanatical-for-a-limited-time/",
-          "published": "2026-12-14T18:38:01.000Z"
-        },
-        {
-          "source": "Indie Game Bundles",
-          "title": "FREE AGAIN – Get a FREE STEAM KEY for Letter Quest: Grimm’s Journey Remastered",
-          "link": "https://www.indiegamebundles.com/get-a-free-steam-key-for-letter-quest-grimms-journey-remastered/",
-          "published": "2026-12-14T17:28:00.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "Green Man Gaming Dodge ‘n Roll Soulslike Bundle – 6 Games for Just $10",
-      "score": 8,
-      "sites": [
-        "gg.deals",
-        "indiegamebundles.com"
-      ],
-      "keywords": [
-        "bundle"
-      ],
-      "games": [],
-      "items": [
-        {
           "source": "gg.deals News",
-          "title": "Prepare to die (for less) with GMG's Dodge 'N Roll Soulslike Bundle, featuring 6 challenging games",
-          "link": "https://gg.deals/bundle/gmg-dodge-n-roll-soulslike-bundle/",
-          "published": "2026-12-15T14:40:00.000Z"
+          "title": "Marathon Free Starter Edition announced for next March",
+          "link": "https://gg.deals/gaming-news/marathon-free-starter-edition-announced-for-next-march/",
+          "published": "2026-12-16T18:28:00.000Z"
         },
         {
-          "source": "Indie Game Bundles",
-          "title": "Green Man Gaming Dodge ‘n Roll Soulslike Bundle – 6 Games for Just $10",
-          "link": "https://www.indiegamebundles.com/green-man-gaming-dodge-n-roll-soulslike-bundle-6-games-for-just-10/",
-          "published": "2026-12-15T21:26:44.000Z"
+          "source": "Eurogamer",
+          "title": "Marathon's Free Starter Edition launches next year and gives players an \"easy entry point,\" Bungie reveals",
+          "link": "https://www.eurogamer.net/marathon-free-starter-edition-reveal",
+          "published": "2026-12-16T18:56:30.000Z"
         }
       ]
     },
     {
-      "headline": "As s&box goes free-to-play, its creator Garry Newman is yet to figure out how to properly monetise it, but he's okay with that: \"I'm happy to just break even\"",
-      "score": 7,
-      "sites": [
-        "rockpapershotgun.com"
-      ],
-      "keywords": [
-        "free",
-        "free to play"
-      ],
-      "games": [],
-      "items": [
-        {
-          "source": "Rock Paper Shotgun",
-          "title": "As s&box goes free-to-play, its creator Garry Newman is yet to figure out how to properly monetise it, but he's okay with that: \"I'm happy to just break even\"",
-          "link": "https://www.rockpapershotgun.com/as-sbox-goes-free-to-play-its-creator-garry-newman-is-yet-to-figure-out-how-to-properly-monetise-it-but-hes-okay-with-that-im-happy-to-just-break-even",
-          "published": "2026-12-15T20:22:30.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "'We probably made an easy and fun-to-use game engine at the worst time in human history': Garry's Mod successor s&box goes free-to-play",
-      "score": 7,
-      "sites": [
-        "pcgamer.com"
-      ],
-      "keywords": [
-        "free",
-        "free to play"
-      ],
-      "games": [],
-      "items": [
-        {
-          "source": "PC Gamer",
-          "title": "'We probably made an easy and fun-to-use game engine at the worst time in human history': Garry's Mod successor s&box goes free-to-play",
-          "link": "https://www.pcgamer.com/software/platforms/we-probably-made-an-easy-and-fun-to-use-game-engine-at-the-worst-time-in-human-history-garrys-mod-successor-s-and-box-goes-free-to-play/",
-          "published": "2026-12-15T19:07:27.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "Save an extra $10 on Ubisoft's deeply discounted Winter Sale deals with this special code!",
+      "headline": "Humble’s Choctopus’ Platform Peril Bundle is chock-full of acrobatic adventures",
       "score": 7,
       "sites": [
         "gg.deals"
       ],
       "keywords": [
-        "sale",
-        "deals"
+        "bundle",
+        "humble"
       ],
       "games": [],
       "items": [
         {
           "source": "gg.deals News",
-          "title": "Save an extra $10 on Ubisoft's deeply discounted Winter Sale deals with this special code!",
-          "link": "https://gg.deals/deal/save-an-extra-10-on-ubisofts-winter-sale-deals-with-this-special-code/",
-          "published": "2026-12-15T16:49:00.000Z"
+          "title": "Humble’s Choctopus’ Platform Peril Bundle is chock-full of acrobatic adventures",
+          "link": "https://gg.deals/bundle/humbles-choctopus-platform-peril-bundle/",
+          "published": "2026-12-16T19:54:59.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "Humble's Automated Triumph: Auto Battlers Bundle gets you 7 games for $15",
+      "score": 7,
+      "sites": [
+        "gg.deals"
+      ],
+      "keywords": [
+        "bundle",
+        "humble"
+      ],
+      "games": [],
+      "items": [
+        {
+          "source": "gg.deals News",
+          "title": "Humble's Automated Triumph: Auto Battlers Bundle gets you 7 games for $15",
+          "link": "https://gg.deals/bundle/humble-automated-triumph-auto-battlers-bundle/",
+          "published": "2026-12-16T19:25:19.000Z"
         }
       ]
     }
@@ -210,7 +423,7 @@
     "hidden": 0,
     "notNiche": 0,
     "noFacts": 0,
-    "taken": 1,
+    "taken": 3,
     "repeat": 0,
     "smallDiscount": 0,
     "ended": 0,
@@ -219,7 +432,12 @@
   },
   "sources": {
     "total": 11,
-    "failed": []
+    "failed": [
+      {
+        "name": "Indie Game Bundles",
+        "why": "HTTP 415"
+      }
+    ]
   },
   "posts": {}
 }

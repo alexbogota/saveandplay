@@ -1,62 +1,272 @@
 {
   "account": "Honest prices (second deal of the day)",
-  "generatedAt": "2026-12-16T04:56:34.589Z",
-  "builtBy": "commit 3400edb, schedule, run #76 attempt 1",
-  "pricesCheckedAt": "2026-12-16T04:30:14.983Z",
+  "generatedAt": "2026-12-16T20:10:03.206Z",
+  "builtBy": "commit 8f3bc34, schedule, run #77 attempt 1",
+  "pricesCheckedAt": "2026-12-16T19:44:06.960Z",
   "warnings": [],
   "candidates": [
     {
-      "id": "gog-simcity-4-deluxe-edition",
+      "id": "gog-deponia",
       "kind": "deal",
-      "title": "SimCity 4 Deluxe Edition",
+      "title": "Deponia",
       "store": "GOG",
-      "price": 4.99,
-      "was": 19.99,
-      "discount": 75,
+      "price": 0.99,
+      "was": 9.99,
+      "discount": 90,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 435,
-      "priceCheckedAt": "2026-12-16T04:30:14.983Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24780/header.jpg?t=1777484586",
+      "endsInHours": 420,
+      "priceCheckedAt": "2026-12-16T19:44:06.960Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214340/header.jpg?t=1793896446",
       "drminfo": null,
-      "coverAlt": "Cover art for SimCity 4 Deluxe Edition",
+      "coverAlt": "Cover art for Deponia",
       "facts": {
-        "year": 2003,
+        "year": 2012,
         "genres": [
-          "Simulation",
-          "Building",
-          "Managerial"
+          "Modern",
+          "Adventure",
+          "Point-and-click"
         ],
         "tags": [
-          "Atmospheric",
-          "Simulation",
+          "Adventure",
+          "Indie",
+          "Story Rich",
+          "2D",
+          "Puzzle",
           "Classic",
+          "Science",
           "Great Soundtrack",
-          "Management",
-          "Sandbox",
-          "Real-Time",
-          "Isometric",
-          "Building",
-          "Managerial",
-          "City builder"
+          "Funny",
+          "Point&Click",
+          "Modern",
+          "Dystopian",
+          "Hidden Object",
+          "Steampunk"
         ]
       },
       "marketplace": false,
       "compareTo": null,
-      "score": 1.5,
+      "score": 10,
+      "discountRank": 2,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 11,
+        "lowest": false,
+        "since": "2026-10-08"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/gog/deponia/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-16",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 2 of 21"
+      ]
+    },
+    {
+      "id": "gog-hitman-blood-money",
+      "kind": "deal",
+      "title": "Hitman: Blood Money",
+      "store": "GOG",
+      "price": 0.99,
+      "was": 9.99,
+      "discount": 90,
+      "endsAt": "2027-01-03T09:59:00+02:00",
+      "endsInHours": 420,
+      "priceCheckedAt": "2026-12-16T19:44:06.960Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6860/header.jpg?t=1732283123",
+      "drminfo": null,
+      "coverAlt": "Cover art for Hitman: Blood Money",
+      "facts": {
+        "year": 2006,
+        "genres": [
+          "Action",
+          "TPP",
+          "Stealth"
+        ],
+        "tags": [
+          "Action",
+          "Atmospheric",
+          "Puzzle",
+          "Classic",
+          "Dark",
+          "Great Soundtrack",
+          "Third Person",
+          "Sandbox",
+          "Difficult",
+          "Stealth",
+          "Crime"
+        ]
+      },
+      "marketplace": false,
+      "compareTo": null,
+      "score": 10,
+      "discountRank": 3,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 1,
+        "lowest": false,
+        "since": "2026-12-16"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-16",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 3 of 21"
+      ]
+    },
+    {
+      "id": "gog-the-saboteur",
+      "kind": "deal",
+      "title": "The Saboteur",
+      "store": "GOG",
+      "price": 1.99,
+      "was": 19.99,
+      "discount": 90,
+      "endsAt": "2027-01-03T09:59:00+02:00",
+      "endsInHours": 420,
+      "priceCheckedAt": "2026-12-16T19:44:06.960Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24880/header.jpg?t=1777484749",
+      "drminfo": null,
+      "coverAlt": "Cover art for The Saboteur",
+      "facts": {
+        "year": 2009,
+        "genres": [
+          "Action",
+          "TPP",
+          "Stealth"
+        ],
+        "tags": [
+          "Action",
+          "Classic",
+          "Third Person",
+          "Stealth"
+        ]
+      },
+      "marketplace": false,
+      "compareTo": null,
+      "score": 10,
       "discountRank": 1,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 66,
+        "days": 13,
+        "lowest": false,
+        "since": "2026-10-05"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/gog/the-saboteur/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-16",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 1 of 21"
+      ]
+    },
+    {
+      "id": "gog-thronebreaker-the-witcher-tales",
+      "kind": "deal",
+      "title": "Thronebreaker: The Witcher Tales",
+      "store": "GOG",
+      "price": 3.99,
+      "was": 19.99,
+      "discount": 80,
+      "endsAt": "2027-01-03T10:00:00+02:00",
+      "endsInHours": 420,
+      "priceCheckedAt": "2026-12-16T19:44:06.960Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/973760/f748e07df077bb0cf4c49d4bc0f6437f510c5251/header.jpg?t=1761829221",
+      "drminfo": null,
+      "coverAlt": "Cover art for Thronebreaker: The Witcher Tales",
+      "facts": {
+        "year": 2018,
+        "genres": [
+          "Role-playing",
+          "Fantasy",
+          "Strategy"
+        ],
+        "tags": [
+          "Fantasy",
+          "Story Rich",
+          "Atmospheric",
+          "Strategy",
+          "Role-playing",
+          "Turn-Based",
+          "Puzzle",
+          "Female Protagonist",
+          "Choices Matter",
+          "Great Soundtrack",
+          "Open World",
+          "Multiplayer",
+          "Mature",
+          "Sexual Content",
+          "Isometric",
+          "Medieval",
+          "Card Game",
+          "GeForce NOW"
+        ]
+      },
+      "marketplace": false,
+      "compareTo": null,
+      "score": 10,
+      "discountRank": 12,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 25,
         "lowest": true,
         "since": "2026-10-07"
       },
-      "offeredOn": "2026-12-15",
-      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-16",
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-16",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (66 days of data)",
-        "deepest-discount rank 1 of 1"
+        "lowest price we've tracked (25 days of data)",
+        "deepest-discount rank 12 of 21"
+      ]
+    },
+    {
+      "id": "gog-tomb-raider-anniversary",
+      "kind": "deal",
+      "title": "Tomb Raider: Anniversary",
+      "store": "GOG",
+      "price": 0.99,
+      "was": 8.99,
+      "discount": 89,
+      "endsAt": "2027-01-03T09:59:00+02:00",
+      "endsInHours": 420,
+      "priceCheckedAt": "2026-12-16T19:44:06.960Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8000/header.jpg?t=1729009457",
+      "drminfo": null,
+      "coverAlt": "Cover art for Tomb Raider: Anniversary",
+      "facts": {
+        "year": 2007,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Platformer"
+        ],
+        "tags": [
+          "Adventure",
+          "Action",
+          "2D",
+          "Classic",
+          "Platformer",
+          "Good Old Game"
+        ]
+      },
+      "marketplace": false,
+      "compareTo": null,
+      "score": 9.9,
+      "discountRank": 4,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 1,
+        "lowest": false,
+        "since": "2026-12-16"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-16",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 4 of 21"
       ]
     }
   ],
@@ -77,22 +287,27 @@
   },
   "sources": {
     "total": 11,
-    "failed": []
+    "failed": [
+      {
+        "name": "Indie Game Bundles",
+        "why": "HTTP 415"
+      }
+    ]
   },
   "posts": {
     "x": {
-      "text": "SimCity 4 Deluxe Edition: -75% at GOG\n$4.99 (was $19.99)\nPrice checked Dec 16. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-16\n\n#PCGaming #SimCity4DeluxeEdition\nAd",
-      "length": 185,
+      "text": "Deponia: -90% at GOG\n$0.99 (was $9.99)\nPrice checked Dec 16. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/deponia/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-16\n\n#PCGaming #Deponia\nAd",
+      "length": 125,
       "max": 270,
-      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-16",
-      "deal": "gog-simcity-4-deluxe-edition"
+      "link": "https://saveandplay.com/deals/gog/deponia/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-16",
+      "deal": "gog-deponia"
     },
     "bluesky": {
-      "text": "SimCity 4 Deluxe Edition: -75% at GOG\n$4.99 (was $19.99)\nPrice checked Dec 16. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-16\n\n#PCGaming #GameDeals #VideoGames #Gaming #SimCity4DeluxeEdition\nAd",
-      "length": 218,
+      "text": "Deponia: -90% at GOG\n$0.99 (was $9.99)\nPrice checked Dec 16. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/deponia/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-16\n\n#PCGaming #GameDeals #VideoGames #Gaming #Deponia\nAd",
+      "length": 158,
       "max": 300,
-      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-16",
-      "deal": "gog-simcity-4-deluxe-edition"
+      "link": "https://saveandplay.com/deals/gog/deponia/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-16",
+      "deal": "gog-deponia"
     }
   }
 }
