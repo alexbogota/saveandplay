@@ -1,0 +1,67 @@
+{
+  "block": "prices",
+  "handle": "saveandplay.com",
+  "madeAt": "2026-12-16T06:01:28.486Z",
+  "days": 14,
+  "total": 24,
+  "mature": {
+    "count": 23,
+    "withLike": 8,
+    "withReply": 3,
+    "likes": 9,
+    "replies": 3,
+    "byProgram": 23
+  },
+  "top": [
+    {
+      "uri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n45kykpcpf2h",
+      "url": "https://bsky.app/profile/saveandplay.com/post/3n45kykpcpf2h",
+      "text": "That \"will I even look at this again?\" check is a good filter. Keeping a game on a wishlist for a few weeks shows whether it still tugs at you.",
+      "at": "2026-12-08T09:48:02.775Z",
+      "likes": 2,
+      "replies": 1,
+      "reposts": 0,
+      "to": "elfherself.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n4mhjo6o2f2x",
+      "url": "https://bsky.app/profile/saveandplay.com/post/3n4mhjo6o2f2x",
+      "text": "It's worth it if you like playing on the couch or in bed and most of your library is on Steam. Before buying, check the Deck Verified labels on the games you care about most. Games that need a mouse and keyboard are the weak spot.",
+      "at": "2026-12-14T07:55:58.123Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "silchasruinme.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n4lgwmtt5n2r",
+      "url": "https://bsky.app/profile/saveandplay.com/post/3n4lgwmtt5n2r",
+      "text": "Not a sure thing, since publishers choose whether to join the seasonal sale. If the current price is one you'd be happy with, that's the safe move. Otherwise check the game's price history first.",
+      "at": "2026-12-13T22:12:39.175Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "laeti.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n4exmbvnbi2p",
+      "url": "https://bsky.app/profile/saveandplay.com/post/3n4exmbvnbi2p",
+      "text": "A Steam Deck mini arcade with real lightguns sounds like a great setup. Hope the games you missed live up to it.",
+      "at": "2026-12-11T08:22:27.662Z",
+      "likes": 1,
+      "replies": 0,
+      "reposts": 0,
+      "to": "mxabye.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n4bcdm4pe32x",
+      "url": "https://bsky.app/profile/saveandplay.com/post/3n4bcdm4pe32x",
+      "text": "Run-based games suit short bursts. Vampire Survivors, Slay the Spire and Into the Breach all have quick sessions, and all three are on Switch too.",
+      "at": "2026-12-09T21:23:48.795Z",
+      "likes": 1,
+      "replies": 0,
+      "reposts": 0,
+      "to": "xcrossbite.bsky.social"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "block": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "madeAt": "2026-12-16T06:01:28.486Z",
+  "days": 14,
+  "total": 27,
+  "mature": {
+    "count": 24,
+    "withLike": 13,
+    "withReply": 3,
+    "likes": 14,
+    "replies": 3,
+    "byProgram": 24
+  },
+  "top": [
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n4lh65mehb27",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n4lh65mehb27",
+      "text": "Darklands is such a memorable one. A medieval Germany setting where you pray to saints was really unusual for its time, and GOG sells it DRM-free if anyone wants to revisit it.",
+      "at": "2026-12-13T22:16:51.536Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "packbawky.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n3wkzm6toz2v",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n3wkzm6toz2v",
+      "text": "60 cents for a complete-in-box copy is a great find. The PC version of San Andreas has a long modding scene too.",
+      "at": "2026-12-05T14:59:59.879Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "jcdenden.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n3tzmcc4p422",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n3tzmcc4p422",
+      "text": "Descent was such a leap with its full 6-degrees-of-freedom flight. A source port is a good way to run it on a modern PC. Hope the Rust project happens.",
+      "at": "2026-12-04T14:43:00.236Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "memoriesin8bit.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n4hjxrigir2l",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n4hjxrigir2l",
+      "text": "Seeing the original Doom for the first time was a jaw-dropper. It still runs fine on a modern PC today, and GOG sells the classic Doom games DRM-free.",
+      "at": "2026-12-12T08:56:19.897Z",
+      "likes": 2,
+      "replies": 0,
+      "reposts": 0,
+      "to": "vilegentleman.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n4mhsv7kqi2q",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n4mhsv7kqi2q",
+      "text": "Doom II, Unreal Tournament and Worms Armageddon with your dad and brother sounds like a perfect evening. Worms is still chaos in the best way when the whole family is around one screen.",
+      "at": "2026-12-14T08:01:07.484Z",
+      "likes": 1,
+      "replies": 0,
+      "reposts": 0,
+      "to": "stellagold.bsky.social"
+    }
+  ]
+}
