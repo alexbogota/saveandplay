@@ -102,11 +102,11 @@ async function approvedRoot({ both = false } = {}) {
 }
 
 // ---- settings and rules ----------------------------------------------------------------------------------------------
-test('settings: Mastodon is switched off in the repository until the token is set; the blocks of the one account are checked', () => {
-  const off = mastodonAccounts();
-  assert.deepEqual(off.map((a) => a.id).sort(), ['prices', 'prices-kinguin']);
-  for (const a of off) { assert.equal(a.settings.enabled, false, a.id); assert.equal(a.handle, 'saveandplay@mastodon.social'); assert.equal(a.settings.tokenEnv, 'MASTODON_ACCESS_TOKEN'); }
-  const on = off.map((a) => ({ ...a, settings: { ...a.settings, enabled: true } }));
+test('settings: Mastodon is switched on for the one account (16 Dec 2026: token on GitHub, check green); its blocks are checked', () => {
+  const accs = mastodonAccounts();
+  assert.deepEqual(accs.map((a) => a.id).sort(), ['prices', 'prices-kinguin']);
+  for (const a of accs) { assert.equal(a.settings.enabled, true, a.id); assert.equal(a.handle, 'saveandplay@mastodon.social'); assert.equal(a.settings.tokenEnv, 'MASTODON_ACCESS_TOKEN'); }
+  const on = accs;
   for (const a of on) assert.deepEqual(mastodonSettingsProblems(a), [], a.id);
   assert.match(mastodonSettingsProblems({ ...on[0], settings: { ...on[0].settings, tokenEnv: null } }).join(), /tokenEnv is missing/);
   assert.match(mastodonSettingsProblems({ ...on[0], acct: '' }).join(), /acct is missing/);
