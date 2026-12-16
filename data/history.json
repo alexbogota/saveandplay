@@ -5332,5 +5332,19 @@
       "price": 1.49,
       "was": 9.99
     }
+  ],
+  "gog-grim-fandango-remastered": [
+    {
+      "date": "2026-12-16",
+      "price": 3.75,
+      "was": 14.99
+    }
+  ],
+  "gog-day-of-the-tentacle-remastered": [
+    {
+      "date": "2026-12-16",
+      "price": 3.75,
+      "was": 14.99
+    }
   ]
 }

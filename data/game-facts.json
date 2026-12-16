@@ -476,5 +476,59 @@
   ],
   "mature": false,
   "at": "2026-12-16"
+ },
+ "gog-grim-fandango-remastered": {
+  "source": "gog",
+  "year": 2015,
+  "genres": [
+   "Adventure",
+   "Point-and-click",
+   "Detective-mystery"
+  ],
+  "tags": [
+   "Adventure",
+   "Story Rich",
+   "Atmospheric",
+   "Puzzle",
+   "Classic",
+   "Great Soundtrack",
+   "Funny",
+   "Third Person",
+   "Point&Click",
+   "Difficult",
+   "Investigation",
+   "Detective-mystery",
+   "Noir",
+   "Remake"
+  ],
+  "mature": false,
+  "at": "2026-12-16"
+ },
+ "gog-day-of-the-tentacle-remastered": {
+  "source": "gog",
+  "year": 2016,
+  "genres": [
+   "Sci-fi",
+   "Adventure",
+   "Point-and-click"
+  ],
+  "tags": [
+   "Adventure",
+   "Story Rich",
+   "2D",
+   "Sci-fi",
+   "Puzzle",
+   "Classic",
+   "Science",
+   "Pixel Graphics",
+   "Great Soundtrack",
+   "Funny",
+   "Point&Click",
+   "Family Friendly",
+   "Cartoony",
+   "Remake"
+  ],
+  "mature": false,
+  "at": "2026-12-16"
  }
 }
