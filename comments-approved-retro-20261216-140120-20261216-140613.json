@@ -1,0 +1,27 @@
+{
+  "account": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-retro-20261216-140120.json",
+  "approvedAt": "2026-12-16T14:06:13.328Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:36zap7j3px53i4ui35rk2rso/app.bsky.feed.post/3n4rskcp6322f",
+      "url": "https://bsky.app/profile/spacedog500.bsky.social/post/3n4rskcp6322f",
+      "author": "spacedog500.bsky.social",
+      "context": "I don't think you can do that with the Steam version, right? Burn the game files on a CD/DVD and install it on an old Windows PC, I mean.",
+      "text": "Right, Steam games generally need the Steam client, so burning them to a disc for an old PC doesn't really work. DRM-free installers like the ones GOG sells are the usual way to do that.",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:oskbpdo3v2vtxfa6xaizcotr/app.bsky.feed.post/3n4r7lxmsys2m",
+      "url": "https://bsky.app/profile/onejutsu.bsky.social/post/3n4r7lxmsys2m",
+      "author": "onejutsu.bsky.social",
+      "context": "The new Salt video just wrecked my heart, bro. I'm old...I remember my first Gateway computer back in the early 2000s, and my first PC game was KOTOR 2, and then Jade Empire (that I bought from my own pocket fresh out of high school working at Subway lol). I feel those same vibes here...",
+      "text": "KOTOR 2 and Jade Empire is a pretty great pair for a first PC. Buying Jade Empire with your own Subway money makes it an even better memory.",
+      "edited": false
+    }
+  ]
+}

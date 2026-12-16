@@ -1,0 +1,36 @@
+{
+  "account": "prices",
+  "handle": "saveandplay.com",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-prices-20261216-140120.json",
+  "approvedAt": "2026-12-16T14:06:13.042Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:txevokwfocn2md7iy2dxpztb/app.bsky.feed.post/3n4qo4r4dm22z",
+      "url": "https://bsky.app/profile/riolu.gay/post/3n4qo4r4dm22z",
+      "author": "riolu.gay",
+      "context": "what’s with the suspiciously cheap “steam altergift” listings on keysites ? they seem especially common for games that never go on sale and haven’t had inexpensive keys available in years ? it rly feels like these are revocations waiting to happen lmao\nimage, no description",
+      "text": "Good instinct. A price far below anything the game has ever had is worth being suspicious about, since you're buying from a third-party seller instead of the store and it's harder to get help if something goes wrong.",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:4hjetjo2zyq2bjnx3rwtkdtw/app.bsky.feed.post/3n4qs5fmnbc2n",
+      "url": "https://bsky.app/profile/degni.bsky.social/post/3n4qs5fmnbc2n",
+      "author": "degni.bsky.social",
+      "context": "My historical low alerts are set for the Winter sale this Thursday. I set them based on their previous historical lows, either Steam, official key seller or grey market that I can trust (VERY FEW) Wanna bet none of them will be discounted enough? lmfao but I plan to get ~~at least~~ 1 or 2!\n2 images, no description",
+      "text": "Setting alerts from past lows is a smart way to do it. If a game only matches its old low, that's still a fair price, so you don't have to hold out for a new record.",
+      "edited": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:2emrvakd33o7q4ytiwlpzz2a/app.bsky.feed.post/3n4rhubmles22",
+      "url": "https://bsky.app/profile/astronoluke.bsky.social/post/3n4rhubmles22",
+      "author": "astronoluke.bsky.social",
+      "context": "Steam recap? *laughs and cries in being busy with work and uni* But hey, my backlog grew once more!",
+      "text": "A growing backlog during a busy year is practically tradition. Hope the holidays give you a little time to chip away at it.",
+      "edited": false
+    }
+  ]
+}
