@@ -51,6 +51,18 @@
     "subid": "site",
     "priceRegion": "US"
   },
+  "free": {
+    "about": "Бесплатные раздачи (решение 16 декабря 2026, docs/free-games.md): scripts/free-games.mjs раз в день пишет data/free-games.json, сайт показывает /free/, посты делает scripts/lib/free-posts.mjs. Источник GamerPower (условия: бесплатно, и для коммерции тоже, со ссылкой на GamerPower.com там, где показаны данные; не больше 10 запросов в секунду). stores = только эти магазины: ссылка раздачи должна вести на страницу игры (page) в этом магазине; остальное (Alienware Arena, IndieGala, Stove, itch.io) не берём. keepEndedDays = сколько дней держать страницу закончившейся раздачи (на неё ведут старые посты). pauseMs = пауза между запросами.",
+    "enabled": true,
+    "source": "https://www.gamerpower.com/api/giveaways?platform=pc&type=game&sort-by=date",
+    "stores": {
+      "store.epicgames.com": { "name": "Epic Games Store", "page": "/p/" },
+      "store.steampowered.com": { "name": "Steam", "page": "/app/" },
+      "www.gog.com": { "name": "GOG", "page": "/game/" }
+    },
+    "keepEndedDays": 30,
+    "pauseMs": 300
+  },
   "steam": {
     "minReviews": 500,
     "minPositive": 80,

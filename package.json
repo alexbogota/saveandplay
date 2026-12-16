@@ -60,6 +60,8 @@
     "mastodonposts:test": "node --test scripts/test-post-mastodon.mjs",
     "morning:test": "node --test scripts/test-morning.mjs",
     "health": "node scripts/health.mjs",
+    "free": "node scripts/free-games.mjs",
+    "free:test": "node --test scripts/test-free.mjs",
     "health:test": "node --test scripts/test-health.mjs"
   },
   "dependencies": {
