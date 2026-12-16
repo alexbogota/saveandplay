@@ -18,6 +18,7 @@
 | Steam не отвечает | больше половины (`steamMaxNoAnswerShare`) из не меньше 5 проверок (`steamMinChecked`) | `data/deals-health.json` (`steam`) |
 | Файл Kinguin старый | `maxKinguinAgeHours` (48 ч) | сам файл в `saveandplay-feeds` (если не открылся, запись последнего обновления цен) |
 | В файле Kinguin 0 игр | 0 | то же |
+| Список бесплатных раздач давно не читался | `maxFreeAgeHours` (48 ч) | `checkedAt` в `data/free-games.json` (пишется после каждого удачного чтения, `docs/free-games.md`) |
 | Одна игра чаще раза за 7 дней | `maxSameGame` (1) за `repeatDays` (7) на одном хэндле | отправленные посты (`posts-sent-*.json`) |
 | Аккаунт молчит | нет поста со скидкой дольше `silentDays` (4) дней (у Kinguin, который постит через день, 5) | то же |
 

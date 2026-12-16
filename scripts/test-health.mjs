@@ -119,6 +119,13 @@ test('silence: an account with no deal post for too long; cadence; no history; e
   assert.equal(silenceAlerts({ now: NOW, sent: coop, accounts, settings: HEALTH_DEFAULTS }).length, 1);
 });
 
+test('the giveaways: never read, or not read for more than 48 h (the reader broke quietly); switched off = not checked', () => {
+  assert.deepEqual(healthy({ free: { enabled: true, checkedAt: iso(NOW - 30 * H) } }), []);
+  assert.deepEqual(healthy({ free: { enabled: true, checkedAt: iso(NOW - 3 * D) } }), ['Список бесплатных раздач не обновлялся 3 дня (последний раз 13 дек): новые раздачи не попадут на сайт и в посты.']);
+  assert.match(healthy({ free: { enabled: true, checkedAt: null } })[0], /ещё ни разу не прочитан/);
+  assert.deepEqual(healthy({ free: { enabled: false, checkedAt: null } }), []);
+});
+
 test('no sent posts loaded: repeats and silence are not checked (the rest is)', () => {
   assert.deepEqual(healthAlerts({ now: NOW, deals: deals(12), report: fresh, kinguin: kOk, sent: null, accounts, settings: {} }), []);
 });

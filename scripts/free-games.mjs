@@ -8,7 +8,8 @@
 // Settings: "free" in data/deals-rules.json (enabled, source, stores, keepEndedDays, pauseMs).
 // For tests: FREE_SOURCE_FILE (the API answer from a file), FREE_LOCATIONS_FILE ({ "<id>": "<where the link leads>" } instead of asking),
 // FREE_FILE (instead of data/free-games.json), RULES_FILE, FREE_NOW (a fixed time), REPORT_DIR.
-// Exit code: 0 written (or nothing to change), 1 the API did not answer or the answer is not a list: the old file stays.
+// Exit code: 0 written, 1 the API did not answer or the answer is not a list: the old file stays (its checkedAt gets old, and the
+// morning alarm says so after 48 h: "maxFreeAgeHours" in data/health.json).
 
 import { readFileSync, writeFileSync, mkdirSync, appendFileSync } from 'node:fs';
 import { resolve } from 'node:path';
@@ -78,9 +79,7 @@ export async function main(argv = process.argv.slice(2)) {
   writeFileSync(resolve(reportDir, 'free-games.md'), md + '\n');
   if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, md + '\n');
   if (dry) return 0;
-  // the time alone never makes a new commit: the file is written only when a giveaway or its state changed
-  const same = JSON.stringify({ ...old, updatedAt: null }) === JSON.stringify({ ...file, updatedAt: null });
-  if (same) { console.log('Nothing changed in the giveaways.'); return 0; }
+  // written after every good read, even when no giveaway changed: checkedAt tells the morning alarm (scripts/health.mjs) that the reader works
   writeFileSync(fileName, JSON.stringify(file, null, 2) + '\n');
   console.log(`Written: ${fileName}`);
   return 0;

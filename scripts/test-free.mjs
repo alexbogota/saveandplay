@@ -81,7 +81,7 @@ test('merge: new, still running, ended (kept with its page), dropped after keepE
   assert.match(freeReport({ report: first.report, dry: false }), /Идут сейчас: 3\.[\s\S]*Не взяты \(ведут не на страницу игры в официальном магазине\): na\.alienwarearena\.com 1/);
 });
 
-test('the command: reads the list, asks only new links, writes the file; the same answer again changes nothing', () => {
+test('the command: reads the list, asks only new links, writes the file with the time of the read; a failed read keeps the old file', () => {
   const dir = mkdtempSync(join(tmpdir(), 'free-test-'));
   const rules = { free: { ...FREE_DEFAULTS, enabled: true } };
   writeFileSync(join(dir, 'rules.json'), JSON.stringify(rules));
@@ -94,13 +94,17 @@ test('the command: reads the list, asks only new links, writes the file; the sam
   const f = JSON.parse(readFileSync(join(dir, 'free.json'), 'utf8'));
   assert.deepEqual(f.games.map((g) => g.title), ['Alpha']);
   assert.match(readFileSync(join(dir, 'free-games.md'), 'utf8'), /Идут сейчас: 1/);
+  assert.equal(f.checkedAt, new Date(NOW).toISOString());
   r = run({ FREE_NOW: new Date(NOW + 3600e3).toISOString() });
-  assert.match(r.stdout, /Nothing changed in the giveaways/);
+  const f2 = JSON.parse(readFileSync(join(dir, 'free.json'), 'utf8'));
+  assert.equal(f2.checkedAt, new Date(NOW + 3600e3).toISOString(), 'every good read is written: the alarm sees that the reader works');
+  assert.deepEqual(f2.games, f.games);
   // the API does not answer: the old file stays, exit code 1
   writeFileSync(join(dir, 'api.json'), '{"status":0}');
-  r = run();
+  r = run({ FREE_NOW: new Date(NOW + 7200e3).toISOString() });
   assert.equal(r.status, 1);
   assert.match(r.stdout, /left as it was/);
+  assert.equal(JSON.parse(readFileSync(join(dir, 'free.json'), 'utf8')).checkedAt, new Date(NOW + 3600e3).toISOString(), 'a failed read changes nothing');
   // switched off
   writeFileSync(join(dir, 'rules.json'), JSON.stringify({ free: { enabled: false } }));
   assert.match(run().stdout, /Free games are off/);

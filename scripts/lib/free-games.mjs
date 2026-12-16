@@ -124,7 +124,7 @@ export function mergeFree({ old, items, locations, now, settings }) {
   return {
     file: {
       _doc: 'Written by scripts/free-games.mjs (workflow «Update deals»), never by hand. Giveaways of the official stores only, from GamerPower (attribution with a link on every page that shows them). docs/free-games.md',
-      updatedAt: nowIso,
+      checkedAt: nowIso, // the time of the last good read (the morning alarm looks at it)
       source: 'https://www.gamerpower.com',
       games,
       notStore: seen,

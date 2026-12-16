@@ -3,6 +3,7 @@
   "minDeals": 8,
   "maxUpdateAgeHours": 48,
   "maxKinguinAgeHours": 48,
+  "maxFreeAgeHours": 48,
   "steamMinChecked": 5,
   "steamMaxNoAnswerShare": 0.5,
   "repeatDays": 7,

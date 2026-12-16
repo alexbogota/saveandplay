@@ -18,7 +18,7 @@ export interface FreeGame {
 }
 
 export const freeGames = (data.games ?? []) as FreeGame[];
-export const freeUpdatedAt: string | undefined = data.updatedAt;
+export const freeCheckedAt: string | undefined = data.checkedAt;
 export const freePath = (g: { slug: string }) => `/free/${g.slug}/`;
 
 // The site is built after each daily update, so "running" is decided at build time; the page also checks the day in the browser.
