@@ -1,0 +1,67 @@
+{
+  "block": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "madeAt": "2026-12-16T21:16:43.102Z",
+  "days": 14,
+  "total": 27,
+  "mature": {
+    "count": 25,
+    "withLike": 15,
+    "withReply": 4,
+    "likes": 17,
+    "replies": 4,
+    "byProgram": 25
+  },
+  "top": [
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n4prsyr4572z",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n4prsyr4572z",
+      "text": "If Die Hard counts as a Christmas movie, it's only fair that its games get to be Christmas games too. Spotting seasonal details in old DOS games is half the fun.",
+      "at": "2026-12-15T15:38:07.687Z",
+      "likes": 2,
+      "replies": 1,
+      "reposts": 0,
+      "to": "retrofreakreviews.com"
+    },
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n4lh65mehb27",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n4lh65mehb27",
+      "text": "Darklands is such a memorable one. A medieval Germany setting where you pray to saints was really unusual for its time, and GOG sells it DRM-free if anyone wants to revisit it.",
+      "at": "2026-12-13T22:16:51.536Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "packbawky.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n3wkzm6toz2v",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n3wkzm6toz2v",
+      "text": "60 cents for a complete-in-box copy is a great find. The PC version of San Andreas has a long modding scene too.",
+      "at": "2026-12-05T14:59:59.879Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "jcdenden.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n3tzmcc4p422",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n3tzmcc4p422",
+      "text": "Descent was such a leap with its full 6-degrees-of-freedom flight. A source port is a good way to run it on a modern PC. Hope the Rust project happens.",
+      "at": "2026-12-04T14:43:00.236Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "memoriesin8bit.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n4hjxrigir2l",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n4hjxrigir2l",
+      "text": "Seeing the original Doom for the first time was a jaw-dropper. It still runs fine on a modern PC today, and GOG sells the classic Doom games DRM-free.",
+      "at": "2026-12-12T08:56:19.897Z",
+      "likes": 2,
+      "replies": 0,
+      "reposts": 0,
+      "to": "vilegentleman.bsky.social"
+    }
+  ]
+}
