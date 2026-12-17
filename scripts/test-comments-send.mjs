@@ -10,7 +10,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { commentAccounts, file } from './lib/comments.mjs';
-import { sendSettings, sendProblems, replyProblems, graphemes, similarity, linkFacets, gapMs, stampOf, pendingItems, itemKey } from './lib/comments-send.mjs';
+import { sendSettings, sendProblems, replyProblems, graphemes, similarity, linkFacets, gapMs, stampOf, pendingItems, itemKey, kindOf, sentWithin, earlierTexts } from './lib/comments-send.mjs';
 import { fullAcct, withMention } from './lib/mastodon-posts.mjs';
 
 const PASSWORD = 'test-password-not-real';
@@ -614,10 +614,11 @@ function mkStatus(o = {}) {
   const [user, host] = acct.split('@');
   return {
     id,
-    account: { id: `a${mseq}`, acct, url: host ? `https://${host}/@${user}` : `https://mastodon.social/@${user}` },
+    account: { id: `a${mseq}`, acct, url: host ? `https://${host}/@${user}` : `https://mastodon.social/@${user}`, bot: o.bot ?? false, note: o.note ?? '' },
     content: `<p>${o.text ?? `Should I buy game number ${mseq} on Steam now or wait for a sale?`}</p>`,
     created_at: new Date(Date.now() - (o.ageH ?? 3) * 36e5).toISOString(),
     visibility: o.visibility ?? 'public',
+    sensitive: o.sensitive ?? false,
     spoiler_text: o.spoiler ?? '',
     in_reply_to_id: null,
   };
@@ -633,8 +634,20 @@ function mApproved(root, items, { agoMin = 1, stamp = '20261216-100000' } = {}) 
 // One of our own statuses: a reply to the status `to` of someone else, `agoH` hours ago (by hand).
 const myReply = (to, agoH = 1) => { const id = `9${++mseq}`; return { id, created_at: new Date(Date.now() - agoH * 36e5).toISOString(), in_reply_to_id: to.id, in_reply_to_account_id: to.account.id, mentions: [{ id: to.account.id, acct: to.account.acct, url: to.account.url }], url: `https://mastodon.social/@saveandplay/${id}` }; };
 
-function fakeMastodon({ statuses = [], replied = [], mine = [], acct = 'saveandplay' } = {}) {
+// Boosts (17 Dec 2026): an approved boost of the post `st`, and one of our own boosts in our feed, `agoH` hours ago (by hand or by the program).
+const bItem = (n, st) => ({ n, kind: 'boost', uri: mUrl(st), url: mUrl(st), author: fullAcct(st.account.acct, st.account.url, 'mastodon.social'), context: st.content.replace(/<[^>]+>/g, '') });
+function bApproved(root, items, { agoMin = 1, stamp = '20261217-100000' } = {}) {
+  const at = Date.now() - agoMin * 60000;
+  const name = `comments-approved-mastodon-boosts-${stamp}-${stampOf(at)}.json`;
+  put(root, name, { account: 'mastodon-boosts', handle: 'saveandplay@mastodon.social', platform: 'mastodon', kind: 'boost', drafts: `comments-drafts-mastodon-boosts-${stamp}.json`, approvedAt: new Date(at).toISOString(), items });
+  return name;
+}
+const myBoost = (st, agoH = 1) => ({ id: `9${++mseq}`, created_at: new Date(Date.now() - agoH * 36e5).toISOString(), in_reply_to_id: null, reblog: { id: st.id, account: st.account, url: mUrl(st) } });
+
+function fakeMastodon({ statuses = [], replied = [], mine = [], boosted = [], acct = 'saveandplay' } = {}) {
   const created = [];
+  const reblogs = [];
+  const done = new Set(boosted);
   const byId = new Map(statuses.map((st) => [st.id, st]));
   const server = createServer((req, res) => {
     const url = new URL(req.url, 'http://x');
@@ -649,7 +662,14 @@ function fakeMastodon({ statuses = [], replied = [], mine = [], acct = 'saveandp
       let m = p.match(/^\/api\/v1\/statuses\/(\d+)\/context$/);
       if (m) return byId.has(m[1]) ? send(200, { ancestors: [], descendants: replied.includes(m[1]) ? [{ id: '77', account: { id: '42' }, in_reply_to_id: m[1] }] : [] }) : send(404, { error: 'Record not found' });
       m = p.match(/^\/api\/v1\/statuses\/(\d+)$/);
-      if (m && req.method === 'GET') return byId.has(m[1]) ? send(200, byId.get(m[1])) : send(404, { error: 'Record not found' });
+      if (m && req.method === 'GET') return byId.has(m[1]) ? send(200, { ...byId.get(m[1]), reblogged: done.has(m[1]) }) : send(404, { error: 'Record not found' });
+      m = p.match(/^\/api\/v1\/statuses\/(\d+)\/reblog$/);
+      if (m && req.method === 'POST') {
+        if (!byId.has(m[1])) return send(404, { error: 'Record not found' });
+        reblogs.push({ id: m[1], ...JSON.parse(body || '{}') });
+        done.add(m[1]);
+        return send(200, { id: String(700 + reblogs.length), reblog: { ...byId.get(m[1]), url: mUrl(byId.get(m[1])), reblogged: true } });
+      }
       if (p === '/api/v1/statuses' && req.method === 'POST') {
         created.push({ ...JSON.parse(body), idem: req.headers['idempotency-key'] });
         return send(200, { id: String(500 + created.length), url: `https://mastodon.social/@${acct}/${500 + created.length}` });
@@ -657,7 +677,7 @@ function fakeMastodon({ statuses = [], replied = [], mine = [], acct = 'saveandp
       return send(404, { error: 'NotFound' });
     });
   });
-  return { server, created, base: () => `http://127.0.0.1:${server.address().port}` };
+  return { server, created, reblogs, base: () => `http://127.0.0.1:${server.address().port}` };
 }
 const mEnv = (base, extra = {}) => ({ MASTODON_API_BASE: base, MASTODON_ACCESS_TOKEN: MTOKEN, REPO_PRIVATE: 'false', ...extra });
 
@@ -793,6 +813,208 @@ test('Mastodon sender: no token, a token of another account, a dry run: nothing 
     assert.equal(r.code, 1);
     assert.match(r.out, /the token belongs to @someoneelse, not @saveandplay/);
     assert.equal(fake.created.length, 0);
+  });
+});
+
+// ---- Mastodon boosts (17 Dec 2026): the owner approves posts to boost; the program shares them as they are, at most 3 a day ------------
+test('settings: the boost block sends with the Mastodon token, at most 3 a day, one boost per author in a week', () => {
+  const b = commentAccounts('mastodon-boosts')[0].account;
+  const s = sendSettings(b);
+  assert.equal(b.mode, 'boost');
+  assert.equal(s.enabled, true);
+  assert.equal(s.platform, 'mastodon');
+  assert.equal(s.tokenEnv, 'MASTODON_ACCESS_TOKEN');
+  assert.equal(s.passwordEnv, null);
+  assert.equal(s.dailyLimit, 3, 'the owner: "не больше 3ех в день" to begin with');
+  assert.equal(s.maxPerRun, 3);
+  assert.equal(s.perAuthorHours, 168, 'one boost per author in 7 days');
+  assert.equal(b.handle, commentAccounts('mastodon-prices')[0].account.handle, 'the same account as the replies');
+  assert.deepEqual(sendProblems(b), []);
+  assert.match(sendProblems({ ...main, mode: 'boost' }).join(' '), /boosts \(mode "boost"\) work only for Mastodon/);
+});
+
+test('boosts: a reply and a boost of the same post are two items with their own limits; «стоп» of the boosts stops only the boosts', () => {
+  const h = 'saveandplay@mastodon.social';
+  const uri = mUrl(mkStatus());
+  const at = new Date(Date.now() - 6e4).toISOString();
+  const approved = [
+    { name: 'comments-approved-mastodon-prices-1.json', data: { account: 'mastodon-prices', handle: h, approvedAt: at, items: [{ n: 1, uri, text: T[0] }] } },
+    { name: 'comments-approved-mastodon-boosts-1.json', data: { account: 'mastodon-boosts', handle: h, kind: 'boost', approvedAt: at, items: [{ n: 1, kind: 'boost', uri }] } },
+  ];
+  assert.equal(itemKey(h, uri, 'boost'), `${itemKey(h, uri)}|boost`);
+  let p = pendingItems({ approved, sent: [], cancels: [] });
+  assert.deepEqual(p.map(kindOf).sort(), ['boost', 'reply']);
+  const sentBoost = { handle: h, uri, kind: 'boost', status: 'sent', at, author: 'x@y.example' };
+  const sentReply = { handle: h, uri, status: 'sent', at, author: 'x@y.example', text: T[0] };
+  assert.deepEqual(pendingItems({ approved, sent: [sentBoost], cancels: [] }).map(kindOf), ['reply'], 'a boost that went does not make the reply done');
+  assert.deepEqual(pendingItems({ approved, sent: [sentReply], cancels: [] }).map(kindOf), ['boost'], 'and the other way round (a report without "kind" is a reply)');
+  const now = Date.now();
+  assert.deepEqual(sentWithin([sentBoost, sentReply], h, 24, now), [sentReply], 'the replies count only replies');
+  assert.deepEqual(sentWithin([sentBoost, sentReply], h, 24, now, 'boost'), [sentBoost], 'the boosts count only boosts');
+  assert.deepEqual(earlierTexts({ approved, sent: [sentBoost], handle: h, now }).map((x) => x.text), [T[0]], 'a boost has no text of ours');
+  const later = new Date().toISOString();
+  p = pendingItems({ approved, sent: [], cancels: [{ name: 'c', data: { handle: h, kind: 'boost', at: later, all: true } }] });
+  assert.deepEqual(Object.fromEntries(p.map((x) => [kindOf(x), x.cancelled])), { reply: false, boost: true }, '«стоп репосты» stops only the boosts');
+  p = pendingItems({ approved, sent: [], cancels: [{ name: 'c', data: { handle: h, at: later, all: true } }] });
+  assert.deepEqual(Object.fromEntries(p.map((x) => [kindOf(x), x.cancelled])), { reply: true, boost: true }, '«стоп» of the replies stops everything still waiting');
+});
+
+test('boosts: drafts are posts without text, at most 3, one per author; «ок» approves them, a changed text is refused', async () => {
+  const root = tempRoot();
+  const sts = [mkStatus({ acct: 'dev@indie.example' }), mkStatus(), mkStatus(), mkStatus(), mkStatus({ acct: 'dev@indie.example' })];
+  const cand = (st) => ({ uri: mUrl(st), url: mUrl(st), handle: fullAcct(st.account.acct, st.account.url, 'mastodon.social'), name: '', text: st.content.replace(/<[^>]+>/g, ''), createdAt: st.created_at, likes: 2, replies: 0, boosts: 1, followers: 300, group: 'sales', deal: true, media: null });
+  put(root, 'comments-mastodon-boosts.json', { madeAt: new Date().toISOString(), normal: sts.map(cand), heated: [] });
+  const input = (list) => { const f = join(root, `in-${++seq}.json`); writeFileSync(f, JSON.stringify(list)); return f; };
+  let r = await drafts(root, ['new', '--account', 'mastodon-boosts', '--stamp', '20261217-090000', '--in', input([{ post: mUrl(sts[0]), text: 'Nice find!' }, ...sts.slice(1).map((st) => ({ post: mUrl(st) }))])]);
+  assert.equal(r.code, 1, r.out);
+  assert.match(r.out, /1: a boost has no text: leave "text" out/);
+  assert.match(r.out, /5: a second boost for @dev@indie\.example in this batch: one boost per person/);
+  assert.match(r.out, /5 boosts: at most 3 a day, keep the best 3/);
+  assert.deepEqual(files(root, 'comments-drafts-'), [], 'nothing saved');
+  r = await drafts(root, ['new', '--account', 'mastodon-boosts', '--stamp', '20261217-090001', '--in', input(sts.slice(0, 3).map((st) => ({ post: mUrl(st) })))]);
+  assert.equal(r.code, 0, r.out);
+  assert.match(r.out, /BOOSTS of mastodon-boosts \(@saveandplay@mastodon\.social\): 3, saved as drafts\/comments-drafts-mastodon-boosts-20261217-090001\.json/);
+  assert.match(r.out, /1\. @dev@indie\.example · https:\/\/mastodon\.social\/@dev@indie\.example\/\d+\n {3}Post: .+\n {3}Boost: shared as it is, no text of ours/);
+  assert.match(r.out, /Daily limit of boosts of @saveandplay@mastodon\.social: 3 in 24 h\. Boosted by the program in the last 24 h: 0, approved and waiting: 0\. Room now: 3\./);
+  const d = read(root, 'comments-drafts-mastodon-boosts-20261217-090001.json');
+  assert.equal(d.kind, 'boost');
+  assert.equal(d.platform, 'mastodon');
+  assert.ok(d.items.every((x) => x.kind === 'boost' && !('text' in x)), 'no text of ours');
+  r = await drafts(root, ['approve', '--account', 'mastodon-boosts', '--ok', 'all', '--edit', '1', 'Nice find!']);
+  assert.equal(r.code, 1, r.out);
+  assert.match(r.out, /a boost has no text to change/);
+  assert.deepEqual(files(root, 'comments-approved-'), []);
+  r = await drafts(root, ['approve', '--account', 'mastodon-boosts', '--ok', '1,3']);
+  assert.equal(r.code, 0, r.out);
+  assert.match(r.out, /APPROVED 2 of 3 \(mastodon-boosts, @saveandplay@mastodon\.social\): 1, 3/);
+  assert.match(r.out, /how many boosts go/);
+  assert.match(r.out, /gh workflow run "Send comments"/);
+  const [name] = files(root, 'comments-approved-mastodon-boosts-');
+  const ap = read(root, name);
+  assert.equal(ap.kind, 'boost');
+  assert.deepEqual(ap.items.map((x) => [x.n, x.kind, x.uri]), [[1, 'boost', mUrl(sts[0])], [3, 'boost', mUrl(sts[2])]]);
+  // the room counts the approved boosts that wait; a post approved already is not drafted again
+  r = await drafts(root, ['new', '--account', 'mastodon-boosts', '--stamp', '20261217-090002', '--in', input([{ post: mUrl(sts[1]) }, { post: mUrl(sts[3]) }])]);
+  assert.equal(r.code, 0, r.out);
+  assert.match(r.out, /approved and waiting: 2\. Room now: 1\./);
+  assert.match(r.out, /Only 1 more fit today/);
+  r = await drafts(root, ['new', '--account', 'mastodon-boosts', '--stamp', '20261217-090003', '--in', input([{ post: mUrl(sts[0]) }])]);
+  assert.equal(r.code, 1, r.out);
+  assert.match(r.out, /1: this post was already boosted or approved/);
+});
+
+test('Mastodon sender: boosts exactly the approved posts, as they are, and skips what must not be boosted', async () => {
+  const root = tempRoot();
+  const ok = mkStatus({ acct: 'dev@indie.example' });
+  const local = mkStatus({ acct: 'studio' });
+  const already = mkStatus();
+  const spoiler = mkStatus({ spoiler: 'Flashing lights' });
+  const sensitive = mkStatus({ sensitive: true });
+  const unlisted = mkStatus({ visibility: 'unlisted' });
+  const bot = mkStatus({ bot: true });
+  const noBots = mkStatus({ note: '<p>Indie dev. <b>No bots</b> please.</p>' });
+  const deleted = mkStatus();
+  const old = mkStatus({ ageH: 60 });
+  const fake = fakeMastodon({ statuses: [ok, local, already, spoiler, sensitive, unlisted, bot, noBots, old], boosted: [already.id] });
+  const summaryFile = join(root, 'summary.md');
+  bApproved(root, [ok, local, already, spoiler, sensitive, unlisted, bot, noBots, deleted, old].map((st, i) => bItem(i + 1, st)));
+  await withServer(fake, async (base) => {
+    const r = await run('comments-send.mjs', root, { env: mEnv(base, { GITHUB_STEP_SUMMARY: summaryFile }) });
+    assert.equal(r.code, 0, r.out);
+    assert.ok(!r.out.includes(MTOKEN), 'the token is never printed');
+    assert.match(r.out, /10 approved replies \(10 of them boosts\) waiting/);
+    assert.deepEqual(fake.reblogs, [{ id: ok.id, visibility: 'public' }, { id: local.id, visibility: 'public' }], 'only the approved posts, as public boosts');
+    assert.equal(fake.created.length, 0, 'a boost writes no status of ours');
+    const [name] = files(root, 'comments-sent-');
+    const es = read(root, name).entries;
+    assert.deepEqual(Object.fromEntries(es.map((e) => [e.n, `${e.status}: ${e.reason}`])), {
+      1: 'sent: sent',
+      2: 'sent: sent',
+      3: 'skipped: we already boosted this post',
+      4: 'skipped: the post has a content warning now',
+      5: 'skipped: the post has a content warning now',
+      6: 'skipped: the post is not public (only public posts are boosted)',
+      7: 'skipped: the author is a bot account',
+      8: 'skipped: the profile of the author says no bots or promo',
+      9: 'skipped: the post is deleted or hidden',
+      10: 'skipped: the post is older than 48 h',
+    });
+    assert.ok(es.every((e) => e.kind === 'boost' && e.handle === 'saveandplay@mastodon.social'));
+    assert.equal(es[0].boostId, '701');
+    assert.equal(es[0].replyUrl, mUrl(ok), 'the report links the post we boosted');
+    const sum = readFileSync(summaryFile, 'utf8');
+    assert.match(sum, /Отправлено 2, пропущено 8/);
+    assert.match(sum, /✅ \[продвинут\]\(https:\/\/mastodon\.social\/@dev@indie\.example\/\d+\) \| 🔁 репост, без текста/);
+    assert.match(sum, /мы уже продвигали этот пост/);
+    assert.match(sum, /в профиле автора просьба: без ботов и рекламы/);
+  });
+});
+
+test('Mastodon sender: at most 3 boosts in 24 h (boosts by hand count, replies do not), one boost per author in 7 days; replies go on', async () => {
+  const root = tempRoot();
+  const h = 'saveandplay@mastodon.social';
+  const pat = mkStatus({ acct: 'pat@games.example' });
+  const patBefore = mkStatus({ acct: 'pat@games.example' });
+  const byProgram = mkStatus();
+  const sts = [mkStatus(), mkStatus(), mkStatus()];
+  // our feed: a boost by hand 2 h ago, the boost the program made 3 h ago, a boost of pat 5 days ago, and 4 replies today
+  const mine = [myBoost(mkStatus(), 2), myBoost(byProgram, 3), myBoost(patBefore, 120), ...Array.from({ length: 4 }, () => myReply(mkStatus(), 1))];
+  put(root, 'comments-sent-20261216-000000.json', { madeAt: new Date().toISOString(), entries: [
+    { block: 'mastodon-boosts', handle: h, kind: 'boost', n: 1, uri: mUrl(byProgram), url: mUrl(byProgram), author: fullAcct(byProgram.account.acct, byProgram.account.url, 'mastodon.social'), status: 'sent', reason: 'sent', at: new Date(Date.now() - 3 * 36e5).toISOString() },
+    { block: 'mastodon-prices', handle: h, n: 1, uri: mUrl(mkStatus()), author: 'someone@else.example', text: T[5], status: 'sent', reason: 'sent', at: new Date(Date.now() - 36e5).toISOString() },
+  ] });
+  mApproved(root, [mItem(1, pat, T[0])], { agoMin: 2 });
+  bApproved(root, [bItem(1, pat), bItem(2, sts[0]), bItem(3, sts[1]), bItem(4, sts[2])]);
+  const fake = fakeMastodon({ statuses: [pat, ...sts], mine });
+  await withServer(fake, async (base) => {
+    const r = await run('comments-send.mjs', root, { env: mEnv(base) });
+    assert.equal(r.code, 0, r.out);
+    const name = files(root, 'comments-sent-').find((f) => f !== 'comments-sent-20261216-000000.json');
+    const es = read(root, name).entries;
+    assert.deepEqual(Object.fromEntries(es.map((e) => [`${kindOf(e)} ${e.n}`, `${e.status}: ${e.reason}`])), {
+      'reply 1': 'sent: sent',
+      'boost 1': 'skipped: we boosted @pat@games.example less than 168 h ago',
+      'boost 2': 'sent: sent',
+      'boost 3': 'waiting: daily limit (3 in 24 h)',
+      'boost 4': 'waiting: daily limit (3 in 24 h)',
+    }, 'by hand 1 + by the program 1 + this one = 3; a reply to pat still goes');
+    assert.equal(fake.created.length, 1);
+    assert.equal(fake.created[0].in_reply_to_id, pat.id);
+    assert.deepEqual(fake.reblogs.map((x) => x.id), [sts[0].id]);
+    // the chat sees it
+    const s = await drafts(root, ['status']);
+    assert.equal(s.code, 0, s.out);
+    assert.match(s.out, /SENDING @saveandplay@mastodon\.social \(mastodon-prices: limit 10 in 24 h, mastodon-boosts: limit 3 in 24 h, mastodon-prices-wide: limit 10 in 24 h\)/);
+    assert.match(s.out, /Last run .*: 1 sent and 1 boosted; not sent: we boosted @pat@games\.example less than 168 h ago \(1\); daily limit \(3 in 24 h\) \(2\)\./);
+    assert.match(s.out, /Boosts \(mastodon-boosts\): 2 of 3 in the last 24 h by the program, approved and waiting: 2, room now: 0\./);
+  });
+});
+
+test('Mastodon sender: a dry run boosts nothing; «стоп» of the boosts stops them and the approved replies still go', async () => {
+  const root = tempRoot();
+  const [a, b, c] = [mkStatus(), mkStatus(), mkStatus()];
+  mApproved(root, [mItem(1, c, T[0])], { agoMin: 3 });
+  bApproved(root, [bItem(1, a), bItem(2, b)], { agoMin: 2 });
+  const fake = fakeMastodon({ statuses: [a, b, c] });
+  await withServer(fake, async (base) => {
+    let r = await run('comments-send.mjs', root, { env: mEnv(base, { DRY_RUN: 'true' }) });
+    assert.equal(r.code, 0, r.out);
+    assert.match(r.out, /1\. @author\d+@other\.example: boost checked/);
+    assert.equal(fake.reblogs.length, 0);
+    assert.equal(fake.created.length, 0);
+    assert.deepEqual(files(root, 'comments-sent-'), [], 'a dry run saves nothing');
+    r = await drafts(root, ['cancel', '--account', 'mastodon-boosts']);
+    assert.equal(r.code, 0, r.out);
+    assert.match(r.out, /STOPPED: 2 approved boosts of @saveandplay@mastodon\.social/);
+    assert.match(r.out, /press the boost button under the post again/);
+    const [cf] = files(root, 'comments-cancel-');
+    assert.equal(read(root, cf).kind, 'boost');
+    r = await run('comments-send.mjs', root, { env: mEnv(base) });
+    assert.equal(r.code, 0, r.out);
+    assert.equal(fake.reblogs.length, 0, 'stopped boosts never go');
+    assert.equal(fake.created.length, 1, 'the approved reply still goes');
+    const es = read(root, files(root, 'comments-sent-')[0]).entries;
+    assert.deepEqual(es.map((e) => `${kindOf(e)} ${e.n}: ${e.status}: ${e.reason}`), ['reply 1: sent: sent', 'boost 1: skipped: cancelled by the owner', 'boost 2: skipped: cancelled by the owner']);
   });
 });
 

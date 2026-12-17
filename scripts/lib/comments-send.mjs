@@ -64,6 +64,7 @@ export function sendProblems(account) {
     if (!s.passwordEnv) p.push('send.passwordEnv is missing (the secret with the app password of this account)');
     if (account.loginAs && s.passwordEnv === account.passwordEnv) p.push('send.passwordEnv must be the app password of this account itself: its search uses the login of another account (loginAs)');
   } else p.push(`sending works only for Bluesky and Mastodon accounts, not "${s.platform}"`);
+  if (account.mode === 'boost' && s.platform !== 'mastodon') p.push('boosts (mode "boost") work only for Mastodon');
   for (const k of ['dailyLimit', 'maxPerRun']) if (!Number.isInteger(s[k]) || s[k] < 1) p.push(`send.${k} must be a whole number above 0`);
   for (const k of ['maxPostAgeHours', 'maxApprovalAgeHours', 'maxDraftAgeHours', 'maxChars']) if (!(Number(s[k]) > 0)) p.push(`send.${k} must be a number above 0`);
   if (!(Number(s.perAuthorHours) >= 0)) p.push('send.perAuthorHours must be 0 or more');
@@ -197,17 +198,22 @@ export const loadCancelFiles = () => filesWith('comments-cancel-');
 export const loadStatsFiles = () => filesWith('comments-stats-');
 export const loadSent = () => filesWith('comments-sent-').flatMap((x) => (Array.isArray(x.data.entries) ? x.data.entries : []).map((e) => ({ ...e, file: x.name })));
 
-// One approved reply is known by the account and the post: a post is never answered twice, whatever file approved it.
-export const itemKey = (handle, uri) => `${lc(handle)}|${postKey(uri)}`;
+// What an approved item asks for: a reply (older files have no "kind") or, on Mastodon since 17 Dec 2026, a boost of the post as it is.
+export const kindOf = (x) => (x?.kind === 'boost' ? 'boost' : 'reply');
+// One approved item is known by the account, the post and the kind: a post is never answered (or boosted) twice, whatever file approved it.
+// A reply and a boost of the same post are two different items.
+export const itemKey = (handle, uri, kind = 'reply') => `${lc(handle)}|${postKey(uri)}${kind === 'boost' ? '|boost' : ''}`;
 export const FINAL = new Set(['sent', 'skipped']);
 // A reply held back only by the daily limit is not final: it waits for room (the approval still expires after maxApprovalAgeHours).
 // Older reports wrote that case as "skipped", so those are read as waiting too.
 const heldByLimit = (e) => e.status === 'waiting' || (e.status === 'skipped' && /^daily limit \(/.test(String(e.reason ?? '')));
-export const finalKeys = (sent) => new Set(sent.filter((e) => FINAL.has(e.status) && !heldByLimit(e)).map((e) => itemKey(e.handle, e.uri)));
-export const sentWithin = (sent, handle, hours, now) => sent.filter((e) => e.status === 'sent' && lc(e.handle) === lc(handle) && now - Date.parse(e.at) < hours * 36e5);
+export const finalKeys = (sent) => new Set(sent.filter((e) => FINAL.has(e.status) && !heldByLimit(e)).map((e) => itemKey(e.handle, e.uri, kindOf(e))));
+// What an account sent in the last `hours` hours, of one kind (replies unless the boosts are asked for: they have their own limits).
+export const sentWithin = (sent, handle, hours, now, kind = 'reply') => sent.filter((e) => e.status === 'sent' && kindOf(e) === kind && lc(e.handle) === lc(handle) && now - Date.parse(e.at) < hours * 36e5);
 
-// A "стоп" of the owner (a cancel file) stops every approved reply of the account that was approved before it (or only the listed ones).
-export const isCancelled = (cancels, handle, key, approvedAt) => cancels.some((c) => lc(c.handle) === lc(handle) && Date.parse(c.at) >= Date.parse(approvedAt) && (c.all === true || (c.keys ?? []).includes(key)));
+// A "стоп" of the owner (a cancel file) stops every approved item of the account that was approved before it (or only the listed ones).
+// A cancel file of the boost block says kind "boost" and stops only the boosts; one without a kind stops everything of the account.
+export const isCancelled = (cancels, handle, key, approvedAt, kind = 'reply') => cancels.some((c) => lc(c.handle) === lc(handle) && (!c.kind || c.kind === kind) && Date.parse(c.at) >= Date.parse(approvedAt) && (c.all === true || (c.keys ?? []).includes(key)));
 
 // Approved replies that are still waiting: not sent or skipped yet. `cancelled` says the owner stopped it; the age of the approval is checked by the caller.
 export function pendingItems({ approved, sent, cancels, handle = null }) {
@@ -217,22 +223,23 @@ export function pendingItems({ approved, sent, cancels, handle = null }) {
     const d = f.data;
     if (handle && lc(d.handle) !== lc(handle)) continue;
     for (const it of d.items) {
-      const key = itemKey(d.handle, it.uri);
+      const kind = kindOf(it.kind ? it : d);
+      const key = itemKey(d.handle, it.uri, kind);
       if (done.has(key) || out.some((o) => o.key === key)) continue;
-      out.push({ ...it, key, block: d.account, handle: d.handle, approvedAt: d.approvedAt, approvedFile: f.name, cancelled: isCancelled(cancels.map((c) => c.data), d.handle, key, d.approvedAt) });
+      out.push({ ...it, kind, key, block: d.account, handle: d.handle, approvedAt: d.approvedAt, approvedFile: f.name, cancelled: isCancelled(cancels.map((c) => c.data), d.handle, key, d.approvedAt, kind) });
     }
   }
   return out.sort((a, b) => Date.parse(a.approvedAt) - Date.parse(b.approvedAt) || a.n - b.n);
 }
 
-// Texts used before by an account (sent or approved in the last `days` days): a new reply must not repeat them.
+// Texts used before by an account (sent or approved in the last `days` days): a new reply must not repeat them. Boosts have no text of ours.
 export function earlierTexts({ approved, sent, handle, now, days = 60, exceptKeys = new Set() }) {
   const since = now - days * 864e5;
   const out = [];
-  for (const e of sent) if (e.status === 'sent' && lc(e.handle) === lc(handle) && Date.parse(e.at) >= since) out.push({ text: e.text, at: e.at, key: itemKey(e.handle, e.uri) });
+  for (const e of sent) if (e.status === 'sent' && kindOf(e) === 'reply' && lc(e.handle) === lc(handle) && Date.parse(e.at) >= since) out.push({ text: e.text, at: e.at, key: itemKey(e.handle, e.uri) });
   for (const f of approved) {
     if (lc(f.data.handle) !== lc(handle) || !(Date.parse(f.data.approvedAt) >= since)) continue;
-    for (const it of f.data.items) { const key = itemKey(f.data.handle, it.uri); if (!out.some((o) => o.key === key)) out.push({ text: it.text, at: f.data.approvedAt, key }); }
+    for (const it of f.data.items) { if (kindOf(it.kind ? it : f.data) === 'boost') continue; const key = itemKey(f.data.handle, it.uri); if (!out.some((o) => o.key === key)) out.push({ text: it.text, at: f.data.approvedAt, key }); }
   }
   return out.filter((x) => !exceptKeys.has(x.key));
 }

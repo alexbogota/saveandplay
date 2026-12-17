@@ -107,6 +107,10 @@ test('a normal morning: four commands, one section each, nothing else started', 
   assert.ok(text.includes('POSTS: 1 can be approved'));
   assert.ok(text.includes('bash scripts/comments-branch.sh save drafts/comments-shown-prices-S.json'));
   assert.ok(!/\bgh (run|workflow)/.test(text));
+  // boosts on Mastodon (17 Dec 2026): their own line, not among the replies
+  const replies = text.split('\n').find((l) => l.startsWith('The program sends the approved replies of:'));
+  assert.ok(replies && replies.includes('mastodon-prices') && !replies.includes('mastodon-boosts'), replies);
+  assert.match(text, /^BOOSTS: mastodon-boosts \(at most 3 a day\): .*\(no text\).*«ок репосты» for them alone/m);
 });
 
 test('the wide mode passes --wide to the finder step', async () => {

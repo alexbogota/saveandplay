@@ -1,5 +1,6 @@
 // Looks for fresh Bluesky or Mastodon posts where a short helpful reply from our account would fit, and writes a SHORT list for Claude to answer.
 // Nothing is posted, liked or followed. The settings are in data/comments-accounts.json.
+// A block with "mode": "boost" (mastodon-boosts, 17 Dec 2026) makes a list of posts worth BOOSTING instead, by its own rules (evaluateBoost).
 //
 //   npm run comments:find                      every enabled account
 //   node scripts/comment-candidates.mjs --account prices                bluesky
@@ -62,8 +63,10 @@ async function runAccount({ id, account }) {
     }
   }
 
+  // The posts our account already answered (a boost list: already boosted), so they are not offered again.
+  const boostMode = account.mode === 'boost';
   let ownReplied = new Set();
-  try { ownReplied = await api.ownReplied(account.handle); } catch (e) { say(`Note: could not read our own replies (${e.message}), so answered posts may show up again.`); }
+  try { ownReplied = boostMode ? await api.ownBoosted(account.handle) : await api.ownReplied(account.handle); } catch (e) { say(`Note: could not read our own ${boostMode ? 'boosts' : 'replies'} (${e.message}), so ${boostMode ? 'boosted' : 'answered'} posts may show up again.`); }
 
   const shown = loadShown(account.shownAs ?? id); // shownAs: a block that shares the memory of another one (the wide mode of the main account)
   const statePath = file('drafts', `comments-state-${id}.json`);

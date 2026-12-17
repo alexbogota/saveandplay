@@ -107,6 +107,8 @@ export function configProblems(a) {
   const p = [];
   const mastodon = a.platform === 'mastodon';
   if (a.platform && !['bluesky', 'mastodon'].includes(a.platform)) p.push(`platform "${a.platform}" is not known (use bluesky or mastodon)`);
+  if (a.mode != null && !['reply', 'boost'].includes(a.mode)) p.push(`mode "${a.mode}" is not known (reply, or boost for a list of posts to boost)`);
+  if (a.mode === 'boost' && !mastodon) p.push('mode "boost" works only for Mastodon');
   if (!a.handle) p.push('handle is missing');
   else if (mastodon && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(a.handle)) p.push('handle must look like name@server (for example saveandplay@mastodon.social)');
   if (!mastodon && !a.passwordEnv) p.push('passwordEnv is missing (the name of the variable that holds the app password)');
@@ -261,6 +263,7 @@ export function fromMastodon(s, home) {
       displayName: String(s.account.display_name ?? '').replace(/:[A-Za-z0-9_]+:/g, '').replace(/\s+/g, ' ').trim(),
       bot: s.account.bot === true,
       noindex: s.account.noindex === true,
+      followers: Number.isFinite(s.account.followers_count) ? s.account.followers_count : null, // big accounts do not notice a boost
       note: htmlToText(s.account.note),
       labels: [],
     },
@@ -273,6 +276,8 @@ export function fromMastodon(s, home) {
     },
     likeCount: s.favourites_count ?? 0,
     replyCount: s.replies_count ?? 0,
+    repostCount: s.reblogs_count ?? 0, // the boost list leaves out posts that are popular already
+    visibility: s.visibility ?? null,
     labels: [],
     sensitive: s.sensitive === true || !!String(s.spoiler_text ?? '').trim(),
     mediaNote: describeMastodonMedia(s),
@@ -326,6 +331,14 @@ export function createMastodonApi({ instance, token = null, fetchImpl = globalTh
       return out;
     },
     async feedPosts() { throw new Error('feeds are not used for Mastodon'); },
+    // The ids of the posts our account already boosted (the boost list never offers them again). Our public feed, boosts included.
+    async ownBoosted(handle, limit = 40) {
+      const acct = await call('/api/v1/accounts/lookup', { acct: String(handle).split('@')[0] });
+      const list = await call(`/api/v1/accounts/${acct?.id}/statuses`, { limit: Math.min(40, limit) });
+      const out = new Set();
+      for (const s of Array.isArray(list) ? list : []) if (s?.reblog?.id) out.add(String(s.reblog.id));
+      return out;
+    },
     // The ids of the posts our account already answered (the post it replied to), so they are never offered again.
     async ownReplied(handle, limit = 40) {
       const acct = await call('/api/v1/accounts/lookup', { acct: String(handle).split('@')[0] });
@@ -384,6 +397,7 @@ export function looksNotEnglish(text) {
 
 // keep:true with a candidate, or keep:false with the reason (the reasons are counted in the report so the rules can be tuned).
 export function evaluate(post, cfg, { now = Date.now(), group = null, query = null, ownReplied = new Set(), shown = new Set() } = {}) {
+  if (cfg.mode === 'boost') return evaluateBoost(post, cfg, { now, group, query, ownReplied, shown });
   const no = (reason) => ({ keep: false, reason });
   const rec = post?.record ?? {};
   const text = String(rec.text ?? '').replace(/\s+/g, ' ').trim();
@@ -454,6 +468,80 @@ export function evaluate(post, cfg, { now = Date.now(), group = null, query = nu
   };
 }
 
+// ---- the boost list (mastodon-boosts, the owner's decision of 17 Dec 2026) ------------------------------------------
+// A post worth BOOSTING: the own post of a real person or of a small developer about a PC game, best of all a sale, a free game or a find.
+// A boost shows the post on our profile as it is, so the rules ask what we would be glad to show there. No question is needed, and a link
+// and hashtags are fine (a developer's sale post has both). Big accounts and posts that many boosted already are left out: they do not notice us.
+// The skip words of this mode are whole words or phrases (a politics word must not catch "computing").
+const PERCENT_OFF = /\b\d{1,3}\s?%\s?off\b|-\d{1,2}\s?%/iu; // "40% off", "100% off", "-35%"
+export function evaluateBoost(post, cfg, { now = Date.now(), group = null, query = null, ownReplied = new Set(), shown = new Set() } = {}) {
+  const no = (reason) => ({ keep: false, reason });
+  const rec = post?.record ?? {};
+  const text = String(rec.text ?? '').replace(/\s+/g, ' ').trim();
+  const low = lc(text);
+  const handle = post?.author?.handle ?? '';
+  const name = lc(post?.author?.displayName);
+  if (!post?.uri || !text || !handle) return no('empty');
+  if (lc(handle) === lc(cfg.handle)) return no('own post');
+  if (isAnswered(ownReplied, post.uri)) return no('already boosted'); // the finder passes the posts WE boosted here
+  if (shown.has(postKey(post.uri))) return no('already shown');
+  if (rec.reply) return no('a reply, not a post');
+  const created = Date.parse(rec.createdAt ?? post.indexedAt ?? '');
+  if (!Number.isFinite(created)) return no('no date');
+  const ageH = (now - created) / 36e5;
+  if (ageH > cfg.maxAgeHours) return no('too old');
+  if (ageH < -1) return no('date in the future');
+  const langs = rec.langs;
+  if (Array.isArray(langs) && langs.length && !langs.some((l) => lc(l).startsWith(cfg.language))) return no('other language');
+  if (looksNotEnglish(text)) return no('other language (text)');
+  const labels = [...(post.labels ?? []), ...(post.author?.labels ?? [])].map((l) => lc(l?.val));
+  if (labels.some((l) => BAD_LABELS.has(l))) return no('adult or graphic label');
+  if (post.visibility && post.visibility !== 'public') return no('not public');
+  if (post.author?.bot) return no('bot account');
+  if (post.sensitive) return no('content warning');
+  if (post.author?.noindex) return no('hidden from search');
+  if (hasAny(lc(post.author?.note), cfg.skipBioWords)) return no('profile says no bots or promo');
+  const at = handle.indexOf('@');
+  const who = lc(at > 0 ? handle.slice(0, at) : handle.split('.')[0]);
+  const domain = at > 0 ? lc(handle.slice(at + 1)) : '';
+  const domainParts = domain.split(/[.-]/);
+  if (domain && (cfg.skipDomains ?? []).some((d) => domain === lc(d) || domain.endsWith(`.${lc(d)}`))) return no('bridge or other network');
+  if ((cfg.skipAuthorWords ?? []).some((w) => who.includes(lc(w)) || domainParts.includes(lc(w)) || new RegExp(`(^|[^a-z0-9])${esc(lc(w))}([^a-z0-9]|$)`).test(name))) return no('shop, news or feed');
+  if (/[a-z0-9-]\.(com|net|org|cc|gg|io|co|tv|news|info|mx|de|fr|uk|eu|me|xyz|shop|store)\b/i.test(name)) return no('shop, news or feed'); // a site's name ("DreamStation.cc") is a site, not a person
+  if (text.length < cfg.minChars) return no('too short');
+  if (text.length > cfg.maxChars) return no('too long');
+  if (hasWord(low, cfg.skipWords) || hasWord(name, cfg.skipWords)) return no('skip word');
+  if (cfg.requireAnyWord?.length && !hasAny(low, cfg.requireAnyWord)) return no('not about games');
+  if (cfg.consoleWords?.length && hasWord(low, cfg.consoleWords) && !hasWord(low, cfg.pcWords)) return no('console only');
+  if ((cfg.heatedPatterns ?? []).some((p) => new RegExp(p, 'i').test(text))) return no('heated topic');
+  const features = (rec.facets ?? []).flatMap((f) => f.features ?? []);
+  const links = features.filter((x) => String(x?.$type).endsWith('#link')).length;
+  if (links > 2) return no('many links');
+  const tags = Math.max(features.filter((x) => String(x?.$type).endsWith('#tag')).length, (text.match(/#[\p{L}\p{N}_]+/gu) ?? []).length);
+  if (cfg.maxHashtags != null && tags > cfg.maxHashtags) return no('too many hashtags');
+  const boosts = post.repostCount ?? 0;
+  if (cfg.maxBoosts != null && boosts > cfg.maxBoosts) return no('popular already');
+  const followers = post.author?.followers;
+  if (cfg.maxFollowers != null && Number.isFinite(followers) && followers > cfg.maxFollowers) return no('big account');
+
+  const likes = post.likeCount ?? 0;
+  const replies = post.replyCount ?? 0;
+  const g = cfg.groups?.[group] ?? {};
+  const deal = PERCENT_OFF.test(text) || !!hasWord(low, cfg.dealWords);
+  const media = post.mediaNote !== undefined ? post.mediaNote : describeEmbed(post.embed);
+  let score = g.weight ?? 1;
+  if (deal) score += 3;
+  if (media) score += 1;
+  if (likes >= 1 && likes <= 50) score += 1;
+  if (ageH <= 6) score += 1;
+  if (replies > 20) score -= 2;
+  if (score < cfg.minScore) return no('low score');
+  return {
+    keep: true,
+    candidate: { uri: post.uri, url: webUrl(post), handle, name: post.author.displayName ?? '', text, createdAt: new Date(created).toISOString(), likes, replies, boosts, followers: Number.isFinite(followers) ? followers : null, group, query, score, deal, question: false, heated: false, isReply: false, origin: post.origin, media },
+  };
+}
+
 // ---- rotation, pool, report -------------------------------------------------------------------------------------
 // Up to `queriesPerGroup` queries (default 1) from each of n DIFFERENT groups per run; the next run goes on with the next groups and the next queries of each group.
 // A group can set its own `pages` (how deep to read a busy search or hashtag), it is passed on with the query.
@@ -486,7 +574,7 @@ function recheck(c, cfg, now) {
   if (g?.enabled === false) return { keep: false, reason: 'source switched off' };
   const links = (String(c.text).match(/https?:\/\/\S+/g) ?? []).map(() => ({ $type: 'app.bsky.richtext.facet#link' }));
   const post = {
-    uri: c.uri, webUrl: c.url, origin: c.origin, author: { handle: c.handle, displayName: c.name }, likeCount: c.likes, replyCount: c.replies,
+    uri: c.uri, webUrl: c.url, origin: c.origin, author: { handle: c.handle, displayName: c.name, followers: c.followers ?? null }, likeCount: c.likes, replyCount: c.replies, repostCount: c.boosts ?? 0, mediaNote: c.media ?? null,
     record: { text: c.text, createdAt: c.createdAt, facets: links.length ? [{ features: links }] : undefined, reply: c.isReply ? { parent: {} } : undefined },
   };
   return evaluate(post, cfg, { now, group: c.group, query: c.query });
@@ -515,16 +603,16 @@ const ago = (iso, now) => {
   return h < 1 ? `${Math.max(1, Math.round(h * 60))}m` : `${Math.round(h)}h`;
 };
 
-export const reportLine = (c, i, now) => `${i + 1}. @${c.handle}${c.name ? ` (${c.name.slice(0, 40)})` : ''} · ${ago(c.createdAt, now)} · likes ${c.likes} · replies ${c.replies}${c.question ? ' · question' : ''} · ${c.group}\n   ${c.url}${c.origin ? `\n   original: ${c.origin}` : ''}\n   ${c.text.slice(0, 280)}${c.media ? `\n   [${c.media}]` : ''}`;
+export const reportLine = (c, i, now) => `${i + 1}. @${c.handle}${c.name ? ` (${c.name.slice(0, 40)})` : ''} · ${ago(c.createdAt, now)} · likes ${c.likes} · replies ${c.replies}${c.boosts != null ? ` · boosts ${c.boosts}` : ''}${c.question ? ' · question' : ''}${c.deal ? ' · deal' : ''} · ${c.group}\n   ${c.url}${c.origin ? `\n   original: ${c.origin}` : ''}\n   ${c.text.slice(0, 280)}${c.media ? `\n   [${c.media}]` : ''}`;
 
 export function renderReport(id, account, { searched, stats, picked, now }) {
   const line = (c, i) => reportLine(c, i, now);
   const out = [
-    `# Comment candidates: ${id} (@${account.handle})`,
+    `# ${account.mode === 'boost' ? 'Boost' : 'Comment'} candidates: ${id} (@${account.handle})`,
     `Made ${new Date(now).toISOString().slice(0, 16)}Z. Searched: ${searched.map((s) => `${s.group}: ${s.query}`).join(' | ') || 'nothing'}.`,
     `Posts below: ${picked.normal.length}${picked.heated.length ? ` + ${picked.heated.length} heated` : ''}. Dropped in this run: ${Object.entries(stats).map(([k, v]) => `${k} ${v}`).join(', ') || 'none'}.`,
     '',
-    '## Posts',
+    account.mode === 'boost' ? '## Posts to boost (shared as they are, no text of ours)' : '## Posts',
     picked.normal.length ? picked.normal.map(line).join('\n') : '(no fresh fitting posts right now)',
   ];
   if (picked.heated.length) out.push('', '## Heated topics (AI debates etc.): reply only neutrally, with facts', picked.heated.map(line).join('\n'));

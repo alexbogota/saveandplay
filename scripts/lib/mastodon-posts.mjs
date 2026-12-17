@@ -4,7 +4,8 @@
 //
 // Settings: accounts.<id>.channels.mastodon.publish = { enabled, tokenEnv, instance, acct } in data/accounts.json.
 // The access token is a GitHub secret (tokenEnv, now MASTODON_ACCESS_TOKEN); it is never printed and never written to a file.
-// The same client sends the replies under other people's posts that the owner approved (16 Dec 2026, scripts/comments-send.mjs).
+// The same client sends the replies under other people's posts that the owner approved (16 Dec 2026, scripts/comments-send.mjs)
+// and the boosts he approved (17 Dec 2026; a boost needs no other right than write:statuses).
 // Rights of the token: read:accounts (whose token), read:statuses (our feed, a post, its replies), write:statuses (posts and replies).
 // For tests: MASTODON_API_BASE (a fake server instead of https://<instance>).
 
@@ -101,6 +102,28 @@ export function createMastodon({ instance, token, fetchImpl = globalThis.fetch, 
     }
     return json;
   }
+  async function activity(hours, maxPages = 3) {
+    const since = Date.now() - hours * 36e5;
+    const replies = [];
+    const boosts = [];
+    let maxId = null;
+    for (let i = 0; i < maxPages; i++) {
+      const list = await call(`/api/v1/accounts/${me.id}/statuses`, { params: { limit: 40, max_id: maxId } });
+      if (!Array.isArray(list)) throw Object.assign(new Error('unexpected answer from Mastodon'), { code: 'http-200' });
+      let older = false;
+      for (const s of list) {
+        const at = Date.parse(s.created_at ?? '');
+        if (!(at >= since)) { older = true; continue; }
+        if (s.reblog) { const a = s.reblog.account ?? {}; boosts.push({ at: new Date(at).toISOString(), to: a.acct ? fullAcct(a.acct, a.url, instance) : '', uri: s.reblog.url ?? s.reblog.uri ?? null }); continue; }
+        if (!s.in_reply_to_id || String(s.in_reply_to_account_id) === me.id) continue; // a post, or a thread of our own
+        const m = (s.mentions ?? []).find((x) => String(x?.id) === String(s.in_reply_to_account_id));
+        replies.push({ at: new Date(at).toISOString(), to: m ? fullAcct(m.acct, m.url, instance) : '', uri: s.url ?? s.uri ?? null });
+      }
+      maxId = list.at(-1)?.id ?? null;
+      if (older || list.length < 40 || !maxId) break;
+    }
+    return { replies, boosts };
+  }
   return {
     // Whose token is this? { id, acct } ("acct" is the name on its own server, without the server).
     async login() {
@@ -151,27 +174,16 @@ export function createMastodon({ instance, token, fetchImpl = globalThis.fetch, 
       const j = await call(`/api/v1/statuses/${encodeURIComponent(id)}/context`);
       return (j?.descendants ?? []).some((s) => String(s?.account?.id) === me.id && String(s?.in_reply_to_id) === String(id));
     },
-    // Our replies to other people in the last `hours` hours, by hand or by the program (the daily limit and "one reply per person" count them all).
-    // [{ at, to, uri }], to = name@server of the person we answered ('' when the reply did not mention them).
-    async recentReplies(hours, maxPages = 3) {
-      const since = Date.now() - hours * 36e5;
-      const out = [];
-      let maxId = null;
-      for (let i = 0; i < maxPages; i++) {
-        const list = await call(`/api/v1/accounts/${me.id}/statuses`, { params: { limit: 40, exclude_reblogs: 'true', max_id: maxId } });
-        if (!Array.isArray(list)) throw Object.assign(new Error('unexpected answer from Mastodon'), { code: 'http-200' });
-        let older = false;
-        for (const s of list) {
-          const at = Date.parse(s.created_at ?? '');
-          if (!(at >= since)) { older = true; continue; }
-          if (!s.in_reply_to_id || String(s.in_reply_to_account_id) === me.id) continue; // a post, or a thread of our own
-          const m = (s.mentions ?? []).find((x) => String(x?.id) === String(s.in_reply_to_account_id));
-          out.push({ at: new Date(at).toISOString(), to: m ? fullAcct(m.acct, m.url, instance) : '', uri: s.url ?? s.uri ?? null });
-        }
-        maxId = list.at(-1)?.id ?? null;
-        if (older || list.length < 40 || !maxId) break;
-      }
-      return out;
+    // What our account did in the last `hours` hours, by hand or by the program (the daily limits and "one per person" count it all):
+    // { replies, boosts }, each [{ at, to, uri }] with to = name@server of the other person ('' when a reply did not mention them).
+    // A boost is dated when WE boosted (its own status in our feed), not when the post was written.
+    activity,
+    async recentReplies(hours, maxPages = 3) { return (await activity(hours, maxPages)).replies; },
+    // A boost of a post by its id on our server, always public. Mastodon gives back the same boost when the post is boosted already,
+    // so a retry after a network error is never a second boost.
+    async boost(id) {
+      const j = await call(`/api/v1/statuses/${encodeURIComponent(id)}/reblog`, { method: 'POST', body: { visibility: 'public' } });
+      return { id: j?.id ?? null, url: j?.reblog?.url ?? j?.url ?? null };
     },
     // One reply, in English, as visible as the post it answers (public or unlisted, like the Reply button) and under the same content warning.
     // The Idempotency-Key makes a retry after a network error the same reply, never a second one.

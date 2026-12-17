@@ -8,7 +8,7 @@ import { mkdtempSync, mkdirSync, copyFileSync, readFileSync, writeFileSync, exis
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { commentAccounts, configProblems, evaluate, fromMastodon, htmlToText, describeMastodonMedia, parseTagQuery, createMastodonApi, loadShown, file } from './lib/comments.mjs';
+import { commentAccounts, configProblems, evaluate, fromMastodon, htmlToText, describeMastodonMedia, parseTagQuery, createMastodonApi, loadShown, file, renderReport } from './lib/comments.mjs';
 
 const NOW = Date.parse('2026-10-13T15:00:00Z');
 const HOME = 'mastodon.social';
@@ -27,15 +27,16 @@ function status(o = {}, base = NOW) {
     in_reply_to_id: o.reply ?? null,
     sensitive: !!o.sensitive,
     spoiler_text: o.cw ?? '',
-    visibility: 'public',
+    visibility: o.visibility ?? 'public',
     language: o.lang === undefined ? 'en' : o.lang,
     url: o.url ?? `https://${domain ?? HOME}/@${user}/statuses/${id}`,
     replies_count: o.replies ?? 0,
     favourites_count: o.likes ?? 1,
+    reblogs_count: o.boosts ?? 0,
     content: o.html ?? `<p>${o.text ?? 'Should I buy this on Steam now or wait for a sale? Any tips?'}</p>`,
     account: {
       id: `7${id}`, acct: domain === HOME ? user : acct, display_name: o.name ?? 'Some Person', bot: !!o.bot,
-      url: `https://${domain ?? HOME}/@${user}`, note: o.note ?? '<p>I like games and cats</p>', noindex: o.noindex ?? null,
+      url: `https://${domain ?? HOME}/@${user}`, note: o.note ?? '<p>I like games and cats</p>', noindex: o.noindex ?? null, followers_count: o.followers ?? 120,
     },
     media_attachments: o.media ?? [],
     card: o.card ?? null,
@@ -450,4 +451,116 @@ test('the secret helper says a Mastodon account needs no secret', async () => {
   });
   assert.equal(out.code, 0, out.text);
   assert.match(out.text, /needs no secret/);
+});
+
+// ---- the boost list (mastodon-boosts, the owner's decision of 17 Dec 2026) ------------------------------------------
+const bcfg = commentAccounts('mastodon-boosts')[0].account;
+const bv = (post, extra = {}) => evaluate(post, bcfg, { now: NOW, group: 'sales', query: 'steamwintersale', ...extra });
+const devSale = (o = {}) => ms({
+  acct: 'krajzeg@mastodon.gamedev.place', name: 'Jakub',
+  html: `<p>New Steam Winter Sale, same great game - now at 60% off! Give them the gift of Slipways and make a small indie developer happy ${link('https://store.steampowered.com/app/1264280/Slipways/')} ${hashtag('indiedev')} ${hashtag('indiegames')}</p>`,
+  media: [{ type: 'video', description: 'New Slipways trailer' }], ...o,
+});
+const dev = (text, o = {}) => devSale({ html: `<p>${text}</p>`, ...o });
+
+test('boost settings: their own block, their own rules, the same account and token, 3 a day, one author a week', () => {
+  assert.deepEqual(configProblems(bcfg), []);
+  assert.equal(bcfg.mode, 'boost');
+  assert.equal(bcfg.platform, 'mastodon');
+  assert.equal(bcfg.handle, mcfg.handle);
+  assert.ok(!bcfg.onDemand, 'part of the normal run and of "день saveandplay"');
+  assert.ok(!bcfg.shownAs, 'its own memory of shown posts');
+  assert.ok(!bcfg.skipWords.includes('#indiedev') && !bcfg.skipAuthorWords.includes('gamedev'), 'the reply rules that drop developers are not inherited');
+  for (const w of ['nsfw', 'kinguin', 'g2a', '#aiart', 'giveaway', 'nft', 'putin', 'assets']) assert.ok(bcfg.skipWords.includes(w), w);
+  assert.deepEqual(bcfg.skipBioWords, mcfg.skipBioWords, 'people who say "no bots" are respected the same way');
+  assert.equal(bcfg.send.dailyLimit, 3);
+  assert.equal(bcfg.send.perAuthorHours, 168);
+  assert.equal(bcfg.send.tokenEnv, 'MASTODON_ACCESS_TOKEN');
+  assert.equal(bcfg.send.handle, 'saveandplay@mastodon.social');
+  for (const g of Object.values(bcfg.groups)) for (const q of g.queries) assert.ok(parseTagQuery(q), `${q} is a hashtag`);
+  assert.match(configProblems({ ...commentAccounts('prices')[0].account, mode: 'boost' }).join(), /mode "boost" works only for Mastodon/);
+  assert.match(configProblems({ ...bcfg, mode: 'like' }).join(), /mode "like" is not known/);
+});
+
+test('boost list: a developer\'s own sale post is kept (a link and hashtags are fine here), though the reply list drops it', () => {
+  const post = devSale();
+  const r = bv(post);
+  assert.equal(r.keep, true, r.reason);
+  assert.equal(r.candidate.deal, true);
+  assert.equal(r.candidate.boosts, 0);
+  assert.equal(r.candidate.followers, 120);
+  assert.match(r.candidate.media, /video/);
+  assert.equal(ev(post).keep, false, 'the reply list drops it (a developer server, a link and no question)');
+  const plain = bv(ms({ text: 'Finally finished Hollow Knight on my Steam Deck, what a game. The last boss took me two evenings.' }));
+  assert.equal(plain.keep, true, plain.reason);
+  assert.ok(plain.candidate.score < r.candidate.score, 'a sale ranks above a plain post');
+  assert.equal(bv(dev('Our cosy farming game is free to keep on GOG until Sunday, have fun')).candidate.deal, true);
+  assert.equal(bv(dev('Our cosy farming game has a new trailer on Steam, have a look')).candidate.deal, false);
+});
+
+test('boost list: posts we must not show on our profile, each with its reason', () => {
+  const cases = [
+    ['a reply in somebody else\'s thread', devSale({ reply: '123' }), 'a reply, not a post'],
+    ['a bot account', devSale({ bot: true }), 'bot account'],
+    ['a content warning', devSale({ cw: 'flashing lights' }), 'content warning'],
+    ['hidden from search', devSale({ noindex: true }), 'hidden from search'],
+    ['a profile that says no bots', devSale({ note: '<p>Indie dev. No bots, no brands.</p>' }), 'profile says no bots or promo'],
+    ['not public', devSale({ visibility: 'unlisted' }), 'not public'],
+    ['a news account by its name', devSale({ acct: 'gamenews@mastodon.social' }), 'shop, news or feed'],
+    ['a site by its display name', devSale({ name: 'DreamStation.cc' }), 'shop, news or feed'],
+    ['a bridge from another network', devSale({ acct: 'dev.bsky.social@bsky.brid.gy' }), 'bridge or other network'],
+    ['AI pictures', dev('Our AI art for the game is 50% off on Steam this week'), 'skip word'],
+    ['adult content', dev('The NSFW version of the game is 40% off on Steam'), 'skip word'],
+    ['a key reseller', dev('Grab the game for 70% off on Kinguin today'), 'skip word'],
+    ['politics', dev('Election day special: the game is 30% off on Steam'), 'skip word'],
+    ['a giveaway', dev('Giveaway! Boost this post to win a Steam key for the game'), 'skip word'],
+    ['an asset pack for developers', dev('Every pixel art pack for your game is 30% off on itch'), 'skip word'],
+    ['a heated topic', dev('Is generative tech ruining the game industry? Our game is 20% off on Steam'), 'heated topic'],
+    ['console only', dev('Our game is 50% off on the Nintendo Switch eShop this week'), 'console only'],
+    ['not about games', dev('Our new album is 50% off on Bandcamp this week, thank you all'), 'not about games'],
+    ['too many hashtags', devSale({ html: `<p>Our game is 50% off on Steam ${'abcdefghi'.split('').map((t) => hashtag(`tag${t}`)).join(' ')}</p>` }), 'too many hashtags'],
+    ['boosted by many already', devSale({ boosts: 120 }), 'popular already'],
+    ['a big account that would not notice us', devSale({ followers: 250000 }), 'big account'],
+    ['older than a day', devSale({ age: 30 }), 'too old'],
+    ['not English', devSale({ lang: 'de' }), 'other language'],
+    ['our own post', devSale({ acct: 'saveandplay@mastodon.social' }), 'own post'],
+  ];
+  for (const [name, post, reason] of cases) {
+    const r = bv(post);
+    assert.equal(r.keep, false, name);
+    assert.equal(r.reason, reason, name);
+  }
+});
+
+test('boost list: its skip words are whole words ("computing" is not "putin", "#adventure" is not "#ad"); boosted posts are not offered again', () => {
+  const ok = bv(dev('Cloud computing meets roguelikes: our game is 40% off on Steam #adventure'));
+  assert.equal(ok.keep, true, ok.reason);
+  assert.equal(bv(dev('Our game is 40% off on Steam #ad')).reason, 'skip word');
+  assert.equal(bv(devSale({ id: 555 }), { ownReplied: new Set(['555']) }).reason, 'already boosted');
+  assert.equal(bv(devSale({ id: 556 }), { shown: new Set(['556']) }).reason, 'already shown');
+});
+
+test('boost list: the report says it is a boost list and shows how often a post was boosted', () => {
+  const c = bv(devSale({ boosts: 3 })).candidate;
+  const text = renderReport('mastodon-boosts', bcfg, { searched: [{ group: 'sales', query: 'steamsale' }], stats: {}, picked: { normal: [c], heated: [] }, now: NOW });
+  assert.match(text, /^# Boost candidates: mastodon-boosts/);
+  assert.match(text, /## Posts to boost \(shared as they are, no text of ours\)/);
+  assert.match(text, /boosts 3 · deal · sales/);
+  const reply = renderReport('mastodon-prices', mcfg, { searched: [], stats: {}, picked: { normal: [], heated: [] }, now: NOW });
+  assert.match(reply, /^# Comment candidates: mastodon-prices[\s\S]*## Posts\n/, 'the reply list looks as before');
+});
+
+test('the reader finds the posts we boosted in our public feed', async () => {
+  const { server, base } = await serve((url, send) => {
+    if (url.pathname === '/api/v1/accounts/lookup') return send(200, { id: '999' });
+    if (url.pathname === '/api/v1/accounts/999/statuses') {
+      assert.equal(url.searchParams.get('exclude_reblogs'), null, 'boosts are not left out');
+      return send(200, [{ id: '6001', reblog: { id: '8101' } }, { id: '6002', in_reply_to_id: '8102', reblog: null }, { id: '6003', reblog: { id: '8103' } }]);
+    }
+    send(404, { error: 'NotFound' });
+  });
+  try {
+    const api = createMastodonApi({ instance: HOME, base, retryMs: 1 });
+    assert.deepEqual([...(await api.ownBoosted('saveandplay@mastodon.social'))].sort(), ['8101', '8103']);
+  } finally { server.close(); }
 });

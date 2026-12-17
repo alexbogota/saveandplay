@@ -192,7 +192,7 @@ const listPost = (id, k, ageH = 2) => ({
   uri: `at://did:plc:${id}${k}/app.bsky.feed.post/3${id}${k}`, url: `https://bsky.app/profile/${id}${k}.bsky.social/post/3${id}${k}`, handle: `${id}${k}.bsky.social`, name: '',
   text: `Post ${id} ${k}: can anyone recommend a game?`, createdAt: ago(ageH), likes: 1, replies: 0, group: 'g', question: true, heated: false, media: null,
 });
-const IDS = ['prices', 'mastodon-prices', 'cozy', 'retro'];
+const IDS = ['prices', 'mastodon-prices', 'mastodon-boosts', 'cozy', 'retro'];
 function showRoot(counts, { madeAgo = {}, missing = [] } = {}) {
   const root = tempRoot();
   mkdirSync(join(root, 'drafts'));

@@ -55,6 +55,8 @@ function loadShownMap(id) {
 }
 
 const accountOf = (id) => { try { return commentAccounts(id)[0].account; } catch { return null; } };
+// A boost block (mastodon-boosts, 17 Dec 2026) lists posts to BOOST, not to answer: the chat picks a few and writes no text.
+const boostHint = (id, a) => `BOOSTS, not replies: pick at most ${a?.send?.dailyLimit ?? 3} of these posts that we would be glad to show on our profile as they are (docs/comments-saveandplay-mastodon.md, "Boosts"), and save them with node scripts/comments-drafts.mjs new --account ${id} --stamp STAMP --in FILE, FILE = [{ "post": "<link>" }] (no text). Picking none is fine.`;
 
 // Reads the list of one account. { problem: { code, text } } when there is nothing usable, else { list, ageH }.
 function readList(id) {
@@ -105,7 +107,7 @@ function single() {
   const r = readList(id);
   if (r.problem) { console.log(r.problem.text); process.exit(r.problem.code); }
   const { text, posts, shown } = pickPosts(id, r.list, r.ageH, limit);
-  const out = [text];
+  const out = accountOf(id)?.mode === 'boost' ? [boostHint(id, accountOf(id)), text] : [text];
   if (recordNew) {
     writeNew(recordNew, posts);
     out.push('', `REMEMBERED: ${posts.length} posts as shown, in the new file ${recordNew}. Put it on the GitHub branch now (bash scripts/comments-branch.sh save ${recordNew}).`);
@@ -138,6 +140,7 @@ function everyone() {
     if (l.problem) { out.push(`SKIPPED (${l.problem.kind}): the list of this account is not usable now. Say so to the owner in one line; the block stays empty.`); continue; }
     const limit = Number(limitArg ?? l.account.showLimit ?? 8);
     const { text, posts } = pickPosts(l.id, l.list, l.ageH, limit);
+    if (l.account.mode === 'boost') out.push(boostHint(l.id, l.account));
     out.push(text);
     if (recordNewAll && posts.length) {
       const path = `drafts/comments-shown-${l.account.shownAs ?? l.id}-${recordNewAll}.json`;

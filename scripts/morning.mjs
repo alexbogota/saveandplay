@@ -101,11 +101,20 @@ export async function startAndWait({ run, sleep, log, waitSeconds = 360, pollSec
 // Mastodon is one of them since 16 Dec 2026 (an older skill text may still say "by hand": this line wins).
 function sendingLine() {
   try {
-    const all = commentAccounts().filter(({ account }) => account.enabled !== false && !account.onDemand);
+    const all = commentAccounts().filter(({ account }) => account.enabled !== false && !account.onDemand && account.mode !== 'boost'); // boosts have their own line
     const program = all.filter(({ account }) => sendSettings(account).enabled).map(({ id }) => id);
     const hand = all.filter(({ account }) => !sendSettings(account).enabled).map(({ id }) => id);
     return `The program sends the approved replies of: ${program.join(', ') || 'no account'} (the same «ок», the wide modes too; Mastodon included since 16 Dec 2026). ${hand.length ? `By hand (new answers exit 4): ${hand.join(', ')}.` : 'Nothing is sent by hand.'}`;
   } catch (e) { return `(could not read data/comments-accounts.json: ${e.message})`; }
+}
+
+// Boost blocks (mastodon-boosts, 17 Dec 2026): posts to boost, not to answer. Null when there is none.
+function boostLine() {
+  try {
+    const b = commentAccounts().filter(({ account }) => account.enabled !== false && !account.onDemand && account.mode === 'boost' && sendSettings(account).enabled);
+    if (!b.length) return null;
+    return `BOOSTS: ${b.map(({ id, account }) => `${id} (at most ${sendSettings(account).dailyLimit} a day)`).join(', ')}: pick at most that many posts of its block that we would be glad to show on our profile as they are, save them with the same \`new --account ${b[0].id}\` and FILE = [{"post": "<link>"}] (no text), show them in their own block; the same «ок» approves them («ок репосты» for them alone). None is fine.`;
+  } catch { return null; }
 }
 
 // The whole morning. Returns { text, code }; deps can be replaced in tests.
@@ -162,6 +171,8 @@ export async function morning(argv = [], deps = {}) {
   log('\n===== NEXT (the chat) =====');
   log('Write the replies of each account that has new posts (drafts through `node scripts/comments-drafts.mjs new --account ACCOUNT --stamp ' + stamp + ' --in FILE`), run the SAVE command above with the drafts files added, then ONE message to the owner.');
   log(sendingLine());
+  const boosts = boostLine();
+  if (boosts) log(boosts);
   return { text: lines.join('\n'), code };
 }
 

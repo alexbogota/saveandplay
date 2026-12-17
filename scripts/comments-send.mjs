@@ -15,13 +15,14 @@
 // Secrets: send.passwordEnv of the account (BSKY_APP_PASSWORD for the main one). Exit code 1 when an account could not log in or a run had to stop.
 // Mastodon (16 Dec 2026): the same rules and checks; the account sends with its access token (send.tokenEnv, MASTODON_ACCESS_TOKEN), the reply starts
 // with @author like the Reply button writes it, is as visible as the post it answers and keeps its content warning.
+// Boosts on Mastodon (17 Dec 2026, block mastodon-boosts): approved the same way, at most 3 a day, one author once a week; the post is boosted as it is.
 
 import { appendFileSync, mkdirSync, writeFileSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { commentAccounts, file, loadPassword, postKey, htmlToText } from './lib/comments.mjs';
 import {
   sendSettings, sendProblems, replyProblems, repoIsPrivate, gapMs, stampOf, brief, linkFacets, replyUrl, createPoster,
-  loadApprovedFiles, loadCancelFiles, loadSent, pendingItems, sentWithin, earlierTexts, isCancelled,
+  loadApprovedFiles, loadCancelFiles, loadSent, pendingItems, sentWithin, earlierTexts, isCancelled, kindOf,
 } from './lib/comments-send.mjs';
 import { createMastodon, withMention } from './lib/mastodon-posts.mjs';
 
@@ -55,7 +56,7 @@ function stoppedNow(it) {
   const names = (git('ls-tree', '--name-only', 'FETCH_HEAD').stdout ?? '').split('\n').filter((n) => n.startsWith('comments-cancel-') && n.endsWith('.json'));
   const cancels = [];
   for (const n of names) { try { cancels.push(JSON.parse(git('show', `FETCH_HEAD:${n}`).stdout)); } catch { /* a broken file is ignored */ } }
-  return isCancelled(cancels, it.handle, it.key, it.approvedAt);
+  return isCancelled(cancels, it.handle, it.key, it.approvedAt, kindOf(it));
 }
 
 const RU = {
@@ -68,12 +69,20 @@ const RU = {
   'dry run: everything is fine, nothing was posted': 'проверка: всё в порядке, ничего не отправлено',
   'the post is not public (followers only or a direct message)': 'пост не публичный (только для подписчиков или личное сообщение)',
   'not a Mastodon post link': 'это не ссылка на пост Mastodon',
+  'the post is not public (only public posts are boosted)': 'пост не публичный (продвигаем только публичные)',
+  'we already boosted this post': 'мы уже продвигали этот пост',
+  'the post has a content warning now': 'у поста теперь предупреждение о содержании (CW)',
+  'the author is a bot account': 'автор поста — бот',
+  'the profile of the author says no bots or promo': 'в профиле автора просьба: без ботов и рекламы',
+  'boosts work only on Mastodon': 'репосты работают только в Mastodon',
 };
 const ru = (reason) => RU[reason]
   ?? reason.replace(/^approval older than (\d+) h$/, 'одобрение старше $1 ч')
     .replace(/^daily limit \((\d+) in 24 h\)$/, 'дневной лимит ($1 за 24 ч), ждёт места в следующем запуске')
     .replace(/^the run limit \((\d+)\): waits for the next run$/, 'лимит одного запуска ($1), ждёт следующего')
     .replace(/^we replied to @(\S+) less than (\d+) h ago$/, 'этому человеку (@$1) уже отвечали меньше $2 ч назад')
+    .replace(/^we boosted @(\S+) less than (\d+) h ago$/, 'этого человека (@$1) уже продвигали меньше $2 ч назад')
+    .replace(/^network or server problem \((.*)\): the next run checks the post first, then tries again$/, 'сбой сети или сервера ($1), следующий запуск сначала проверит пост, потом попробует снова')
     .replace(/^the post is older than (\d+) h$/, 'пост старше $1 ч')
     .replace(/^could not read the (post|thread) \((.*)\): the next run tries again$/, (m, what, why) => `не удалось прочитать ${what === 'post' ? 'пост' : 'ветку'} (${why}), следующий запуск попробует снова`)
     .replace(/^(Bluesky|Mastodon) asked to slow down \(429\): the next run tries again$/, '$1 попросил притормозить (429), следующий запуск попробует снова')
@@ -85,10 +94,10 @@ const ru = (reason) => RU[reason]
 
 // What happened to one approved reply: written to the report right away (the workflow saves it even when the run is stopped).
 const makeMark = (handle) => (it, status, reason, extra = {}) => {
-  const e = { block: it.block, handle, n: it.n, uri: it.uri, url: it.url, author: it.author, text: it.text, approvedFile: it.approvedFile, approvedAt: it.approvedAt, status, reason, at: new Date().toISOString(), ...extra };
+  const e = { block: it.block, handle, ...(kindOf(it) === 'boost' ? { kind: 'boost' } : {}), n: it.n, uri: it.uri, url: it.url, author: it.author, text: it.text, approvedFile: it.approvedFile, approvedAt: it.approvedAt, status, reason, at: new Date().toISOString(), ...extra };
   entries.push(e);
   save();
-  console.log(`  ${it.n}. @${it.author}: ${status}${status === 'sent' ? ` ${extra.replyUrl}` : ` (${reason})`}`);
+  console.log(`  ${it.n}. @${it.author}: ${kindOf(it) === 'boost' ? 'boost ' : ''}${status}${status === 'sent' ? ` ${extra.replyUrl}` : ` (${reason})`}`);
   return e;
 };
 
@@ -123,6 +132,7 @@ async function sendFor(handle, items, sent) {
   const repliesIn = (all, hours, t) => checked().length + Math.max(sentWithin(all, handle, hours, t).length, feed ? feed.filter((r) => t - Date.parse(r.at) < hours * 36e5).length + sentNow : 0);
   const answered = (all, author, hours, t) => sentWithin(all, handle, hours, t).some((e) => lc(e.author) === lc(author)) || (feed ?? []).some((r) => r.to === lc(author) && t - Date.parse(r.at) < hours * 36e5) || checked().some((e) => lc(e.author) === lc(author));
   for (const it of items) {
+    if (kindOf(it) === 'boost') { mark(it, 'skipped', 'boosts work only on Mastodon'); continue; }
     const block = blockOf(it.block) ?? first;
     const s = sendSettings(block);
     const all = [...sent, ...entries];
@@ -169,14 +179,17 @@ async function sendFor(handle, items, sent) {
 
 // ---- Mastodon (16 Dec 2026): the same rules, limits and checks; the client is scripts/lib/mastodon-posts.mjs ------------------------
 // The post is known by its id on OUR server: the last part of the link in the list (https://mastodon.social/@name@server/<id>).
+// Boosts (17 Dec 2026, block mastodon-boosts) go in the same run with their own limits: a boost shares the post as it is, with no text of ours.
 async function sendMastodonFor(handle, items, sent) {
   const say = (l) => console.log(l);
-  const first = blockOf(items[0].block);
+  // The token and the login come from a block whose sending is on: a switched-off boost block must not stop the replies, or the other way round.
+  const firstItem = items.find((it) => { const b = blockOf(it.block); return b && sendSettings(b).enabled; }) ?? items[0];
+  const first = blockOf(firstItem.block);
   const mark = makeMark(handle);
   const s0 = first ? sendSettings(first) : null;
   if (!first || !s0.enabled) { for (const it of items) mark(it, 'skipped', 'sending is off for this account'); return 0; }
   const problems = sendProblems(first);
-  if (problems.length) { say(`PROBLEM: data/comments-accounts.json, "${items[0].block}" send: ${problems.join('; ')}. Nothing was sent for @${handle}.`); return 1; }
+  if (problems.length) { say(`PROBLEM: data/comments-accounts.json, "${firstItem.block}" send: ${problems.join('; ')}. Nothing was sent for @${handle}.`); return 1; }
   const token = loadPassword(s0.tokenEnv);
   if (!token) { say(`PROBLEM: no secret ${s0.tokenEnv} (the access token of @${first.handle}). Nothing was sent for @${handle}.`); summary.push(`**@${handle}: ничего не отправлено, нет секрета ${s0.tokenEnv}.**`); return 1; }
   const [acct, instance] = String(first.handle).split('@');
@@ -189,17 +202,20 @@ async function sendMastodonFor(handle, items, sent) {
   }
   if (me.acct !== lc(acct)) { say(`PROBLEM: the token belongs to @${me.acct}, not @${acct}: nothing was sent (a wrong token in ${s0.tokenEnv}?).`); summary.push(`**Токен чужого аккаунта (@${me.acct}), ничего не отправлено.**`); return 1; }
 
-  // Our real replies of the last day from Mastodon itself, so the limits also count the replies the owner sent by hand.
+  // What our account did lately, from Mastodon itself (replies and boosts), so the limits also count what the owner did by hand.
   let feed = null;
-  try { feed = await api.recentReplies(Math.max(24, ...items.map((it) => sendSettings(blockOf(it.block) ?? first).perAuthorHours))); } catch (e) {
-    say(`Note: could not read our own recent replies (${e.message})${e.code === 'auth' ? ' (the token has no right read:statuses?)' : ''}, so the limits count only the replies sent by the program.`);
+  try { feed = await api.activity(Math.max(24, ...items.map((it) => sendSettings(blockOf(it.block) ?? first).perAuthorHours))); } catch (e) {
+    say(`Note: could not read our own recent replies and boosts (${e.message})${e.code === 'auth' ? ' (the token has no right read:statuses?)' : ''}, so the limits count only what the program sent.`);
   }
   let lastSentAt = 0;
-  let sentNow = 0;
-  const checked = () => entries.filter((e) => e.status === 'checked' && e.handle === handle);
-  const repliesIn = (all, hours, t) => checked().length + Math.max(sentWithin(all, handle, hours, t).length, feed ? feed.filter((r) => t - Date.parse(r.at) < hours * 36e5).length + sentNow : 0);
-  const answered = (all, author, hours, t) => sentWithin(all, handle, hours, t).some((e) => lc(e.author) === lc(author)) || (feed ?? []).some((r) => r.to === lc(author) && t - Date.parse(r.at) < hours * 36e5) || checked().some((e) => lc(e.author) === lc(author));
+  const sentNow = { reply: 0, boost: 0 };
+  const checked = (kind) => entries.filter((e) => e.status === 'checked' && e.handle === handle && kindOf(e) === kind);
+  const ours = (kind) => (feed ? (kind === 'boost' ? feed.boosts : feed.replies) : null);
+  const doneIn = (all, kind, hours, t) => checked(kind).length + Math.max(sentWithin(all, handle, hours, t, kind).length, ours(kind) ? ours(kind).filter((r) => t - Date.parse(r.at) < hours * 36e5).length + sentNow[kind] : 0);
+  const touched = (all, kind, author, hours, t) => sentWithin(all, handle, hours, t, kind).some((e) => lc(e.author) === lc(author)) || (ours(kind) ?? []).some((r) => r.to === lc(author) && t - Date.parse(r.at) < hours * 36e5) || checked(kind).some((e) => lc(e.author) === lc(author));
   for (const it of items) {
+    const kind = kindOf(it);
+    const boost = kind === 'boost';
     const block = blockOf(it.block) ?? first;
     const s = sendSettings(block);
     const all = [...sent, ...entries];
@@ -207,36 +223,47 @@ async function sendMastodonFor(handle, items, sent) {
     if (it.cancelled) { mark(it, 'skipped', 'cancelled by the owner'); continue; }
     if (!s.enabled) { mark(it, 'skipped', 'sending is off for this account'); continue; }
     if (t - Date.parse(it.approvedAt) > s.maxApprovalAgeHours * 36e5) { mark(it, 'skipped', `approval older than ${s.maxApprovalAgeHours} h`); continue; }
-    if (repliesIn(all, 24, t) >= s.dailyLimit) { mark(it, 'waiting', `daily limit (${s.dailyLimit} in 24 h)`); continue; }
-    if (sentNow + checked().length >= s.maxPerRun) { mark(it, 'waiting', `the run limit (${s.maxPerRun}): waits for the next run`); continue; }
-    if (s.perAuthorHours > 0 && answered(all, it.author, s.perAuthorHours, t)) { mark(it, 'skipped', `we replied to @${it.author} less than ${s.perAuthorHours} h ago`); continue; }
+    if (doneIn(all, kind, 24, t) >= s.dailyLimit) { mark(it, 'waiting', `daily limit (${s.dailyLimit} in 24 h)`); continue; }
+    if (sentNow[kind] + checked(kind).length >= s.maxPerRun) { mark(it, 'waiting', `the run limit (${s.maxPerRun}): waits for the next run`); continue; }
+    if (s.perAuthorHours > 0 && touched(all, kind, it.author, s.perAuthorHours, t)) { mark(it, 'skipped', `we ${boost ? 'boosted' : 'replied to'} @${it.author} less than ${s.perAuthorHours} h ago`); continue; }
     const id = postKey(it.uri);
     if (!/^\d+$/.test(id)) { mark(it, 'skipped', 'not a Mastodon post link'); continue; }
     let post;
     try { post = await api.status(id); } catch (e) { mark(it, 'failed', `could not read the post (${e.message}): the next run tries again`); continue; }
     if (!post || !post.account?.acct) { mark(it, 'skipped', 'the post is deleted or hidden'); continue; }
-    if (!['public', 'unlisted'].includes(post.visibility)) { mark(it, 'skipped', 'the post is not public (followers only or a direct message)'); continue; }
-    const context = [it.context, htmlToText(post.content)].filter(Boolean).join('\n');
-    const tp = replyProblems(it.text, { s, context, earlier: earlierTexts({ approved: [], sent: all, handle, now: t, exceptKeys: new Set([it.key]) }) });
-    if (tp.length) { mark(it, 'skipped', `text: ${tp.join('; ')}`); continue; }
     const created = Date.parse(post.created_at ?? '');
-    if (Number.isFinite(created) && t - created > s.maxPostAgeHours * 36e5) { mark(it, 'skipped', `the post is older than ${s.maxPostAgeHours} h`); continue; }
-    let replied;
-    try { replied = await api.repliedBy(id); } catch (e) { mark(it, 'failed', `could not read the thread (${e.message}): the next run tries again`); continue; }
-    if (replied) { mark(it, 'skipped', 'we already answered this post'); continue; }
+    if (boost) {
+      // A boost shows the post on our profile as it is, so it is checked again right before it goes: the author may have changed the post or the profile.
+      if (post.visibility !== 'public') { mark(it, 'skipped', 'the post is not public (only public posts are boosted)'); continue; }
+      if (post.reblogged) { mark(it, 'skipped', 'we already boosted this post'); continue; }
+      if (post.sensitive || String(post.spoiler_text ?? '').trim()) { mark(it, 'skipped', 'the post has a content warning now'); continue; }
+      if (post.account.bot) { mark(it, 'skipped', 'the author is a bot account'); continue; }
+      const bio = lc(htmlToText(post.account.note));
+      if ((block.skipBioWords ?? []).some((w) => bio.includes(lc(w)))) { mark(it, 'skipped', 'the profile of the author says no bots or promo'); continue; }
+      if (Number.isFinite(created) && t - created > s.maxPostAgeHours * 36e5) { mark(it, 'skipped', `the post is older than ${s.maxPostAgeHours} h`); continue; }
+    } else {
+      if (!['public', 'unlisted'].includes(post.visibility)) { mark(it, 'skipped', 'the post is not public (followers only or a direct message)'); continue; }
+      const context = [it.context, htmlToText(post.content)].filter(Boolean).join('\n');
+      const tp = replyProblems(it.text, { s, context, earlier: earlierTexts({ approved: [], sent: all, handle, now: t, exceptKeys: new Set([it.key]) }) });
+      if (tp.length) { mark(it, 'skipped', `text: ${tp.join('; ')}`); continue; }
+      if (Number.isFinite(created) && t - created > s.maxPostAgeHours * 36e5) { mark(it, 'skipped', `the post is older than ${s.maxPostAgeHours} h`); continue; }
+      let replied;
+      try { replied = await api.repliedBy(id); } catch (e) { mark(it, 'failed', `could not read the thread (${e.message}): the next run tries again`); continue; }
+      if (replied) { mark(it, 'skipped', 'we already answered this post'); continue; }
+    }
     if (dryRun) { mark(it, 'checked', 'dry run: everything is fine, nothing was posted'); continue; }
     const wait = lastSentAt ? Math.max(0, lastSentAt + gapMs(s, isPrivate) - Date.now()) : 0;
     if (wait) { say(`  pause ${Math.round(wait / 1000)} s`); await sleep(wait); }
     if (stoppedNow(it)) { mark(it, 'skipped', 'cancelled by the owner'); continue; }
     try {
-      const r = await api.reply({ text: withMention(it.text, post.account.acct), inReplyToId: id, visibility: post.visibility, spoiler: post.spoiler_text, key: it.key });
+      const r = boost ? await api.boost(id) : await api.reply({ text: withMention(it.text, post.account.acct), inReplyToId: id, visibility: post.visibility, spoiler: post.spoiler_text, key: it.key });
       lastSentAt = Date.now();
-      sentNow++;
-      mark(it, 'sent', 'sent', { replyUri: r.id, replyUrl: r.url });
+      sentNow[kind]++;
+      mark(it, 'sent', 'sent', boost ? { boostId: r.id, replyUrl: it.url } : { replyUri: r.id, replyUrl: r.url });
     } catch (e) {
       if (e.code === 'rate') { mark(it, 'failed', 'Mastodon asked to slow down (429): the next run tries again'); say('Stopping this account: Mastodon asked to slow down.'); return 1; }
       if (e.code === 'auth') { mark(it, 'failed', 'the login stopped working: the next run tries again'); return 1; }
-      if (e.code === 'network' || /^http-5/.test(String(e.code))) { mark(it, 'failed', `network or server problem (${e.message}): the next run checks the thread first, then tries again`); continue; }
+      if (e.code === 'network' || /^http-5/.test(String(e.code))) { mark(it, 'failed', `network or server problem (${e.message}): the next run checks the ${boost ? 'post' : 'thread'} first, then tries again`); continue; }
       mark(it, 'skipped', `Mastodon refused it: ${e.message}`);
     }
   }
@@ -253,8 +280,9 @@ function writeSummary() {
     out.push(`### @${h}`, '', `${dryRun ? `Проверено ${n('checked')}` : `Отправлено ${n('sent')}`}, пропущено ${n('skipped')}${n('failed') + n('waiting') ? `, ждут следующего запуска ${n('failed') + n('waiting')}` : ''}. Паузы между ответами ${a}–${b} с (репозиторий ${isPrivate ? 'закрытый: минуты GitHub считаются' : 'открытый: минуты GitHub бесплатные'}).`, '');
     out.push('| № | Кому | Итог | Текст |', '|---|---|---|---|');
     for (const e of es) {
-      const result = e.status === 'sent' ? `✅ [отправлен](${e.replyUrl})` : e.status === 'checked' ? '🔎 можно отправлять' : e.status === 'skipped' ? `⏭ ${ru(e.reason)}` : `⏳ ${ru(e.reason)}`;
-      out.push(`| ${e.n} | [@${e.author}](${e.url}) | ${result} | ${brief(e.text, 120).replace(/\|/g, '/')} |`);
+      const boost = kindOf(e) === 'boost';
+      const result = e.status === 'sent' ? (boost ? `✅ [продвинут](${e.replyUrl})` : `✅ [отправлен](${e.replyUrl})`) : e.status === 'checked' ? '🔎 можно отправлять' : e.status === 'skipped' ? `⏭ ${ru(e.reason)}` : `⏳ ${ru(e.reason)}`;
+      out.push(`| ${e.n} | [@${e.author}](${e.url}) | ${result} | ${boost ? '🔁 репост, без текста' : brief(e.text, 120).replace(/\|/g, '/')} |`);
     }
     out.push('');
   }
@@ -270,7 +298,8 @@ async function main() {
   const cancels = loadCancelFiles();
   let pending = pendingItems({ approved, sent, cancels });
   if (only) pending = pending.filter((p) => p.block === only);
-  console.log(`Send comments${dryRun ? ' (DRY RUN: nothing is posted)' : ''}: ${pending.length} approved repl${pending.length === 1 ? 'y' : 'ies'} waiting. Repository ${isPrivate ? 'private (short pauses)' : 'public (long pauses)'}.`);
+  const boosts = pending.filter((p) => kindOf(p) === 'boost').length;
+  console.log(`Send comments${dryRun ? ' (DRY RUN: nothing is posted)' : ''}: ${pending.length} approved repl${pending.length === 1 ? 'y' : 'ies'}${boosts ? ` (${boosts} of them boost${boosts === 1 ? '' : 's'})` : ''} waiting. Repository ${isPrivate ? 'private (short pauses)' : 'public (long pauses)'}.`);
   let code = 0;
   for (const handle of [...new Set(pending.map((p) => lc(p.handle)))]) {
     console.log(`@${handle}:`);
