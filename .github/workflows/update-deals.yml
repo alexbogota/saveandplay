@@ -57,6 +57,11 @@ jobs:
         continue-on-error: true
         run: node scripts/steam-sales.mjs
 
+      # Watch list: is GTA VI (and any game in "watchSteam" of data/deals-rules.json) on Steam yet (docs/watch-steam.md). Must not stop the prices.
+      - name: Check the watch list on Steam
+        continue-on-error: true
+        run: node scripts/watch-steam.mjs
+
       # Genres and years of the games (for the Cozy and Retro accounts). Only new games are asked. A failure here must not stop the prices.
       - name: Fill genres and years of new games
         continue-on-error: true
@@ -72,8 +77,8 @@ jobs:
         run: |
           git config user.name "saveandplay-bot"
           git config user.email "bot@saveandplay.com"
-          # deals-health.json: the facts of this run for the morning alarm (scripts/health.mjs, docs/health.md); free-games.json: the giveaways; steam-sales.json: Steam sale dates
-          git add data/deals.json data/history.json data/game-facts.json data/deals-health.json data/free-games.json data/steam-sales.json
+          # deals-health.json: the facts of this run for the morning alarm (scripts/health.mjs, docs/health.md); free-games.json: the giveaways; steam-sales.json: Steam sale dates; watch-steam.json: the watch list
+          git add data/deals.json data/history.json data/game-facts.json data/deals-health.json data/free-games.json data/steam-sales.json data/watch-steam.json
           if git diff --cached --quiet; then
             echo "Nothing changed."
             exit 0

@@ -68,6 +68,14 @@
     "enabled": true,
     "source": "https://partner.steamgames.com/doc/marketing/upcoming_events"
   },
+  "watchSteam": {
+    "about": "Список ожидания: игры, которых ещё нет в Steam (на PC). scripts/watch-steam.mjs раз в день в Update deals спрашивает поиск магазина Steam; появилась игра: утренняя сигнализация пишет это первой строкой, а её страница (page) показывает это. Новая игра = новая строка в games: id, title (что искать), match (регулярное выражение для названия в Steam), page. docs/watch-steam.md.",
+    "enabled": true,
+    "search": "https://store.steampowered.com/api/storesearch/?cc=us&l=en&term=",
+    "games": [
+      { "id": "gta-6", "title": "Grand Theft Auto VI", "match": "^Grand Theft Auto (VI|6)\\b", "page": "/gta-6-pc/" }
+    ]
+  },
   "steam": {
     "minReviews": 500,
     "minPositive": 80,

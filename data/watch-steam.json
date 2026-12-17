@@ -1,0 +1,11 @@
+{
+  "_doc": "Watch list state, written daily by scripts/watch-steam.mjs (workflow «Update deals»): is each game of \"watchSteam\" in data/deals-rules.json on Steam yet. Do not edit. docs/watch-steam.md.",
+  "games": {
+    "gta-6": {
+      "title": "Grand Theft Auto VI",
+      "page": "/gta-6-pc/",
+      "found": null,
+      "checkedAt": "2026-12-17T20:28:26.022Z"
+    }
+  }
+}
