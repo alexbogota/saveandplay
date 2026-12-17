@@ -1,105 +1,6 @@
 {
   "accounts": {
     "nostr": {
-      "2026-10-18": {
-        "deal": {
-          "status": "done",
-          "kind": "deal",
-          "id": "6f04df97d9af4c75e558a39e0f4a5f0e196f6cffd1ae0b3ea3c70ed05c0ddec8",
-          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
-          "deal": "gog-system-shock-enhanced-edition",
-          "title": "System Shock: Enhanced Edition",
-          "postedAt": "2026-10-18T11:49:09.000Z",
-          "accepted": [
-            "wss://relay.damus.io",
-            "wss://nos.lol",
-            "wss://relay.primal.net",
-            "wss://offchain.pub",
-            "wss://nostr.mom"
-          ],
-          "failed": [],
-          "event": {
-            "kind": 1,
-            "created_at": 1792324149,
-            "tags": [
-              [
-                "t",
-                "saveandplay"
-              ],
-              [
-                "t",
-                "saveandplay-deal"
-              ],
-              [
-                "t",
-                "pcgaming"
-              ],
-              [
-                "t",
-                "gamedeals"
-              ],
-              [
-                "imeta",
-                "url https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/410710/header.jpg?t=1774275834",
-                "m image/jpeg",
-                "alt Cover art for System Shock: Enhanced Edition"
-              ]
-            ],
-            "content": "System Shock: Enhanced Edition: -80% at GOG\n$1.99 (was $9.99)\nPrice checked 2026-10-18 09:55 UTC. Sale ends 2026-10-20 06:59 UTC.\nWhy today: sale ends in 44 h.\nAd: we may earn a commission if you buy.\n\n#pcgaming #gamedeals\n\nhttps://shared.akamai.steamstatic.com/store_item_assets/steam/apps/410710/header.jpg?t=1774275834\n\nhttps://saveandplay.com/deals/gog/system-shock-enhanced-edition/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-10-18",
-            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
-            "id": "6f04df97d9af4c75e558a39e0f4a5f0e196f6cffd1ae0b3ea3c70ed05c0ddec8",
-            "sig": "e53fd3114a9682994d3cb3e44577c4ce14c002d737c4dd625a987cd54625fc28e451448d3fcd0f552e3d66cd8f74f367200b17d44a1b05ddc470502bc8e8e764"
-          }
-        },
-        "article": {
-          "status": "done",
-          "kind": "article",
-          "id": "c964d798677be627a038b93b904ae6462d649506e3f9c4d68f9d9c4339a82908",
-          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
-          "article": "steam-wishlist-and-sale-calendar",
-          "postedAt": "2026-10-18T17:15:59.000Z",
-          "accepted": [
-            "wss://relay.damus.io",
-            "wss://nos.lol",
-            "wss://relay.primal.net",
-            "wss://offchain.pub",
-            "wss://nostr.mom"
-          ],
-          "failed": [],
-          "event": {
-            "kind": 1,
-            "created_at": 1792343759,
-            "tags": [
-              [
-                "t",
-                "saveandplay"
-              ],
-              [
-                "t",
-                "saveandplay-article"
-              ],
-              [
-                "t",
-                "pcgaming"
-              ],
-              [
-                "t",
-                "gamedeals"
-              ],
-              [
-                "imeta",
-                "url https://saveandplay.com/og/steam-wishlist-and-sale-calendar.png",
-                "m image/png",
-                "alt Timeline of Steam events from October 2026 to July 2027: Steam Scream V (October 26 to November 2, 2026), Winter Sale (December 17, 2026 to January 4, 2027), Spring Sale (March 18 to 25, 2027) and Summer Sale (June 24 to July 8, 2027)."
-              ]
-            ],
-            "content": "Wishlist and the Steam sale calendar: when it makes sense to wait\n\nSteam announces its big sales months ahead, and a wishlist tells you when a game drops 20% or more. Here is what the official pages say, and how to decide whether to wait.\n\n#pcgaming #gamedeals\n\nhttps://saveandplay.com/og/steam-wishlist-and-sale-calendar.png\n\nhttps://saveandplay.com/guides/steam-wishlist-and-sale-calendar/?utm_source=nostr-prices&utm_medium=social&utm_campaign=steam-wishlist-and-sale-calendar",
-            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
-            "id": "c964d798677be627a038b93b904ae6462d649506e3f9c4d68f9d9c4339a82908",
-            "sig": "1ca5331507fbe77fe738254b1141f1090a9b28c67ab5d3314de51731eff8212b5f2af5bf84eb2941611e85edbc309c04e30cb1cd2b5d5bd0de78821a20fd7fbc"
-          }
-        }
-      },
       "2026-10-19": {
         "deal": {
           "status": "done",
@@ -4632,6 +4533,61 @@
             "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
             "id": "b0e0a2317373a527084b274b386c1e40b5a9f6e4d89911a7d12b818a577eb12f",
             "sig": "55c13336bb13e50c94f663c22b3f161d3c90c9092e2158ee4af831dc4d729fe14ef02d472b3c69f5a83f4d84beeda97c1c6e0377b9b0f2cbd291cb342c62d4b2"
+          }
+        }
+      },
+      "2026-12-17": {
+        "deal": {
+          "status": "done",
+          "kind": "deal",
+          "id": "10dac8ee8b1785a332f217e0059c2f8bcae668ce3d87f909943f16bd38800c7e",
+          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
+          "deal": "indiegala-my-time-at-sandrock",
+          "title": "My Time at Sandrock",
+          "postedAt": "2026-12-17T17:16:58.000Z",
+          "accepted": [
+            "wss://nos.lol",
+            "wss://relay.primal.net",
+            "wss://offchain.pub",
+            "wss://nostr.mom"
+          ],
+          "failed": [
+            {
+              "url": "wss://relay.damus.io",
+              "reason": "connection failed"
+            }
+          ],
+          "event": {
+            "kind": 1,
+            "created_at": 1797527818,
+            "tags": [
+              [
+                "t",
+                "saveandplay"
+              ],
+              [
+                "t",
+                "saveandplay-deal"
+              ],
+              [
+                "t",
+                "pcgaming"
+              ],
+              [
+                "t",
+                "gamedeals"
+              ],
+              [
+                "imeta",
+                "url https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084600/header.jpg?t=1796035160",
+                "m image/jpeg",
+                "alt Cover art for My Time at Sandrock"
+              ]
+            ],
+            "content": "My Time at Sandrock: -76% at IndieGala\n$9.78 (was $39.99)\nPrice checked 2026-12-17 16:00 UTC. Sale ends 2027-01-04 23:59 UTC.\nWhy today: 2 news sites wrote about the game in the last 48 h.\nAd: we may earn a commission if you buy.\n\n#pcgaming #gamedeals\n\nhttps://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084600/header.jpg?t=1796035160\n\nhttps://saveandplay.com/deals/indiegala/my-time-at-sandrock/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-17",
+            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
+            "id": "10dac8ee8b1785a332f217e0059c2f8bcae668ce3d87f909943f16bd38800c7e",
+            "sig": "bdbab25f8ed660f795adb857e1ca13328b029f2544c49f33f1bbedcedb4a28d185ab3a8407e060b2ebcd4b9d191f6c3c3f800a751391fb047a2ddb39a6046cc5"
           }
         }
       }
