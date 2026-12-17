@@ -8,6 +8,7 @@
 //   report    data/deals-health.json: the last price update (written by scripts/update-deals.mjs, healthOf)
 //   kinguin   { enabled, generatedAt, inFile, from }: the ready Kinguin file of saveandplay-feeds (read live, or the update's record of it)
 //   free      { enabled, checkedAt }: the giveaways file data/free-games.json (scripts/free-games.mjs writes checkedAt after every good read)
+//   steamSales { enabled, checkedAt }: the Steam sale dates data/steam-sales.json (scripts/steam-sales.mjs, the same way)
 //   sent      the posts the program sent: entries of posts-sent-*.json (comments branch, loaded into drafts/), or null = not loaded
 //   accounts  the posting accounts: [{ id, label, cadenceDays }] (Bluesky and Mastodon accounts the program publishes for)
 //   settings  data/health.json (the limits); missing keys come from HEALTH_DEFAULTS
@@ -17,6 +18,7 @@ export const HEALTH_DEFAULTS = {
   maxUpdateAgeHours: 48,       // the price update must have run in this time (GitHub starts scheduled runs up to 22 h late since Nov 2026)
   maxKinguinAgeHours: 48,      // the same for the Kinguin file (one run a day + the same delays)
   maxFreeAgeHours: 48,         // the same for the list of giveaways (data/free-games.json, read in the same workflow as the prices)
+  maxSteamSalesAgeHours: 72,   // the Steam sale dates (data/steam-sales.json, the same workflow; they change rarely, so a day more)
   steamMinChecked: 5,          // the Steam check counts only when the update asked about at least this many new games
   steamMaxNoAnswerShare: 0.5,  // ... and more than this share of them got no answer
   repeatDays: 7,               // one game more than maxSameGame times in this many days on one account = alarm
@@ -121,7 +123,7 @@ export function silenceAlerts({ now, sent, accounts, settings }) {
   return silent.map(({ a, last }) => `${a.label}: ни одного поста со скидкой ${ageRu(now - last)} (последний ${dayRu(last)}).`);
 }
 
-export function healthAlerts({ now, deals, report, kinguin, free, sent, accounts, settings }) {
+export function healthAlerts({ now, deals, report, kinguin, free, steamSales, sent, accounts, settings }) {
   const s = { ...HEALTH_DEFAULTS, ...settings };
   const out = [];
   const n = deals.length;
@@ -152,6 +154,12 @@ export function healthAlerts({ now, deals, report, kinguin, free, sent, accounts
     const at = Date.parse(free.checkedAt);
     if (!Number.isFinite(at)) out.push('Список бесплатных раздач ещё ни разу не прочитан (data/free-games.json): страницы /free/ и посты FREE GAME пустые.');
     else if (now - at > s.maxFreeAgeHours * HOUR) out.push(`Список бесплатных раздач не обновлялся ${ageRu(now - at)} (последний раз ${dayRu(at)}): новые раздачи не попадут на сайт и в посты.`);
+  }
+
+  if (steamSales?.enabled) {
+    const at = Date.parse(steamSales.checkedAt);
+    if (!Number.isFinite(at)) out.push('Даты распродаж Steam ещё ни разу не прочитаны (data/steam-sales.json): страница /steam-sales/ пустая.');
+    else if (now - at > s.maxSteamSalesAgeHours * HOUR) out.push(`Даты распродаж Steam не обновлялись ${ageRu(now - at)} (последний раз ${dayRu(at)}): страница /steam-sales/ может показывать старые даты.`);
   }
 
   if (sent) out.push(...repeatAlerts({ now, sent, settings: s }), ...silenceAlerts({ now, sent, accounts, settings: s }));

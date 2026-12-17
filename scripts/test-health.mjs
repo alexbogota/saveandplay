@@ -124,6 +124,10 @@ test('the giveaways: never read, or not read for more than 48 h (the reader brok
   assert.deepEqual(healthy({ free: { enabled: true, checkedAt: iso(NOW - 3 * D) } }), ['Список бесплатных раздач не обновлялся 3 дня (последний раз 13 дек): новые раздачи не попадут на сайт и в посты.']);
   assert.match(healthy({ free: { enabled: true, checkedAt: null } })[0], /ещё ни разу не прочитан/);
   assert.deepEqual(healthy({ free: { enabled: false, checkedAt: null } }), []);
+  assert.deepEqual(healthy({ steamSales: { enabled: true, checkedAt: iso(NOW - 50 * H) } }), []);
+  assert.deepEqual(healthy({ steamSales: { enabled: true, checkedAt: iso(NOW - 4 * D) } }), ['Даты распродаж Steam не обновлялись 4 дня (последний раз 12 дек): страница /steam-sales/ может показывать старые даты.']);
+  assert.match(healthy({ steamSales: { enabled: true, checkedAt: null } })[0], /ещё ни разу не прочитаны/);
+  assert.deepEqual(healthy({ steamSales: { enabled: false, checkedAt: null } }), []);
 });
 
 test('no sent posts loaded: repeats and silence are not checked (the rest is)', () => {

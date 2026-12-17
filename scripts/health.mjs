@@ -1,7 +1,7 @@
 // The morning alarm: prints the section HEALTH (the checks are in scripts/lib/health.mjs, the limits in data/health.json, docs/health.md).
 //   node scripts/health.mjs        (scripts/morning.mjs runs it right after loading the comments branch into drafts/)
 // Read-only. It reads data/deals.json, data/deals-health.json (the last price update), data/deals-rules.json (Kinguin and the giveaways on or off),
-// data/free-games.json (when the giveaways were read last),
+// data/free-games.json (when the giveaways were read last), data/steam-sales.json (when the Steam sale dates were read last),
 // data/accounts.json, data/health.json, drafts/posts-sent-*.json and the ready Kinguin file of saveandplay-feeds (one request; when it fails,
 // the price update's record of that file is used and the line says so).
 // For tests: COMMENTS_ROOT (another folder instead of this repository), HEALTH_NOW (a fixed time), HEALTH_KINGUIN_FILE (a local Kinguin file).
@@ -60,14 +60,16 @@ export async function health() {
   const settings = readJson(file('data', 'health.json'), {});
   const kinguin = await kinguinState(rules, report);
   const free = { enabled: rules.free?.enabled === true, checkedAt: readJson(file('data', 'free-games.json'), {})?.checkedAt ?? null };
+  const steamSales = { enabled: rules.steamSales?.enabled === true, checkedAt: readJson(file('data', 'steam-sales.json'), {})?.checkedAt ?? null };
   const dir = file('drafts');
   const loaded = existsSync(dir) && readdirSync(dir).some((n) => n.startsWith('posts-sent-') && n.endsWith('.json'));
   const sent = loaded ? loadSent() : null;
-  const alerts = healthAlerts({ now, deals, report, kinguin, free, sent, accounts: postingAccounts(), settings });
+  const alerts = healthAlerts({ now, deals, report, kinguin, free, steamSales, sent, accounts: postingAccounts(), settings });
   const notes = [
     `checked: ${deals.length} deals on the site; last price update ${report?.ranAt ? `${report.ranAt.slice(0, 16).replace('T', ' ')} UTC` : 'unknown'}; ` +
       (kinguin.enabled ? `Kinguin file of ${kinguin.generatedAt ? dayRu(kinguin.generatedAt) : '?'} (${kinguin.from === 'live' ? 'read now' : 'from the update record'}), ${kinguin.inFile ?? '?'} games; ` : 'Kinguin off; ') +
       (free.enabled ? `giveaways read ${free.checkedAt ? dayRu(free.checkedAt) : 'never'}; ` : '') +
+      (steamSales.enabled ? `Steam sale dates read ${steamSales.checkedAt ? dayRu(steamSales.checkedAt) : 'never'}; ` : '') +
       (sent ? `${sent.length} sent-post records` : 'NO sent-post records in drafts/ (repeats and silence not checked: run bash scripts/comments-branch.sh load first)'),
   ];
   return healthText(alerts, { notes });

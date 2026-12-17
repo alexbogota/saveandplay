@@ -4,6 +4,7 @@
   "maxUpdateAgeHours": 48,
   "maxKinguinAgeHours": 48,
   "maxFreeAgeHours": 48,
+  "maxSteamSalesAgeHours": 72,
   "steamMinChecked": 5,
   "steamMaxNoAnswerShare": 0.5,
   "repeatDays": 7,
