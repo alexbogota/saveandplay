@@ -16,6 +16,7 @@ It writes only the "shown" files in drafts/ and posts, approves and saves nothin
 - Posts: `node scripts/post-bluesky.mjs approve --ok all` (numbers, `--skip`; `--now` only if he asks for everything at once), then the ONE command it prints. «стоп»: `post-bluesky.mjs cancel`.
 - Guide («ок статья» or «ок все»): it must be on the site before its post goes. If not, run the publish steps of `PUBLISH.md` (`article-tools.mjs take SLUG`, build, checks, commit, push to main). That is a deploy: do it only when his answer names the guide or says «ок все»; if the system blocks it, say that exactly one thing is blocked and wait for «влей в main». Its post waits for the page by itself.
 - Comments: `comments-drafts.mjs approve --account ACCOUNT --ok all` (as in docs/comments-saveandplay.md, «Sending through the program»), then the ONE command it prints. Mastodon too since 16 Dec 2026 (`--account mastodon-prices`): nothing is sent by hand.
+- Boosts (17 Dec 2026; «ок все» or «ок репосты»): `comments-drafts.mjs approve --account mastodon-boosts --ok all` (or the numbers he named), its file in the same ONE save command as the comments. At most 3 a day, no text (docs/comments-saveandplay-mastodon.md, "Boosts").
 - Later («как дела»): `bash scripts/comments-branch.sh load`, read the newest `posts-sent-*.json`, tell which posts are live (links) and which wait for their hour.
 
 ## The hours (data/post-schedule.json)
@@ -30,4 +31,5 @@ The skills `saveandplay-morning` and `post-for-today` on claude.ai still say Mas
 - Step 4: "For each account sent by the program (`prices`, `mastodon-prices`, `cozy`, `retro`; with `--wide`: `prices-wide`, `mastodon-prices-wide`, `cozy-wide`, `retro-wide`) write ... (Mastodon: the FIRST link of each post). `SENT BY HAND` (exit 4): show the draft with the post link, he sends it by hand."
 - Step 6: «ок mastodon» next to «ок cozy», «ок retro 1 2»; drop the line "Mastodon is still pasted by hand": Mastodon posts come in POSTS and go on «ок все».
 - Rule Mastodon: "... never start with the author's @name (the program adds it) ... at most 10 a day, sent by the program." instead of "He sends it by hand."
+- New (17 Dec 2026): the block `mastodon-boosts` (headed BOOSTS) is boosts, not replies: pick at most 3 posts, `new --account mastodon-boosts` with `[{"post": "<FIRST link>"}]` and no text, show them in their own block «Репосты в Mastodon»; «ок все» or «ок репосты» approves them (`approve --account mastodon-boosts`). The reading command prints this too (line `BOOSTS:`).
 For `post-for-today`, step 5: Mastodon posts come in POSTS as `MASTODON ...` and the program posts them after «ок»; nothing is pasted by hand (docs/posts-bluesky.md, section Mastodon).
