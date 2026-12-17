@@ -1,0 +1,129 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { steamEvents, steamSalesCheckedAt, steamSalesSource, notEnded, isOn, datesText, dayText, type SteamEvent } from '../lib/steam-sales';
+
+// Steam's own sale calendar (data/steam-sales.json, docs/steam-sales.md). No affiliate links here.
+// The site is built once a day; the script below hides what has ended and marks what is on, by the visitor's date.
+const left = steamEvents.filter((e) => notEnded(e));
+const sales = left.filter((e) => e.kind === 'sale');
+const nextFests = left.filter((e) => e.kind === 'nextfest');
+const fests = left.filter((e) => e.kind === 'fest');
+const onNow = left.filter((e) => isOn(e));
+const checked = steamSalesCheckedAt ? dayText(steamSalesCheckedAt.slice(0, 10)) : null;
+const nextSale = sales.find((e) => e.start && !isOn(e));
+const title = 'Next Steam sale: dates of the Steam sales and fests';
+const description = `When the next Steam sale starts and ends: the Winter, Spring, Summer and Autumn sales, Next Fest and the themed fests, from Steam's own calendar${checked ? `, checked ${checked}` : ''}.`;
+const row = (e: SteamEvent) => ({ 'data-start': e.start ?? '', 'data-end': e.end ?? '', 'data-cancelled': e.cancelled ? '1' : '' });
+---
+<Layout title={`${title} | SaveAndPlay`} description={description}>
+  <main class="page wide">
+    <div class="eyebrow">Steam sales</div>
+    <h1>When is the next Steam sale?</h1>
+    <p class="intro">
+      The dates of Steam's own seasonal sales and themed fests, taken from the calendar Steam publishes for game developers. We read it every day.
+      {nextSale && <> The next seasonal sale: <strong>{nextSale.name.replace(/^Steam /, '')}</strong>, {datesText(nextSale)}.</>}
+    </p>
+
+    <section class="now" id="on-now" hidden={onNow.length === 0} aria-labelledby="on-now-title">
+      <h2 id="on-now-title">On now</h2>
+      <ul>
+        {left.filter((e) => e.start && !e.cancelled).map((e) => (
+          <li {...row(e)} hidden={!isOn(e)}><strong>{e.name}</strong>: until {e.end && dayText(e.end)}</li>
+        ))}
+      </ul>
+    </section>
+
+    <h2>Seasonal sales</h2>
+    <p>Four times a year Steam runs a sale across the whole store.</p>
+    <div class="table">
+      <table>
+        <thead><tr><th>Sale</th><th>Dates</th><th>Status</th></tr></thead>
+        <tbody>
+          {sales.map((e) => (
+            <tr {...row(e)}><td>{e.name}</td><td>{datesText(e)}</td><td class="status">{e.tbd ? 'Not announced' : isOn(e) ? 'On now' : 'Coming'}</td></tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    {nextFests.length > 0 && <>
+      <h2>Steam Next Fest</h2>
+      <p>Several days of free demos of games that are not out yet.</p>
+      <div class="table">
+        <table>
+          <thead><tr><th>Event</th><th>Dates</th><th>Status</th></tr></thead>
+          <tbody>
+            {nextFests.map((e) => (
+              <tr {...row(e)}><td>{e.name}</td><td>{datesText(e)}</td><td class="status">{e.cancelled ? 'Cancelled' : isOn(e) ? 'On now' : 'Coming'}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </>}
+
+    {fests.length > 0 && <>
+      <h2>Themed fests</h2>
+      <p>Shorter events for one kind of game. Steam says discounted games get the most room in them, but free games, demos and upcoming games can take part too.</p>
+      <div class="table">
+        <table>
+          <thead><tr><th>Fest</th><th>Dates</th><th>Status</th></tr></thead>
+          <tbody>
+            {fests.map((e) => (
+              <tr {...row(e)}><td>{e.name}</td><td>{datesText(e)}</td><td class="status">{isOn(e) ? 'On now' : 'Coming'}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </>}
+
+    <h2>Before you buy in a sale</h2>
+    <ul class="tips">
+      <li>Put the games you want on your wishlist before the sale: <a href="/guides/steam-wishlist-and-sale-calendar/">how the wishlist and the sale calendar work</a>.</li>
+      <li>A big percentage is not always a good price: <a href="/guides/real-vs-fake-game-discounts/">real and fake discounts</a> and <a href="/guides/how-to-read-game-price-history/">how to read a price history</a>.</li>
+      <li>Sales end at a set hour: <a href="/guides/sale-end-times-time-zones/">sale end times and time zones</a>.</li>
+      <li>Other stores run their own sales at the same time: see <a href="/deals/">today's deals from GOG and other stores</a> and <a href="/free/">free games</a>.</li>
+    </ul>
+
+    <p class="source">
+      Source: <a href={steamSalesSource} rel="noopener">Steamworks, Upcoming Steam Events</a>{checked && <>, checked {checked}</>}.
+      Steam can change these dates. The calendar gives days, not hours. This page has no affiliate links.
+    </p>
+  </main>
+</Layout>
+
+<script>
+  // The visitor's date (UTC, like the calendar's days): hide what has ended, mark what is on. Works without it too (the build date is used).
+  const today = new Date().toISOString().slice(0, 10);
+  for (const el of document.querySelectorAll<HTMLElement>('[data-end]')) {
+    const { start, end, cancelled } = el.dataset;
+    if (!start || !end) continue;
+    const on = !cancelled && start <= today && today <= end;
+    if (el.tagName === 'LI') el.hidden = !on;
+    else {
+      if (end < today) el.hidden = true;
+      const status = el.querySelector('.status');
+      if (status && !cancelled) status.textContent = on ? 'On now' : 'Coming';
+    }
+  }
+  const box = document.getElementById('on-now');
+  if (box) box.hidden = !box.querySelector('li:not([hidden])');
+</script>
+
+<style>
+  .wide { max-width: 1200px; }
+  .intro { max-width: 680px; font-size: 18px; }
+  .now { margin: 8px 0 32px; padding: 18px 20px; background: var(--on-good); border: 1px solid var(--good); border-radius: 14px; max-width: 680px; }
+  .now[hidden], li[hidden], tr[hidden] { display: none; }
+  .now h2 { margin: 0 0 6px; font-size: 20px; color: var(--good); }
+  .now ul { margin: 0; padding-left: 20px; color: var(--text); }
+  h2 { margin-top: 40px; font-family: var(--font-head); font-weight: 600; color: var(--heading); }
+  .table { overflow-x: auto; max-width: 760px; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); color: var(--body-muted); }
+  th { color: var(--heading); font-weight: 700; white-space: nowrap; }
+  .status { white-space: nowrap; }
+  .tips { max-width: 760px; padding-left: 22px; color: var(--body-muted); }
+  .tips li { margin: 6px 0; }
+  .tips a, .source a { color: var(--accent-text); text-decoration: underline; }
+  .source { margin-top: 32px; max-width: 760px; font-size: 14px; color: var(--muted); }
+</style>
