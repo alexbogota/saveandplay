@@ -1,51 +1,46 @@
 # Comment candidates: retro (@retrogamedeals.bsky.social)
-Made 2026-12-16T17:09Z. Searched: childhood: childhood game | childhood: game from my childhood | childhood: childhood favorite game | childhood: games from my childhood | classicPC: classic pc game | classicPC: old pc games | classicPC: dos games | classicPC: classic pc games | holdUp: old games hold up | holdUp: aged well game | holdUp: still worth playing old game | gogOld: good old games | gogOld: gog old games | gogOld: old games modern pc | nostalgia: nostalgia video game | nostalgia: nostalgic game | nostalgia: favorite retro game | askRetro: best old games | askRetro: old game recommend | askRetro: retro game recommendations | askRetro: old games recommend | retroFeed: feed.
-Posts below: 12 + 1 heated. Dropped in this run: too short 10, not about games 84, skip word 48, already shown 7, promo (link and hashtags) 3, own post 3, bot, shop or studio 17, other language (text) 10, replies are limited 6, low score 1, other language 31, not a question 18.
+Made 2026-12-17T00:02Z. Searched: childhood: first video game | childhood: played this as a kid game | childhood: first pc game | childhood: childhood game | classicPC: old pc game | classicPC: retro pc gaming | classicPC: dos game | classicPC: classic pc game | holdUp: old games hold up | holdUp: aged well game | holdUp: still worth playing old game | gogOld: good old games | gogOld: gog old games | gogOld: old games modern pc | nostalgia: nostalgia video game | nostalgia: nostalgic game | nostalgia: favorite retro game | askRetro: retro games recommend | askRetro: best retro games | askRetro: best old games | askRetro: old game recommend | retroFeed: feed.
+Posts below: 12. Dropped in this run: not about games 128, skip word 94, bot, shop or studio 28, replies are limited 10, too short 10, promo (link and hashtags) 4, already answered 4, low score 6, already shown 7, other language (text) 7, own post 1, empty 1, not a question 32, other language 19, too many hashtags 6, earlier finds: low score 2.
 
 ## Posts
-1. @splunkyoinky.bsky.social (powermetalnerdcub89🇨🇦🇫🇷🎄🎄⛄⛄🎅🏻🎅�) · 10h · likes 1 · replies 0 · question · classicPC
+1. @jayrm.bsky.social (Jayson Margalus) · 4h · likes 0 · replies 1 · question · childhood
+   https://bsky.app/profile/jayrm.bsky.social/post/3n4sqaiz3ls2b
+   Have been working on a remastered version of Delve Deeper, the first game we made at Lunar Giant. It now runs on PC, Mac, Linux, and Steam Deck and has several improvements to modernize the mechanics and UI. Looking for beta testers!
+   [image, no description]
+2. @katzaryna.bsky.social (Katharina L.) · 4h · likes 0 · replies 0 · question · childhood
+   https://bsky.app/profile/katzaryna.bsky.social/post/3n4spihh5d22s
+   My most-played games this year 👇 #steamreplay2026 Can you tell I'm a horror girlie? 💅👻 Of course, Halo is in there too (like every year), as well as some childhood nostalgia 🥹💕 My favorite game of 2026 was... Well, it's a tie between #hellraiserrevival and #silverpines 🏆
+   [2 images, no description]
+3. @mmpro261.bsky.social (M.M Productions (Comms Closed)) · 7h · likes 25 · replies 1 · question · classicPC
+   https://bsky.app/profile/mmpro261.bsky.social/post/3n4sihfkg5s26
+   For the #Megaman40 collaboration, I asked myself "How can I make Mega Man DOS of all things look good?" Thank you for letting me participate! I had a lot of fun taking plenty of created liberties with this one!
+   [2 images: Mega Man DOS at its finest! The original cover was so low res that I had to guess the dimensions of the canvas. The Robot Masters were equally challenging to c… / No logos here! Fun fact: I switched drawing software (CSP to Krita) AND hardware (PC to tablet) in the middle of creating this in order to get it done sooner. …]
+4. @splunkyoinky.bsky.social (powermetalnerdcub89🇨🇦🇫🇷🎄🎄⛄⛄🎅🏻🎅�) · 17h · likes 1 · replies 0 · question · classicPC
    https://bsky.app/profile/splunkyoinky.bsky.social/post/3n4redm7zis2h
    on the 24th, my workplace is going to pay me double: my pay from this week and a day of work of bonus pay.. this is going to help me out for some bills and if they're leftovers some old pc games.
-2. @vampiricsword.bsky.social (𓆩𝖙𓆪) · 21h · likes 1 · replies 0 · question · holdUp
+5. @playedbefore.bsky.social (Played Before) · 22m · likes 1 · replies 0 · question · retroFeed
+   https://bsky.app/profile/playedbefore.bsky.social/post/3n4t5al6npy2o
+   Which part is your favorite? Flying Battery Zone Act 1 from Sonic & Knuckles (Sega Genesis, 1994). Music by Tatsuyuki Maeda, Sachio Ogawa, Masanori Hikichi. #sonic #retrogaming #videogamemusic
+   [video, no description]
+6. @thewilliamgeorge.bsky.social (The Pen Monster) · 7h · likes 2 · replies 1 · question · gogOld
+   https://bsky.app/profile/thewilliamgeorge.bsky.social/post/3n4sikfxygs2p
+   My Steam replay; "So. Um. You just have five old Final Fantasy games, huh? Well. Yeah. You definitely played them. Good job, sport!"
+7. @feed.igeek.gamer-geek-news.com.ap.brid.gy (input) · 7h · likes 0 · replies 0 · question · classicPC
+   https://bsky.app/profile/feed.igeek.gamer-geek-news.com.ap.brid.gy/post/3n4si5dpcivb2
+   📰 **Theme Park - A static recompilation of Bullfrog's classic theme park game for your PC!** Fancy a trip back to 1990s management sims? Well thanks to developer sp00nznet, he has released a native PC recompile of Bullfrog’s 1994 hit, Theme Park. Rather than relying on DOSBox or
+   [link card: Original post on igeek.gamer-geek-news.com]
+8. @vampiricsword.bsky.social (𓆩𝖙𓆪) · 28h · likes 1 · replies 0 · question · holdUp
    https://bsky.app/profile/vampiricsword.bsky.social/post/3n4qamvt3hc2p
    that classic game you liked that had a simple poignant story that also aged well? what if we redid all of it and made it more complicated and nonsensical just because.
-3. @jcw-arts.bsky.social (Jade C. W. 🌱) · 29h · likes 0 · replies 0 · question · classicPC
-   https://bsky.app/profile/jcw-arts.bsky.social/post/3n4phifp6yc2o
-   Second day my daily recommendations are all Riot games. Still no KDA... - Segundo dia que minhas recomendações diárias são dos jogos da Riot. Sem KDA infelizmente...
-   [image: Screenshot of my Daily Discovery from Tidal. All songs are from Riot games or series.]
-4. @earthchick01.bsky.social · 4h · likes 1 · replies 1 · childhood
-   https://bsky.app/profile/earthchick01.bsky.social/post/3n4s3isbht22p
-   hitchhiking; drinking from the hose/faucet on a hot day; slip-n-slides; lawn darts; green machines; endless games of war and monopoly - when your only tv options are abc, nbc, cbs, and pbs, you spend more time outdoors. i wouldn’t trade my childhood for anything!
-5. @weeble.bsky.social (Annette) · 4h · likes 3 · replies 0 · classicPC
-   https://bsky.app/profile/weeble.bsky.social/post/3n4rzryavks2s
-   ZX Spectrum games and you were lucky if you got more than an inlay with the command to load the game. DOS games would often just be a pamphlet with a line of errata and bad instructions on how to make a boot disk to try to scrape together a few more kB of conventional memory to r
-6. @buttercupbandito.bsky.social (ButtercupBandito) · 16h · likes 2 · replies 0 · question · childhood
-   https://bsky.app/profile/buttercupbandito.bsky.social/post/3n4qt7w27wk25
-   I remember as a kid my uncle made me leave the room when he played this game because of how the corner scenes looked.
-7. @pvposeur.bsky.social (P.V. Poseur) · 16h · likes 15 · replies 1 · question · childhood
-   https://bsky.app/profile/pvposeur.bsky.social/post/3n4qqjakeec2d
-   Final Fantasy 7 was the first video game I ever remember playing as a child and, therefore, is my favorite Final Fantasy game. And I wholeheartedly understand why people hate the game (especially due to the toxic fans). Just pls believe me when I say that not all of us will shit 
-   [link card: FFVII: Cloud Strife & Chocobo Dialogue; quotes @sophianyx.bsky.social: Name your fav Final Fantasy.]
-8. @sugarspuncloud.bsky.social (🍬☁️𝐼𝓉’𝓈 𝓈𝓊𝑔𝒶𝓇 🍬☁️) · 20h · likes 1 · replies 0 · question · childhood
-   https://bsky.app/profile/sugarspuncloud.bsky.social/post/3n4qd5iqb4k2p
-   “It’s crazy how the first faithful relationship y’all have ever experienced in your lives is happening on GTA 6. 😂 Y’all couldn’t find loyalty in real life, so now you’re looking for it in a video game.”
-9. @jasontora.bsky.social · 21h · likes 1 · replies 1 · question · childhood
-   https://bsky.app/profile/jasontora.bsky.social/post/3n4qcijofzs2f
-   Definitely Spiderverse. What was the first video game you ever played?
-10. @toastrider.bsky.social (Brian Hahn | Voice Actor) · 6m · likes 9 · replies 1 · question · retroFeed
-   https://bsky.app/profile/toastrider.bsky.social/post/3n4sh3lby6s2b
-   Did you know the SNES strategy RPG “Der Langrisser” has a hidden stage featuring characters from Cho Aniki? Now you do.
-   [image, no description]
-11. @tik-su.bsky.social (txtxtx) · 38m · likes 1 · replies 1 · question · retroFeed
-   https://bsky.app/profile/tik-su.bsky.social/post/3n4sfc3uxhc2p
-   Ootoot. See tähendab siis, et endine õiguskantsler ja praegune president sõimab ja mõnitab kõnes metsatöösturitele neid, kes püüavad seista selle eest, et pesa oleks piisavalt kaua alles, et linnud saaksid sealt välja lennata ilma hakklihamasinata? Jah? JAH!?
-   [quotes @neljas.bsky.social: Madise kõne metsatöösturitele FB grupiks Eesti metsa abiks. @elevants.bsky.social jagas ka. Siin ka Madise kõne YouTubes. youtu.be/_hjc6PtK…]
-12. @gentlegeek.bsky.social (𝓖𝓮𝓷𝓽𝓵𝓮𝓖𝓮𝓮𝓴 𝓥𝓐 ✨) · 1h · likes 1 · replies 0 · question · retroFeed
-   https://bsky.app/profile/gentlegeek.bsky.social/post/3n4sddhejf22c
-   Quote with a GIF of your first gaming console. When I was like 4 years old I got my hand stuck inside the NES and my grandma had to help me get it free. Whoops 😅
-   [link card: Inserting a Game into the NES Console; quotes @randimcrando.bsky.social: Blowing in all those cartridges 😮‍💨 Quote with a GIF of your first gaming console.]
-
-## Heated topics (AI debates etc.): reply only neutrally, with facts
-1. @superabachibro.bsky.social (SuperAbachiBro) · 23h · likes 0 · replies 1 · question · childhood
-   https://bsky.app/profile/superabachibro.bsky.social/post/3n4pz7qy7rk2m
-   Testing this out Answer the questions based on what was shown before Favorite color? First video game? Favorite ice cream?
+9. @paralogion.bsky.social (Nathan Makarios) · 1h · likes 1 · replies 1 · childhood
+   https://bsky.app/profile/paralogion.bsky.social/post/3n4szxdxq622r
+   It was my first real PC game. I learned to touch type from entering the cheat codes.
+10. @jpixelanimations.bsky.social (JPiXeLAir (0/5 SLOTS OPEN)) · 4h · likes 2 · replies 0 · classicPC
+   https://bsky.app/profile/jpixelanimations.bsky.social/post/3n4sqnjcmns2h
+   this looks like a shareware dos game
+11. @peri.periwinkle.sh (peri) · 5h · likes 4 · replies 0 · childhood
+   https://bsky.app/profile/peri.periwinkle.sh/post/3n4sn34urhc2f
+   steam notification: [your male childhood friend who is married to a woman] is playing [a game for gay people]
+12. @neoncomet.bsky.social (Dazure) · 5h · likes 1 · replies 0 · childhood
+   https://bsky.app/profile/neoncomet.bsky.social/post/3n4smh7wjz22w
+   Imagine if they remade ur beloved childhood RPG but the devs rewrote the story cause "old people dont play videogames anyway" and changed the genre to make it a stealth sequel to an unrelated game & removed 5 of the 6 Cool Guys you can play as and the characters all look like ane
