@@ -52,6 +52,11 @@ jobs:
         continue-on-error: true
         run: node scripts/free-games.mjs
 
+      # Dates of Steam's own sales for /steam-sales/ (docs/steam-sales.md). A failure here must not stop the prices.
+      - name: Read the Steam sale dates
+        continue-on-error: true
+        run: node scripts/steam-sales.mjs
+
       # Genres and years of the games (for the Cozy and Retro accounts). Only new games are asked. A failure here must not stop the prices.
       - name: Fill genres and years of new games
         continue-on-error: true
@@ -67,8 +72,8 @@ jobs:
         run: |
           git config user.name "saveandplay-bot"
           git config user.email "bot@saveandplay.com"
-          # deals-health.json: the facts of this run for the morning alarm (scripts/health.mjs, docs/health.md); free-games.json: the giveaways
-          git add data/deals.json data/history.json data/game-facts.json data/deals-health.json data/free-games.json
+          # deals-health.json: the facts of this run for the morning alarm (scripts/health.mjs, docs/health.md); free-games.json: the giveaways; steam-sales.json: Steam sale dates
+          git add data/deals.json data/history.json data/game-facts.json data/deals-health.json data/free-games.json data/steam-sales.json
           if git diff --cached --quiet; then
             echo "Nothing changed."
             exit 0

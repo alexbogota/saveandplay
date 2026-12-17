@@ -1,0 +1,111 @@
+{
+  "_doc": "Dates of Steam's own sales and fests, read daily by scripts/steam-sales.mjs (workflow «Update deals») from Steam's public calendar for developers. Do not edit: the next read writes it again. docs/steam-sales.md.",
+  "checkedAt": "2026-12-17T20:24:23.853Z",
+  "source": "https://partner.steamgames.com/doc/marketing/upcoming_events",
+  "events": [
+    {
+      "kind": "sale",
+      "name": "Steam Winter Sale 2026",
+      "start": "2026-12-17",
+      "end": "2027-01-04"
+    },
+    {
+      "kind": "fest",
+      "name": "Steam Desktop Companion Fest",
+      "start": "2027-01-14",
+      "end": "2027-01-18"
+    },
+    {
+      "kind": "fest",
+      "name": "Steam Shop Keeper Fest",
+      "start": "2027-01-25",
+      "end": "2027-02-01"
+    },
+    {
+      "kind": "fest",
+      "name": "Steam Sheep Fest",
+      "start": "2027-02-04",
+      "end": "2027-02-08"
+    },
+    {
+      "kind": "fest",
+      "name": "Steam Couch Co-Op Fest",
+      "start": "2027-02-08",
+      "end": "2027-02-15"
+    },
+    {
+      "kind": "nextfest",
+      "name": "Steam Next Fest",
+      "start": "2027-02-22",
+      "end": "2027-03-01",
+      "cancelled": true
+    },
+    {
+      "kind": "fest",
+      "name": "Steam Rhythm Fest",
+      "start": "2027-03-08",
+      "end": "2027-03-15"
+    },
+    {
+      "kind": "sale",
+      "name": "Steam Spring Sale 2027",
+      "start": "2027-03-18",
+      "end": "2027-03-25"
+    },
+    {
+      "kind": "fest",
+      "name": "Steam Dinos vs. Robots Fest",
+      "start": "2027-03-29",
+      "end": "2027-04-05"
+    },
+    {
+      "kind": "fest",
+      "name": "Steam Racing Fest",
+      "start": "2027-04-12",
+      "end": "2027-04-19"
+    },
+    {
+      "kind": "fest",
+      "name": "Steam Witch Fest",
+      "start": "2027-04-22",
+      "end": "2027-04-26"
+    },
+    {
+      "kind": "fest",
+      "name": "Steam Fighting Fest",
+      "start": "2027-04-26",
+      "end": "2027-05-03"
+    },
+    {
+      "kind": "fest",
+      "name": "Steam Real-Time Strategy Fest",
+      "start": "2027-05-10",
+      "end": "2027-05-17"
+    },
+    {
+      "kind": "fest",
+      "name": "Steam Mountaineering Fest",
+      "start": "2027-05-31",
+      "end": "2027-06-03"
+    },
+    {
+      "kind": "nextfest",
+      "name": "Steam Next Fest",
+      "start": "2027-06-14",
+      "end": "2027-06-21"
+    },
+    {
+      "kind": "sale",
+      "name": "Steam Summer Sale 2027",
+      "start": "2027-06-24",
+      "end": "2027-07-08"
+    },
+    {
+      "kind": "sale",
+      "name": "Steam Autumn Sale 2027",
+      "start": null,
+      "end": null,
+      "tbd": true
+    }
+  ]
+}

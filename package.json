@@ -62,6 +62,8 @@
     "health": "node scripts/health.mjs",
     "free": "node scripts/free-games.mjs",
     "free:test": "node --test scripts/test-free.mjs",
+    "steam-sales": "node scripts/steam-sales.mjs",
+    "steam-sales:test": "node --test scripts/test-steam-sales.mjs",
     "health:test": "node --test scripts/test-health.mjs"
   },
   "dependencies": {

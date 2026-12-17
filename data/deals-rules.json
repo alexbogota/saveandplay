@@ -63,6 +63,11 @@
     "keepEndedDays": 30,
     "pauseMs": 300
   },
+  "steamSales": {
+    "about": "Даты распродаж и фестивалей Steam для страницы /steam-sales/: scripts/steam-sales.mjs раз в день в Update deals читает открытый календарь Steamworks (Upcoming Steam Events). enabled: false выключает чтение (страница покажет последние даты из data/steam-sales.json). docs/steam-sales.md.",
+    "enabled": true,
+    "source": "https://partner.steamgames.com/doc/marketing/upcoming_events"
+  },
   "steam": {
     "minReviews": 500,
     "minPositive": 80,
