@@ -10,6 +10,7 @@
 - [docs/health.md](docs/health.md): утренняя сигнализация (раздел HEALTH в «день saveandplay»): что проверяется, пороги в `data/health.json`.
 - [docs/free-games.md](docs/free-games.md): бесплатные раздачи Epic, Steam и GOG: страницы `/free/`, посты FREE GAME, источник GamerPower и его условия.
 - [docs/steam-sales.md](docs/steam-sales.md): страница `/steam-sales/` с датами распродаж Steam из календаря Steamworks.
+- [docs/watch-steam.md](docs/watch-steam.md): список ожидания Steam и страница `/gta-6-pc/` («Is GTA 6 on PC?»).
 - [docs/partners.md](docs/partners.md): партнёрские программы и шаблоны ссылок (бывшие §3, §3а, §4).
 - [docs/channels.md](docs/channels.md): правила публикации, план каналов и аккаунты (бывшие §5, §7, §8).
 - `NOSTR.md`: всё про Nostr. `LEMMY.md`: всё про Lemmy. `TUMBLR.md`: всё про Tumblr. `SOURCES.md`: источники новостей. `CLAUDE.md`: дизайн и правила сайта.

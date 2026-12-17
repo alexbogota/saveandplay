@@ -20,6 +20,7 @@
 | В файле Kinguin 0 игр | 0 | то же |
 | Список бесплатных раздач давно не читался | `maxFreeAgeHours` (48 ч) | `checkedAt` в `data/free-games.json` (пишется после каждого удачного чтения, `docs/free-games.md`) |
 | Даты распродаж Steam давно не читались | `maxSteamSalesAgeHours` (72 ч) | `checkedAt` в `data/steam-sales.json` (`docs/steam-sales.md`) |
+| НОВОСТЬ: игра из списка ожидания (GTA VI) появилась в Steam; или проверка не шла | `maxWatchAgeHours` (72 ч) | `data/watch-steam.json` (`docs/watch-steam.md`) |
 | Одна игра чаще раза за 7 дней | `maxSameGame` (1) за `repeatDays` (7) на одном хэндле | отправленные посты (`posts-sent-*.json`) |
 | Аккаунт молчит | нет поста со скидкой дольше `silentDays` (4) дней (у Kinguin, который постит через день, 5) | то же |
 
