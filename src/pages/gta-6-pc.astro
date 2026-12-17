@@ -1,0 +1,85 @@
+---
+import Layout from '../layouts/Layout.astro';
+import DealCard from '../components/DealCard.astro';
+import { watchOf } from '../lib/watch-steam';
+import { allDeals } from '../lib/deals';
+
+// "Is GTA 6 on PC?" (decided 17 Dec 2026, docs/watch-steam.md). The Steam check is automatic (data/watch-steam.json, daily);
+// the facts from Rockstar and Take-Two were read by hand on the date below: when Rockstar announces a PC version, rewrite this page.
+// The deals block shows games of the same kind that are on sale in an official store today (data/deals.json), or nothing.
+const FACTS_READ = 'December 17, 2026';
+const w = watchOf('gta-6');
+const checked = w?.checkedAt ? new Date(w.checkedAt).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }) : null;
+const found = w?.found ?? null;
+const SAME_KIND = /grand theft auto|red dead|mafia|saints row|sleeping dogs|watch dogs|cyberpunk|l\.a\. noire|max payne|bully|just cause|yakuza|like a dragon/i;
+const onSale = allDeals.filter((d) => !d.marketplace && SAME_KIND.test(d.title)).slice(0, 8);
+const title = found ? 'GTA 6 on PC: a Steam page is up' : 'Is GTA 6 on PC? No: what is confirmed, checked every day';
+---
+<Layout title={`${title} | SaveAndPlay`} description={`Is Grand Theft Auto VI out on PC? What Rockstar and Take-Two say, a daily check of the Steam store${checked ? ` (last: ${checked})` : ''}, why every "GTA 6 PC download" is fake, and what to play on PC now.`}>
+  <main class="page prose">
+    <div class="eyebrow"><a href="/guides/">Guides</a></div>
+    <h1>Is GTA 6 on PC?</h1>
+
+    <section class={found ? 'status yes' : 'status no'} aria-labelledby="status-title">
+      <h2 id="status-title">{found ? 'A Steam store page is up' : 'Not on PC yet'}</h2>
+      {found ? (
+        <p>Our daily check of the Steam store found <a href={found.url} rel="noopener">{found.name}</a> (first seen {new Date(found.firstSeenAt).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })}). Open the Steam page for the release date and the price. The facts below were read on {FACTS_READ} and may be out of date.</p>
+      ) : (
+        <p>Grand Theft Auto VI is out only on PlayStation 5 and Xbox Series X|S. There is no PC version to buy or download, and no Steam store page for it{checked && <>: we checked the Steam store on {checked}</>}. We check every day and update this page.</p>
+      )}
+    </section>
+
+    <h2>What Rockstar and Take-Two say</h2>
+    <ul>
+      <li>Rockstar's official Grand Theft Auto VI page lists two platforms: PlayStation 5 and Xbox Series X|S.</li>
+      <li>Take-Two's announcement of November 20, 2026 gives the day-one sales through the end of November 19 and says the game is available at the PlayStation Store, Microsoft Store and Rockstar Games Store.</li>
+      <li>Neither page mentions a PC version or a date for one (read on {FACTS_READ}).</li>
+    </ul>
+    <p>Rumors and "leaked" PC dates are not on this page on purpose: we add a PC date only when Rockstar or Take-Two publish it.</p>
+
+    <h2>Every "GTA 6 PC download" is fake</h2>
+    <p>Until Rockstar releases a PC version, nobody can sell or give you one. A site that offers any of these is not offering the real game:</p>
+    <ul>
+      <li>a GTA 6 "PC download", "beta", "repack" or "early access";</li>
+      <li>a GTA 6 key for Steam, Epic or the Rockstar launcher;</li>
+      <li>a PS5 or Xbox "emulator" that is supposed to run GTA 6 on a PC.</li>
+    </ul>
+    <p>At best you lose your money; at worst you install malware or give away your account. Read our guides on <a href="/guides/steam-key-reseller-risks/">key reseller risks</a> and <a href="/guides/steam-account-security-responsibility/">keeping your Steam account safe</a>.</p>
+
+    <h2>What to play on PC now</h2>
+    <ul>
+      <li><strong>GTA V</strong> is on PC. Its online roleplay servers run on FiveM: <a href="/servers/gta-5-roleplay-server-fivem/">how to make a FiveM server for GTA V roleplay</a>.</li>
+      <li><strong>Red Dead Redemption 2</strong> is on PC too, with RedM for roleplay: <a href="/servers/red-dead-redemption-2-roleplay-server-redm/">how to make a RedM server</a>.</li>
+    </ul>
+    {onSale.length > 0 && <>
+      <h3>Open-world crime games on sale today</h3>
+      <p class="small">From our daily deals in official stores. Store links are affiliate links: we may earn a commission at no extra cost to you. <a href="/disclosure/">Learn more</a></p>
+      <div class="grid">{onSale.map((d) => <DealCard deal={d} />)}</div>
+    </>}
+    <p>Steam's Winter Sale and the other big sales are on our <a href="/steam-sales/">Steam sale calendar</a>; today's deals from GOG and other stores are on <a href="/deals/">the deals page</a>.</p>
+
+    <h2>Sources</h2>
+    <ul class="sources">
+      <li><a href="https://www.rockstargames.com/VI" rel="noopener">Rockstar Games: Grand Theft Auto VI</a>, read {FACTS_READ}</li>
+      <li><a href="https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records" rel="noopener">Take-Two Interactive: Grand Theft Auto VI shatters entertainment box office records</a> (November 20, 2026), read {FACTS_READ}</li>
+      <li>The Steam store search, checked automatically every day{checked && <> (last: {checked})</>}</li>
+    </ul>
+  </main>
+</Layout>
+
+<style>
+  .prose .eyebrow a { color: inherit; }
+  .status { margin: 0 0 32px; padding: 18px 20px; border-radius: 14px; border: 1px solid var(--border); background: var(--panel); }
+  .status h2 { margin: 0 0 6px; font-size: 22px; }
+  .status p { margin: 0; }
+  .status.no { border-color: var(--badge, #FFB454); }
+  .status.no h2 { color: var(--badge, #FFB454); }
+  .status.yes { border-color: var(--good); background: var(--on-good); }
+  .status.yes h2 { color: var(--good); }
+  .prose ul { margin: 0 0 16px; padding-left: 22px; color: var(--body-muted); }
+  .prose li { margin: 6px 0; }
+  .prose a:not(.btn):not(.sp-btn) { color: var(--accent-text); text-decoration: underline; }
+  .small { font-size: 14px; color: var(--muted); }
+  .grid { display: grid; gap: 20px; margin: 16px 0 24px; grid-template-columns: repeat(auto-fill, minmax(min(250px, 100%), 1fr)); }
+  .sources { font-size: 14px; }
+</style>

@@ -18,6 +18,8 @@ hosts:
 
 GTA V roleplay servers, where players hold jobs, run businesses and act out a life in Los Santos, run on **FiveM**. FiveM is a multiplayer mod for GTA V on PC. It does not use GTA Online: each server is its own world, with its own rules and scripts. FiveM is made by Cfx.re, and Rockstar now runs it (Rockstar's license for FiveM and RedM calls fivem.net and redm.net "Rockstar's websites").
 
+Waiting for GTA VI instead? It is not on PC yet: see [is GTA 6 on PC?](/gta-6-pc/), checked every day.
+
 This guide lists what you need before you start, the two ways to run a server, what it costs, and what Rockstar's rules say about making money from it. Every fact comes from the pages listed under Sources, read on December 17, 2026.
 
 ## What every player needs
