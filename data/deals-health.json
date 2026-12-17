@@ -1,19 +1,18 @@
 {
-  "ranAt": "2026-12-16T20:12:16.150Z",
-  "deals": 28,
+  "ranAt": "2026-12-17T15:58:44.804Z",
+  "deals": 44,
   "byStore": {
-    "GOG": 23,
-    "Kinguin": 5
+    "GOG": 25,
+    "IndieGala": 10,
+    "Kinguin": 9
   },
-  "errors": [
-    "IndieGala: программа IndieGala не нашла ни одной подходящей игры (лента могла не открыться): старые записи оставлены"
-  ],
+  "errors": [],
   "steam": {
     "checked": 20,
     "noAnswer": 0
   },
   "kinguin": {
-    "generatedAt": "2026-12-16T20:11:15.967Z",
+    "generatedAt": "2026-12-17T15:45:10.976Z",
     "inFile": 40
   }
 }

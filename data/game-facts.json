@@ -621,5 +621,235 @@
   "tags": [],
   "mature": true,
   "at": "2026-12-16"
+ },
+ "gog-divinity-original-sin-2-definitive-edition": {
+  "source": "gog",
+  "year": 2017,
+  "genres": [
+   "Role-playing",
+   "Turn-based",
+   "Fantasy"
+  ],
+  "tags": [
+   "Fantasy",
+   "Story Rich",
+   "Atmospheric",
+   "Role-playing",
+   "Exploration",
+   "Turn-Based",
+   "Female Protagonist",
+   "Choices Matter",
+   "Magic",
+   "Isometric",
+   "Romance",
+   "Local Co-Op",
+   "Tactical RPG",
+   "LGBTQ+",
+   "CRPG",
+   "Local Multiplayer"
+  ],
+  "mature": false,
+  "at": "2026-12-17"
+ },
+ "gog-divinity-2-developer-s-cut": {
+  "source": "gog",
+  "year": 2012,
+  "genres": [
+   "Role-playing",
+   "TPP",
+   "Fantasy"
+  ],
+  "tags": [
+   "Fantasy",
+   "Story Rich",
+   "Atmospheric",
+   "Role-playing",
+   "Classic",
+   "Female Protagonist",
+   "Great Soundtrack",
+   "Funny",
+   "Third Person",
+   "Open World",
+   "Difficult",
+   "Magic",
+   "Medieval",
+   "CRPG"
+  ],
+  "mature": false,
+  "at": "2026-12-17"
+ },
+ "indiegala-jurassic-world-evolution-2": {
+  "source": "steam",
+  "year": 2021,
+  "genres": [
+   "Simulation",
+   "Strategy"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-17"
+ },
+ "indiegala-no-man-s-sky": {
+  "source": "steam",
+  "year": 2016,
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-17"
+ },
+ "indiegala-planet-coaster": {
+  "source": "steam",
+  "year": 2016,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Casual",
+   "Simulation",
+   "Strategy"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-17"
+ },
+ "indiegala-jurassic-world-evolution": {
+  "source": "steam",
+  "year": 2018,
+  "genres": [
+   "Simulation",
+   "Strategy"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-17"
+ },
+ "indiegala-control-ultimate-edition": {
+  "source": "steam",
+  "year": 2020,
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "tags": [],
+  "mature": true,
+  "at": "2026-12-17"
+ },
+ "indiegala-sunderfolk": {
+  "source": "steam",
+  "year": 2025,
+  "genres": [
+   "RPG",
+   "Strategy"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-17"
+ },
+ "indiegala-sifu": {
+  "source": "steam",
+  "year": 2023,
+  "genres": [
+   "Action",
+   "Indie"
+  ],
+  "tags": [],
+  "mature": true,
+  "at": "2026-12-17"
+ },
+ "indiegala-disco-elysium-the-final-cut": {
+  "source": "steam",
+  "year": 2019,
+  "genres": [
+   "RPG"
+  ],
+  "tags": [],
+  "mature": true,
+  "at": "2026-12-17"
+ },
+ "indiegala-my-time-at-sandrock": {
+  "source": "steam",
+  "year": 2023,
+  "genres": [
+   "Adventure",
+   "Casual",
+   "Indie",
+   "RPG",
+   "Simulation"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-17"
+ },
+ "indiegala-teenage-mutant-ninja-turtles-the-cowabunga-collection": {
+  "source": "steam",
+  "year": 2022,
+  "genres": [
+   "Action"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-17"
+ },
+ "kinguin-black-myth-wukong": {
+  "source": "steam",
+  "year": 2024,
+  "genres": [
+   "Action",
+   "Adventure",
+   "RPG"
+  ],
+  "tags": [],
+  "mature": true,
+  "at": "2026-12-17"
+ },
+ "kinguin-valheim": {
+  "source": "steam",
+  "year": 2026,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Indie",
+   "RPG"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-17"
+ },
+ "kinguin-payday-2": {
+  "source": "steam",
+  "year": 2013,
+  "genres": [
+   "Action",
+   "RPG"
+  ],
+  "tags": [],
+  "mature": true,
+  "at": "2026-12-17"
+ },
+ "kinguin-project-zomboid": {
+  "source": "steam",
+  "year": 2013,
+  "genres": [
+   "Indie",
+   "RPG",
+   "Simulation",
+   "Early Access"
+  ],
+  "tags": [],
+  "mature": true,
+  "at": "2026-12-17"
+ },
+ "kinguin-subnautica": {
+  "source": "steam",
+  "year": 2018,
+  "genres": [
+   "Adventure",
+   "Indie"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-17"
  }
 }
