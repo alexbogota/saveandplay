@@ -502,6 +502,16 @@
           "foundOnServer": true,
           "postedAt": "2026-12-15T10:32:25.000Z"
         }
+      },
+      "2026-12-17": {
+        "deal": {
+          "id": "indiegala-my-time-at-sandrock",
+          "title": "My Time at Sandrock",
+          "status": "done",
+          "postId": "836271993865273344",
+          "url": "https://saveandplay.tumblr.com/post/836271993865273344",
+          "postedAt": "2026-12-17T18:12:01.069Z"
+        }
       }
     }
   },
