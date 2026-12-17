@@ -4589,6 +4589,54 @@
             "id": "10dac8ee8b1785a332f217e0059c2f8bcae668ce3d87f909943f16bd38800c7e",
             "sig": "bdbab25f8ed660f795adb857e1ca13328b029f2544c49f33f1bbedcedb4a28d185ab3a8407e060b2ebcd4b9d191f6c3c3f800a751391fb047a2ddb39a6046cc5"
           }
+        },
+        "article": {
+          "status": "done",
+          "kind": "article",
+          "id": "f819484c0b2d912b1d4bef189b9a038a14c21918308890bccae98a31706c0752",
+          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
+          "article": "standard-vs-deluxe-edition-checks",
+          "postedAt": "2026-12-17T20:54:22.000Z",
+          "accepted": [
+            "wss://relay.damus.io",
+            "wss://nos.lol",
+            "wss://relay.primal.net",
+            "wss://offchain.pub",
+            "wss://nostr.mom"
+          ],
+          "failed": [],
+          "event": {
+            "kind": 1,
+            "created_at": 1797540862,
+            "tags": [
+              [
+                "t",
+                "saveandplay"
+              ],
+              [
+                "t",
+                "saveandplay-article"
+              ],
+              [
+                "t",
+                "pcgaming"
+              ],
+              [
+                "t",
+                "gamedeals"
+              ],
+              [
+                "imeta",
+                "url https://saveandplay.com/og/standard-vs-deluxe-edition-checks.png",
+                "m image/png",
+                "alt Diagram: Cities: Skylines on Steam on December 16, 2026 shows the base game at $29.99 and the Starter Deluxe Edition at $49.99, a difference of $20.00, with 6 items inside."
+              ]
+            ],
+            "content": "Standard or Deluxe edition: what the extra money buys on a PC game page\n\nA Deluxe edition can be a bigger game, or just a soundtrack and skins. Here is how to read an edition list on a store page and compare the real price difference.\n\n#pcgaming #gamedeals\n\nhttps://saveandplay.com/og/standard-vs-deluxe-edition-checks.png\n\nhttps://saveandplay.com/guides/standard-vs-deluxe-edition-checks/?utm_source=nostr-prices&utm_medium=social&utm_campaign=standard-vs-deluxe-edition-checks",
+            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
+            "id": "f819484c0b2d912b1d4bef189b9a038a14c21918308890bccae98a31706c0752",
+            "sig": "abedc9ccff472cdfc3e0bd6fc25d96bc4d81a71ae923167e92de3310c9ea7fb127fde89b84bba24cfe7cc78b12a4766c93d3716fda984c1ef729fab121a4ea47"
+          }
         }
       }
     }
@@ -4730,6 +4778,10 @@
       "steam-system-requirements-minimum-recommended": {
         "day": "2026-12-15",
         "id": "6766d6a1c6540cb3527d762e197bc6f69209091cbf1e555194044e44ec3a5a6f"
+      },
+      "standard-vs-deluxe-edition-checks": {
+        "day": "2026-12-17",
+        "id": "f819484c0b2d912b1d4bef189b9a038a14c21918308890bccae98a31706c0752"
       }
     }
   },
