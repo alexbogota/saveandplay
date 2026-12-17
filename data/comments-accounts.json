@@ -166,6 +166,24 @@
             "looking for game",
             "any good games"
           ]
+        },
+        "gta": {
+          "note": "GTA on PC (17 Dec 2026): questions about GTA 6 on PC and about FiveM / RedM roleplay servers. Only questions (requireQuestion); its own required words instead of game/steam; console-only posts are still dropped. How to answer: docs/comments-saveandplay.md, section GTA. Switch off with enabled: false.",
+          "weight": 2,
+          "requireQuestion": true,
+          "requireAnyWord": ["gta", "grand theft auto", "fivem", "redm", "red dead", "rdr2", "rockstar"],
+          "queries": [
+            "gta 6 pc",
+            "\"gta 6\" \"on pc\"",
+            "gta 6 pc release",
+            "gta vi pc",
+            "fivem server",
+            "gta rp server",
+            "redm server",
+            "gta 5 pc",
+            "\"gta 6\" pc port",
+            "rdr2 pc"
+          ]
         }
       },
       "feeds": [
@@ -485,7 +503,7 @@
       "minScore": 3,
       "showLimit": 25,
       "maxCandidates": 60,
-      "queriesPerRun": 18,
+      "queriesPerRun": 19,
       "queriesPerGroup": 6,
       "send+": {
         "dailyLimit": 30
@@ -704,6 +722,13 @@
             "whattoplay",
             "gamesuggestion"
           ]
+        },
+        "gta": {
+          "note": "GTA on PC (17 Dec 2026), the same as the gta group of prices: questions only.",
+          "weight": 2,
+          "requireQuestion": true,
+          "requireAnyWord": ["gta", "grand theft auto", "fivem", "redm", "red dead", "rdr2", "rockstar"],
+          "queries": ["gta6", "gtavi", "gta", "fivem", "gtarp", "redm", "rdr2"]
         }
       },
       "skipWords+": [
