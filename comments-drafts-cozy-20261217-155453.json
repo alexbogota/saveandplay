@@ -1,0 +1,29 @@
+{
+  "account": "cozy",
+  "handle": "cozygame.bsky.social",
+  "platform": "bluesky",
+  "stamp": "20261217-155453",
+  "madeAt": "2026-12-17T15:55:44.888Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:o6cufjstcxdbsjdzh3unpcne/app.bsky.feed.post/3n4u3ziimys2c",
+      "url": "https://bsky.app/profile/lord-loki-asgard.bsky.social/post/3n4u3ziimys2c",
+      "author": "lord-loki-asgard.bsky.social",
+      "context": "I'm going to be playing some Stardew Valley over the weekend. I'm looking forward to spending time with everyone.\nvideo: Gif of the infograph for the Rainbow Raid Relay Cozy Edition 2026 featuring Lord_Loki_Asgard. The background is red with a tan stamp on it and on the bottom ri…",
+      "text": "Have a lovely weekend with it. Stardew is great in short sessions too, since each in-game day is quick to wrap up.",
+      "group": "stardew",
+      "heated": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:g5pwpf3ezquzscn3x5rnwesw/app.bsky.feed.post/3n4tcw432ak22",
+      "url": "https://bsky.app/profile/starrceline.latinsky.app/post/3n4tcw432ak22",
+      "author": "starrceline.latinsky.app",
+      "context": "although my life wasn’t quite as hard as Simon’s , I 100% agree that Stardew Valley, and games like Terraria and minecraft are soothing after a hard life lived !",
+      "text": "Well said. Stardew and Terraria both let you set your own pace, which is a big part of why they feel so soothing.",
+      "group": "stardew",
+      "heated": false
+    }
+  ]
+}
