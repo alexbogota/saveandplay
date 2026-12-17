@@ -1,5 +1,5 @@
-# Brief: Honest prices (@saveandplay.com), 2026-12-16 20:10 UTC
-Prices checked 2026-12-16 19:44 UTC (0 h ago). News: 10 of 11 sources read, 134 items from the last 48 h, 0 of 22 offered deals mentioned.
+# Brief: Honest prices (@saveandplay.com), 2026-12-17 17:05 UTC
+Prices checked 2026-12-17 16:00 UTC (1 h ago). News: 11 of 11 sources read, 132 items from the last 48 h, 1 of 34 offered deals mentioned.
 
 Write ONE post about the first item below (take another one only if it looks wrong, and say why).
 Rules:
@@ -10,72 +10,75 @@ Rules:
 - Text up to 270 characters (the link adds about 25). Say lowest price we've tracked only if the brief says so; never write lowest ever.
 - Attach the cover image and put the Alt text from the brief in the picture's alt field (if the brief says no cover, post without a picture). The link card under the post also shows the game from our page.
 
-## 1. Hitman 2: Silent Assassin: GOG $0.89 (was $8.99, -90%)
-Sale ends 2027-01-03 07:59 UTC (in 18 days). Price checked 2026-12-16 19:44 UTC. Score 10.
-Why today: deepest-discount rank 3 of 22.
-Link for the post (link to our site): https://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-16
-Cover image: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6850/header.jpg?t=1732293077
-Alt text: Cover art for Hitman 2: Silent Assassin
+## 1. My Time at Sandrock: IndieGala $9.78 (was $39.99, -76%)
+Sale ends 2027-01-04 23:59 UTC (in 18 days). Price checked 2026-12-17 16:00 UTC. Score 13.6.
+Why today: 2 news sites wrote about the game in the last 48 h; deepest-discount rank 25 of 34.
+- GamerPower (PC), Dec 17: "My Time at Sandrock (Epic Games) Giveaway" https://www.gamerpower.com/my-time-at-sandrock-epic-games-giveaway
+- Indie Game Bundles, Dec 17: "My Time at Sandrock is FREE on Epic Games Store for 24 hours" https://www.indiegamebundles.com/my-time-at-sandrock-is-free-on-epic-games-store/
+Link for the post (link to our site): https://saveandplay.com/deals/indiegala/my-time-at-sandrock/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-17
+Cover image: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084600/header.jpg?t=1796035160
+Alt text: Cover art for My Time at Sandrock
 
-## 2. Deponia: GOG $0.99 (was $9.99, -90%)
-Sale ends 2027-01-03 07:59 UTC (in 18 days). Price checked 2026-12-16 19:44 UTC. Score 10.
-Why today: deepest-discount rank 2 of 22.
-Link for the post (link to our site): https://saveandplay.com/deals/gog/deponia/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-16
-Cover image: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214340/header.jpg?t=1793896446
-Alt text: Cover art for Deponia
-
-## 3. Hitman: Blood Money: GOG $0.99 (was $9.99, -90%)
-Sale ends 2027-01-03 07:59 UTC (in 18 days). Price checked 2026-12-16 19:44 UTC. Score 10.
-Why today: deepest-discount rank 4 of 22.
-Link for the post (link to our site): https://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-16
-Cover image: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6860/header.jpg?t=1732283123
-Alt text: Cover art for Hitman: Blood Money
-
-## 4. The Saboteur: GOG $1.99 (was $19.99, -90%)
-Sale ends 2027-01-03 07:59 UTC (in 18 days). Price checked 2026-12-16 19:44 UTC. Score 10.
-Why today: deepest-discount rank 1 of 22.
-Link for the post (link to our site): https://saveandplay.com/deals/gog/the-saboteur/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-16
+## 2. The Saboteur: GOG $1.99 (was $19.99, -90%)
+Sale ends 2027-01-03 07:59 UTC (in 17 days). Price checked 2026-12-17 15:58 UTC. Score 11.
+Why today: lowest price we've tracked (14 days of data); deepest-discount rank 1 of 34.
+Link for the post (link to our site): https://saveandplay.com/deals/gog/the-saboteur/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-17
 Cover image: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24880/header.jpg?t=1777484749
 Alt text: Cover art for The Saboteur
 
-## 5. Thronebreaker: The Witcher Tales: GOG $3.99 (was $19.99, -80%)
-Sale ends 2027-01-03 08:00 UTC (in 18 days). Price checked 2026-12-16 19:44 UTC. Score 10.
-Why today: lowest price we've tracked (25 days of data); deepest-discount rank 13 of 22.
-Link for the post (link to our site): https://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-16
-Cover image: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/973760/f748e07df077bb0cf4c49d4bc0f6437f510c5251/header.jpg?t=1761829221
-Alt text: Cover art for Thronebreaker: The Witcher Tales
+## 3. Deponia: GOG $0.99 (was $9.99, -90%)
+Sale ends 2027-01-03 07:59 UTC (in 17 days). Price checked 2026-12-17 15:58 UTC. Score 10.
+Why today: deepest-discount rank 2 of 34.
+Link for the post (link to our site): https://saveandplay.com/deals/gog/deponia/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-17
+Cover image: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214340/header.jpg?t=1793896446
+Alt text: Cover art for Deponia
 
-## GOG news without a price (use only if no deal fits; do not mention any price)
-- Release: Depth of Extinction - Mutants Attack! (Dec 15). Link for the post (affiliate link): https://qwpeg.com/g/q2orumsnydc9990a3d590704a7278f/?subid=bluesky-prices&ulp=https%3A%2F%2Fwww.gog.com%2Fen%2Fgame%2Fdepth_of_extinction_mutants_attack
-- Release: Sanitarium Enhanced (Dec 15). Link for the post (affiliate link): https://qwpeg.com/g/q2orumsnydc9990a3d590704a7278f/?subid=bluesky-prices&ulp=https%3A%2F%2Fwww.gog.com%2Fen%2Fgame%2Fsanitarium_enhanced
-- Coming soon: Tainted Grail: A King Foretold (Dec 15). Link for the post (affiliate link): https://qwpeg.com/g/q2orumsnydc9990a3d590704a7278f/?subid=bluesky-prices&ulp=https%3A%2F%2Fwww.gog.com%2Fen%2Fgame%2Ftainted_grail_a_king_foretold
+## 4. Hitman: Blood Money: GOG $0.99 (was $9.99, -90%)
+Sale ends 2027-01-03 07:59 UTC (in 17 days). Price checked 2026-12-17 15:58 UTC. Score 10.
+Why today: deepest-discount rank 4 of 34.
+Link for the post (link to our site): https://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-17
+Cover image: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6860/header.jpg?t=1732283123
+Alt text: Cover art for Hitman: Blood Money
+
+## 5. Divinity 2: Developer's Cut: GOG $1.99 (was $19.99, -90%)
+Sale ends 2027-01-03 07:59 UTC (in 17 days). Price checked 2026-12-17 15:58 UTC. Score 10.
+Why today: deepest-discount rank 5 of 34.
+Link for the post (link to our site): https://saveandplay.com/deals/gog/divinity-2-developer-s-cut/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-17
+Cover image: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219780/header.jpg?t=1765504781
+Alt text: Cover art for Divinity 2: Developer's Cut
 
 ## News on the topic (no deal)
-- Rock Paper Shotgun, Dec 16: "The Playdate is being restocked, relaunched and, unlike most hardware, reducing its price, while ge…" https://www.rockpapershotgun.com/the-playdate-is-being-restocked-relaunched-and-unlike-most-hardware-reducing-its-price-while-getting-eight-new-games-in-season-zero | I can't believe that I just wrote that the price of a piece of tech has lowered, but it's the truth. Crank-featuring handheld console Playdate creators Panic h…
-- gg.deals News, Dec 16: "Red Dead Redemption and 300 more games get deep discounts in Nintendo’s latest sale (US)" https://gg.deals/deal/red-dead-redemption-and-300-more-games-get-deep-discounts-in-nintendos-latest-sale/ | You&rsquo;ll also find titles like Civilization VII, L.A. Noire, and Risk of Rain 2 in the deal table.
+- gg.deals News, Dec 17: "Stock up on Square Enix games for less in GOG's Winter Sale 2026" https://gg.deals/deal/stock-up-on-square-enix-games-for-less-in-gogs-winter-sale-2026/ | Now's a great time to fill those Square Enix-shaped gaps in your library.
+- gg.deals News, Dec 17: "Nintendo's Holiday Deals Sale discounts 4000 games for Christmas! (Europe)" https://gg.deals/deal/nintendos-holiday-deals-sale-discounts-of-games-for-christmas-europe/ | Call of Duty: Modern Warfare 4, Warhammer 40K, Hollow Knight, The Plucky Squire, Grounded, Alien Isolation and hundreds of other games are on sale.
+- Indie Game Bundles, Dec 17: "My Time at Sandrock is FREE on Epic Games Store for 24 hours" https://www.indiegamebundles.com/my-time-at-sandrock-is-free-on-epic-games-store/ | Epic's Christmas giveaways are shifting into daily mode, and My Time at Sandrock is on the menu. The popular life simulation RPG normally costs $39.99. The pos…
+- gg.deals Freebies, Dec 17: "FREE Stranger Than Heaven Prologue Demo is out now on PS5 & Xbox Series!" https://gg.deals/freebie/free-stranger-than-heaven-prologue-demo-is-out-now-on-ps5-xbox-series/ | Get an early taste of RGG Studio's upcoming game!
+- gg.deals News, Dec 17: "Fanatical's Winter Sale gets ever bigger: 1000s more cheap Steam keys have joined the party!" https://gg.deals/deal/fanaticals-winter-sale-gets-ever-bigger-1000s-more-cheap-steam-keys-have-joined-the-party/ | Mafia, Hogwarts Legacy, Marvel's Midnight Suns, Civilization VII, Dave The Diver, Stray, and loads more titles have gone on sale.
 
 ## Topics for articles (stories without a deal; headlines and links only. Write an article only if the owner asks)
-1. Star Citizen spinoff Squadron 42 and its budget-inflating cast of famous faces finally has a release date, al… (score 12)
+1. Marathon's getting a free starter edition next year, as Bungie continue trying to make it easier to get your … (score 14)
+Why now: 4 sites wrote about it in the last 48 h (gg.deals, pcgamer.com, rockpapershotgun.com, eurogamer.net); matches keywords: free; newest Dec 17.
+- Rock Paper Shotgun, Dec 17: "Marathon's getting a free starter edition next year, as Bungie continue trying to make it easier to…" https://www.rockpapershotgun.com/marathons-getting-a-free-starter-edition-next-year-as-bungie-continue-trying-to-make-it-easier-to-get-your-mates-into-running
+- PC Gamer, Dec 16: "Marathon is getting a free 'Starter Edition' in early 2027" https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/
+- Eurogamer, Dec 16: "Marathon's Free Starter Edition launches next year and gives players an "easy entry point," Bungie …" https://www.eurogamer.net/marathon-free-starter-edition-reveal
+2. Star Citizen spinoff Squadron 42 and its budget-inflating cast of famous faces finally has a release date, al… (score 12)
 Why now: 4 sites wrote about it in the last 48 h (gg.deals, pcgamer.com, rockpapershotgun.com, eurogamer.net); newest Dec 16.
 - Rock Paper Shotgun, Dec 16: "Star Citizen spinoff Squadron 42 and its budget-inflating cast of famous faces finally has a releas…" https://www.rockpapershotgun.com/star-citizen-spinoff-squadron-42-and-its-budget-inflating-cast-of-famous-faces-finally-has-a-release-date-almost-a-decade-and-a-half-after-it-was-first-announced
 - gg.deals News, Dec 16: "Star Citizen’s single-player campaign Squadron 42 finally gets a release date in a new trailer" https://gg.deals/gaming-news/star-citizens-single-player-campaign-squadron-42-finally-gets-a-release-date-in-a-new-trailer/
 - Eurogamer, Dec 16: "11 years later, Star Citizen spin-off Squadron 42 gets a release date, but it's struggling to hide …" https://www.eurogamer.net/star-citizen-squadron-42-release-date-hollywood-actors
-2. Following its purchase, the Saudi Public Investment Fund is consolidating EA into their Savvy Games Group to … (score 9)
+3. Humble Automated Triumph Bundle – 7 Auto Battler Games for Just $15 (score 10)
+Why now: 2 sites wrote about it in the last 48 h (gg.deals, indiegamebundles.com); matches keywords: bundle, humble; newest Dec 17.
+- Indie Game Bundles, Dec 17: "Humble Automated Triumph Bundle – 7 Auto Battler Games for Just $15" https://www.indiegamebundles.com/humble-automated-triumph-bundle/
+- gg.deals News, Dec 16: "Humble's Automated Triumph: Auto Battlers Bundle gets you 7 games for $15" https://gg.deals/bundle/humble-automated-triumph-auto-battlers-bundle/
+4. Humble Choctopus’ Platform Peril Bundle – 7 Platformers for Just $15 (score 10)
+Why now: 2 sites wrote about it in the last 48 h (gg.deals, indiegamebundles.com); matches keywords: bundle, humble; newest Dec 16.
+- Indie Game Bundles, Dec 16: "Humble Choctopus’ Platform Peril Bundle – 7 Platformers for Just $15" https://www.indiegamebundles.com/humble-choctopus-platform-peril-bundle-7-platformers-for-just-15/
+- gg.deals News, Dec 16: "Humble’s Choctopus’ Platform Peril Bundle is chock-full of acrobatic adventures" https://gg.deals/bundle/humbles-choctopus-platform-peril-bundle/
+5. Following its purchase, the Saudi Public Investment Fund is consolidating EA into their Savvy Games Group to … (score 9)
 Why now: 3 sites wrote about it in the last 48 h (pcgamer.com, rockpapershotgun.com, eurogamer.net); newest Dec 16.
 - Rock Paper Shotgun, Dec 16: "Following its purchase, the Saudi Public Investment Fund is consolidating EA into their Savvy Games…" https://www.rockpapershotgun.com/following-its-purchase-the-saudi-public-investment-fund-is-consolidating-ea-into-their-savvy-games-group-to-form-the-merged-savvy-entertainment
 - PC Gamer, Dec 16: "EA is merging with Saudi Arabia's Savvy Games Group to create Savvy Entertainment" https://www.pcgamer.com/gaming-industry/ea-is-merging-with-saudi-arabias-savvy-games-group-to-create-savvy-entertainment/
 - Eurogamer, Dec 16: "Saudi Arabia's Public Investment Fund confirms EA merger with Savvy Games Group" https://www.eurogamer.net/saudi-arabia-public-investment-fund-savvy-games-group-ea-merger
-3. Marathon's Free Starter Edition launches next year and gives players an "easy entry point," Bungie reveals (score 8)
-Why now: 2 sites wrote about it in the last 48 h (gg.deals, eurogamer.net); matches keywords: free; newest Dec 16.
-- Eurogamer, Dec 16: "Marathon's Free Starter Edition launches next year and gives players an "easy entry point," Bungie …" https://www.eurogamer.net/marathon-free-starter-edition-reveal
-- gg.deals News, Dec 16: "Marathon Free Starter Edition announced for next March" https://gg.deals/gaming-news/marathon-free-starter-edition-announced-for-next-march/
-4. Humble’s Choctopus’ Platform Peril Bundle is chock-full of acrobatic adventures (score 7)
-Why now: 1 site wrote about it in the last 48 h (gg.deals); matches keywords: bundle, humble; newest Dec 16.
-- gg.deals News, Dec 16: "Humble’s Choctopus’ Platform Peril Bundle is chock-full of acrobatic adventures" https://gg.deals/bundle/humbles-choctopus-platform-peril-bundle/
-5. Humble's Automated Triumph: Auto Battlers Bundle gets you 7 games for $15 (score 7)
-Why now: 1 site wrote about it in the last 48 h (gg.deals); matches keywords: bundle, humble; newest Dec 16.
-- gg.deals News, Dec 16: "Humble's Automated Triumph: Auto Battlers Bundle gets you 7 games for $15" https://gg.deals/bundle/humble-automated-triumph-auto-battlers-bundle/
 
-Left out: 0 other-store deals, 0 hidden duplicates, 0 under 50%, 0 ended, 0 ending within 6 h, 0 old prices.
-Sources not read: Indie Game Bundles (HTTP 415).
-Built by: commit 8f3bc34, schedule, run #77 attempt 1.
+Left out: 9 other-store deals, 1 hidden duplicates, 0 under 50%, 0 ended, 0 ending within 6 h, 0 old prices.
+Sources not read: none.
+Built by: commit 9748438, schedule, run #78 attempt 1.

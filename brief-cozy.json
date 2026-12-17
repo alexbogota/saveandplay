@@ -1,67 +1,128 @@
 {
   "account": "Cozy and calm games",
-  "generatedAt": "2026-12-16T20:10:03.206Z",
-  "builtBy": "commit 8f3bc34, schedule, run #77 attempt 1",
-  "pricesCheckedAt": "2026-12-16T19:44:06.960Z",
+  "generatedAt": "2026-12-17T17:05:39.419Z",
+  "builtBy": "commit 9748438, schedule, run #78 attempt 1",
+  "pricesCheckedAt": "2026-12-17T16:00:49.211Z",
   "warnings": [],
   "niche": {
     "label": "Cozy",
-    "fit": 3,
-    "postable": 2
+    "fit": 7,
+    "postable": 5
   },
   "candidates": [
     {
-      "id": "gog-simcity-4-deluxe-edition",
+      "id": "gog-deponia",
       "kind": "deal",
-      "title": "SimCity 4 Deluxe Edition",
+      "title": "Deponia",
       "store": "GOG",
-      "price": 4.99,
-      "was": 19.99,
-      "discount": 75,
+      "price": 0.99,
+      "was": 9.99,
+      "discount": 90,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 420,
-      "priceCheckedAt": "2026-12-16T19:44:06.960Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24780/header.jpg?t=1777484586",
+      "endsInHours": 399,
+      "priceCheckedAt": "2026-12-17T15:58:44.804Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214340/header.jpg?t=1793896446",
       "drminfo": null,
-      "coverAlt": "Cover art for SimCity 4 Deluxe Edition",
+      "coverAlt": "Cover art for Deponia",
       "facts": {
-        "year": 2003,
+        "year": 2012,
         "genres": [
-          "Simulation",
-          "Building",
-          "Managerial"
+          "Modern",
+          "Adventure",
+          "Point-and-click"
         ],
         "tags": [
-          "Atmospheric",
-          "Simulation",
+          "Adventure",
+          "Indie",
+          "Story Rich",
+          "2D",
+          "Puzzle",
           "Classic",
+          "Science",
           "Great Soundtrack",
-          "Management",
-          "Sandbox",
-          "Real-Time",
-          "Isometric",
-          "Building",
-          "Managerial",
-          "City builder"
+          "Funny",
+          "Point&Click",
+          "Modern",
+          "Dystopian",
+          "Hidden Object",
+          "Steampunk"
         ]
       },
       "marketplace": false,
       "compareTo": null,
-      "score": 9.5,
+      "score": 10,
       "discountRank": 1,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 66,
-        "lowest": true,
-        "since": "2026-10-07"
+        "days": 12,
+        "lowest": false,
+        "since": "2026-10-08"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-16",
+      "link": "https://saveandplay.com/deals/gog/deponia/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-17",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (66 days of data)",
-        "deepest-discount rank 1 of 2"
+        "deepest-discount rank 1 of 5"
+      ]
+    },
+    {
+      "id": "gog-syberia-ii",
+      "kind": "deal",
+      "title": "Syberia II",
+      "store": "GOG",
+      "price": 2.59,
+      "was": 12.99,
+      "discount": 80,
+      "endsAt": "2027-01-03T09:59:00+02:00",
+      "endsInHours": 399,
+      "priceCheckedAt": "2026-12-17T15:58:44.804Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/46510/header.jpg?t=1743167581",
+      "drminfo": null,
+      "coverAlt": "Cover art for Syberia II",
+      "facts": {
+        "year": 2004,
+        "genres": [
+          "Adventure",
+          "Point-and-click",
+          "Detective-mystery"
+        ],
+        "tags": [
+          "Adventure",
+          "Story Rich",
+          "Atmospheric",
+          "Exploration",
+          "Puzzle",
+          "Classic",
+          "Female Protagonist",
+          "Great Soundtrack",
+          "Third Person",
+          "Mystery",
+          "Point&Click",
+          "Logic",
+          "Emotional",
+          "Investigation",
+          "Detective-mystery",
+          "Hidden Object",
+          "Steampunk"
+        ]
+      },
+      "marketplace": false,
+      "compareTo": null,
+      "score": 9,
+      "discountRank": 2,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 12,
+        "lowest": false,
+        "since": "2026-10-08"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/gog/syberia-ii/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-17",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 2 of 5"
       ]
     },
     {
@@ -73,8 +134,8 @@
       "was": 14.99,
       "discount": 75,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 420,
-      "priceCheckedAt": "2026-12-16T19:44:06.960Z",
+      "endsInHours": 399,
+      "priceCheckedAt": "2026-12-17T15:58:44.804Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388210/header.jpg?t=1797448265",
       "drminfo": null,
       "coverAlt": "Cover art for Day of the Tentacle Remastered",
@@ -105,19 +166,99 @@
       "marketplace": false,
       "compareTo": null,
       "score": 8.5,
-      "discountRank": 2,
+      "discountRank": 4,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 1,
+        "days": 2,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/day-of-the-tentacle-remastered/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-16",
+      "link": "https://saveandplay.com/deals/gog/day-of-the-tentacle-remastered/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-17",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 2 of 2"
+        "deepest-discount rank 4 of 5"
+      ]
+    },
+    {
+      "id": "indiegala-jurassic-world-evolution",
+      "kind": "deal",
+      "title": "Jurassic World Evolution",
+      "store": "IndieGala",
+      "price": 8.99,
+      "was": 44.99,
+      "discount": 80,
+      "endsAt": "2027-01-04T23:59:00Z",
+      "endsInHours": 439,
+      "priceCheckedAt": "2026-12-17T16:00:49.211Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648350/header.jpg?t=1750957705",
+      "drminfo": "Steam key",
+      "coverAlt": "Cover art for Jurassic World Evolution",
+      "facts": {
+        "year": 2018,
+        "genres": [
+          "Simulation",
+          "Strategy"
+        ],
+        "tags": []
+      },
+      "marketplace": false,
+      "compareTo": null,
+      "score": 8,
+      "discountRank": 3,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 7,
+        "lowest": false,
+        "since": "2026-10-05"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/indiegala/jurassic-world-evolution/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-17",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 3 of 5"
+      ]
+    },
+    {
+      "id": "indiegala-jurassic-world-evolution-2",
+      "kind": "deal",
+      "title": "Jurassic World Evolution 2",
+      "store": "IndieGala",
+      "price": 14.99,
+      "was": 59.99,
+      "discount": 75,
+      "endsAt": "2027-01-04T23:59:00Z",
+      "endsInHours": 439,
+      "priceCheckedAt": "2026-12-17T16:00:49.211Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1244460/header.jpg?t=1750957701",
+      "drminfo": "Steam key",
+      "coverAlt": "Cover art for Jurassic World Evolution 2",
+      "facts": {
+        "year": 2021,
+        "genres": [
+          "Simulation",
+          "Strategy"
+        ],
+        "tags": []
+      },
+      "marketplace": false,
+      "compareTo": null,
+      "score": 7.5,
+      "discountRank": 5,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 7,
+        "lowest": false,
+        "since": "2026-10-05"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/indiegala/jurassic-world-evolution-2/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-17",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 5 of 5"
       ]
     }
   ],
@@ -125,12 +266,12 @@
   "topical": [],
   "topics": [],
   "left": {
-    "otherStore": 0,
-    "hidden": 0,
-    "notNiche": 19,
+    "otherStore": 9,
+    "hidden": 1,
+    "notNiche": 27,
     "noFacts": 0,
     "taken": 1,
-    "repeat": 0,
+    "repeat": 1,
     "smallDiscount": 0,
     "ended": 0,
     "endsTooSoon": 0,
@@ -138,27 +279,22 @@
   },
   "sources": {
     "total": 11,
-    "failed": [
-      {
-        "name": "Indie Game Bundles",
-        "why": "HTTP 415"
-      }
-    ]
+    "failed": []
   },
   "posts": {
     "x": {
-      "text": "SimCity 4 Deluxe Edition: -75% at GOG\n$4.99 (was $19.99)\nPrice checked Dec 16. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=x-cozy&utm_medium=social&utm_campaign=deals-2026-12-16\n\n#PCGaming #CityBuilder\nAd",
-      "length": 175,
+      "text": "Deponia: -90% at GOG\n$0.99 (was $9.99)\nPrice checked Dec 17. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/deponia/?utm_source=x-cozy&utm_medium=social&utm_campaign=deals-2026-12-17\n\n#PCGaming #PointAndClick\nAd",
+      "length": 131,
       "max": 270,
-      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=x-cozy&utm_medium=social&utm_campaign=deals-2026-12-16",
-      "deal": "gog-simcity-4-deluxe-edition"
+      "link": "https://saveandplay.com/deals/gog/deponia/?utm_source=x-cozy&utm_medium=social&utm_campaign=deals-2026-12-17",
+      "deal": "gog-deponia"
     },
     "bluesky": {
-      "text": "SimCity 4 Deluxe Edition: -75% at GOG\n$4.99 (was $19.99)\nPrice checked Dec 16. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-16\n\n#GameDeals #PCGaming #CityBuilder #SimCity4DeluxeEdition\nAd",
-      "length": 211,
+      "text": "Deponia: -90% at GOG\n$0.99 (was $9.99)\nPrice checked Dec 17. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/deponia/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-17\n\n#GameDeals #PCGaming #PointAndClick #GOG\nAd",
+      "length": 149,
       "max": 300,
-      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-16",
-      "deal": "gog-simcity-4-deluxe-edition"
+      "link": "https://saveandplay.com/deals/gog/deponia/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-17",
+      "deal": "gog-deponia"
     }
   }
 }

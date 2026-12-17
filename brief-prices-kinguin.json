@@ -1,8 +1,246 @@
 {
   "account": "Honest prices (Kinguin keys)",
-  "generatedAt": "2026-12-16T20:10:03.206Z",
-  "offDay": true,
-  "nextPostDay": "2026-12-17",
-  "candidates": [],
-  "posts": {}
+  "generatedAt": "2026-12-17T17:05:39.419Z",
+  "builtBy": "commit 9748438, schedule, run #78 attempt 1",
+  "pricesCheckedAt": "2026-12-17T16:00:49.211Z",
+  "warnings": [],
+  "candidates": [
+    {
+      "id": "kinguin-subnautica",
+      "kind": "deal",
+      "title": "Subnautica",
+      "store": "Kinguin",
+      "price": 7.19,
+      "was": 29.99,
+      "discount": 76,
+      "endsAt": null,
+      "endsInHours": null,
+      "priceCheckedAt": "2026-12-17T15:25:21.341Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264710/header.jpg?t=1797241335",
+      "drminfo": null,
+      "coverAlt": "Cover art for Subnautica",
+      "facts": {
+        "year": 2018,
+        "genres": [
+          "Adventure",
+          "Indie"
+        ],
+        "tags": []
+      },
+      "marketplace": true,
+      "compareTo": "Steam",
+      "score": 7.6,
+      "discountRank": 2,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 14,
+        "lowest": false,
+        "since": "2026-10-12"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/kinguin/subnautica/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-17",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 2 of 9"
+      ]
+    },
+    {
+      "id": "kinguin-ultrakill",
+      "kind": "deal",
+      "title": "ULTRAKILL",
+      "store": "Kinguin",
+      "price": 7.22,
+      "was": 29.99,
+      "discount": 76,
+      "endsAt": null,
+      "endsInHours": null,
+      "priceCheckedAt": "2026-12-17T15:25:19.847Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1229490/header.jpg?t=1797378517",
+      "drminfo": null,
+      "coverAlt": "Cover art for ULTRAKILL",
+      "facts": {
+        "year": 2020,
+        "genres": [
+          "Action",
+          "Indie",
+          "Early Access"
+        ],
+        "tags": []
+      },
+      "marketplace": true,
+      "compareTo": "Steam",
+      "score": 7.6,
+      "discountRank": 1,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 13,
+        "lowest": false,
+        "since": "2026-10-14"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/kinguin/ultrakill/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-17",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 1 of 9"
+      ]
+    },
+    {
+      "id": "kinguin-payday-2",
+      "kind": "deal",
+      "title": "PAYDAY 2",
+      "store": "Kinguin",
+      "price": 3.96,
+      "was": 9.99,
+      "discount": 60,
+      "endsAt": null,
+      "endsInHours": null,
+      "priceCheckedAt": "2026-12-17T15:42:45.412Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/218620/c44949287e8ffa2518f01b5033b8431dd0f984e4/header.jpg?t=1796304878",
+      "drminfo": null,
+      "coverAlt": "Cover art for PAYDAY 2",
+      "facts": {
+        "year": 2013,
+        "genres": [
+          "Action",
+          "RPG"
+        ],
+        "tags": []
+      },
+      "marketplace": true,
+      "compareTo": "Steam",
+      "score": 6,
+      "discountRank": 3,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 1,
+        "lowest": false,
+        "since": "2026-12-17"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/kinguin/payday-2/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-17",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 3 of 9"
+      ]
+    },
+    {
+      "id": "kinguin-euro-truck-simulator-2",
+      "kind": "deal",
+      "title": "Euro Truck Simulator 2",
+      "store": "Kinguin",
+      "price": 9.81,
+      "was": 19.99,
+      "discount": 51,
+      "endsAt": null,
+      "endsInHours": null,
+      "priceCheckedAt": "2026-12-17T15:33:31.873Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/9a81dc3126c56637297b654f9dcac057cfd79b77/header.jpg?t=1797325380",
+      "drminfo": null,
+      "coverAlt": "Cover art for Euro Truck Simulator 2",
+      "facts": {
+        "year": 2012,
+        "genres": [
+          "Indie",
+          "Simulation"
+        ],
+        "tags": []
+      },
+      "marketplace": true,
+      "compareTo": "Steam",
+      "score": 5.1,
+      "discountRank": 4,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 13,
+        "lowest": false,
+        "since": "2026-10-14"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/kinguin/euro-truck-simulator-2/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-17",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 4 of 9"
+      ]
+    },
+    {
+      "id": "kinguin-hollow-knight",
+      "kind": "deal",
+      "title": "Hollow Knight",
+      "store": "Kinguin",
+      "price": 9,
+      "was": 14.99,
+      "discount": 40,
+      "endsAt": null,
+      "endsInHours": null,
+      "priceCheckedAt": "2026-12-17T15:39:18.410Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg?t=1776125684",
+      "drminfo": null,
+      "coverAlt": "Cover art for Hollow Knight",
+      "facts": {
+        "year": 2017,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Indie"
+        ],
+        "tags": []
+      },
+      "marketplace": true,
+      "compareTo": "Steam",
+      "score": 4,
+      "discountRank": 5,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 7,
+        "lowest": false,
+        "since": "2026-10-20"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/kinguin/hollow-knight/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-17",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 5 of 9"
+      ]
+    }
+  ],
+  "gogNews": [],
+  "topical": [],
+  "topics": [],
+  "left": {
+    "otherStore": 35,
+    "hidden": 0,
+    "notNiche": 0,
+    "noFacts": 0,
+    "taken": 0,
+    "repeat": 0,
+    "smallDiscount": 0,
+    "ended": 0,
+    "endsTooSoon": 0,
+    "oldPrice": 0
+  },
+  "sources": {
+    "total": 11,
+    "failed": []
+  },
+  "posts": {
+    "bluesky": {
+      "text": "Subnautica: $7.19 at Kinguin, 76% below the current Steam price ($29.99).\nMarketplace key from an independent seller, so check the seller and region. Price checked Dec 17.\n\nhttps://saveandplay.com/deals/kinguin/subnautica/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-17\n\n#PCGaming #GameDeals #Subnautica #VideoGames\nAd",
+      "length": 247,
+      "max": 300,
+      "link": "https://saveandplay.com/deals/kinguin/subnautica/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-17",
+      "deal": "kinguin-subnautica"
+    },
+    "mastodon": {
+      "text": "Subnautica: $7.19 at Kinguin\n76% below the current Steam price ($29.99).\nMarketplace key from an independent seller: check the seller's rating and the region before you buy.\nPrice checked Dec 17.\n\nhttps://saveandplay.com/deals/kinguin/subnautica/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-17\n\n#GameDeals #PCGaming #Kinguin #Gaming\nAd",
+      "length": 262,
+      "max": 500,
+      "link": "https://saveandplay.com/deals/kinguin/subnautica/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-17",
+      "deal": "kinguin-subnautica"
+    }
+  }
 }

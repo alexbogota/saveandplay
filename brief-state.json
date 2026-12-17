@@ -3,35 +3,44 @@
     "prices": {
       "gog-shadow-tactics-blades-of-the-shogun": "2026-11-19",
       "gog-simcity-4-deluxe-edition": "2026-12-11",
-      "gog-hitman-2-silent-assassin": "2026-12-16"
+      "gog-hitman-2-silent-assassin": "2026-12-16",
+      "indiegala-my-time-at-sandrock": "2026-12-17"
     },
     "nostr": {
       "gog-shadow-tactics-blades-of-the-shogun": "2026-11-19",
       "gog-simcity-4-deluxe-edition": "2026-12-11",
-      "gog-hitman-2-silent-assassin": "2026-12-16"
+      "gog-hitman-2-silent-assassin": "2026-12-16",
+      "indiegala-my-time-at-sandrock": "2026-12-17"
     },
     "lemmy": {
       "gog-shadow-tactics-blades-of-the-shogun": "2026-11-19",
       "gog-simcity-4-deluxe-edition": "2026-12-11",
-      "gog-hitman-2-silent-assassin": "2026-12-16"
+      "gog-hitman-2-silent-assassin": "2026-12-16",
+      "indiegala-my-time-at-sandrock": "2026-12-17"
     },
     "tumblr": {
       "gog-shadow-tactics-blades-of-the-shogun": "2026-11-19",
       "gog-simcity-4-deluxe-edition": "2026-12-11",
-      "gog-hitman-2-silent-assassin": "2026-12-16"
+      "gog-hitman-2-silent-assassin": "2026-12-16",
+      "indiegala-my-time-at-sandrock": "2026-12-17"
     },
     "cozy": {
-      "gog-simcity-4-deluxe-edition": "2026-12-16"
+      "gog-simcity-4-deluxe-edition": "2026-12-16",
+      "gog-deponia": "2026-12-17"
     },
     "retro": {
       "gog-simcity-4-deluxe-edition": "2026-11-19",
-      "gog-hitman-blood-money": "2026-12-16"
+      "gog-hitman-blood-money": "2026-12-16",
+      "gog-hitman-2-silent-assassin": "2026-12-17"
     },
-    "prices-kinguin": {},
+    "prices-kinguin": {
+      "kinguin-subnautica": "2026-12-17"
+    },
     "prices-2": {
       "gog-shadow-tactics-blades-of-the-shogun": "2026-11-20",
       "gog-this-war-of-mine": "2026-12-11",
-      "gog-deponia": "2026-12-16"
+      "gog-deponia": "2026-12-16",
+      "gog-the-saboteur": "2026-12-17"
     }
   }
 }

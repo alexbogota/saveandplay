@@ -1,11 +1,11 @@
-Hitman 2: Silent Assassin: -90% at GOG
-$0.89 (was $8.99)
-You save $8.10
-DRM-free
-Price checked Dec 16. Sale ends Jan 3.
-Why today: deepest-discount rank 3 of 22.
+My Time at Sandrock: -76% at IndieGala
+$9.78 (was $39.99)
+You save $30.21
+Steam key
+Price checked Dec 17. Sale ends Jan 4.
+Why today: 2 news sites wrote about the game in the last 48 h.
 
-https://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-16
+https://saveandplay.com/deals/indiegala/my-time-at-sandrock/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-17
 
-#GameDeals #PCGaming #GOG #DRMFree #Gaming
+#GameDeals #PCGaming #IndieGala #IndieGames #VideoGames
 Ad

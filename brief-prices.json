@@ -1,58 +1,116 @@
 {
   "account": "Honest prices",
-  "generatedAt": "2026-12-16T20:10:03.206Z",
-  "builtBy": "commit 8f3bc34, schedule, run #77 attempt 1",
-  "pricesCheckedAt": "2026-12-16T19:44:06.960Z",
+  "generatedAt": "2026-12-17T17:05:39.419Z",
+  "builtBy": "commit 9748438, schedule, run #78 attempt 1",
+  "pricesCheckedAt": "2026-12-17T16:00:49.211Z",
   "warnings": [],
   "candidates": [
     {
-      "id": "gog-hitman-2-silent-assassin",
+      "id": "indiegala-my-time-at-sandrock",
       "kind": "deal",
-      "title": "Hitman 2: Silent Assassin",
+      "title": "My Time at Sandrock",
+      "store": "IndieGala",
+      "price": 9.78,
+      "was": 39.99,
+      "discount": 76,
+      "endsAt": "2027-01-04T23:59:00Z",
+      "endsInHours": 439,
+      "priceCheckedAt": "2026-12-17T16:00:49.211Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084600/header.jpg?t=1796035160",
+      "drminfo": "Steam key",
+      "coverAlt": "Cover art for My Time at Sandrock",
+      "facts": {
+        "year": 2023,
+        "genres": [
+          "Adventure",
+          "Casual",
+          "Indie",
+          "RPG",
+          "Simulation"
+        ],
+        "tags": []
+      },
+      "marketplace": false,
+      "compareTo": null,
+      "score": 13.6,
+      "discountRank": 25,
+      "sites": 2,
+      "mentions": [
+        {
+          "source": "GamerPower (PC)",
+          "domain": "gamerpower.com",
+          "title": "My Time at Sandrock (Epic Games) Giveaway",
+          "link": "https://www.gamerpower.com/my-time-at-sandrock-epic-games-giveaway",
+          "t": 1797523602000,
+          "how": "title"
+        },
+        {
+          "source": "Indie Game Bundles",
+          "domain": "indiegamebundles.com",
+          "title": "My Time at Sandrock is FREE on Epic Games Store for 24 hours",
+          "link": "https://www.indiegamebundles.com/my-time-at-sandrock-is-free-on-epic-games-store/",
+          "t": 1797523558000,
+          "how": "title"
+        }
+      ],
+      "history": {
+        "days": 7,
+        "lowest": false,
+        "since": "2026-10-05"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/indiegala/my-time-at-sandrock/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-17",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "2 news sites wrote about the game in the last 48 h",
+        "deepest-discount rank 25 of 34"
+      ]
+    },
+    {
+      "id": "gog-the-saboteur",
+      "kind": "deal",
+      "title": "The Saboteur",
       "store": "GOG",
-      "price": 0.89,
-      "was": 8.99,
+      "price": 1.99,
+      "was": 19.99,
       "discount": 90,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 420,
-      "priceCheckedAt": "2026-12-16T19:44:06.960Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6850/header.jpg?t=1732293077",
+      "endsInHours": 399,
+      "priceCheckedAt": "2026-12-17T15:58:44.804Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24880/header.jpg?t=1777484749",
       "drminfo": null,
-      "coverAlt": "Cover art for Hitman 2: Silent Assassin",
+      "coverAlt": "Cover art for The Saboteur",
       "facts": {
-        "year": 2002,
+        "year": 2009,
         "genres": [
           "Action",
-          "Simulation",
+          "TPP",
           "Stealth"
         ],
         "tags": [
           "Action",
-          "Simulation",
           "Classic",
           "Third Person",
-          "Gore",
-          "Stealth",
-          "Modern",
-          "Thriller"
+          "Stealth"
         ]
       },
       "marketplace": false,
       "compareTo": null,
-      "score": 10,
-      "discountRank": 3,
+      "score": 11,
+      "discountRank": 1,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 1,
-        "lowest": false,
-        "since": "2026-12-16"
+        "days": 14,
+        "lowest": true,
+        "since": "2026-10-05"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-16",
+      "link": "https://saveandplay.com/deals/gog/the-saboteur/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-17",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 3 of 22"
+        "lowest price we've tracked (14 days of data)",
+        "deepest-discount rank 1 of 34"
       ]
     },
     {
@@ -64,8 +122,8 @@
       "was": 9.99,
       "discount": 90,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 420,
-      "priceCheckedAt": "2026-12-16T19:44:06.960Z",
+      "endsInHours": 399,
+      "priceCheckedAt": "2026-12-17T15:58:44.804Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214340/header.jpg?t=1793896446",
       "drminfo": null,
       "coverAlt": "Cover art for Deponia",
@@ -100,15 +158,15 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 11,
+        "days": 12,
         "lowest": false,
         "since": "2026-10-08"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/deponia/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-16",
+      "link": "https://saveandplay.com/deals/gog/deponia/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-17",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 2 of 22"
+        "deepest-discount rank 2 of 34"
       ]
     },
     {
@@ -120,8 +178,8 @@
       "was": 9.99,
       "discount": 90,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 420,
-      "priceCheckedAt": "2026-12-16T19:44:06.960Z",
+      "endsInHours": 399,
+      "priceCheckedAt": "2026-12-17T15:58:44.804Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6860/header.jpg?t=1732283123",
       "drminfo": null,
       "coverAlt": "Cover art for Hitman: Blood Money",
@@ -153,170 +211,158 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 1,
+        "days": 2,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-16",
+      "link": "https://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-17",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 4 of 22"
+        "deepest-discount rank 4 of 34"
       ]
     },
     {
-      "id": "gog-the-saboteur",
+      "id": "gog-divinity-2-developer-s-cut",
       "kind": "deal",
-      "title": "The Saboteur",
+      "title": "Divinity 2: Developer's Cut",
       "store": "GOG",
       "price": 1.99,
       "was": 19.99,
       "discount": 90,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 420,
-      "priceCheckedAt": "2026-12-16T19:44:06.960Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24880/header.jpg?t=1777484749",
+      "endsInHours": 399,
+      "priceCheckedAt": "2026-12-17T15:58:44.804Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219780/header.jpg?t=1765504781",
       "drminfo": null,
-      "coverAlt": "Cover art for The Saboteur",
+      "coverAlt": "Cover art for Divinity 2: Developer's Cut",
       "facts": {
-        "year": 2009,
-        "genres": [
-          "Action",
-          "TPP",
-          "Stealth"
-        ],
-        "tags": [
-          "Action",
-          "Classic",
-          "Third Person",
-          "Stealth"
-        ]
-      },
-      "marketplace": false,
-      "compareTo": null,
-      "score": 10,
-      "discountRank": 1,
-      "sites": 0,
-      "mentions": [],
-      "history": {
-        "days": 13,
-        "lowest": false,
-        "since": "2026-10-05"
-      },
-      "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/the-saboteur/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-16",
-      "linkKind": "link to our site",
-      "whyToday": [
-        "deepest-discount rank 1 of 22"
-      ]
-    },
-    {
-      "id": "gog-thronebreaker-the-witcher-tales",
-      "kind": "deal",
-      "title": "Thronebreaker: The Witcher Tales",
-      "store": "GOG",
-      "price": 3.99,
-      "was": 19.99,
-      "discount": 80,
-      "endsAt": "2027-01-03T10:00:00+02:00",
-      "endsInHours": 420,
-      "priceCheckedAt": "2026-12-16T19:44:06.960Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/973760/f748e07df077bb0cf4c49d4bc0f6437f510c5251/header.jpg?t=1761829221",
-      "drminfo": null,
-      "coverAlt": "Cover art for Thronebreaker: The Witcher Tales",
-      "facts": {
-        "year": 2018,
+        "year": 2012,
         "genres": [
           "Role-playing",
-          "Fantasy",
-          "Strategy"
+          "TPP",
+          "Fantasy"
         ],
         "tags": [
           "Fantasy",
           "Story Rich",
           "Atmospheric",
-          "Strategy",
           "Role-playing",
-          "Turn-Based",
-          "Puzzle",
+          "Classic",
           "Female Protagonist",
-          "Choices Matter",
           "Great Soundtrack",
+          "Funny",
+          "Third Person",
           "Open World",
-          "Multiplayer",
-          "Mature",
-          "Sexual Content",
-          "Isometric",
+          "Difficult",
+          "Magic",
           "Medieval",
-          "Card Game",
-          "GeForce NOW"
+          "CRPG"
         ]
       },
       "marketplace": false,
       "compareTo": null,
       "score": 10,
-      "discountRank": 13,
+      "discountRank": 5,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 25,
-        "lowest": true,
-        "since": "2026-10-07"
+        "days": 3,
+        "lowest": false,
+        "since": "2026-10-05"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-16",
+      "link": "https://saveandplay.com/deals/gog/divinity-2-developer-s-cut/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-17",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (25 days of data)",
-        "deepest-discount rank 13 of 22"
+        "deepest-discount rank 5 of 34"
       ]
     }
   ],
-  "gogNews": [
-    {
-      "title": "Release: Depth of Extinction - Mutants Attack!",
-      "game": "depth_of_extinction_mutants_attack",
-      "url": "https://www.gog.com/en/game/depth_of_extinction_mutants_attack",
-      "newsLink": "http://www.gog.com/news/release_depth_of_extinction_mutants_attack",
-      "t": 1797332200000,
-      "link": "https://qwpeg.com/g/q2orumsnydc9990a3d590704a7278f/?subid=bluesky-prices&ulp=https%3A%2F%2Fwww.gog.com%2Fen%2Fgame%2Fdepth_of_extinction_mutants_attack"
-    },
-    {
-      "title": "Release: Sanitarium Enhanced",
-      "game": "sanitarium_enhanced",
-      "url": "https://www.gog.com/en/game/sanitarium_enhanced",
-      "newsLink": "http://www.gog.com/news/release_sanitarium_enhanced",
-      "t": 1797331956000,
-      "link": "https://qwpeg.com/g/q2orumsnydc9990a3d590704a7278f/?subid=bluesky-prices&ulp=https%3A%2F%2Fwww.gog.com%2Fen%2Fgame%2Fsanitarium_enhanced"
-    },
-    {
-      "title": "Coming soon: Tainted Grail: A King Foretold",
-      "game": "tainted_grail_a_king_foretold",
-      "url": "https://www.gog.com/en/game/tainted_grail_a_king_foretold",
-      "newsLink": "http://www.gog.com/news/coming_soon_tainted_grail_a_king_foretold",
-      "t": 1797331747000,
-      "link": "https://qwpeg.com/g/q2orumsnydc9990a3d590704a7278f/?subid=bluesky-prices&ulp=https%3A%2F%2Fwww.gog.com%2Fen%2Fgame%2Ftainted_grail_a_king_foretold"
-    }
-  ],
+  "gogNews": [],
   "topical": [
     {
-      "title": "The Playdate is being restocked, relaunched and, unlike most hardware, reducing its price, while getting eight new games in 'Season Zero'",
-      "source": "Rock Paper Shotgun",
-      "link": "https://www.rockpapershotgun.com/the-playdate-is-being-restocked-relaunched-and-unlike-most-hardware-reducing-its-price-while-getting-eight-new-games-in-season-zero",
-      "t": 1797447600000,
-      "keyword": "price",
-      "summary": "I can't believe that I just wrote that the price of a piece of tech has lowered, but it's the truth. Crank-featuring handheld console Playdate creators Panic h…"
+      "title": "Stock up on Square Enix games for less in GOG's Winter Sale 2026",
+      "source": "gg.deals News",
+      "link": "https://gg.deals/deal/stock-up-on-square-enix-games-for-less-in-gogs-winter-sale-2026/",
+      "t": 1797526200000,
+      "keyword": "sale",
+      "summary": "Now's a great time to fill those Square Enix-shaped gaps in your library."
     },
     {
-      "title": "Red Dead Redemption and 300 more games get deep discounts in Nintendo’s latest sale (US)",
+      "title": "Nintendo's Holiday Deals Sale discounts 4000 games for Christmas! (Europe)",
       "source": "gg.deals News",
-      "link": "https://gg.deals/deal/red-dead-redemption-and-300-more-games-get-deep-discounts-in-nintendos-latest-sale/",
-      "t": 1797447340000,
+      "link": "https://gg.deals/deal/nintendos-holiday-deals-sale-discounts-of-games-for-christmas-europe/",
+      "t": 1797525360000,
       "keyword": "sale",
-      "summary": "You&rsquo;ll also find titles like Civilization VII, L.A. Noire, and Risk of Rain 2 in the deal table."
+      "summary": "Call of Duty: Modern Warfare 4, Warhammer 40K, Hollow Knight, The Plucky Squire, Grounded, Alien Isolation and hundreds of other games are on sale."
+    },
+    {
+      "title": "My Time at Sandrock is FREE on Epic Games Store for 24 hours",
+      "source": "Indie Game Bundles",
+      "link": "https://www.indiegamebundles.com/my-time-at-sandrock-is-free-on-epic-games-store/",
+      "t": 1797523558000,
+      "keyword": "free",
+      "summary": "Epic's Christmas giveaways are shifting into daily mode, and My Time at Sandrock is on the menu. The popular life simulation RPG normally costs $39.99. The pos…"
+    },
+    {
+      "title": "FREE Stranger Than Heaven Prologue Demo is out now on PS5 & Xbox Series!",
+      "source": "gg.deals Freebies",
+      "link": "https://gg.deals/freebie/free-stranger-than-heaven-prologue-demo-is-out-now-on-ps5-xbox-series/",
+      "t": 1797522740000,
+      "keyword": "free",
+      "summary": "Get an early taste of RGG Studio's upcoming game!"
+    },
+    {
+      "title": "Fanatical's Winter Sale gets ever bigger: 1000s more cheap Steam keys have joined the party!",
+      "source": "gg.deals News",
+      "link": "https://gg.deals/deal/fanaticals-winter-sale-gets-ever-bigger-1000s-more-cheap-steam-keys-have-joined-the-party/",
+      "t": 1797520560000,
+      "keyword": "sale",
+      "summary": "Mafia, Hogwarts Legacy, Marvel's Midnight Suns, Civilization VII, Dave The Diver, Stray, and loads more titles have gone on sale."
     }
   ],
   "topics": [
+    {
+      "headline": "Marathon's getting a free starter edition next year, as Bungie continue trying to make it easier to get your mates into running",
+      "score": 14,
+      "sites": [
+        "gg.deals",
+        "pcgamer.com",
+        "rockpapershotgun.com",
+        "eurogamer.net"
+      ],
+      "keywords": [
+        "free"
+      ],
+      "games": [],
+      "items": [
+        {
+          "source": "gg.deals News",
+          "title": "Marathon Free Starter Edition announced for next March",
+          "link": "https://gg.deals/gaming-news/marathon-free-starter-edition-announced-for-next-march/",
+          "published": "2026-12-16T18:28:00.000Z"
+        },
+        {
+          "source": "PC Gamer",
+          "title": "Marathon is getting a free 'Starter Edition' in early 2027",
+          "link": "https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/",
+          "published": "2026-12-16T20:25:45.000Z"
+        },
+        {
+          "source": "Rock Paper Shotgun",
+          "title": "Marathon's getting a free starter edition next year, as Bungie continue trying to make it easier to get your mates into running",
+          "link": "https://www.rockpapershotgun.com/marathons-getting-a-free-starter-edition-next-year-as-bungie-continue-trying-to-make-it-easier-to-get-your-mates-into-running",
+          "published": "2026-12-17T12:49:50.000Z"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "Marathon's Free Starter Edition launches next year and gives players an \"easy entry point,\" Bungie reveals",
+          "link": "https://www.eurogamer.net/marathon-free-starter-edition-reveal",
+          "published": "2026-12-16T18:56:30.000Z"
+        }
+      ]
+    },
     {
       "headline": "Star Citizen spinoff Squadron 42 and its budget-inflating cast of famous faces finally has a release date, almost a decade and a half after it was first announced",
       "score": 12,
@@ -356,6 +402,60 @@
       ]
     },
     {
+      "headline": "Humble Automated Triumph Bundle – 7 Auto Battler Games for Just $15",
+      "score": 10,
+      "sites": [
+        "gg.deals",
+        "indiegamebundles.com"
+      ],
+      "keywords": [
+        "bundle",
+        "humble"
+      ],
+      "games": [],
+      "items": [
+        {
+          "source": "gg.deals News",
+          "title": "Humble's Automated Triumph: Auto Battlers Bundle gets you 7 games for $15",
+          "link": "https://gg.deals/bundle/humble-automated-triumph-auto-battlers-bundle/",
+          "published": "2026-12-16T19:25:19.000Z"
+        },
+        {
+          "source": "Indie Game Bundles",
+          "title": "Humble Automated Triumph Bundle – 7 Auto Battler Games for Just $15",
+          "link": "https://www.indiegamebundles.com/humble-automated-triumph-bundle/",
+          "published": "2026-12-17T09:17:47.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "Humble Choctopus’ Platform Peril Bundle – 7 Platformers for Just $15",
+      "score": 10,
+      "sites": [
+        "gg.deals",
+        "indiegamebundles.com"
+      ],
+      "keywords": [
+        "bundle",
+        "humble"
+      ],
+      "games": [],
+      "items": [
+        {
+          "source": "gg.deals News",
+          "title": "Humble’s Choctopus’ Platform Peril Bundle is chock-full of acrobatic adventures",
+          "link": "https://gg.deals/bundle/humbles-choctopus-platform-peril-bundle/",
+          "published": "2026-12-16T19:54:59.000Z"
+        },
+        {
+          "source": "Indie Game Bundles",
+          "title": "Humble Choctopus’ Platform Peril Bundle – 7 Platformers for Just $15",
+          "link": "https://www.indiegamebundles.com/humble-choctopus-platform-peril-bundle-7-platformers-for-just-15/",
+          "published": "2026-12-16T21:00:38.000Z"
+        }
+      ]
+    },
+    {
       "headline": "Following its purchase, the Saudi Public Investment Fund is consolidating EA into their Savvy Games Group to form the merged Savvy Entertainment",
       "score": 9,
       "sites": [
@@ -385,77 +485,11 @@
           "published": "2026-12-16T15:01:40.000Z"
         }
       ]
-    },
-    {
-      "headline": "Marathon's Free Starter Edition launches next year and gives players an \"easy entry point,\" Bungie reveals",
-      "score": 8,
-      "sites": [
-        "gg.deals",
-        "eurogamer.net"
-      ],
-      "keywords": [
-        "free"
-      ],
-      "games": [],
-      "items": [
-        {
-          "source": "gg.deals News",
-          "title": "Marathon Free Starter Edition announced for next March",
-          "link": "https://gg.deals/gaming-news/marathon-free-starter-edition-announced-for-next-march/",
-          "published": "2026-12-16T18:28:00.000Z"
-        },
-        {
-          "source": "Eurogamer",
-          "title": "Marathon's Free Starter Edition launches next year and gives players an \"easy entry point,\" Bungie reveals",
-          "link": "https://www.eurogamer.net/marathon-free-starter-edition-reveal",
-          "published": "2026-12-16T18:56:30.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "Humble’s Choctopus’ Platform Peril Bundle is chock-full of acrobatic adventures",
-      "score": 7,
-      "sites": [
-        "gg.deals"
-      ],
-      "keywords": [
-        "bundle",
-        "humble"
-      ],
-      "games": [],
-      "items": [
-        {
-          "source": "gg.deals News",
-          "title": "Humble’s Choctopus’ Platform Peril Bundle is chock-full of acrobatic adventures",
-          "link": "https://gg.deals/bundle/humbles-choctopus-platform-peril-bundle/",
-          "published": "2026-12-16T19:54:59.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "Humble's Automated Triumph: Auto Battlers Bundle gets you 7 games for $15",
-      "score": 7,
-      "sites": [
-        "gg.deals"
-      ],
-      "keywords": [
-        "bundle",
-        "humble"
-      ],
-      "games": [],
-      "items": [
-        {
-          "source": "gg.deals News",
-          "title": "Humble's Automated Triumph: Auto Battlers Bundle gets you 7 games for $15",
-          "link": "https://gg.deals/bundle/humble-automated-triumph-auto-battlers-bundle/",
-          "published": "2026-12-16T19:25:19.000Z"
-        }
-      ]
     }
   ],
   "left": {
-    "otherStore": 0,
-    "hidden": 0,
+    "otherStore": 9,
+    "hidden": 1,
     "notNiche": 0,
     "noFacts": 0,
     "taken": 0,
@@ -467,34 +501,29 @@
   },
   "sources": {
     "total": 11,
-    "failed": [
-      {
-        "name": "Indie Game Bundles",
-        "why": "HTTP 415"
-      }
-    ]
+    "failed": []
   },
   "posts": {
     "x": {
-      "text": "Hitman 2: Silent Assassin: -90% at GOG\n$0.89 (was $8.99)\nPrice checked Dec 16. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-16\n\n#PCGaming #Hitman2\nAd",
-      "length": 143,
+      "text": "My Time at Sandrock: -76% at IndieGala\n$9.78 (was $39.99)\nPrice checked Dec 17. Sale ends Jan 4.\n\nhttps://saveandplay.com/deals/indiegala/my-time-at-sandrock/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-17\n\n#PCGaming #GameDeals\nAd",
+      "length": 146,
       "max": 270,
-      "link": "https://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-16",
-      "deal": "gog-hitman-2-silent-assassin"
+      "link": "https://saveandplay.com/deals/indiegala/my-time-at-sandrock/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-17",
+      "deal": "indiegala-my-time-at-sandrock"
     },
     "bluesky": {
-      "text": "Hitman 2: Silent Assassin: -90% at GOG\n$0.89 (was $8.99)\nPrice checked Dec 16. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-16\n\n#PCGaming #GameDeals #DRMFree #Games #PCGames\nAd",
-      "length": 172,
+      "text": "My Time at Sandrock: -76% at IndieGala\n$9.78 (was $39.99)\nPrice checked Dec 17. Sale ends Jan 4.\n\nhttps://saveandplay.com/deals/indiegala/my-time-at-sandrock/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-17\n\n#PCGaming #GameDeals #IndieGala #Gaming #MyTimeAtSandrock\nAd",
+      "length": 185,
       "max": 300,
-      "link": "https://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-16",
-      "deal": "gog-hitman-2-silent-assassin"
+      "link": "https://saveandplay.com/deals/indiegala/my-time-at-sandrock/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-17",
+      "deal": "indiegala-my-time-at-sandrock"
     },
     "mastodon": {
-      "text": "Hitman 2: Silent Assassin: -90% at GOG\n$0.89 (was $8.99)\nYou save $8.10\nDRM-free\nPrice checked Dec 16. Sale ends Jan 3.\nWhy today: deepest-discount rank 3 of 22.\n\nhttps://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-16\n\n#GameDeals #PCGaming #GOG #DRMFree #Gaming\nAd",
-      "length": 233,
+      "text": "My Time at Sandrock: -76% at IndieGala\n$9.78 (was $39.99)\nYou save $30.21\nSteam key\nPrice checked Dec 17. Sale ends Jan 4.\nWhy today: 2 news sites wrote about the game in the last 48 h.\n\nhttps://saveandplay.com/deals/indiegala/my-time-at-sandrock/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-17\n\n#GameDeals #PCGaming #IndieGala #IndieGames #VideoGames\nAd",
+      "length": 270,
       "max": 500,
-      "link": "https://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-16",
-      "deal": "gog-hitman-2-silent-assassin"
+      "link": "https://saveandplay.com/deals/indiegala/my-time-at-sandrock/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-17",
+      "deal": "indiegala-my-time-at-sandrock"
     }
   }
 }

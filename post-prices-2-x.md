@@ -1,8 +1,8 @@
-Deponia: -90% at GOG
-$0.99 (was $9.99)
-Price checked Dec 16. Sale ends Jan 3.
+The Saboteur: -90% at GOG
+$1.99 (was $19.99)
+Price checked Dec 17. Sale ends Jan 3. Lowest price we've tracked.
 
-https://saveandplay.com/deals/gog/deponia/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-16
+https://saveandplay.com/deals/gog/the-saboteur/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-17
 
-#PCGaming #Deponia
+#PCGaming #GameDeals
 Ad
