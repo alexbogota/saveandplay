@@ -128,6 +128,12 @@ test('the giveaways: never read, or not read for more than 48 h (the reader brok
   assert.deepEqual(healthy({ steamSales: { enabled: true, checkedAt: iso(NOW - 4 * D) } }), ['Даты распродаж Steam не обновлялись 4 дня (последний раз 12 дек): страница /steam-sales/ может показывать старые даты.']);
   assert.match(healthy({ steamSales: { enabled: true, checkedAt: null } })[0], /ещё ни разу не прочитаны/);
   assert.deepEqual(healthy({ steamSales: { enabled: false, checkedAt: null } }), []);
+  const gta = (over) => ({ enabled: true, games: { 'gta-6': { title: 'Grand Theft Auto VI', page: '/gta-6-pc/', found: null, checkedAt: iso(NOW - 10 * H), ...over } } });
+  assert.deepEqual(healthy({ watch: gta() }), []);
+  assert.deepEqual(healthy({ watch: gta({ checkedAt: iso(NOW - 4 * D) }) }), ['Проверка «Grand Theft Auto VI в Steam» не шла 4 дня (data/watch-steam.json): страница /gta-6-pc/ может показывать старое.']);
+  assert.deepEqual(healthy({ watch: gta({ found: { name: 'Grand Theft Auto VI', url: 'https://store.steampowered.com/app/9/', firstSeenAt: iso(NOW - 2 * H) } }) }),
+    ['НОВОСТЬ: Grand Theft Auto VI появилась в Steam (Grand Theft Auto VI, https://store.steampowered.com/app/9/, впервые 16 дек). Страница /gta-6-pc/ уже это показывает; проверить её и сделать пост.']);
+  assert.deepEqual(healthy({ watch: { ...gta({ checkedAt: null }), enabled: false } }), []);
 });
 
 test('no sent posts loaded: repeats and silence are not checked (the rest is)', () => {

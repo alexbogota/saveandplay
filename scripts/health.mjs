@@ -61,15 +61,18 @@ export async function health() {
   const kinguin = await kinguinState(rules, report);
   const free = { enabled: rules.free?.enabled === true, checkedAt: readJson(file('data', 'free-games.json'), {})?.checkedAt ?? null };
   const steamSales = { enabled: rules.steamSales?.enabled === true, checkedAt: readJson(file('data', 'steam-sales.json'), {})?.checkedAt ?? null };
+  const watch = { enabled: rules.watchSteam?.enabled === true && (rules.watchSteam?.games ?? []).length > 0, games: readJson(file('data', 'watch-steam.json'), {})?.games ?? {} };
+  for (const g of rules.watchSteam?.games ?? []) if (watch.enabled && !watch.games[g.id]) watch.games[g.id] = { title: g.title, page: g.page, found: null, checkedAt: null };
   const dir = file('drafts');
   const loaded = existsSync(dir) && readdirSync(dir).some((n) => n.startsWith('posts-sent-') && n.endsWith('.json'));
   const sent = loaded ? loadSent() : null;
-  const alerts = healthAlerts({ now, deals, report, kinguin, free, steamSales, sent, accounts: postingAccounts(), settings });
+  const alerts = healthAlerts({ now, deals, report, kinguin, free, steamSales, watch, sent, accounts: postingAccounts(), settings });
   const notes = [
     `checked: ${deals.length} deals on the site; last price update ${report?.ranAt ? `${report.ranAt.slice(0, 16).replace('T', ' ')} UTC` : 'unknown'}; ` +
       (kinguin.enabled ? `Kinguin file of ${kinguin.generatedAt ? dayRu(kinguin.generatedAt) : '?'} (${kinguin.from === 'live' ? 'read now' : 'from the update record'}), ${kinguin.inFile ?? '?'} games; ` : 'Kinguin off; ') +
       (free.enabled ? `giveaways read ${free.checkedAt ? dayRu(free.checkedAt) : 'never'}; ` : '') +
       (steamSales.enabled ? `Steam sale dates read ${steamSales.checkedAt ? dayRu(steamSales.checkedAt) : 'never'}; ` : '') +
+      (watch.enabled ? `watch list: ${Object.values(watch.games).map((g) => `${g.title} ${g.found ? 'ON STEAM' : 'not on Steam'}`).join(', ')}; ` : '') +
       (sent ? `${sent.length} sent-post records` : 'NO sent-post records in drafts/ (repeats and silence not checked: run bash scripts/comments-branch.sh load first)'),
   ];
   return healthText(alerts, { notes });

@@ -9,6 +9,8 @@
 //   kinguin   { enabled, generatedAt, inFile, from }: the ready Kinguin file of saveandplay-feeds (read live, or the update's record of it)
 //   free      { enabled, checkedAt }: the giveaways file data/free-games.json (scripts/free-games.mjs writes checkedAt after every good read)
 //   steamSales { enabled, checkedAt }: the Steam sale dates data/steam-sales.json (scripts/steam-sales.mjs, the same way)
+//   watch     { enabled, games: { <id>: { title, page, found, checkedAt } } }: the watch list data/watch-steam.json (scripts/watch-steam.mjs).
+//             A game that appeared on Steam is NEWS for the owner, said first like a problem (it needs a post and a look at its page).
 //   sent      the posts the program sent: entries of posts-sent-*.json (comments branch, loaded into drafts/), or null = not loaded
 //   accounts  the posting accounts: [{ id, label, cadenceDays }] (Bluesky and Mastodon accounts the program publishes for)
 //   settings  data/health.json (the limits); missing keys come from HEALTH_DEFAULTS
@@ -19,6 +21,7 @@ export const HEALTH_DEFAULTS = {
   maxKinguinAgeHours: 48,      // the same for the Kinguin file (one run a day + the same delays)
   maxFreeAgeHours: 48,         // the same for the list of giveaways (data/free-games.json, read in the same workflow as the prices)
   maxSteamSalesAgeHours: 72,   // the Steam sale dates (data/steam-sales.json, the same workflow; they change rarely, so a day more)
+  maxWatchAgeHours: 72,        // the watch list (data/watch-steam.json: is GTA VI on Steam yet), the same workflow
   steamMinChecked: 5,          // the Steam check counts only when the update asked about at least this many new games
   steamMaxNoAnswerShare: 0.5,  // ... and more than this share of them got no answer
   repeatDays: 7,               // one game more than maxSameGame times in this many days on one account = alarm
@@ -123,7 +126,7 @@ export function silenceAlerts({ now, sent, accounts, settings }) {
   return silent.map(({ a, last }) => `${a.label}: ни одного поста со скидкой ${ageRu(now - last)} (последний ${dayRu(last)}).`);
 }
 
-export function healthAlerts({ now, deals, report, kinguin, free, steamSales, sent, accounts, settings }) {
+export function healthAlerts({ now, deals, report, kinguin, free, steamSales, watch, sent, accounts, settings }) {
   const s = { ...HEALTH_DEFAULTS, ...settings };
   const out = [];
   const n = deals.length;
@@ -160,6 +163,14 @@ export function healthAlerts({ now, deals, report, kinguin, free, steamSales, se
     const at = Date.parse(steamSales.checkedAt);
     if (!Number.isFinite(at)) out.push('Даты распродаж Steam ещё ни разу не прочитаны (data/steam-sales.json): страница /steam-sales/ пустая.');
     else if (now - at > s.maxSteamSalesAgeHours * HOUR) out.push(`Даты распродаж Steam не обновлялись ${ageRu(now - at)} (последний раз ${dayRu(at)}): страница /steam-sales/ может показывать старые даты.`);
+  }
+
+  if (watch?.enabled) {
+    for (const g of Object.values(watch.games ?? {})) {
+      if (g.found) out.push(`НОВОСТЬ: ${g.title} появилась в Steam (${g.found.name}, ${g.found.url}, впервые ${dayRu(g.found.firstSeenAt)}). Страница ${g.page ?? '(нет)'} уже это показывает; проверить её и сделать пост.`);
+      const at = Date.parse(g.checkedAt);
+      if (!Number.isFinite(at) || now - at > s.maxWatchAgeHours * HOUR) out.push(`Проверка «${g.title} в Steam» не шла ${Number.isFinite(at) ? ageRu(now - at) : 'ни разу'} (data/watch-steam.json): страница ${g.page ?? ''} может показывать старое.`);
+    }
   }
 
   if (sent) out.push(...repeatAlerts({ now, sent, settings: s }), ...silenceAlerts({ now, sent, accounts, settings: s }));

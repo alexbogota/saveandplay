@@ -5,6 +5,7 @@
   "maxKinguinAgeHours": 48,
   "maxFreeAgeHours": 48,
   "maxSteamSalesAgeHours": 72,
+  "maxWatchAgeHours": 72,
   "steamMinChecked": 5,
   "steamMaxNoAnswerShare": 0.5,
   "repeatDays": 7,
