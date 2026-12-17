@@ -1,0 +1,36 @@
+{
+  "account": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-retro-20261217-155453.json",
+  "approvedAt": "2026-12-17T15:57:09.707Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:2l4hfh2gwxi34lbsata66q3h/app.bsky.feed.post/3n4twbueplk2q",
+      "url": "https://bsky.app/profile/imagineiy.com/post/3n4twbueplk2q",
+      "author": "imagineiy.com",
+      "context": "When I play PC games that have a qt event to push “RB” or “Y” or whatever, I become so old that I crumble to dust and die. Why can’t x box call buttons normal things like “R1” or “triangle?”",
+      "text": "Ha, the button-prompt generation gap is real. Some PC games have a setting that swaps the on-screen prompts to PlayStation icons, so it's worth a look in the options.",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:7exyjeparqiodrcujgakqo2x/app.bsky.feed.post/3n4tlkazp622d",
+      "url": "https://bsky.app/profile/rubyrockatansky.bsky.social/post/3n4tlkazp622d",
+      "author": "rubyrockatansky.bsky.social",
+      "context": "awww no kidding?? I totally missed out on it! Sim Tunes on PC was my first foray into making music at all and I genuinely don't think I'd have stuck with music if it weren't for how inspired that silly little game made me feel.",
+      "text": "What a great origin story. SimTunes was such a creative little game, and it's lovely that it stuck with you.",
+      "edited": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:4i3a7f6tpiz3r77tpyopqfan/app.bsky.feed.post/3n4uhgh5mec2r",
+      "url": "https://bsky.app/profile/autumnaldryad.bsky.social/post/3n4uhgh5mec2r",
+      "author": "autumnaldryad.bsky.social",
+      "context": "Using template oomf made for a Tales Of grid. Can you tell I'm old and started with Destiny on PS1? 😆 My top 3 would be Berseria, Destiny DC, Xillia. Started Innocence on the original DS but the quest system turned me off cuz it was a lot of menial task translation. Need to give it a better try now!\nimage: A grid of games titled \"About Me: Tales of\" Favorite: Tales of Berseria Best Story: Tales of Berseria Favorite Art Style: Tales of Arise Best Gameplay: Tales o…",
+      "text": "Great top three. Berseria's story really is a standout, and it's on Steam too if you ever want to replay it on PC.",
+      "edited": false
+    }
+  ]
+}

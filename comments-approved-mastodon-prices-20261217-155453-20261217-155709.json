@@ -1,0 +1,18 @@
+{
+  "account": "mastodon-prices",
+  "handle": "saveandplay@mastodon.social",
+  "platform": "mastodon",
+  "drafts": "comments-drafts-mastodon-prices-20261217-155453.json",
+  "approvedAt": "2026-12-17T15:57:09.533Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "https://mastodon.social/@chrizzly_astrocg@mastoart.social/117800382977406404",
+      "url": "https://mastodon.social/@chrizzly_astrocg@mastoart.social/117800382977406404",
+      "author": "chrizzly_astrocg@mastoart.social",
+      "context": "This year, no more Windows entries in my #SteamReplay :neocat_magnify: (and a huge part on open-source OS based devices with the #steamdeck & #steamframe)\nimage: Steam Replay infographic with two doughnut charts showing playtime and number of games played across multiple devices; the legend lists Linux, Steam Deck, Virt…",
+      "text": "A Windows-free year is a great sign for Linux gaming. The Deck Verified label on Steam store pages makes it easy to see how well a game runs before you buy.",
+      "edited": false
+    }
+  ]
+}

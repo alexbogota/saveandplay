@@ -1,0 +1,45 @@
+{
+  "account": "prices",
+  "handle": "saveandplay.com",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-prices-20261217-155453.json",
+  "approvedAt": "2026-12-17T15:57:09.407Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:b3liwztjjslpaapkz5nw7sjq/app.bsky.feed.post/3n4toh4dmb22j",
+      "url": "https://bsky.app/profile/linlupin.bsky.social/post/3n4toh4dmb22j",
+      "author": "linlupin.bsky.social",
+      "context": "Can we all collectively channel Sushiamo be on the steam holiday sale? I reinstalled the demo since I missed it and I've almost 100% it. Again.",
+      "text": "Fingers crossed it makes the sale. If you wishlist it, Steam will notify you the moment it gets a discount.",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:y5mlqprtgk4kxedsubhvbeib/app.bsky.feed.post/3n4sv7m7xvc2i",
+      "url": "https://bsky.app/profile/kafkagaming.bsky.social/post/3n4sv7m7xvc2i",
+      "author": "kafkagaming.bsky.social",
+      "context": "So Steam winter sale is tomorrow?!? WHAT THE HECK? Well, at least I have time before my salary to not do some impulsive purchases lol!",
+      "text": "Smart timing. Write down the two or three games you actually want before it starts, and anything off that list can wait for the next sale.",
+      "edited": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:ollb6kmdessrf5d3irs6js5a/app.bsky.feed.post/3n4rtadri7k26",
+      "url": "https://bsky.app/profile/eunie.bsky.social/post/3n4rtadri7k26",
+      "author": "eunie.bsky.social",
+      "context": "Steam Winter Sales soon. Oomfies, which ones do you think I should buy?",
+      "text": "Start with your wishlist and sort it by discount, then read the recent reviews on the ones that tempt you. A game you already wanted at a good cut beats a random bargain.",
+      "edited": false
+    },
+    {
+      "n": 4,
+      "uri": "at://did:plc:qwon57dblw3c36itfkpzbjwf/app.bsky.feed.post/3n4tkjjqhdk2m",
+      "url": "https://bsky.app/profile/xxvermillion.bsky.social/post/3n4tkjjqhdk2m",
+      "author": "xxvermillion.bsky.social",
+      "context": "Did I spend too much money during the Fall/Black Friday Steam sales? Yes Am I gonna do it again tomorrow with the Winter Sale? Also Yes",
+      "text": "Ha, fair enough. Worth remembering that Steam refunds work within 14 days if you've played under 2 hours, so an impulse buy is fixable.",
+      "edited": false
+    }
+  ]
+}
