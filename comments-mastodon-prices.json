@@ -1,5 +1,5 @@
 {
-  "madeAt": "2026-12-17T20:57:43.837Z",
+  "madeAt": "2026-12-17T22:00:25.529Z",
   "normal": [
     {
       "uri": "https://mastodon.social/@amd@prattl.ing/117802650240974086",
@@ -130,23 +130,23 @@
       "firstSeen": "2026-12-17T00:00:17.051Z"
     },
     {
-      "uri": "https://mastodon.social/@violet@sunny.garden/117796725467519246",
-      "url": "https://mastodon.social/@violet@sunny.garden/117796725467519246",
-      "handle": "violet@sunny.garden",
-      "name": "violet",
-      "text": "I see the Seasonal Affective Disorder 2: Climate Change Boogaloo came along nicely in July. #SteamReplay #gaming https://s.team/y26/gtfjbwk?l=english",
-      "createdAt": "2026-12-16T15:36:19.000Z",
-      "likes": 0,
+      "uri": "https://mastodon.social/@greg@intothecloud.net/117803561420315814",
+      "url": "https://mastodon.social/@greg@intothecloud.net/117803561420315814",
+      "handle": "greg@intothecloud.net",
+      "name": "Greg",
+      "text": "My wallet is in danger. #steam #gaming",
+      "createdAt": "2026-12-17T20:34:51.000Z",
+      "likes": 1,
       "replies": 0,
       "group": "broadPlaying",
       "query": "gaming",
-      "score": 7,
-      "question": true,
+      "score": 6,
+      "question": false,
       "heated": false,
       "isReply": false,
-      "origin": "https://sunny.garden/@violet/117796725003628929",
-      "media": "2 images: Steam Replay chart showing a tall spike in July 2026. / Steam Replay chart showing 422 sessions during a 51 day streak in Farm RPG in June, July, and August of 2026.",
-      "firstSeen": "2026-12-16T17:07:51.755Z"
+      "origin": "https://social.intothecloud.net/@greg/117803561232227265",
+      "media": "image: Email from Steam announcing that I have Claire obscure expedition 33 and 20 other items on my wish list on sale.",
+      "firstSeen": "2026-12-17T20:57:43.837Z"
     },
     {
       "uri": "https://mastodon.social/@sulitelma@social.lol/117803451451527983",
@@ -192,7 +192,7 @@
       "name": "IsThereAnyDeal",
       "text": "The Steam winter seasonal sale starts today and goes until January 4th. Most places that sell Steam keys will also have some sales. Make sure your ITAD Waitlist is updated so you get alerts on price drops! We do try to account for the extra traffic. Sometimes the sync for pricing goes slow because sheer scale and not everyone syncs quickly to limit their own bandwidth. Give it some time to even out. There are rarely limited time deals, so you have time. #gaming #pcgaming #gamesales #steam",
       "createdAt": "2026-12-17T19:53:20.379Z",
-      "likes": 1,
+      "likes": 2,
       "replies": 0,
       "group": "broadPlaying",
       "query": "pcgaming",

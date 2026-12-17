@@ -1,5 +1,5 @@
 {
-  "madeAt": "2026-12-17T20:59:59.608Z",
+  "madeAt": "2026-12-17T22:03:27.966Z",
   "normal": [
     {
       "uri": "at://did:plc:dkjhvdsvk33twlawxcl25du6/app.bsky.feed.post/3n4v6wlkq4k2w",
@@ -20,22 +20,22 @@
       "firstSeen": "2026-12-17T20:59:59.608Z"
     },
     {
-      "uri": "at://did:plc:x2liknnxqtlq3oxgmjl4sx73/app.bsky.feed.post/3j3pymau2ukkr",
-      "url": "https://bsky.app/profile/catkraft.bsky.social/post/3j3pymau2ukkr",
-      "handle": "catkraft.bsky.social",
-      "name": "CatKraft",
-      "text": "Yes, Celeste is on our cozy pixel art list. It's single player and far from calm, so it sits at the very end for anyone who wants their reflexes tested. Everything above it is gentler. https://playcatkraft.com/guides/pixel-art-games-pc/?utm_source=bluesky&utm_medium=social&utm_campaign=catkraft",
-      "createdAt": "2026-12-17T16:00:41.641Z",
+      "uri": "at://did:plc:qw7ddnvmiofzahj6bsdik6ho/app.bsky.feed.post/3n4veyghcss2p",
+      "url": "https://bsky.app/profile/hugosd.bsky.social/post/3n4veyghcss2p",
+      "handle": "hugosd.bsky.social",
+      "name": "astronauta da saudade",
+      "text": "stardew valley, sempre que começo esse tipo de jogo tudo parece tão impossível, aí no segundo ano vc já tá dominando os sistemas e fazendo dinheiro, acho que é o msm motivo de eu amar roguelikes(?)",
+      "createdAt": "2026-12-17T21:04:29.789Z",
       "likes": 1,
       "replies": 0,
-      "group": "askCozy",
-      "query": "cozy games",
-      "score": 11,
+      "group": "stardew",
+      "query": "stardew valley",
+      "score": 10,
       "question": true,
       "heated": false,
-      "isReply": false,
-      "media": "link card: Pixel art games on PC: cozy picks sorted by how many can play",
-      "firstSeen": "2026-12-17T20:59:59.608Z"
+      "isReply": true,
+      "media": null,
+      "firstSeen": "2026-12-17T22:03:27.966Z"
     },
     {
       "uri": "at://did:plc:2ksyekjzm6vw5izbacdzyovb/app.bsky.feed.post/3n4vc5xbkqs2m",
@@ -47,7 +47,7 @@
       "likes": 1,
       "replies": 1,
       "group": "stardew",
-      "query": "stardew",
+      "query": "stardew valley",
       "score": 10,
       "question": true,
       "heated": false,
@@ -128,6 +128,24 @@
       "firstSeen": "2026-12-17T20:59:59.608Z"
     },
     {
+      "uri": "at://did:plc:x2liknnxqtlq3oxgmjl4sx73/app.bsky.feed.post/3j3pymau2ukkr",
+      "url": "https://bsky.app/profile/catkraft.bsky.social/post/3j3pymau2ukkr",
+      "handle": "catkraft.bsky.social",
+      "name": "CatKraft",
+      "text": "Yes, Celeste is on our cozy pixel art list. It's single player and far from calm, so it sits at the very end for anyone who wants their reflexes tested. Everything above it is gentler. https://playcatkraft.com/guides/pixel-art-games-pc/?utm_source=bluesky&utm_medium=social&utm_campaign=catkraft",
+      "createdAt": "2026-12-17T16:00:41.641Z",
+      "likes": 1,
+      "replies": 0,
+      "group": "askCozy",
+      "query": "cozy games",
+      "score": 10,
+      "question": true,
+      "heated": false,
+      "isReply": false,
+      "media": "link card: Pixel art games on PC: cozy picks sorted by how many can play",
+      "firstSeen": "2026-12-17T20:59:59.608Z"
+    },
+    {
       "uri": "at://did:plc:cpuaolltklolyhfvv4nrmnq4/app.bsky.feed.post/3n4tumuu2un2s",
       "url": "https://bsky.app/profile/aifreesteamgames.bsky.social/post/3n4tumuu2un2s",
       "handle": "aifreesteamgames.bsky.social",
@@ -152,7 +170,7 @@
       "name": "Momo",
       "text": "I’ve been reviewing the ancient texts. I feel called to honor my cultural heritage. I think I need to recreate another Jenna Marbles video, but I’m not sure which one. Taking any and all opinions 😜 #jennamarbles #gamergirl #cozygaming #makeupvideos",
       "createdAt": "2026-12-17T19:00:52.819Z",
-      "likes": 1,
+      "likes": 2,
       "replies": 0,
       "group": "cozyFeed",
       "query": "feed",
@@ -197,24 +215,6 @@
       "heated": false,
       "isReply": false,
       "media": "image: 2 small floating island farms from the Hensfield game, numbered: 1, Two cows and a trough; 2, The orchard.",
-      "firstSeen": "2026-12-17T20:59:59.608Z"
-    },
-    {
-      "uri": "at://did:plc:pldy52s6j2aupvk2g4qvrsma/app.bsky.feed.post/3n4utw66l4o2r",
-      "url": "https://bsky.app/profile/emillyadbc.bsky.social/post/3n4utw66l4o2r",
-      "handle": "emillyadbc.bsky.social",
-      "name": "Tamagotchi dev",
-      "text": "What's your go-to evening ritual in Stardew: one in-game day or until the season wraps?",
-      "createdAt": "2026-12-17T15:59:00.285Z",
-      "likes": 0,
-      "replies": 0,
-      "group": "stardew",
-      "query": "stardew",
-      "score": 9,
-      "question": true,
-      "heated": false,
-      "isReply": true,
-      "media": null,
       "firstSeen": "2026-12-17T20:59:59.608Z"
     }
   ],

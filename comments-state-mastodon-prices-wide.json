@@ -8,102 +8,47 @@
   },
   "sources": {
     "moreGaming": {
-      "runs": 1272,
-      "posts": 53280,
-      "fit": 716,
+      "runs": 1280,
+      "posts": 53640,
+      "fit": 723,
       "last": {
         "posts": 80,
         "fit": 3,
-        "at": "2026-12-17T20:59:34.112Z"
+        "at": "2026-12-17T22:03:05.592Z"
       }
     },
     "moreAsk": {
-      "runs": 795,
-      "posts": 7161,
+      "runs": 800,
+      "posts": 7207,
       "fit": 0,
       "last": {
         "posts": 0,
         "fit": 0,
-        "at": "2026-12-17T20:59:34.112Z"
+        "at": "2026-12-17T22:03:05.592Z"
       }
     },
     "moreRetro": {
-      "runs": 795,
-      "posts": 49920,
-      "fit": 1915,
+      "runs": 800,
+      "posts": 50240,
+      "fit": 1933,
       "last": {
         "posts": 40,
         "fit": 0,
-        "at": "2026-12-17T20:59:34.112Z"
+        "at": "2026-12-17T22:03:05.592Z"
       }
     },
     "morePlaying": {
-      "runs": 795,
-      "posts": 3339,
+      "runs": 800,
+      "posts": 3360,
       "fit": 0,
       "last": {
         "posts": 17,
         "fit": 0,
-        "at": "2026-12-17T20:59:34.112Z"
+        "at": "2026-12-17T22:03:05.592Z"
       }
     }
   },
   "pool": {
-    "https://mastodon.social/@checkpointretro/117796753211838849": {
-      "uri": "https://mastodon.social/@checkpointretro/117796753211838849",
-      "url": "https://mastodon.social/@checkpointretro/117796753211838849",
-      "handle": "checkpointretro@mastodon.social",
-      "name": "Checkpoint Retro",
-      "text": "See the menu and gameplay of Zezito and the Lost Stars on Commodore 64. This indie C64 demo brings a new adventure to classic 8-bit hardware. Video: Saberman RetroNews / YouTube #ZezitoAndTheLostStars #Commodore #C64 #RetroGaming",
-      "createdAt": "2026-12-16T15:43:29.507Z",
-      "likes": 1,
-      "replies": 0,
-      "group": "moreRetro",
-      "query": "retrogaming",
-      "score": 5,
-      "question": false,
-      "heated": false,
-      "isReply": false,
-      "media": "video: See the menu and gameplay of Zezito and the Lost Stars on Commodore 64. This indie C64 demo brings a new adventure to classic 8-bit hardware.",
-      "firstSeen": "2026-12-16T17:09:12.030Z"
-    },
-    "https://mastodon.social/@robavince/117796689846565173": {
-      "uri": "https://mastodon.social/@robavince/117796689846565173",
-      "url": "https://mastodon.social/@robavince/117796689846565173",
-      "handle": "robavince@mastodon.social",
-      "name": "robavince",
-      "text": "Here's a looping gif I made of the tennis game for Coleco Telstar Arcade on real hardware. #retrogaming",
-      "createdAt": "2026-12-16T15:27:22.658Z",
-      "likes": 5,
-      "replies": 0,
-      "group": "moreRetro",
-      "query": "retrogaming",
-      "score": 5,
-      "question": false,
-      "heated": false,
-      "isReply": false,
-      "media": "video: See text",
-      "firstSeen": "2026-12-16T17:09:12.030Z"
-    },
-    "https://mastodon.social/@SpinBall@retro.pizza/117796605954047142": {
-      "uri": "https://mastodon.social/@SpinBall@retro.pizza/117796605954047142",
-      "url": "https://mastodon.social/@SpinBall@retro.pizza/117796605954047142",
-      "handle": "SpinBall@retro.pizza",
-      "name": "Ry",
-      "text": "Manifesting more snow with video games #retrogaming #Sonic #MegaMan #MetalGear #PhantasyStar",
-      "createdAt": "2026-12-16T15:05:56.000Z",
-      "likes": 14,
-      "replies": 1,
-      "group": "moreRetro",
-      "query": "retrogaming",
-      "score": 5,
-      "question": false,
-      "heated": false,
-      "isReply": false,
-      "origin": "https://retro.pizza/@SpinBall/117796605562807315",
-      "media": "4 images: Screenshot of Mega Man 8. Mega Man is standing in Frost Man's stage / Screen shot of Metal Gear Solid 1. Snake looks on while snow flurries fall around him / Screenshot of Sonic 3D blast. Sonic stands next to Knuckles in Diamond Dust Zone / Screen Shot of Phantasy Star IV. A battle takes place in a snow field",
-      "firstSeen": "2026-12-16T17:09:12.030Z"
-    },
     "https://mastodon.social/@eMSequel/117798237751669916": {
       "uri": "https://mastodon.social/@eMSequel/117798237751669916",
       "url": "https://mastodon.social/@eMSequel/117798237751669916",
@@ -476,7 +421,7 @@
       "name": "CyberKnight",
       "text": "I've begun replaying the Sega Saturn Magic Knight Rayearth RPG I started earlier this year. It's basic but has a nice charm to it. I lost my previous save game so started again. I was only a few hours in anyway... It's a shame its as basic as it is, with a bit more character customisation and gameplay features it could have been even better. #retrogaming #magicknightrayearth #anime",
       "createdAt": "2026-12-17T17:01:36.000Z",
-      "likes": 1,
+      "likes": 2,
       "replies": 1,
       "group": "moreRetro",
       "query": "retrogaming",
@@ -537,7 +482,7 @@
       "replies": 0,
       "group": "moreRetro",
       "query": "retrogaming",
-      "score": 4,
+      "score": 3,
       "question": false,
       "heated": false,
       "isReply": false,
@@ -580,6 +525,24 @@
       "isReply": false,
       "media": "video, no description",
       "firstSeen": "2026-12-17T20:59:34.112Z"
+    },
+    "https://mastodon.social/@ChrisPirillo/117803666040387736": {
+      "uri": "https://mastodon.social/@ChrisPirillo/117803666040387736",
+      "url": "https://mastodon.social/@ChrisPirillo/117803666040387736",
+      "handle": "ChrisPirillo@mastodon.social",
+      "name": "Chris Pirillo",
+      "text": "Look for one of these at a flea market or in an old toy box, and check the battery compartment before you pay. #VintageToys #RetroGaming #Tomy #70sToys",
+      "createdAt": "2026-12-17T21:01:30.902Z",
+      "likes": 1,
+      "replies": 0,
+      "group": "moreRetro",
+      "query": "retrogaming",
+      "score": 4,
+      "question": false,
+      "heated": false,
+      "isReply": true,
+      "media": null,
+      "firstSeen": "2026-12-17T22:03:05.592Z"
     }
   }
 }

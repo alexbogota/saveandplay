@@ -24,23 +24,23 @@
       }
     },
     "backlog": {
-      "runs": 977,
-      "posts": 24940,
+      "runs": 983,
+      "posts": 25094,
       "fit": 13,
       "last": {
         "posts": 24,
         "fit": 0,
-        "at": "2026-12-17T20:57:43.837Z"
+        "at": "2026-12-17T22:00:25.529Z"
       }
     },
     "deck": {
-      "runs": 818,
-      "posts": 38399,
-      "fit": 390,
+      "runs": 823,
+      "posts": 38640,
+      "fit": 391,
       "last": {
         "posts": 40,
         "fit": 1,
-        "at": "2026-12-17T20:57:43.837Z"
+        "at": "2026-12-17T22:00:25.529Z"
       }
     },
     "bundles": {
@@ -54,86 +54,67 @@
       }
     },
     "practical": {
-      "runs": 659,
-      "posts": 31400,
-      "fit": 951,
+      "runs": 663,
+      "posts": 31600,
+      "fit": 956,
       "last": {
         "posts": 40,
         "fit": 0,
-        "at": "2026-12-17T20:57:43.837Z"
+        "at": "2026-12-17T22:00:25.529Z"
       }
     },
     "genres": {
-      "runs": 1612,
-      "posts": 64480,
-      "fit": 118,
+      "runs": 1622,
+      "posts": 64880,
+      "fit": 119,
       "last": {
         "posts": 40,
         "fit": 0,
-        "at": "2026-12-17T20:57:43.837Z"
+        "at": "2026-12-17T22:00:25.529Z"
       }
     },
     "seasonal": {
-      "runs": 500,
-      "posts": 20815,
+      "runs": 503,
+      "posts": 20935,
       "fit": 19,
       "last": {
         "posts": 40,
         "fit": 0,
-        "at": "2026-12-17T20:57:43.837Z"
+        "at": "2026-12-17T22:00:25.529Z"
       }
     },
     "broadPlaying": {
-      "runs": 2090,
-      "posts": 265480,
-      "fit": 5546,
+      "runs": 2103,
+      "posts": 267320,
+      "fit": 5580,
       "last": {
         "posts": 240,
-        "fit": 12,
-        "at": "2026-12-17T20:57:43.837Z"
+        "fit": 11,
+        "at": "2026-12-17T22:00:25.529Z"
       }
     },
     "broadAsk": {
-      "runs": 1295,
-      "posts": 21450,
+      "runs": 1303,
+      "posts": 21602,
       "fit": 0,
       "last": {
         "posts": 16,
         "fit": 0,
-        "at": "2026-12-17T20:57:43.837Z"
+        "at": "2026-12-17T22:00:25.529Z"
       }
     },
     "gta": {
-      "runs": 7,
-      "posts": 320,
-      "fit": 3,
+      "runs": 14,
+      "posts": 640,
+      "fit": 6,
       "last": {
         "posts": 40,
         "fit": 0,
-        "at": "2026-12-17T20:57:43.837Z"
+        "at": "2026-12-17T22:00:25.529Z"
       }
     }
   },
   "pool": {
-    "https://mastodon.social/@violet@sunny.garden/117796725467519246": {
-      "uri": "https://mastodon.social/@violet@sunny.garden/117796725467519246",
-      "url": "https://mastodon.social/@violet@sunny.garden/117796725467519246",
-      "handle": "violet@sunny.garden",
-      "name": "violet",
-      "text": "I see the Seasonal Affective Disorder 2: Climate Change Boogaloo came along nicely in July. #SteamReplay #gaming https://s.team/y26/gtfjbwk?l=english",
-      "createdAt": "2026-12-16T15:36:19.000Z",
-      "likes": 0,
-      "replies": 0,
-      "group": "broadPlaying",
-      "query": "gaming",
-      "score": 7,
-      "question": true,
-      "heated": false,
-      "isReply": false,
-      "origin": "https://sunny.garden/@violet/117796725003628929",
-      "media": "2 images: Steam Replay chart showing a tall spike in July 2026. / Steam Replay chart showing 422 sessions during a 51 day streak in Farm RPG in June, July, and August of 2026.",
-      "firstSeen": "2026-12-16T17:07:51.755Z"
-    },
     "https://mastodon.social/@pitcrewgg/117797190786212584": {
       "uri": "https://mastodon.social/@pitcrewgg/117797190786212584",
       "url": "https://mastodon.social/@pitcrewgg/117797190786212584",
@@ -693,7 +674,7 @@
       "name": "IsThereAnyDeal",
       "text": "The Steam winter seasonal sale starts today and goes until January 4th. Most places that sell Steam keys will also have some sales. Make sure your ITAD Waitlist is updated so you get alerts on price drops! We do try to account for the extra traffic. Sometimes the sync for pricing goes slow because sheer scale and not everyone syncs quickly to limit their own bandwidth. Give it some time to even out. There are rarely limited time deals, so you have time. #gaming #pcgaming #gamesales #steam",
       "createdAt": "2026-12-17T19:53:20.379Z",
-      "likes": 1,
+      "likes": 2,
       "replies": 0,
       "group": "broadPlaying",
       "query": "pcgaming",
@@ -711,11 +692,11 @@
       "name": "Greg",
       "text": "My wallet is in danger. #steam #gaming",
       "createdAt": "2026-12-17T20:34:51.000Z",
-      "likes": 0,
+      "likes": 1,
       "replies": 0,
       "group": "broadPlaying",
       "query": "gaming",
-      "score": 5,
+      "score": 6,
       "question": false,
       "heated": false,
       "isReply": false,
@@ -789,7 +770,7 @@
       "likes": 1,
       "replies": 0,
       "group": "broadPlaying",
-      "query": "gaming",
+      "query": "steam",
       "score": 6,
       "question": false,
       "heated": false,
@@ -869,6 +850,24 @@
       "isReply": false,
       "media": "video, no description",
       "firstSeen": "2026-12-17T20:57:43.837Z"
+    },
+    "https://mastodon.social/@ItalianSkeletonGaming/117803892503385223": {
+      "uri": "https://mastodon.social/@ItalianSkeletonGaming/117803892503385223",
+      "url": "https://mastodon.social/@ItalianSkeletonGaming/117803892503385223",
+      "handle": "ItalianSkeletonGaming@mastodon.social",
+      "name": "Italian Skeleton",
+      "text": "I've grown tired of #Dungeons3 and I think it's time to move onto something else, as last positive notes: The DLC Lord of the Kings has interesting ideas, controlling the heroes in the 1st mission was cool, defending an overworld base in 2nd one was novel, and the 3rd being a Dota-style map was kinda of funny #gaming #videogames #pcgaming",
+      "createdAt": "2026-12-17T21:59:06.452Z",
+      "likes": 0,
+      "replies": 0,
+      "group": "broadPlaying",
+      "query": "videogames",
+      "score": 5,
+      "question": false,
+      "heated": false,
+      "isReply": false,
+      "media": "video, no description",
+      "firstSeen": "2026-12-17T22:00:25.529Z"
     }
   }
 }
