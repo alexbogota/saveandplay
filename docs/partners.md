@@ -61,6 +61,13 @@
 
 GOG: по официальной статье GOG сеть Adtraction, 6% с чистых продаж, cookie 7 дней, вступление по письму на affiliate@gog.com. У нас GOG работает через Admitad (5,95%), менять не нужно.
 
+## 3б. Партнёрки вокруг GTA (проверка 17 декабря 2026)
+GTA VI есть только на PS5 и Xbox, продавать для PC нечего. Деньги вокруг GTA на PC: серверы для ролевой игры (FiveM для GTA V, RedM для RDR2) и ключи GTA V и RDR2.
+- **Уже есть:** Survival Servers (FiveM и RedM, 10% с каждого счёта, включая продления; на сайте гиды `/servers/gta-5-roleplay-server-fivem/` и `/servers/red-dead-redemption-2-roleplay-server-redm/`). Godlike.Host (Admitad, фикс 21$, подтверждение 57%) тоже сдаёт FiveM (страница `godlike.host/fivem-server-hosting/`), но ссылку Admitad на эту страницу не проверяли, поэтому под гидами только Survival Servers.
+- **Авторизованные хостинги FiveM** (список Cfx на fivem.net/server-hosting: GPORTAL, Shockbyte, Nitrado, Nodecraft, xREALM, ZAP-Hosting). Покупатель FiveM чаще доверяет им. Партнёрки (по поиску 17 декабря, ставки сверять при регистрации): ZAP-Hosting (свой кабинет, «Lifetime Gameserver 10%», про FiveM уточнить), Shockbyte (свой кабинет, 70% первого месяца один раз, вывод от $25, минус 10% при выводе деньгами), Nitrado (Daisycon 15%, на своей странице обещают повторяющиеся выплаты; также Awin), GPORTAL (Daisycon 20%), Nodecraft (Support-A-Creator, условия по договорённости). Шаг владельца: зарегистрироваться в одной-двух (лучше ZAP-Hosting и Shockbyte, или Daisycon сразу для Nitrado, GPORTAL и Voidu); дальше Claude добавит карточку в `src/lib/hosts.ts` и строку `hosts` в шапки гидов.
+- **Ключи GTA V и RDR2:** Kinguin (уже есть, попадут на сайт сами, если будут дешевле Steam на 30%+), Gamesporium (ждёт Join), Green Man Gaming (Admitad, «на модерации» с октября: проверить статус).
+- **Не брать:** валюта GTA Online, Shark Cards, прокачка (GGmarket); «ключи GTA 6 для PC»; коды для консолей; Tebex и Tip4Serv (это магазины для владельцев серверов, а не партнёрки для нас).
+
 ## 4. Шаблоны ссылок
 - GOG: `https://qwpeg.com/g/q2orumsnydc9990a3d590704a7278f/?ulp=<адрес страницы игры, закодированный>`. К SubID добавлять канал (`site`, `bluesky`, `telegram`, `pinterest`), точный параметр уточнить после первой ссылки с SubID.
 - IndieGala: к адресу страницы добавить `?ref=mmu5nmn` (если в адресе уже есть `?`, то `&ref=mmu5nmn`).
