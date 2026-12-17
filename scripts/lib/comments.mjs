@@ -511,7 +511,9 @@ export function evaluateBoost(post, cfg, { now = Date.now(), group = null, query
   if (text.length < cfg.minChars) return no('too short');
   if (text.length > cfg.maxChars) return no('too long');
   if (hasWord(low, cfg.skipWords) || hasWord(name, cfg.skipWords)) return no('skip word');
-  if (cfg.requireAnyWord?.length && !hasAny(low, cfg.requireAnyWord)) return no('not about games');
+  const g = cfg.groups?.[group] ?? {};
+  const need = g.requireAnyWord ?? cfg.requireAnyWord; // a group may name its own required words, as in the reply list
+  if (need?.length && !hasAny(low, need)) return no('not about games');
   if (cfg.consoleWords?.length && hasWord(low, cfg.consoleWords) && !hasWord(low, cfg.pcWords)) return no('console only');
   if ((cfg.heatedPatterns ?? []).some((p) => new RegExp(p, 'i').test(text))) return no('heated topic');
   const features = (rec.facets ?? []).flatMap((f) => f.features ?? []);
@@ -526,7 +528,6 @@ export function evaluateBoost(post, cfg, { now = Date.now(), group = null, query
 
   const likes = post.likeCount ?? 0;
   const replies = post.replyCount ?? 0;
-  const g = cfg.groups?.[group] ?? {};
   const deal = PERCENT_OFF.test(text) || !!hasWord(low, cfg.dealWords);
   const media = post.mediaNote !== undefined ? post.mediaNote : describeEmbed(post.embed);
   let score = g.weight ?? 1;

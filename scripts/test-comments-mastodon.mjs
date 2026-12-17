@@ -496,6 +496,9 @@ test('boost list: a developer\'s own sale post is kept (a link and hashtags are 
   assert.ok(plain.candidate.score < r.candidate.score, 'a sale ranks above a plain post');
   assert.equal(bv(dev('Our cosy farming game is free to keep on GOG until Sunday, have fun')).candidate.deal, true);
   assert.equal(bv(dev('Our cosy farming game has a new trailer on Steam, have a look')).candidate.deal, false);
+  const own = { ...bcfg, groups: { ...bcfg.groups, sales: { ...bcfg.groups.sales, requireAnyWord: ['slipways'] } } };
+  assert.equal(evaluate(ms({ text: 'Finally finished Hollow Knight on my Steam Deck, what a game. The last boss took me two evenings.' }), own, { now: NOW, group: 'sales' }).reason, 'not about games', 'a group may name its own required words');
+  assert.equal(evaluate(post, own, { now: NOW, group: 'sales' }).keep, true);
 });
 
 test('boost list: posts we must not show on our profile, each with its reason', () => {
