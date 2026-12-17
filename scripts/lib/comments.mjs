@@ -420,7 +420,10 @@ export function evaluate(post, cfg, { now = Date.now(), group = null, query = nu
   if (text.length < cfg.minChars) return no('too short');
   if (text.length > cfg.maxChars) return no('too long');
   if (hasAny(low, cfg.skipWords) || hasAny(name, cfg.skipWords)) return no('skip word');
-  if (cfg.requireAnyWord?.length && !hasAny(low, cfg.requireAnyWord)) return no('not about games');
+  const g = cfg.groups?.[group] ?? cfg.feeds?.find((f) => f.name === group) ?? {};
+  // A group may name its own required words instead of the account's (the GTA group: "gta", "fivem"... instead of "game", "steam").
+  const need = g.requireAnyWord ?? cfg.requireAnyWord;
+  if (need?.length && !hasAny(low, need)) return no('not about games');
   if (cfg.consoleWords?.length && hasWord(low, cfg.consoleWords) && !hasWord(low, cfg.pcWords)) return no('console only');
   const features = (rec.facets ?? []).flatMap((f) => f.features ?? []);
   const links = features.filter((x) => String(x?.$type).endsWith('#link')).length;
@@ -431,7 +434,6 @@ export function evaluate(post, cfg, { now = Date.now(), group = null, query = nu
 
   const likes = post.likeCount ?? 0;
   const replies = post.replyCount ?? 0;
-  const g = cfg.groups?.[group] ?? cfg.feeds?.find((f) => f.name === group) ?? {};
   const question = text.includes('?') || !!hasAny(low, cfg.questionWords);
   // Mastodon hashtag timelines are full of news and shop posts with a link; a real person with a question rarely adds a link.
   if (cfg.skipLinkPosts && links >= 1 && !question) return no('link post, not a question');

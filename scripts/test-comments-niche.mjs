@@ -404,3 +404,20 @@ test('show --all --wide: only the wide blocks, one per account, each writing int
   assert.deepEqual(written, [`comments-shown-cozy-${STAMP}.json`, `comments-shown-mastodon-prices-${STAMP}.json`, `comments-shown-prices-${STAMP}.json`, `comments-shown-retro-${STAMP}.json`], 'the memory files carry the names of the normal blocks');
   assert.match(r.out, /bash scripts\/comments-branch\.sh save drafts\/comments-shown-prices-/);
 });
+
+test('the GTA group (17 Dec 2026): its own required words, questions only, console-only posts still dropped', () => {
+  const masto = cfg('mastodon-prices');
+  for (const a of [prices, masto]) {
+    assert.equal(a.groups.gta.requireQuestion, true);
+    assert.ok(a.groups.gta.requireAnyWord.includes('fivem'));
+    assert.deepEqual(configProblems(a), []);
+  }
+  assert.equal(verdict(prices, 'Is GTA 6 out on PC yet? I only have a gaming laptop and really want to play it', {}, 'gta'), 'kept');
+  assert.equal(verdict(prices, 'What do I need to run my own FiveM server for a few friends, does anyone know?', {}, 'gta'), 'kept');
+  assert.equal(verdict(prices, 'GTA 6 on PC when?? my friends all play on PS5 already', {}, 'gta'), 'kept');
+  assert.equal(verdict(prices, 'Should I get GTA 6 on PS5 or wait for the Xbox deal?', {}, 'gta'), 'console only');
+  assert.equal(verdict(prices, 'Finally got GTA 6 running at a friend place on PC, what a night out in Vice City', {}, 'gta'), 'not a question');
+  assert.equal(verdict(prices, 'Is the new Rockstar trailer out on PC? asking for my cat who loves trailers', {}, 'gta'), 'kept');
+  // the other groups keep the account's words: a GTA question is not "about games" there
+  assert.equal(verdict(prices, 'Is GTA 6 out on PC yet? I only have a laptop and really want to play it', {}, 'waitForSale'), 'not about games');
+});
