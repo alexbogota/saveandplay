@@ -82,6 +82,14 @@ Decision of the owner, 13 Oct 2026: to raise activity of the new account, the li
 - Every reply must be different and written for that post, never a template. Pick at most 8-10 broad posts per list, and tell the owner to send no more than about 20-25 replies a day in total (about 15 in the first days), spread over the day (many identical-looking replies from a new account can get it reported).
 - Core groups (deals, bundles, sale questions, Steam Deck, backlog) come first when both kinds fit.
 
+## GTA group (`gta`, since 17 Dec 2026)
+Questions about GTA 6 on PC and about FiveM (GTA V) or RedM (Red Dead Redemption 2) roleplay servers. The finder takes only questions here, and still drops console-only posts. All Style rules stay: no links, no site names, no hosts, no server lists.
+- Facts you may state (read 17 Dec 2026; before replying, look at `data/watch-steam.json`: if `found` is set, GTA VI is on Steam and these facts are old, tell the owner): GTA VI came out on 19 Nov 2026 on PlayStation 5 and Xbox Series X|S only (Rockstar's own page lists these two); Rockstar has not announced a PC version; there is no Steam store page for it. Never give, guess or repeat a PC date or a rumor.
+- Downloads, "PC ports", emulators: there is no official PC version, so anything offered is not from Rockstar. Skip posts that share or ask how to get such a build (piracy rule). If someone asks whether one is safe, say that in one sentence, without naming it.
+- FiveM and RedM (from the Cfx documentation and Rockstar's Creator Platform License Agreement, read 17 Dec 2026): every player needs the game on PC and the FiveM or RedM client; a server runs on a free license key from the Cfx Portal; more than 48 players needs a paid Element Club subscription; roleplay frameworks: ESX, Qbox (FiveM), VORP (RedM); Rockstar's license forbids selling in-game currency for real money, paid loot boxes and real-money gambling on a server.
+- Skip: people advertising their own server or a server list, video creators showing "port" benchmarks, GTA Online money, boosting, mod menus and cheats, console-only talk.
+- Good shape: "Not yet: Rockstar has only released it on PS5 and Xbox Series X|S so far, and there's no PC version announced. Anything offering a PC download right now isn't from Rockstar."
+
 ## Pictures, video, quotes
 The list holds only the text, and Claude cannot see pictures. Under the text a line like `[image: description]`, `[image, no description]`, `[video, ...]`, `[link card: ...]` or `[quotes @name: ...]` says what is attached. Posts with only a picture and no text are never in the list.
 - If the description explains the picture, use it. Never say what is in a picture that has no description.

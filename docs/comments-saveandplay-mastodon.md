@@ -43,6 +43,9 @@ Same as on Bluesky (docs/comments-saveandplay.md, "Which posts to pick", "Broad 
 - The groups `broadPlaying` and `broadAsk` (general game talk) are on for a new account, as on Bluesky. Pick at most 5-6 per list. The program sends at most 10 replies a day on Mastodon (replies sent by hand count too), one by one with pauses of 1-3 minutes.
 - Posts of the group `deck` (#steamdeck, #steamos) and `practical` (#linuxgaming, #protondb, #drmfree) are often by Linux and Steam Deck users: a short, true, practical tip is welcome there.
 
+## GTA group (`gta`, hashtags, since 17 Dec 2026)
+The same rules and facts as the GTA group of the main account: docs/comments-saveandplay.md, section «GTA group». Questions only; GTA hashtags hold much news, skip it.
+
 ## When the owner gets a reply to one of our comments
 The Mastodon app shows the notification with the conversation: the owner opens it from there. Do not answer jokes or sarcasm. Answer only real questions.
 
