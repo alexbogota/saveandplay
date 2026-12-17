@@ -15,7 +15,7 @@ const SAME_KIND = /grand theft auto|red dead|mafia|saints row|sleeping dogs|watc
 const onSale = allDeals.filter((d) => !d.marketplace && SAME_KIND.test(d.title)).slice(0, 8);
 const title = found ? 'GTA 6 on PC: a Steam page is up' : 'Is GTA 6 on PC? No: what is confirmed, checked every day';
 ---
-<Layout title={`${title} | SaveAndPlay`} description={`Is Grand Theft Auto VI out on PC? What Rockstar and Take-Two say, a daily check of the Steam store${checked ? ` (last: ${checked})` : ''}, why every "GTA 6 PC download" is fake, and what to play on PC now.`}>
+<Layout title={`${title} | SaveAndPlay`} description={`Is Grand Theft Auto VI out on PC? What Rockstar and Take-Two say, a daily check of the Steam store${checked ? ` (last: ${checked})` : ''}, why no "GTA 6 PC download" is official, and what to play on PC now.`}>
   <main class="page prose">
     <div class="eyebrow"><a href="/guides/">Guides</a></div>
     <h1>Is GTA 6 on PC?</h1>
@@ -37,14 +37,15 @@ const title = found ? 'GTA 6 on PC: a Steam page is up' : 'Is GTA 6 on PC? No: w
     </ul>
     <p>Rumors and "leaked" PC dates are not on this page on purpose: we add a PC date only when Rockstar or Take-Two publish it.</p>
 
-    <h2>Every "GTA 6 PC download" is fake</h2>
-    <p>Until Rockstar releases a PC version, nobody can sell or give you one. A site that offers any of these is not offering the real game:</p>
+    <h2>There is no official GTA 6 PC download</h2>
+    <p>Until Rockstar releases a PC version, nobody can sell you an official one. None of these comes from Rockstar:</p>
     <ul>
       <li>a GTA 6 "PC download", "beta", "repack" or "early access";</li>
+      <li>an unofficial "PC port" shared in videos and forums;</li>
       <li>a GTA 6 key for Steam, Epic or the Rockstar launcher;</li>
       <li>a PS5 or Xbox "emulator" that is supposed to run GTA 6 on a PC.</li>
     </ul>
-    <p>At best you lose your money; at worst you install malware or give away your account. Read our guides on <a href="/guides/steam-key-reseller-risks/">key reseller risks</a> and <a href="/guides/steam-account-security-responsibility/">keeping your Steam account safe</a>.</p>
+    <p>They are either scams or builds that Rockstar has not released. You risk your money, malware on your PC and your accounts. Read our guides on <a href="/guides/steam-key-reseller-risks/">key reseller risks</a> and <a href="/guides/steam-account-security-responsibility/">keeping your Steam account safe</a>.</p>
 
     <h2>What to play on PC now</h2>
     <ul>
