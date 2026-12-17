@@ -1,0 +1,55 @@
+{
+  "madeAt": "2026-12-17T21:58:05.663Z",
+  "run": "50167449713",
+  "private": false,
+  "entries": [
+    {
+      "key": "prices|2026-12-16|/deals/gog/hitman-2-silent-assassin/",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "n": 1,
+      "link": "https://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-16",
+      "text": "Hitman 2: Silent Assassin: -90% at GOG\n$0.89 (was $8.99)\nPrice checked Dec 16. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-16\n\n#PCGaming #GameDeals #DRMFree #Games #PCGames\nAd",
+      "approvedFile": "posts-approved-20261217-155706.json",
+      "approvedAt": "2026-12-17T15:57:06.448Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-17T21:58:08.545Z",
+      "postUri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n4vhydj5ak2n",
+      "postUrl": "https://bsky.app/profile/saveandplay.com/post/3n4vhydj5ak2n",
+      "picture": true
+    },
+    {
+      "key": "prices-2|2026-12-16|/deals/gog/deponia/",
+      "account": "prices-2",
+      "handle": "saveandplay.com",
+      "n": 2,
+      "link": "https://saveandplay.com/deals/gog/deponia/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-16",
+      "text": "Deponia: -90% at GOG\n$0.99 (was $9.99)\nPrice checked Dec 16. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/deponia/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-16\n\n#PCGaming #GameDeals #VideoGames #Gaming #Deponia\nAd",
+      "approvedFile": "posts-approved-20261217-155706.json",
+      "approvedAt": "2026-12-17T15:57:06.448Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-17T21:59:09.171Z",
+      "postUri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n4vi25fbnz2c",
+      "postUrl": "https://bsky.app/profile/saveandplay.com/post/3n4vi25fbnz2c",
+      "picture": true
+    },
+    {
+      "key": "prices|free-2026-12-17|/free/courier-of-the-dead/",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "n": 10,
+      "link": "https://saveandplay.com/free/courier-of-the-dead/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=free-2026-12-17",
+      "text": "Free on Epic Games Store until Jan 3: Courier of the Dead.\n\nhttps://saveandplay.com/free/courier-of-the-dead/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=free-2026-12-17\n\n#PCGaming #FreeGames #EpicGames",
+      "approvedFile": "posts-approved-20261217-155706.json",
+      "approvedAt": "2026-12-17T15:57:06.448Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-17T22:00:27.439Z",
+      "postUri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n4vi4hy4kb2o",
+      "postUrl": "https://bsky.app/profile/saveandplay.com/post/3n4vi4hy4kb2o",
+      "picture": true
+    }
+  ]
+}
