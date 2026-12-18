@@ -1,0 +1,67 @@
+{
+  "block": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "madeAt": "2026-12-18T17:46:45.847Z",
+  "days": 14,
+  "total": 32,
+  "mature": {
+    "count": 29,
+    "withLike": 15,
+    "withReply": 4,
+    "likes": 17,
+    "replies": 4,
+    "byProgram": 29
+  },
+  "top": [
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n4prsyr4572z",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n4prsyr4572z",
+      "text": "If Die Hard counts as a Christmas movie, it's only fair that its games get to be Christmas games too. Spotting seasonal details in old DOS games is half the fun.",
+      "at": "2026-12-15T15:38:07.687Z",
+      "likes": 2,
+      "replies": 1,
+      "reposts": 0,
+      "to": "retrofreakreviews.com"
+    },
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n4lh65mehb27",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n4lh65mehb27",
+      "text": "Darklands is such a memorable one. A medieval Germany setting where you pray to saints was really unusual for its time, and GOG sells it DRM-free if anyone wants to revisit it.",
+      "at": "2026-12-13T22:16:51.536Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "packbawky.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n3wkzm6toz2v",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n3wkzm6toz2v",
+      "text": "60 cents for a complete-in-box copy is a great find. The PC version of San Andreas has a long modding scene too.",
+      "at": "2026-12-05T14:59:59.879Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "jcdenden.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n4uujo72a32d",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n4uujo72a32d",
+      "text": "Great top three. Berseria's story really is a standout, and it's on Steam too if you ever want to replay it on PC.",
+      "at": "2026-12-17T16:09:54.509Z",
+      "likes": 0,
+      "replies": 1,
+      "reposts": 0,
+      "to": "autumnaldryad.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n4hjxrigir2l",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n4hjxrigir2l",
+      "text": "Seeing the original Doom for the first time was a jaw-dropper. It still runs fine on a modern PC today, and GOG sells the classic Doom games DRM-free.",
+      "at": "2026-12-12T08:56:19.897Z",
+      "likes": 2,
+      "replies": 0,
+      "reposts": 0,
+      "to": "vilegentleman.bsky.social"
+    }
+  ]
+}
