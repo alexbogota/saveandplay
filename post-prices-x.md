@@ -1,8 +1,8 @@
-My Time at Sandrock: -76% at IndieGala
-$9.78 (was $39.99)
-Price checked Dec 17. Sale ends Jan 4.
+The Saboteur: -90% at GOG
+$1.99 (was $19.99)
+Price checked Dec 18. Sale ends Jan 3. Lowest price we've tracked.
 
-https://saveandplay.com/deals/indiegala/my-time-at-sandrock/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-17
+https://saveandplay.com/deals/gog/the-saboteur/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-18
 
-#PCGaming #GameDeals
+#PCGaming #GOG
 Ad

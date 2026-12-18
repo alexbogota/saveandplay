@@ -1,57 +1,10 @@
 {
   "account": "Honest prices (second deal of the day)",
-  "generatedAt": "2026-12-17T17:05:39.419Z",
-  "builtBy": "commit 9748438, schedule, run #78 attempt 1",
-  "pricesCheckedAt": "2026-12-17T16:00:49.211Z",
+  "generatedAt": "2026-12-18T16:37:44.817Z",
+  "builtBy": "commit dbf54b5, schedule, run #79 attempt 1",
+  "pricesCheckedAt": "2026-12-18T15:54:18.385Z",
   "warnings": [],
   "candidates": [
-    {
-      "id": "gog-the-saboteur",
-      "kind": "deal",
-      "title": "The Saboteur",
-      "store": "GOG",
-      "price": 1.99,
-      "was": 19.99,
-      "discount": 90,
-      "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 399,
-      "priceCheckedAt": "2026-12-17T15:58:44.804Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24880/header.jpg?t=1777484749",
-      "drminfo": null,
-      "coverAlt": "Cover art for The Saboteur",
-      "facts": {
-        "year": 2009,
-        "genres": [
-          "Action",
-          "TPP",
-          "Stealth"
-        ],
-        "tags": [
-          "Action",
-          "Classic",
-          "Third Person",
-          "Stealth"
-        ]
-      },
-      "marketplace": false,
-      "compareTo": null,
-      "score": 11,
-      "discountRank": 1,
-      "sites": 0,
-      "mentions": [],
-      "history": {
-        "days": 14,
-        "lowest": true,
-        "since": "2026-10-05"
-      },
-      "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/the-saboteur/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-17",
-      "linkKind": "link to our site",
-      "whyToday": [
-        "lowest price we've tracked (14 days of data)",
-        "deepest-discount rank 1 of 33"
-      ]
-    },
     {
       "id": "gog-hitman-blood-money",
       "kind": "deal",
@@ -61,8 +14,8 @@
       "was": 9.99,
       "discount": 90,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 399,
-      "priceCheckedAt": "2026-12-17T15:58:44.804Z",
+      "endsInHours": 375,
+      "priceCheckedAt": "2026-12-18T15:54:18.385Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6860/header.jpg?t=1732283123",
       "drminfo": null,
       "coverAlt": "Cover art for Hitman: Blood Money",
@@ -90,19 +43,19 @@
       "marketplace": false,
       "compareTo": null,
       "score": 10,
-      "discountRank": 4,
+      "discountRank": 3,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 2,
+        "days": 3,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-17",
+      "link": "https://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-18",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 4 of 33"
+        "deepest-discount rank 3 of 33"
       ]
     },
     {
@@ -114,8 +67,8 @@
       "was": 19.99,
       "discount": 90,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 399,
-      "priceCheckedAt": "2026-12-17T15:58:44.804Z",
+      "endsInHours": 375,
+      "priceCheckedAt": "2026-12-18T15:54:18.385Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219780/header.jpg?t=1765504781",
       "drminfo": null,
       "coverAlt": "Cover art for Divinity 2: Developer's Cut",
@@ -146,19 +99,19 @@
       "marketplace": false,
       "compareTo": null,
       "score": 10,
-      "discountRank": 5,
+      "discountRank": 4,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 3,
+        "days": 4,
         "lowest": false,
         "since": "2026-10-05"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/divinity-2-developer-s-cut/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-17",
+      "link": "https://saveandplay.com/deals/gog/divinity-2-developer-s-cut/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-18",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 5 of 33"
+        "deepest-discount rank 4 of 33"
       ]
     },
     {
@@ -170,8 +123,8 @@
       "was": 19.99,
       "discount": 80,
       "endsAt": "2027-01-03T10:00:00+02:00",
-      "endsInHours": 399,
-      "priceCheckedAt": "2026-12-17T15:58:44.804Z",
+      "endsInHours": 375,
+      "priceCheckedAt": "2026-12-18T15:54:18.385Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/973760/f748e07df077bb0cf4c49d4bc0f6437f510c5251/header.jpg?t=1761829221",
       "drminfo": null,
       "coverAlt": "Cover art for Thronebreaker: The Witcher Tales",
@@ -206,20 +159,20 @@
       "marketplace": false,
       "compareTo": null,
       "score": 10,
-      "discountRank": 15,
+      "discountRank": 14,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 26,
+        "days": 27,
         "lowest": true,
         "since": "2026-10-07"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-17",
+      "link": "https://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-18",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (26 days of data)",
-        "deepest-discount rank 15 of 33"
+        "lowest price we've tracked (27 days of data)",
+        "deepest-discount rank 14 of 33"
       ]
     },
     {
@@ -231,8 +184,8 @@
       "was": 8.99,
       "discount": 89,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 399,
-      "priceCheckedAt": "2026-12-17T15:58:44.804Z",
+      "endsInHours": 375,
+      "priceCheckedAt": "2026-12-18T15:54:18.385Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8000/header.jpg?t=1729009457",
       "drminfo": null,
       "coverAlt": "Cover art for Tomb Raider: Anniversary",
@@ -255,16 +208,67 @@
       "marketplace": false,
       "compareTo": null,
       "score": 9.9,
-      "discountRank": 7,
+      "discountRank": 6,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 2,
+        "days": 3,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-17",
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-18",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 6 of 33"
+      ]
+    },
+    {
+      "id": "gog-anachronox",
+      "kind": "deal",
+      "title": "Anachronox",
+      "store": "GOG",
+      "price": 0.99,
+      "was": 6.99,
+      "discount": 86,
+      "endsAt": "2027-01-03T09:59:00+02:00",
+      "endsInHours": 375,
+      "priceCheckedAt": "2026-12-18T15:54:18.385Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242940/header.jpg?t=1783003650",
+      "drminfo": null,
+      "coverAlt": "Cover art for Anachronox",
+      "facts": {
+        "year": 2001,
+        "genres": [
+          "Role-playing",
+          "Action",
+          "Sci-fi"
+        ],
+        "tags": [
+          "Action",
+          "Story Rich",
+          "Role-playing",
+          "Sci-fi",
+          "Classic",
+          "Science",
+          "Funny",
+          "Third Person",
+          "Tactical RPG"
+        ]
+      },
+      "marketplace": false,
+      "compareTo": null,
+      "score": 9.6,
+      "discountRank": 7,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 3,
+        "lowest": false,
+        "since": "2026-12-16"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/gog/anachronox/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-18",
       "linkKind": "link to our site",
       "whyToday": [
         "deepest-discount rank 7 of 33"
@@ -275,7 +279,7 @@
   "topical": [],
   "topics": [],
   "left": {
-    "otherStore": 9,
+    "otherStore": 6,
     "hidden": 1,
     "notNiche": 0,
     "noFacts": 0,
@@ -288,22 +292,27 @@
   },
   "sources": {
     "total": 11,
-    "failed": []
+    "failed": [
+      {
+        "name": "Indie Game Bundles",
+        "why": "HTTP 415"
+      }
+    ]
   },
   "posts": {
     "x": {
-      "text": "The Saboteur: -90% at GOG\n$1.99 (was $19.99)\nPrice checked Dec 17. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/the-saboteur/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-17\n\n#PCGaming #GameDeals\nAd",
-      "length": 161,
+      "text": "Hitman: Blood Money: -90% at GOG\n$0.99 (was $9.99)\nPrice checked Dec 18. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-18\n\n#PCGaming #GOG\nAd",
+      "length": 133,
       "max": 270,
-      "link": "https://saveandplay.com/deals/gog/the-saboteur/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-17",
-      "deal": "gog-the-saboteur"
+      "link": "https://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-18",
+      "deal": "gog-hitman-blood-money"
     },
     "bluesky": {
-      "text": "The Saboteur: -90% at GOG\n$1.99 (was $19.99)\nPrice checked Dec 17. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/the-saboteur/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-17\n\n#PCGaming #GameDeals #Games #DRMFree #PCGames\nAd",
-      "length": 188,
+      "text": "Hitman: Blood Money: -90% at GOG\n$0.99 (was $9.99)\nPrice checked Dec 18. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-18\n\n#PCGaming #GameDeals #GOG #VideoGames #Gaming\nAd",
+      "length": 166,
       "max": 300,
-      "link": "https://saveandplay.com/deals/gog/the-saboteur/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-17",
-      "deal": "gog-the-saboteur"
+      "link": "https://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-18",
+      "deal": "gog-hitman-blood-money"
     }
   }
 }
