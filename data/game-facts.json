@@ -51,7 +51,7 @@
    "Psychological"
   ],
   "mature": false,
-  "at": "2026-10-19"
+  "at": "2026-12-18"
  },
  "gog-disco-elysium-the-final-cut": {
   "source": "gog",
@@ -851,5 +851,69 @@
   "tags": [],
   "mature": false,
   "at": "2026-12-17"
+ },
+ "kinguin-7-days-to-die": {
+  "source": "steam",
+  "year": 2024,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Indie",
+   "RPG",
+   "Simulation",
+   "Strategy"
+  ],
+  "tags": [],
+  "mature": true,
+  "at": "2026-12-18"
+ },
+ "kinguin-doom-eternal": {
+  "source": "steam",
+  "year": 2020,
+  "genres": [
+   "Action"
+  ],
+  "tags": [],
+  "mature": true,
+  "at": "2026-12-18"
+ },
+ "kinguin-squad": {
+  "source": "steam",
+  "year": 2020,
+  "genres": [
+   "Action",
+   "Indie",
+   "Massively Multiplayer",
+   "Strategy"
+  ],
+  "tags": [],
+  "mature": true,
+  "at": "2026-12-18"
+ },
+ "kinguin-dead-cells": {
+  "source": "steam",
+  "year": 2018,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Indie"
+  ],
+  "tags": [],
+  "mature": true,
+  "at": "2026-12-18"
+ },
+ "kinguin-kenshi": {
+  "source": "steam",
+  "year": 2018,
+  "genres": [
+   "Action",
+   "Indie",
+   "RPG",
+   "Simulation",
+   "Strategy"
+  ],
+  "tags": [],
+  "mature": true,
+  "at": "2026-12-18"
  }
 }

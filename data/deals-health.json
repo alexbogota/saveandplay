@@ -1,18 +1,20 @@
 {
-  "ranAt": "2026-12-17T15:58:44.804Z",
-  "deals": 44,
+  "ranAt": "2026-12-18T15:54:18.385Z",
+  "deals": 41,
   "byStore": {
     "GOG": 25,
     "IndieGala": 10,
-    "Kinguin": 9
+    "Kinguin": 6
   },
-  "errors": [],
+  "errors": [
+    "IndieGala: программа IndieGala закончилась с ошибкой (код 1). Причина: Error.captureStackTrace(err);"
+  ],
   "steam": {
     "checked": 20,
     "noAnswer": 0
   },
   "kinguin": {
-    "generatedAt": "2026-12-17T15:45:10.976Z",
+    "generatedAt": "2026-12-18T15:17:21.583Z",
     "inFile": 40
   }
 }
