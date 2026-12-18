@@ -1,0 +1,36 @@
+{
+  "account": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-retro-20261218-151030.json",
+  "approvedAt": "2026-12-18T15:40:28.119Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:uefkb5k7sbgtcss4a42gcl4u/app.bsky.feed.post/3n4wsmwbnac25",
+      "url": "https://bsky.app/profile/nintyfan1991.bsky.social/post/3n4wsmwbnac25",
+      "author": "nintyfan1991.bsky.social",
+      "context": "I'm still in a trippy moment from reading @retrogamermag.bsky.social's The A1200 issue. My favorite UK Gaming Magazine covers my childhood game magazine from the US (Nintendo Power). Makes me wonder who they'll cover next: @gameinformer.com? Electric Playground with @victorlucas.bsky.social?",
+      "text": "An Amiga A1200 issue is a great one to get lost in. And Nintendo Power was a childhood staple for a lot of people.",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:zrc3lxtf4jcdybkv73mnty2r/app.bsky.feed.post/3n4vfmfwsts23",
+      "url": "https://bsky.app/profile/qualitycobble.bsky.social/post/3n4vfmfwsts23",
+      "author": "qualitycobble.bsky.social",
+      "context": "For all my nostalgia junkies out there! I have a few questions for you😎 What do you miss about old minecraft? Whats an old game you feel deserves more respect on its name? What's one game that reminds you of your childhood? #mineraft #nostalgia #videogames",
+      "text": "Grim Fandango deserves more respect. It's a classic adventure with a great story, and the remaster is on GOG.",
+      "edited": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:vhfyuuqsbirih5p6ubper3zx/app.bsky.feed.post/3n4vu7xrevs2b",
+      "url": "https://bsky.app/profile/theevilmullet.bsky.social/post/3n4vu7xrevs2b",
+      "author": "theevilmullet.bsky.social",
+      "context": "What happened to good old days of being able to open a console on a pc game and type in cheat codes?",
+      "text": "It's still around in some. Bethesda's games like Skyrim and Fallout 4 open a console with the tilde key, so the tradition lives on there.",
+      "edited": false
+    }
+  ]
+}

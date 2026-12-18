@@ -1,0 +1,137 @@
+{
+  "approvedAt": "2026-12-18T15:40:24.724Z",
+  "items": [
+    {
+      "n": 1,
+      "kind": "deal",
+      "platform": "bluesky",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "text": "My Time at Sandrock: -76% at IndieGala\n$9.78 (was $39.99)\nPrice checked Dec 17. Sale ends Jan 4.\n\nhttps://saveandplay.com/deals/indiegala/my-time-at-sandrock/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-17\n\n#PCGaming #GameDeals #IndieGala #Gaming #MyTimeAtSandrock\nAd",
+      "link": "https://saveandplay.com/deals/indiegala/my-time-at-sandrock/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-17",
+      "day": "2026-12-17",
+      "key": "prices|2026-12-17|/deals/indiegala/my-time-at-sandrock/",
+      "notBefore": "2026-12-18T15:40:24.724Z"
+    },
+    {
+      "n": 2,
+      "kind": "deal",
+      "platform": "bluesky",
+      "account": "prices-2",
+      "handle": "saveandplay.com",
+      "text": "The Saboteur: -90% at GOG\n$1.99 (was $19.99)\nPrice checked Dec 17. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/the-saboteur/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-17\n\n#PCGaming #GameDeals #Games #DRMFree #PCGames\nAd",
+      "link": "https://saveandplay.com/deals/gog/the-saboteur/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-17",
+      "day": "2026-12-17",
+      "key": "prices-2|2026-12-17|/deals/gog/the-saboteur/",
+      "notBefore": "2026-12-18T15:40:24.724Z"
+    },
+    {
+      "n": 3,
+      "kind": "deal",
+      "platform": "bluesky",
+      "account": "prices-kinguin",
+      "handle": "saveandplay.com",
+      "text": "Subnautica: $7.19 at Kinguin, 76% below the current Steam price ($29.99).\nMarketplace key from an independent seller, so check the seller and region. Price checked Dec 17.\n\nhttps://saveandplay.com/deals/kinguin/subnautica/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-17\n\n#PCGaming #GameDeals #Subnautica #VideoGames\nAd",
+      "link": "https://saveandplay.com/deals/kinguin/subnautica/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-17",
+      "day": "2026-12-17",
+      "key": "prices-kinguin|2026-12-17|/deals/kinguin/subnautica/",
+      "notBefore": "2026-12-18T15:40:24.724Z"
+    },
+    {
+      "n": 4,
+      "kind": "deal",
+      "platform": "bluesky",
+      "account": "cozy",
+      "handle": "cozygame.bsky.social",
+      "text": "Deponia: -90% at GOG\n$0.99 (was $9.99)\nPrice checked Dec 17. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/deponia/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-17\n\n#GameDeals #PCGaming #PointAndClick #GOG\nAd",
+      "link": "https://saveandplay.com/deals/gog/deponia/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-17",
+      "day": "2026-12-17",
+      "key": "cozy|2026-12-17|/deals/gog/deponia/",
+      "notBefore": "2026-12-18T15:40:24.724Z"
+    },
+    {
+      "n": 5,
+      "kind": "deal",
+      "platform": "bluesky",
+      "account": "retro",
+      "handle": "retrogamedeals.bsky.social",
+      "text": "Hitman 2: Silent Assassin: -90% at GOG\n$0.89 (was $8.99)\nPrice checked Dec 17. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-17\n\n#RetroGaming #GameDeals #Hitman2\nAd",
+      "link": "https://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-17",
+      "day": "2026-12-17",
+      "key": "retro|2026-12-17|/deals/gog/hitman-2-silent-assassin/",
+      "notBefore": "2026-12-18T15:40:24.724Z"
+    },
+    {
+      "n": 7,
+      "kind": "coop",
+      "platform": "bluesky",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "text": "Subnautica 2 has online co-op on Steam.\nA rented server keeps your world online when the host logs off.\n\nhttps://saveandplay.com/servers/subnautica-2/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=coop-2026-12-18\n\n#PCGaming #Subnautica2\nAd",
+      "link": "https://saveandplay.com/servers/subnautica-2/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=coop-2026-12-18",
+      "day": "2026-12-18",
+      "key": "prices|coop-2026-12-18|/servers/subnautica-2/",
+      "notBefore": "2026-12-18T15:40:24.724Z"
+    },
+    {
+      "n": 8,
+      "kind": "coop",
+      "platform": "bluesky",
+      "account": "cozy",
+      "handle": "cozygame.bsky.social",
+      "text": "One farm, up to 8 farmers. Stardew Valley lets you share a farm online with up to 7 friends.\nWith your own server, nobody has to stay online so the others can play.\n\nhttps://saveandplay.com/servers/stardew-valley/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=coop-2026-12-18\n\n#CozyGames #StardewValley\nAd",
+      "link": "https://saveandplay.com/servers/stardew-valley/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=coop-2026-12-18",
+      "day": "2026-12-18",
+      "key": "cozy|coop-2026-12-18|/servers/stardew-valley/",
+      "notBefore": "2026-12-18T15:40:24.724Z"
+    },
+    {
+      "n": 9,
+      "kind": "free",
+      "platform": "bluesky",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "text": "Epic Games Store is giving away PInlody Midnight Gold until Jan 9.\n\nhttps://saveandplay.com/free/pinlody-midnight-gold/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=free-2026-12-18\n\n#PCGaming #FreeGames #EpicGames",
+      "link": "https://saveandplay.com/free/pinlody-midnight-gold/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=free-2026-12-18",
+      "day": "2026-12-18",
+      "key": "prices|free-2026-12-18|/free/pinlody-midnight-gold/",
+      "notBefore": "2026-12-18T15:40:24.724Z"
+    },
+    {
+      "n": 10,
+      "kind": "free",
+      "platform": "bluesky",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "text": "Wondering Heart is free on Epic Games Store until Jan 9.\n\nhttps://saveandplay.com/free/wondering-heart/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=free-2026-12-18\n\n#PCGaming #FreeGames #EpicGames",
+      "link": "https://saveandplay.com/free/wondering-heart/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=free-2026-12-18",
+      "day": "2026-12-18",
+      "key": "prices|free-2026-12-18|/free/wondering-heart/",
+      "notBefore": "2026-12-18T15:40:24.724Z"
+    },
+    {
+      "n": 11,
+      "kind": "deal",
+      "platform": "mastodon",
+      "account": "prices",
+      "handle": "saveandplay@mastodon.social",
+      "text": "My Time at Sandrock: -76% at IndieGala\n$9.78 (was $39.99)\nYou save $30.21\nSteam key\nPrice checked Dec 17. Sale ends Jan 4.\nWhy today: 2 news sites wrote about the game in the last 48 h.\n\nhttps://saveandplay.com/deals/indiegala/my-time-at-sandrock/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-17\n\n#GameDeals #PCGaming #IndieGala #IndieGames #VideoGames\nAd",
+      "link": "https://saveandplay.com/deals/indiegala/my-time-at-sandrock/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-17",
+      "day": "2026-12-17",
+      "key": "mastodon:prices|2026-12-17|/deals/indiegala/my-time-at-sandrock/",
+      "notBefore": "2026-12-18T15:40:24.724Z"
+    },
+    {
+      "n": 12,
+      "kind": "deal",
+      "platform": "mastodon",
+      "account": "prices-kinguin",
+      "handle": "saveandplay@mastodon.social",
+      "text": "Subnautica: $7.19 at Kinguin\n76% below the current Steam price ($29.99).\nMarketplace key from an independent seller: check the seller's rating and the region before you buy.\nPrice checked Dec 17.\n\nhttps://saveandplay.com/deals/kinguin/subnautica/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-17\n\n#GameDeals #PCGaming #Kinguin #Gaming\nAd",
+      "link": "https://saveandplay.com/deals/kinguin/subnautica/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-17",
+      "day": "2026-12-17",
+      "key": "mastodon:prices-kinguin|2026-12-17|/deals/kinguin/subnautica/",
+      "notBefore": "2026-12-18T15:40:24.724Z"
+    }
+  ]
+}

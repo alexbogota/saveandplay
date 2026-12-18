@@ -1,0 +1,27 @@
+{
+  "account": "prices",
+  "handle": "saveandplay.com",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-prices-20261218-151030.json",
+  "approvedAt": "2026-12-18T15:40:27.673Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:eo7wecrp4yruhlx2wl5gil7g/app.bsky.feed.post/3n4wlwnxe6s2w",
+      "url": "https://bsky.app/profile/joffcallaghan.bsky.social/post/3n4wlwnxe6s2w",
+      "author": "joffcallaghan.bsky.social",
+      "context": "My self imposed rule is to never purchase a video game for more than £30. My theory is that it will help me clear my backlog on Steam, or that the money can be spent on 3+ other indies or other discounted games. However Baldur's Gate 3 is the closest it's ever been to £30 and boy is it tempting.",
+      "text": "A price cap is a solid way to keep a backlog under control. If Baldur's Gate 3 is getting close to your number, wishlist it and Steam will notify you when it drops.",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:27htwab7lxwj3bx56tlvoygk/app.bsky.feed.post/3n4vftehn2k2x",
+      "url": "https://bsky.app/profile/qazimod.bsky.social/post/3n4vftehn2k2x",
+      "author": "qazimod.bsky.social",
+      "context": "Did the Steam sale. One \"thing I enjoyed in a Next Fest\" and one \"legally-distinct Starwing\". (Cheap-ish recommendations from me: Enter the Gungeon, Crypt of the Necrodancer, Cursorblade, Transistor, Catherine Classic, Spiritfall.)\nimage: Cropped image of my Steam sale purchases; Corebreaker and Ex-Zodiac.",
+      "text": "Nice picks. Transistor and Crypt of the NecroDancer both stand out for their soundtracks.",
+      "edited": false
+    }
+  ]
+}

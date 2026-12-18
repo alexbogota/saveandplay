@@ -1,0 +1,18 @@
+{
+  "account": "mastodon-boosts",
+  "handle": "saveandplay@mastodon.social",
+  "platform": "mastodon",
+  "kind": "boost",
+  "drafts": "comments-drafts-mastodon-boosts-20261218-151030.json",
+  "approvedAt": "2026-12-18T15:40:27.927Z",
+  "items": [
+    {
+      "n": 1,
+      "kind": "boost",
+      "uri": "https://mastodon.social/@Erkberg@mastodon.gamedev.place/117803336075827051",
+      "url": "https://mastodon.social/@Erkberg@mastodon.gamedev.place/117803336075827051",
+      "author": "Erkberg@mastodon.gamedev.place",
+      "context": "It's time for the annual #SteamWinterSale and you can now get The Greenening at it's lowest price yet at 25% off and Recollection for less than a dollar at 60% off! Wish you all a wonderful christmas break and an awesome new year! See you in 2027 💚 #indiegames\nimage: Steam Winter Sale Image with The Greenening highlighted"
+    }
+  ]
+}
