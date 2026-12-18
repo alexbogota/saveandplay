@@ -1,55 +1,57 @@
 # Comment candidates: retro (@retrogamedeals.bsky.social)
-Made 2026-12-18T12:38Z. Searched: childhood: childhood game | childhood: game from my childhood | childhood: childhood favorite game | childhood: games from my childhood | classicPC: classic pc game | classicPC: old pc games | classicPC: dos games | classicPC: classic pc games | holdUp: old games hold up | holdUp: aged well game | holdUp: still worth playing old game | gogOld: good old games | gogOld: gog old games | gogOld: old games modern pc | nostalgia: nostalgia video game | nostalgia: nostalgic game | nostalgia: favorite retro game | askRetro: retro games recommend | askRetro: best retro games | askRetro: best old games | askRetro: old game recommend | retroFeed: feed.
-Posts below: 12 + 2 heated. Dropped in this run: not about games 76, skip word 47, replies are limited 7, bot, shop or studio 21, already shown 2, promo (link and hashtags) 1, already answered 2, too short 4, low score 5, other language 46, other language (text) 13, not a question 12, too many hashtags 1, earlier finds: low score 4.
+Made 2026-12-18T21:58Z. Searched: childhood: first video game | childhood: played this as a kid game | childhood: first pc game | childhood: childhood game | classicPC: old pc game | classicPC: retro pc gaming | classicPC: dos game | classicPC: classic pc game | holdUp: old games hold up | holdUp: aged well game | holdUp: still worth playing old game | gogOld: good old games | gogOld: gog old games | gogOld: old games modern pc | nostalgia: nostalgia video game | nostalgia: nostalgic game | nostalgia: favorite retro game | askRetro: retro game recommendations | askRetro: old games recommend | askRetro: retro games recommend | askRetro: best retro games | retroFeed: feed.
+Posts below: 12 + 2 heated. Dropped in this run: skip word 95, bot, shop or studio 27, not about games 111, low score 14, replies are limited 11, too short 7, promo (link and hashtags) 4, many links 1, too many hashtags 2, already answered 3, other language (text) 9, already shown 2, other language 23, not a question 28, earlier finds: low score 1.
 
 ## Posts
-1. @totalvideogamers.bsky.social (Total Video Gamers) · 6h · likes 3 · replies 0 · question · classicPC
-   https://bsky.app/profile/totalvideogamers.bsky.social/post/3n4wfyym7dm26
-   🕹️ GOG IS PRESERVING MORE CLASSIC GAMES More than 20 titles have joined the GOG Preservation Program, including Battle Chess, Prehistorik, Wing Commander: Armada and Lords of the Realm. A brilliant move for gaming history! Which classic PC game deserves saving? #GOG #retrogaming
+1. @flacocielito5.bsky.social (Flaco  🌒) · 35m · likes 3 · replies 1 · question · nostalgia
+   https://bsky.app/profile/flacocielito5.bsky.social/post/3n4xwjihy2s2q
+   Hmmm friendos, 🤔 im thinking of buying an OG Game Boy Advance with a bright screen mod 😮 It would be so nostalgic to hold an OG Game Boy Advance again after holding one last as a kid 😭🥹 That’s a purchase I want to make in 2027 🤭❤️
+   [link card: Game Boy Advance: Yoshi's Island Gameplay]
+2. @rat3ded.bsky.social (Rat3dEd ✌🏾) · 6h · likes 5 · replies 1 · question · childhood
+   https://bsky.app/profile/rat3ded.bsky.social/post/3n4xedg4pcc2k
+   LET’S BUILD YOUR VIDEO GAME MOUNT RUSHMORE! 🕹️🎮 If you had to choose ONLY 4 video game characters into your personal Mt. Rushmore, which 4 are making the cut? We're talking games that defined your childhood, changed gaming forever, or simply hold a special place in your heart �
    [image, no description]
-2. @nintyfan1991.bsky.social (ACO) · 2h · likes 0 · replies 0 · question · childhood
-   https://bsky.app/profile/nintyfan1991.bsky.social/post/3n4wsmwbnac25
-   I'm still in a trippy moment from reading @retrogamermag.bsky.social's The A1200 issue. My favorite UK Gaming Magazine covers my childhood game magazine from the US (Nintendo Power). Makes me wonder who they'll cover next: @gameinformer.com? Electric Playground with @victorlucas.
-3. @redwolf.ws (STrRedWolf) · 12h · likes 1 · replies 0 · question · classicPC
-   https://bsky.app/profile/redwolf.ws/post/3n4vpz6c7tn2t
-   But then, I'm also open to splitting it out to a by-class like printed works, video, audio, computer programs/games. The first three could go 40 years minimum for the first portion but the latter I would shorten to 25 maximum. I mean, is MS-DOS still on sale? I rest my case.
-4. @qualitycobble.bsky.social (QualityCobble) · 15h · likes 1 · replies 0 · question · childhood
-   https://bsky.app/profile/qualitycobble.bsky.social/post/3n4vfmfwsts23
-   For all my nostalgia junkies out there! I have a few questions for you😎 What do you miss about old minecraft? Whats an old game you feel deserves more respect on its name? What's one game that reminds you of your childhood? #mineraft #nostalgia #videogames
-5. @balogar.bsky.social (number 1 eureka pagos fan) · 20h · likes 1 · replies 0 · question · classicPC
-   https://bsky.app/profile/balogar.bsky.social/post/3n4uvjlgnc22v
-   please…… i wannna play video games…… i need somewhere to put my pc…. im so mad my old one just fell apart
-6. @benstylus.bsky.social (benstylus 🐧 The Once and Future Urban C) · 22h · likes 1 · replies 0 · question · classicPC
-   https://bsky.app/profile/benstylus.bsky.social/post/3n4upfgp6c22g
-   Since I posted ten alternatives to the new Solitaire-as-a-Service from Microsoft, I got to thinking about the other classic Windows 3.1 game minesweeper. I don't have 10 suggestions on how to play that on modern platforms, but I do have one! Minesweeper Classy!
-   [link card: Minesweeper Classy - PC (Steam) Gameplay - No Commentary]
-7. @choquepop.bsky.social (ChoquePop) · 10h · likes 0 · replies 1 · question · classicPC
-   https://bsky.app/profile/choquepop.bsky.social/post/3n4vwkpavtw22
-   BASTIDORES | ChoquePop Aquisição da Electronic Arts pelo PIF da Arábia Saudita Divide o ResetEra e Acende Alerta Vermelho na Indústria Até que ponto a injeção de capital estatal em gigantes dos games compromete a integridade criativa? #ElectronicArts #SauditaDivide #AcendeAlerta
-   [image: Aquisição da Electronic Arts pelo PIF da Arábia Saudita Divide o ResetEra e Acende Alerta Vermelho na Indústria]
-8. @theevilmullet.bsky.social (Adam “The Mullet” Goulet) · 11h · likes 0 · replies 0 · question · classicPC
-   https://bsky.app/profile/theevilmullet.bsky.social/post/3n4vu7xrevs2b
-   What happened to good old days of being able to open a console on a pc game and type in cheat codes?
-9. @bengtang.bsky.social (Beng) · 14h · likes 0 · replies 1 · question · classicPC
+3. @blakessanctum.bsky.social (Blake) · 9h · likes 1 · replies 0 · question · childhood
+   https://bsky.app/profile/blakessanctum.bsky.social/post/3n4x2zihmis2s
+   Showing my age here but the other day I finally found the old game and watch like device I remember playing as a kid. blakessanctum.wordpress.com/2026/11/20/d...
+   [link card: Diamond Hunt tri-screen handheld – My first computer game]
+4. @kap3692.bsky.social (Kevin the Pikachu) · 1h · likes 1 · replies 1 · question · retroFeed
+   https://bsky.app/profile/kap3692.bsky.social/post/3n4xtihlxic2b
+   does anybody remember that indie game from some years back, it was kind of an old school Zelda clone but the beginning of the game was like NES style, and as you progressed the style got more and more modern? I wanna finally get it but for the life of me I can't remember the name
+5. @mylittleretro.bsky.social (My little retro computer world) · 7h · likes 0 · replies 0 · question · classicPC
+   https://bsky.app/profile/mylittleretro.bsky.social/post/3n4x7es7e222g
+   Did anyone actually play The Horde back in 1994? For me it's the most underrated DOS game of that year. Action strategy with funny cutscenes, and a real actor who shows up just to laugh at you. My 486 DX4-100 with a Gravis Ultrasound. #retropc #dosgames
+   [video, no description]
+6. @bengtang.bsky.social (Beng) · 23h · likes 0 · replies 1 · question · classicPC
    https://bsky.app/profile/bengtang.bsky.social/post/3n4vjvy5fak25
    That thing has less memory and processing power than a second hand phone though, and struggles to run a web browser. It could probably run old DOS retro games like Prince of Persia, Alley Cat, Perestroika/Toppler, OpenXcom
-10. @demopan420.bsky.social (Demopan420) · 16h · likes 0 · replies 0 · question · classicPC
+7. @demopan420.bsky.social (Demopan420) · 25h · likes 0 · replies 0 · question · classicPC
    https://bsky.app/profile/demopan420.bsky.social/post/3n4vdp6bkkk2j
    I was born in '98, and I remember playing a lot of old school PC games like Put Put Enters The Race and Jumpstart.
-11. @thebopper.bsky.social (Bopper) · 22h · likes 0 · replies 0 · question · classicPC
-   https://bsky.app/profile/thebopper.bsky.social/post/3n4up4wmqt22p
-   I used to connect to the local BBS’s in Hagerstown, MD on a 300 baud modem. This would’ve been around 1989 to 1990. I remember early trading of DOS games on 3.5” floppies thru meetups at City Park or the Valley Mall.
-   [quotes @scottbot.net: So in the spirit of xkcd, what were your early internet communities? I spent a lot of time in the pre-movies Lord of the Rings mIRC room, a…]
-12. @valencethevoyager.bsky.social (Valence The Voyager) · 8m · likes 2 · replies 1 · question · gogOld
-   https://bsky.app/profile/valencethevoyager.bsky.social/post/3n4wyqihadc2h
-   And we're back with "Valence posts about 20+ year old video games". Three bosses on one health bar not even for the good ending is so fucked up. What the hell Cave Story guy?
+8. @vqnerdballs.bsky.social (Resident Evil Victoria) · 26m · likes 0 · replies 1 · question · childhood
+   https://bsky.app/profile/vqnerdballs.bsky.social/post/3n4xwxwmlg22q
+   you know, i remember thinking the polar express was really janky and uncanny-looking when it came out in 2004 but i'm watching it for the first time as an adult and now that it kinda just looks like a video game from 2016, it holds up better
+9. @deetlebee.bsky.social (🔔❄Deetlebells❄🔔) · 57m · likes 0 · replies 1 · question · childhood
+   https://bsky.app/profile/deetlebee.bsky.social/post/3n4xvbtg6fc2y
+   Started watching Lost(2004) for the first time and it is fine so far. But it DOES really make me want to play a video game with this sort of theme/feeling. I guess the 2010s Tomb Raider remake is the closest I can think that I've played?
+10. @nikkiiyuki.bsky.social (Yuki🏳️‍🌈🍉) · 1h · likes 1 · replies 0 · childhood
+   https://bsky.app/profile/nikkiiyuki.bsky.social/post/3n4xv36i6k22v
+   qtp with a video game that transports you back to your childhood
+   [link card: hamtaro hamha!; quotes @kenruntoyou32.bsky.social: qtp with a video game that transports you back to your childhood]
+11. @memekeycubes.bsky.social (MemekeyCubes) · 1h · likes 1 · replies 1 · childhood
+   https://bsky.app/profile/memekeycubes.bsky.social/post/3n4xtmgj4jc2c
+   QTP with a video game that transports you back to your childhood ⏳
+   [link card: Stitch Experiment 626 PS2 Game Intro; quotes @amythehobbitplays.bsky.social: QTP with a video game that transports you back to your childhood ⏳]
+12. @majinhermit.bsky.social (The Majin Hermit) · 2h · likes 4 · replies 0 · childhood
+   https://bsky.app/profile/majinhermit.bsky.social/post/3n4xsmtqaf22r
+   QTP with a video game that transports you back to your childhood ⏳ (I promise I'm not this old but the first console I had was a plug and play console with this game on it)
+   [link card: Sonic 2 Mystic cave; quotes @amythehobbitplays.bsky.social: QTP with a video game that transports you back to your childhood ⏳]
 
 ## Heated topics (AI debates etc.): reply only neutrally, with facts
-1. @damiano.bsky.social (Damiano Gerli) · 4h · likes 8 · replies 1 · classicPC
-   https://bsky.app/profile/damiano.bsky.social/post/3n4wl5buxqc2c
-   I'm still very much fascinated by DOS games made by one person in the late 90s, such as Captain Spleen here. Imagine how much this person learned (not to mention, had fun) as opposed to having an AI do all the work for you.
-   [4 images: Yellow guy in Captain Spleen / Wad of earth (?) in Captain Spleen / Ship in Captain Spleen / Big nose guy in Captain Spleen]
-2. @resistokatt.bsky.social (Sabo-Katt) · 12h · likes 1 · replies 0 · askRetro
-   https://bsky.app/profile/resistokatt.bsky.social/post/3n4vsib7yos2h
-   I love video games but at a pace of picking them up on sale years after release. Lol! This game is nearly a decade old but blew my mind in relevancy in our now post-AI corporate fascism. Storyline, character building, and turn choice outcomes is AAA. Highly recommend. #DetroitBec
-   [image: Wallpaper poster of the Video Game, "Detroit, Become Human"]
+1. @dushubz.bsky.social (Hubz) · 2h · likes 3 · replies 2 · question · retroFeed
+   https://bsky.app/profile/dushubz.bsky.social/post/3n4xq6gweu224
+   My scaffolding for game translations with AI has progressed to where I feel like it can hack most NES/SNES games pretty well. Literally fed it Ginga no Sannin and ten minutes later it had hacked in a VWF and started translating. Still will need a human translator to review so dm 
+   [image, no description]
+2. @logseman.bsky.social (Joaquín Padilla Rivero 🀄️) · 4h · likes 0 · replies 0 · childhood
+   https://bsky.app/profile/logseman.bsky.social/post/3n4xlt5pggc23
+   They’ve literally just released the first current-gen game that is a console-selling killer app. It’s taken six years. There’s also not much competition on the PC side because no one wants to take compute that could go to AI chips and make gaming GPUs with it. They’ll be sitting 
