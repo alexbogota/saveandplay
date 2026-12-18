@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#0D1117"/>
+<rect x="56" y="22" width="1088" height="586" rx="28" fill="#161B22" stroke="#262D38"/>
+<text x="100" y="110" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="46" font-weight="800" fill="#FFFFFF">Two refund clocks</text>
+<text x="100" y="160" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="28" fill="#9AA5B4">What each store says in its own words</text>
+<rect x="100" y="210" width="480" height="260" rx="20" fill="#FFB454"/>
+<text x="130" y="275" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="34" font-weight="800" fill="#1B1203">GOG</text>
+<text x="130" y="355" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="64" font-weight="800" fill="#1B1203">30 days</text>
+<text x="130" y="410" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="28" fill="#1B1203">played games included</text>
+<rect x="620" y="210" width="480" height="260" rx="20" fill="none" stroke="#3DDC97" stroke-width="4"/>
+<text x="650" y="275" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF">Steam</text>
+<text x="650" y="350" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="50" font-weight="800" fill="#E8ECF1">14 days</text>
+<text x="650" y="410" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="50" font-weight="800" fill="#E8ECF1">under 2 hours</text>
+<text x="100" y="550" font-family="Inter, 'DejaVu Sans', Arial, sans-serif" font-size="28" fill="#E8ECF1">Check the clock before you buy</text>
+</svg>
