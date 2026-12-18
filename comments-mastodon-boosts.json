@@ -1,28 +1,6 @@
 {
-  "madeAt": "2026-12-18T05:14:41.884Z",
+  "madeAt": "2026-12-18T12:37:47.305Z",
   "normal": [
-    {
-      "uri": "https://mastodon.social/@justdaveisfine@mastodon.gamedev.place/117804359237582931",
-      "url": "https://mastodon.social/@justdaveisfine@mastodon.gamedev.place/117804359237582931",
-      "handle": "justdaveisfine@mastodon.gamedev.place",
-      "name": "Dave?",
-      "text": "Thought I should put together some marketing material given the winter sale is going on (which I had forgot about until ~22 minutes ago) #steam #indiedev #indiegame",
-      "createdAt": "2026-12-17T23:57:46.000Z",
-      "likes": 3,
-      "replies": 1,
-      "boosts": 1,
-      "followers": 317,
-      "group": "indie",
-      "query": "indiedev",
-      "score": 8,
-      "deal": true,
-      "question": false,
-      "heated": false,
-      "isReply": false,
-      "origin": "https://mastodon.gamedev.place/@justdaveisfine/117804359136655446",
-      "media": "image: Zofia 90% off, its on Steam during the winter sale! We got a character editor with humans, birbs, otters, etc. Splitscreen and the UI only get a little funky. …",
-      "firstSeen": "2026-12-18T05:14:41.884Z"
-    },
     {
       "uri": "https://mastodon.social/@asistersjourney@mastodon.gamedev.place/117803690432210108",
       "url": "https://mastodon.social/@asistersjourney@mastodon.gamedev.place/117803690432210108",
@@ -152,6 +130,28 @@
       "isReply": false,
       "media": "video, no description",
       "firstSeen": "2026-12-17T20:59:21.818Z"
+    },
+    {
+      "uri": "https://mastodon.social/@justdaveisfine@mastodon.gamedev.place/117804359237582931",
+      "url": "https://mastodon.social/@justdaveisfine@mastodon.gamedev.place/117804359237582931",
+      "handle": "justdaveisfine@mastodon.gamedev.place",
+      "name": "Dave?",
+      "text": "Thought I should put together some marketing material given the winter sale is going on (which I had forgot about until ~22 minutes ago) #steam #indiedev #indiegame",
+      "createdAt": "2026-12-17T23:57:46.000Z",
+      "likes": 3,
+      "replies": 1,
+      "boosts": 1,
+      "followers": 317,
+      "group": "indie",
+      "query": "indiedev",
+      "score": 7,
+      "deal": true,
+      "question": false,
+      "heated": false,
+      "isReply": false,
+      "origin": "https://mastodon.gamedev.place/@justdaveisfine/117804359136655446",
+      "media": "image: Zofia 90% off, its on Steam during the winter sale! We got a character editor with humans, birbs, otters, etc. Splitscreen and the UI only get a little funky. …",
+      "firstSeen": "2026-12-18T05:14:41.884Z"
     },
     {
       "uri": "https://mastodon.social/@ouch@lemmy.world/117804079178943781",
