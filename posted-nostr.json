@@ -1,61 +1,6 @@
 {
   "accounts": {
     "nostr": {
-      "2026-10-19": {
-        "deal": {
-          "status": "done",
-          "kind": "deal",
-          "id": "ac7dbe74c0a38451ecdc69dd25df625a5ca8575953ed3d9f0066546c5312b2e2",
-          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
-          "deal": "gog-outward-definitive-edition",
-          "title": "Outward Definitive Edition",
-          "postedAt": "2026-10-19T12:00:36.000Z",
-          "accepted": [
-            "wss://nos.lol",
-            "wss://relay.primal.net",
-            "wss://offchain.pub",
-            "wss://nostr.mom"
-          ],
-          "failed": [
-            {
-              "url": "wss://relay.damus.io",
-              "reason": "connection failed"
-            }
-          ],
-          "event": {
-            "kind": 1,
-            "created_at": 1792411236,
-            "tags": [
-              [
-                "t",
-                "saveandplay"
-              ],
-              [
-                "t",
-                "saveandplay-deal"
-              ],
-              [
-                "t",
-                "pcgaming"
-              ],
-              [
-                "t",
-                "gamedeals"
-              ],
-              [
-                "imeta",
-                "url https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/794260/header.jpg?t=1787229712",
-                "m image/jpeg",
-                "alt Cover art for Outward Definitive Edition"
-              ]
-            ],
-            "content": "Outward Definitive Edition: -95% at GOG\n$1.99 (was $39.99)\nPrice checked 2026-10-19 10:08 UTC. Sale ends 2026-10-22 13:00 UTC.\nWhy today: lowest price we've tracked (14 days of data); deepest-discount rank 1 of 17.\nAd: we may earn a commission if you buy.\n\n#pcgaming #gamedeals\n\nhttps://shared.akamai.steamstatic.com/store_item_assets/steam/apps/794260/header.jpg?t=1787229712\n\nhttps://saveandplay.com/deals/gog/outward-definitive-edition/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-10-19",
-            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
-            "id": "ac7dbe74c0a38451ecdc69dd25df625a5ca8575953ed3d9f0066546c5312b2e2",
-            "sig": "6edfad1bc3321ec85d013afca9f1c265cd0be7670dd7fb7a16be51bdd355dc70fde2b203fa00eda97b3ca2970eca34dffa7b69438ca5cb50a9f6d75712e3c5e0"
-          }
-        }
-      },
       "2026-10-20": {
         "deal": {
           "status": "done",
@@ -4636,6 +4581,57 @@
             "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
             "id": "f819484c0b2d912b1d4bef189b9a038a14c21918308890bccae98a31706c0752",
             "sig": "abedc9ccff472cdfc3e0bd6fc25d96bc4d81a71ae923167e92de3310c9ea7fb127fde89b84bba24cfe7cc78b12a4766c93d3716fda984c1ef729fab121a4ea47"
+          }
+        }
+      },
+      "2026-12-18": {
+        "deal": {
+          "status": "done",
+          "kind": "deal",
+          "id": "761bca7bef002a2dfb2aadf6c9630d62f66b4ab473e2a6d7ef342d20d8501b6a",
+          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
+          "deal": "gog-the-saboteur",
+          "title": "The Saboteur",
+          "postedAt": "2026-12-18T16:52:14.000Z",
+          "accepted": [
+            "wss://relay.damus.io",
+            "wss://nos.lol",
+            "wss://relay.primal.net",
+            "wss://offchain.pub",
+            "wss://nostr.mom"
+          ],
+          "failed": [],
+          "event": {
+            "kind": 1,
+            "created_at": 1797612734,
+            "tags": [
+              [
+                "t",
+                "saveandplay"
+              ],
+              [
+                "t",
+                "saveandplay-deal"
+              ],
+              [
+                "t",
+                "pcgaming"
+              ],
+              [
+                "t",
+                "gamedeals"
+              ],
+              [
+                "imeta",
+                "url https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24880/header.jpg?t=1777484749",
+                "m image/jpeg",
+                "alt Cover art for The Saboteur"
+              ]
+            ],
+            "content": "The Saboteur: -90% at GOG\n$1.99 (was $19.99)\nPrice checked 2026-12-18 15:54 UTC. Sale ends 2027-01-03 07:59 UTC.\nWhy today: lowest price we've tracked (15 days of data); deepest-discount rank 1 of 31.\nAd: we may earn a commission if you buy.\n\n#pcgaming #gamedeals\n\nhttps://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24880/header.jpg?t=1777484749\n\nhttps://saveandplay.com/deals/gog/the-saboteur/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-18",
+            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
+            "id": "761bca7bef002a2dfb2aadf6c9630d62f66b4ab473e2a6d7ef342d20d8501b6a",
+            "sig": "881ca9d72eddb86a7f915efd7f7de2f8bdd7ee795d0bc3e3fd50c0bdb2adfca628cce40c7241030f7ca4ee8dd389e91c54200cdf430e7e4827bf15ca7657a157"
           }
         }
       }
