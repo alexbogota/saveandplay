@@ -1,0 +1,19 @@
+{
+  "account": "cozy",
+  "handle": "cozygame.bsky.social",
+  "platform": "bluesky",
+  "stamp": "20261218-151030",
+  "madeAt": "2026-12-18T15:11:30.958Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:3hmtgc3ovam65grqqtvnzhm2/app.bsky.feed.post/3n4vkvxpmyc2g",
+      "url": "https://bsky.app/profile/cawfeebear.bsky.social/post/3n4vkvxpmyc2g",
+      "author": "cawfeebear.bsky.social",
+      "context": "Went through the Steam winter sale and bought this game. It has PANDAS, pixel art, and lo-fi music! I don't think I'll ever need another cozy cleaning game again 😂 I'll make room for this next year when I want to play something casual (I also bought the other panda cleaning game last month) 🐼💜\nimage: A screenshot of Bao Bao's Cozy Cleaning Services that I bought on Steam",
+      "text": "Pandas, pixel art and lo-fi music is a hard combo to beat. A cleaning game sounds like a lovely way to wind down on a slow evening.",
+      "group": "evening",
+      "heated": false
+    }
+  ]
+}

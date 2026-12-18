@@ -1,0 +1,30 @@
+{
+  "account": "mastodon-prices",
+  "handle": "saveandplay@mastodon.social",
+  "platform": "mastodon",
+  "stamp": "20261218-151030",
+  "madeAt": "2026-12-18T15:11:30.758Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "https://mastodon.social/@mrcopilot@mstdn.social/117805527313960121",
+      "url": "https://mastodon.social/@mrcopilot@mstdn.social/117805527313960121",
+      "author": "mrcopilot@mstdn.social",
+      "context": "Is It possible my #SteamDeck has given up the ghost? Desktop Mode stopped having audio, twidled to no avail but otherwise appeared working normally, reboot into game mode :steamdeck_white: for seemingly forever Going to let it think about its life choices for a while and maybe turn it off for a day or so & see how it feels about things I don't wanna reflash/re setup etc right now. Ole LCDeck been constantly updated for quite a bit now mayhap a fresh outlook on things would do her some good",
+      "text": "Sorry to hear that. Try a full power-off from the power menu, and if the screen hangs, hold the power button to force a shutdown, then boot again. If it keeps looping, Valve's support team can help with repairs.",
+      "verify": "Проверьте: совет про принудительное выключение кнопкой питания совпадает с официальной поддержкой Steam Deck.",
+      "group": "deck",
+      "heated": false
+    },
+    {
+      "n": 2,
+      "uri": "https://mastodon.social/@Guillotine_Jones@beige.party/117804702729266767",
+      "url": "https://mastodon.social/@Guillotine_Jones@beige.party/117804702729266767",
+      "author": "Guillotine_Jones@beige.party",
+      "context": "@amiserabilist This image has a delightful dreamlike quality. On a serious note: In your opinion would a person whose only electronic game experience is Tetris and Alley Cat (late '80S) be able to enjoy Stardew Valley? Will I be able to use the generic game controller that I bought but have never used? Will it work on Linux, with Steam, for example? (I see that it's currently on sale on Steam for under ten Ameros.) #StardewValley #Linux #Games",
+      "text": "Stardew is a very gentle first step: there's no real time pressure, and in single player the clock stops while you're in a menu. It supports controllers on PC, so a generic one often works, but check it in the game's controller settings.",
+      "group": "broadPlaying",
+      "heated": false
+    }
+  ]
+}
