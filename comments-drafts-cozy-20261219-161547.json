@@ -1,0 +1,19 @@
+{
+  "account": "cozy",
+  "handle": "cozygame.bsky.social",
+  "platform": "bluesky",
+  "stamp": "20261219-161547",
+  "madeAt": "2026-12-19T16:16:39.576Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:xgxobmk3ahfan3fpy3b33qfx/app.bsky.feed.post/3n4yoxeldxc2a",
+      "url": "https://bsky.app/profile/marshmallowmanju.bsky.social/post/3n4yoxeldxc2a",
+      "author": "marshmallowmanju.bsky.social",
+      "context": "Why are so many cozy games co-op? I want to play alone. Don’t make me interact with people in my off time please.",
+      "text": "Plenty are solo. Unpacking and A Short Hike are single-player only, and Stardew Valley's co-op is optional, so you can farm on your own.",
+      "group": "askCozy",
+      "heated": false
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "account": "prices",
+  "handle": "saveandplay.com",
+  "platform": "bluesky",
+  "stamp": "20261219-161547",
+  "madeAt": "2026-12-19T16:16:39.153Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:erq7dkfm5xaq4o66rmtaas53/app.bsky.feed.post/3n4zdqq3toc2f",
+      "url": "https://bsky.app/profile/cauenapier.com/post/3n4zdqq3toc2f",
+      "author": "cauenapier.com",
+      "context": "Well...I guess I'll take advantage of the 75% off on Steam Winter Sale 😅 Slay the Spire 1 or 2? Start with 1?",
+      "text": "Starting with 1 is a solid plan. It's the original, so you learn the card-and-relic loop that the sequel builds on.",
+      "group": "waitForSale",
+      "heated": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:35h2huyvarw6xangb5xe7vnk/app.bsky.feed.post/3n4z2r37gyc2j",
+      "url": "https://bsky.app/profile/localspacebears.bsky.social/post/3n4z2r37gyc2j",
+      "author": "localspacebears.bsky.social",
+      "context": "what's everyone buying from the Steam winter sale? I'm totally not gonna impulse buy games 🫪",
+      "text": "Famous last words, haha. Reading the recent reviews before you click buy is the cheapest way to talk yourself out of a bad impulse.",
+      "group": "waitForSale",
+      "heated": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:lb5dnroqbk4ikw4zmgdd77dd/app.bsky.feed.post/3n4ye5v26ss2j",
+      "url": "https://bsky.app/profile/caseyexplosion.bsky.social/post/3n4ye5v26ss2j",
+      "author": "caseyexplosion.bsky.social",
+      "context": "Would you like an absolutely fantastic block-pushing puzzle game? Isles of Sea and Sky is quite honestly phenomenal, the puzzles get ever more complex and fiendish, and it's a perfect game to play on handheld if you've got a Steam Deck. And at that price? An absolute steal.\nlink card: Save 75% on Isles of Sea and Sky on Steam",
+      "text": "Block-pushing puzzlers are a great match for handheld play, since you can pick one up for a few minutes at a time.",
+      "group": "deck",
+      "heated": false
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "account": "mastodon-prices",
+  "handle": "saveandplay@mastodon.social",
+  "platform": "mastodon",
+  "stamp": "20261219-161547",
+  "madeAt": "2026-12-19T16:16:39.369Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "https://mastodon.social/@chartier@toot.cafe/117808926658719062",
+      "url": "https://mastodon.social/@chartier@toot.cafe/117808926658719062",
+      "author": "chartier@toot.cafe",
+      "context": "If a handful of games ever get with the program and support #SteamOS, I might be able to give it a serious try on my gaming PC. (Yes, I’ve heard that might be a ton of work for some games. I’m not trying to trivialize it.) Could LibreOffice and SteamOS finally free me from #Microsoft? Hopefully it’s getting close.",
+      "text": "A lot of Windows games already run on SteamOS through Proton, and the Deck Verified label on Steam store pages shows which ones work well before you try.",
+      "group": "deck",
+      "heated": false
+    }
+  ]
+}

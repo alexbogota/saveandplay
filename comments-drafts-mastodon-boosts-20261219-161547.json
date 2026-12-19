@@ -1,0 +1,30 @@
+{
+  "account": "mastodon-boosts",
+  "handle": "saveandplay@mastodon.social",
+  "platform": "mastodon",
+  "kind": "boost",
+  "stamp": "20261219-161547",
+  "madeAt": "2026-12-19T16:16:39.496Z",
+  "items": [
+    {
+      "n": 1,
+      "kind": "boost",
+      "uri": "https://mastodon.social/@spookysquid/117809441906054926",
+      "url": "https://mastodon.social/@spookysquid/117809441906054926",
+      "author": "spookysquid@mastodon.social",
+      "context": "Lots of Spooky Squid discounts right now! Time for a winter sales roundup 🧵! Both our games are 75% off in the Steam Winter Sale! They Bleed Pixels https://store.steampowered.com/app/211260/ Russian Subway Dogs https://store.steampowered.com/app/762610/ #steamsale #gamingdeals #indiegame\nimage: Pixel art picture of the Clawed Girl building a snow squiddy thing. The Kittens from Russian Subway Dogs are frolicking around her.",
+      "group": "sales",
+      "deal": true
+    },
+    {
+      "n": 2,
+      "kind": "boost",
+      "uri": "https://mastodon.social/@paahtimogames@mastodon.paahtimo.games/117809013362330629",
+      "url": "https://mastodon.social/@paahtimogames@mastodon.paahtimo.games/117809013362330629",
+      "author": "paahtimogames@mastodon.paahtimo.games",
+      "context": "Mushy Score discount during Steam Winter Sale! https://store.steampowered.com/app/2480740/Mushy_Score/ #steamwintersale\nimage: Picture of Mushy Score steam page with 30% discount.",
+      "group": "sales",
+      "deal": true
+    }
+  ]
+}
