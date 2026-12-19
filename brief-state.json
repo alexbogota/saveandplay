@@ -1,53 +1,56 @@
 {
   "top": {
     "prices": {
-      "gog-shadow-tactics-blades-of-the-shogun": "2026-11-19",
       "gog-simcity-4-deluxe-edition": "2026-12-11",
       "gog-hitman-2-silent-assassin": "2026-12-16",
       "indiegala-my-time-at-sandrock": "2026-12-17",
-      "gog-the-saboteur": "2026-12-18"
+      "gog-the-saboteur": "2026-12-18",
+      "gog-deponia": "2026-12-19"
     },
     "nostr": {
-      "gog-shadow-tactics-blades-of-the-shogun": "2026-11-19",
       "gog-simcity-4-deluxe-edition": "2026-12-11",
       "gog-hitman-2-silent-assassin": "2026-12-16",
       "indiegala-my-time-at-sandrock": "2026-12-17",
-      "gog-the-saboteur": "2026-12-18"
+      "gog-the-saboteur": "2026-12-18",
+      "gog-deponia": "2026-12-19"
     },
     "lemmy": {
-      "gog-shadow-tactics-blades-of-the-shogun": "2026-11-19",
       "gog-simcity-4-deluxe-edition": "2026-12-11",
       "gog-hitman-2-silent-assassin": "2026-12-16",
       "indiegala-my-time-at-sandrock": "2026-12-17",
-      "gog-the-saboteur": "2026-12-18"
+      "gog-the-saboteur": "2026-12-18",
+      "gog-deponia": "2026-12-19"
     },
     "tumblr": {
-      "gog-shadow-tactics-blades-of-the-shogun": "2026-11-19",
       "gog-simcity-4-deluxe-edition": "2026-12-11",
       "gog-hitman-2-silent-assassin": "2026-12-16",
       "indiegala-my-time-at-sandrock": "2026-12-17",
-      "gog-the-saboteur": "2026-12-18"
+      "gog-the-saboteur": "2026-12-18",
+      "gog-deponia": "2026-12-19"
     },
     "cozy": {
       "gog-simcity-4-deluxe-edition": "2026-12-16",
       "gog-deponia": "2026-12-17",
-      "indiegala-my-time-at-sandrock": "2026-12-18"
+      "indiegala-my-time-at-sandrock": "2026-12-18",
+      "gog-syberia-ii": "2026-12-19"
     },
     "retro": {
-      "gog-simcity-4-deluxe-edition": "2026-11-19",
       "gog-hitman-blood-money": "2026-12-16",
       "gog-hitman-2-silent-assassin": "2026-12-17",
-      "gog-tomb-raider-anniversary": "2026-12-18"
+      "gog-tomb-raider-anniversary": "2026-12-18",
+      "gog-anachronox": "2026-12-19"
     },
     "prices-kinguin": {
-      "kinguin-subnautica": "2026-12-17"
+      "kinguin-subnautica": "2026-12-17",
+      "kinguin-farming-simulator-22": "2026-12-19"
     },
     "prices-2": {
       "gog-shadow-tactics-blades-of-the-shogun": "2026-11-20",
       "gog-this-war-of-mine": "2026-12-11",
       "gog-deponia": "2026-12-16",
       "gog-the-saboteur": "2026-12-17",
-      "gog-hitman-blood-money": "2026-12-18"
+      "gog-hitman-blood-money": "2026-12-18",
+      "gog-system-shock-enhanced-edition": "2026-12-19"
     }
   }
 }

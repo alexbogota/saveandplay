@@ -1,63 +1,15 @@
 {
   "account": "Retro game deals",
-  "generatedAt": "2026-12-18T16:37:44.817Z",
-  "builtBy": "commit dbf54b5, schedule, run #79 attempt 1",
-  "pricesCheckedAt": "2026-12-18T15:54:18.385Z",
+  "generatedAt": "2026-12-19T15:42:02.028Z",
+  "builtBy": "commit 94d26de, schedule, run #80 attempt 1",
+  "pricesCheckedAt": "2026-12-19T15:07:28.240Z",
   "warnings": [],
   "niche": {
     "label": "Retro",
     "fit": 9,
-    "postable": 7
+    "postable": 4
   },
   "candidates": [
-    {
-      "id": "gog-tomb-raider-anniversary",
-      "kind": "deal",
-      "title": "Tomb Raider: Anniversary",
-      "store": "GOG",
-      "price": 0.99,
-      "was": 8.99,
-      "discount": 89,
-      "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 375,
-      "priceCheckedAt": "2026-12-18T15:54:18.385Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8000/header.jpg?t=1729009457",
-      "drminfo": null,
-      "coverAlt": "Cover art for Tomb Raider: Anniversary",
-      "facts": {
-        "year": 2007,
-        "genres": [
-          "Action",
-          "Adventure",
-          "Platformer"
-        ],
-        "tags": [
-          "Adventure",
-          "Action",
-          "2D",
-          "Classic",
-          "Platformer",
-          "Good Old Game"
-        ]
-      },
-      "marketplace": false,
-      "compareTo": null,
-      "score": 9.9,
-      "discountRank": 1,
-      "sites": 0,
-      "mentions": [],
-      "history": {
-        "days": 3,
-        "lowest": false,
-        "since": "2026-12-16"
-      },
-      "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-18",
-      "linkKind": "link to our site",
-      "whyToday": [
-        "deepest-discount rank 1 of 7"
-      ]
-    },
     {
       "id": "gog-anachronox",
       "kind": "deal",
@@ -67,8 +19,8 @@
       "was": 6.99,
       "discount": 86,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 375,
-      "priceCheckedAt": "2026-12-18T15:54:18.385Z",
+      "endsInHours": 352,
+      "priceCheckedAt": "2026-12-19T15:07:28.240Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242940/header.jpg?t=1783003650",
       "drminfo": null,
       "coverAlt": "Cover art for Anachronox",
@@ -94,19 +46,19 @@
       "marketplace": false,
       "compareTo": null,
       "score": 9.6,
-      "discountRank": 2,
+      "discountRank": 1,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 3,
+        "days": 4,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/anachronox/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-18",
+      "link": "https://saveandplay.com/deals/gog/anachronox/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-19",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 2 of 7"
+        "deepest-discount rank 1 of 4"
       ]
     },
     {
@@ -118,8 +70,8 @@
       "was": 6.99,
       "discount": 86,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 375,
-      "priceCheckedAt": "2026-12-18T15:54:18.385Z",
+      "endsInHours": 352,
+      "priceCheckedAt": "2026-12-19T15:07:28.240Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7000/header.jpg?t=1729009388",
       "drminfo": null,
       "coverAlt": "Cover art for Tomb Raider: Legend",
@@ -141,19 +93,19 @@
       "marketplace": false,
       "compareTo": null,
       "score": 9.6,
-      "discountRank": 3,
+      "discountRank": 2,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 3,
+        "days": 4,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-18",
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-19",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 3 of 7"
+        "deepest-discount rank 2 of 4"
       ]
     },
     {
@@ -165,8 +117,8 @@
       "was": 9.99,
       "discount": 85,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 375,
-      "priceCheckedAt": "2026-12-18T15:54:18.385Z",
+      "endsInHours": 352,
+      "priceCheckedAt": "2026-12-19T15:07:28.240Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/245450/header.jpg?t=1774276664",
       "drminfo": null,
       "coverAlt": "Cover art for Wizardry 8",
@@ -193,67 +145,73 @@
       "marketplace": false,
       "compareTo": null,
       "score": 9.5,
-      "discountRank": 4,
+      "discountRank": 3,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 3,
+        "days": 4,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/wizardry-8/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-18",
+      "link": "https://saveandplay.com/deals/gog/wizardry-8/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-19",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 4 of 7"
+        "deepest-discount rank 3 of 4"
       ]
     },
     {
-      "id": "gog-system-shock-enhanced-edition",
+      "id": "gog-simcity-4-deluxe-edition",
       "kind": "deal",
-      "title": "System Shock: Enhanced Edition",
+      "title": "SimCity 4 Deluxe Edition",
       "store": "GOG",
-      "price": 1.49,
-      "was": 9.99,
-      "discount": 85,
+      "price": 4.99,
+      "was": 19.99,
+      "discount": 75,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 375,
-      "priceCheckedAt": "2026-12-18T15:54:18.385Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/410710/header.jpg?t=1774275834",
+      "endsInHours": 352,
+      "priceCheckedAt": "2026-12-19T15:07:28.240Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24780/header.jpg?t=1777484586",
       "drminfo": null,
-      "coverAlt": "Cover art for System Shock: Enhanced Edition",
+      "coverAlt": "Cover art for SimCity 4 Deluxe Edition",
       "facts": {
-        "year": 1994,
+        "year": 2003,
         "genres": [
-          "Shooter",
-          "FPP",
-          "Sci-fi"
+          "Simulation",
+          "Building",
+          "Managerial"
         ],
         "tags": [
-          "Sci-fi",
+          "Atmospheric",
+          "Simulation",
           "Classic",
-          "First-Person",
-          "Science",
-          "FPS",
-          "Shooter"
+          "Great Soundtrack",
+          "Management",
+          "Sandbox",
+          "Real-Time",
+          "Isometric",
+          "Building",
+          "Managerial",
+          "City builder"
         ]
       },
       "marketplace": false,
       "compareTo": null,
       "score": 9.5,
-      "discountRank": 5,
+      "discountRank": 4,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 13,
-        "lowest": false,
-        "since": "2026-10-10"
+        "days": 69,
+        "lowest": true,
+        "since": "2026-10-07"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/system-shock-enhanced-edition/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-18",
+      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-19",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 5 of 7"
+        "lowest price we've tracked (69 days of data)",
+        "deepest-discount rank 4 of 4"
       ]
     }
   ],
@@ -261,12 +219,12 @@
   "topical": [],
   "topics": [],
   "left": {
-    "otherStore": 16,
+    "otherStore": 21,
     "hidden": 1,
     "notNiche": 15,
     "noFacts": 0,
-    "taken": 1,
-    "repeat": 1,
+    "taken": 2,
+    "repeat": 3,
     "smallDiscount": 0,
     "ended": 0,
     "endsTooSoon": 0,
@@ -274,27 +232,22 @@
   },
   "sources": {
     "total": 11,
-    "failed": [
-      {
-        "name": "Indie Game Bundles",
-        "why": "HTTP 415"
-      }
-    ]
+    "failed": []
   },
   "posts": {
     "x": {
-      "text": "Tomb Raider: Anniversary: -89% at GOG\n$0.99 (was $8.99)\nPrice checked Dec 18. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=x-retro&utm_medium=social&utm_campaign=deals-2026-12-18\n\n#RetroGaming #GOG\nAd",
-      "length": 141,
+      "text": "Anachronox: -86% at GOG\n$0.99 (was $6.99)\nPrice checked Dec 19. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/anachronox/?utm_source=x-retro&utm_medium=social&utm_campaign=deals-2026-12-19\n\n#RetroGaming #PCGaming\nAd",
+      "length": 132,
       "max": 270,
-      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=x-retro&utm_medium=social&utm_campaign=deals-2026-12-18",
-      "deal": "gog-tomb-raider-anniversary"
+      "link": "https://saveandplay.com/deals/gog/anachronox/?utm_source=x-retro&utm_medium=social&utm_campaign=deals-2026-12-19",
+      "deal": "gog-anachronox"
     },
     "bluesky": {
-      "text": "Tomb Raider: Anniversary: -89% at GOG\n$0.99 (was $8.99)\nPrice checked Dec 18. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-18\n\n#RetroGaming #GameDeals #GOG\nAd",
-      "length": 154,
+      "text": "Anachronox: -86% at GOG\n$0.99 (was $6.99)\nPrice checked Dec 19. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/anachronox/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-19\n\n#RetroGaming #GameDeals #PCGaming\nAd",
+      "length": 145,
       "max": 300,
-      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-18",
-      "deal": "gog-tomb-raider-anniversary"
+      "link": "https://saveandplay.com/deals/gog/anachronox/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-19",
+      "deal": "gog-anachronox"
     }
   }
 }

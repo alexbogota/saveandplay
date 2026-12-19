@@ -1,68 +1,15 @@
 {
   "account": "Cozy and calm games",
-  "generatedAt": "2026-12-18T16:37:44.817Z",
-  "builtBy": "commit dbf54b5, schedule, run #79 attempt 1",
-  "pricesCheckedAt": "2026-12-18T15:54:18.385Z",
+  "generatedAt": "2026-12-19T15:42:02.028Z",
+  "builtBy": "commit 94d26de, schedule, run #80 attempt 1",
+  "pricesCheckedAt": "2026-12-19T15:07:28.240Z",
   "warnings": [],
   "niche": {
     "label": "Cozy",
     "fit": 7,
-    "postable": 5
+    "postable": 4
   },
   "candidates": [
-    {
-      "id": "indiegala-my-time-at-sandrock",
-      "kind": "deal",
-      "title": "My Time at Sandrock",
-      "store": "IndieGala",
-      "price": 9.78,
-      "was": 39.99,
-      "discount": 76,
-      "endsAt": "2027-01-04T23:59:00Z",
-      "endsInHours": 415,
-      "priceCheckedAt": "2026-12-17T16:00:49.211Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084600/header.jpg?t=1796035160",
-      "drminfo": "Steam key",
-      "coverAlt": "Cover art for My Time at Sandrock",
-      "facts": {
-        "year": 2023,
-        "genres": [
-          "Adventure",
-          "Casual",
-          "Indie",
-          "RPG",
-          "Simulation"
-        ],
-        "tags": []
-      },
-      "marketplace": false,
-      "compareTo": null,
-      "score": 10.6,
-      "discountRank": 3,
-      "sites": 1,
-      "mentions": [
-        {
-          "source": "GamerPower (PC)",
-          "domain": "gamerpower.com",
-          "title": "My Time at Sandrock (Epic Games) Giveaway",
-          "link": "https://www.gamerpower.com/my-time-at-sandrock-epic-games-giveaway",
-          "t": 1797523602000,
-          "how": "title"
-        }
-      ],
-      "history": {
-        "days": 8,
-        "lowest": false,
-        "since": "2026-10-05"
-      },
-      "offeredOn": null,
-      "link": "https://saveandplay.com/deals/indiegala/my-time-at-sandrock/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-18",
-      "linkKind": "link to our site",
-      "whyToday": [
-        "1 news site wrote about the game in the last 48 h",
-        "deepest-discount rank 3 of 5"
-      ]
-    },
     {
       "id": "gog-syberia-ii",
       "kind": "deal",
@@ -72,8 +19,8 @@
       "was": 12.99,
       "discount": 80,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 375,
-      "priceCheckedAt": "2026-12-18T15:54:18.385Z",
+      "endsInHours": 352,
+      "priceCheckedAt": "2026-12-19T15:07:28.240Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/46510/header.jpg?t=1743167581",
       "drminfo": null,
       "coverAlt": "Cover art for Syberia II",
@@ -106,20 +53,21 @@
       },
       "marketplace": false,
       "compareTo": null,
-      "score": 9,
+      "score": 10,
       "discountRank": 1,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 13,
-        "lowest": false,
+        "days": 14,
+        "lowest": true,
         "since": "2026-10-08"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/syberia-ii/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-18",
+      "link": "https://saveandplay.com/deals/gog/syberia-ii/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-19",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 1 of 5"
+        "lowest price we've tracked (14 days of data)",
+        "deepest-discount rank 1 of 4"
       ]
     },
     {
@@ -131,8 +79,8 @@
       "was": 14.99,
       "discount": 75,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 375,
-      "priceCheckedAt": "2026-12-18T15:54:18.385Z",
+      "endsInHours": 352,
+      "priceCheckedAt": "2026-12-19T15:07:28.240Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388210/header.jpg?t=1797448265",
       "drminfo": null,
       "coverAlt": "Cover art for Day of the Tentacle Remastered",
@@ -163,19 +111,19 @@
       "marketplace": false,
       "compareTo": null,
       "score": 8.5,
-      "discountRank": 4,
+      "discountRank": 3,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 3,
+        "days": 4,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/day-of-the-tentacle-remastered/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-18",
+      "link": "https://saveandplay.com/deals/gog/day-of-the-tentacle-remastered/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-19",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 4 of 5"
+        "deepest-discount rank 3 of 4"
       ]
     },
     {
@@ -187,7 +135,7 @@
       "was": 44.99,
       "discount": 80,
       "endsAt": "2027-01-04T23:59:00Z",
-      "endsInHours": 415,
+      "endsInHours": 392,
       "priceCheckedAt": "2026-12-17T16:00:49.211Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648350/header.jpg?t=1750957705",
       "drminfo": "Steam key",
@@ -207,15 +155,15 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 8,
+        "days": 9,
         "lowest": false,
         "since": "2026-10-05"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/indiegala/jurassic-world-evolution/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-18",
+      "link": "https://saveandplay.com/deals/indiegala/jurassic-world-evolution/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-19",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 2 of 5"
+        "deepest-discount rank 2 of 4"
       ]
     },
     {
@@ -227,7 +175,7 @@
       "was": 59.99,
       "discount": 75,
       "endsAt": "2027-01-04T23:59:00Z",
-      "endsInHours": 415,
+      "endsInHours": 392,
       "priceCheckedAt": "2026-12-17T16:00:49.211Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1244460/header.jpg?t=1750957701",
       "drminfo": "Steam key",
@@ -243,19 +191,19 @@
       "marketplace": false,
       "compareTo": null,
       "score": 7.5,
-      "discountRank": 5,
+      "discountRank": 4,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 8,
+        "days": 9,
         "lowest": false,
         "since": "2026-10-05"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/indiegala/jurassic-world-evolution-2/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-18",
+      "link": "https://saveandplay.com/deals/indiegala/jurassic-world-evolution-2/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-19",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 5 of 5"
+        "deepest-discount rank 4 of 4"
       ]
     }
   ],
@@ -263,11 +211,11 @@
   "topical": [],
   "topics": [],
   "left": {
-    "otherStore": 6,
+    "otherStore": 11,
     "hidden": 1,
     "notNiche": 27,
     "noFacts": 0,
-    "taken": 0,
+    "taken": 1,
     "repeat": 2,
     "smallDiscount": 0,
     "ended": 0,
@@ -276,27 +224,22 @@
   },
   "sources": {
     "total": 11,
-    "failed": [
-      {
-        "name": "Indie Game Bundles",
-        "why": "HTTP 415"
-      }
-    ]
+    "failed": []
   },
   "posts": {
     "x": {
-      "text": "My Time at Sandrock: -76% at IndieGala\n$9.78 (was $39.99)\nPrice checked Dec 17. Sale ends Jan 4.\n\nhttps://saveandplay.com/deals/indiegala/my-time-at-sandrock/?utm_source=x-cozy&utm_medium=social&utm_campaign=deals-2026-12-18\n\n#PCGaming #MyTimeAtSandrock\nAd",
-      "length": 153,
+      "text": "Syberia II: -80% at GOG\n$2.59 (was $12.99)\nPrice checked Dec 19. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/syberia-ii/?utm_source=x-cozy&utm_medium=social&utm_campaign=deals-2026-12-19\n\n#PCGaming #PointAndClick\nAd",
+      "length": 163,
       "max": 270,
-      "link": "https://saveandplay.com/deals/indiegala/my-time-at-sandrock/?utm_source=x-cozy&utm_medium=social&utm_campaign=deals-2026-12-18",
-      "deal": "indiegala-my-time-at-sandrock"
+      "link": "https://saveandplay.com/deals/gog/syberia-ii/?utm_source=x-cozy&utm_medium=social&utm_campaign=deals-2026-12-19",
+      "deal": "gog-syberia-ii"
     },
     "bluesky": {
-      "text": "My Time at Sandrock: -76% at IndieGala\n$9.78 (was $39.99)\nPrice checked Dec 17. Sale ends Jan 4.\n\nhttps://saveandplay.com/deals/indiegala/my-time-at-sandrock/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-18\n\n#GameDeals #PCGaming #MyTimeAtSandrock\nAd",
-      "length": 166,
+      "text": "Syberia II: -80% at GOG\n$2.59 (was $12.99)\nPrice checked Dec 19. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/syberia-ii/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-19\n\n#GameDeals #PCGaming #PointAndClick #GOG\nAd",
+      "length": 181,
       "max": 300,
-      "link": "https://saveandplay.com/deals/indiegala/my-time-at-sandrock/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-18",
-      "deal": "indiegala-my-time-at-sandrock"
+      "link": "https://saveandplay.com/deals/gog/syberia-ii/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-19",
+      "deal": "gog-syberia-ii"
     }
   }
 }
