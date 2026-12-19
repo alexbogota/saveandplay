@@ -1,8 +1,32 @@
 {
   "_doc": "Written by scripts/free-games.mjs (workflow «Update deals»), never by hand. Giveaways of the official stores only, from GamerPower (attribution with a link on every page that shows them). docs/free-games.md",
-  "checkedAt": "2026-12-18T15:56:51.084Z",
+  "checkedAt": "2026-12-19T15:10:00.815Z",
   "source": "https://www.gamerpower.com",
   "games": [
+    {
+      "id": 3896,
+      "slug": "vampire-party",
+      "title": "Vampire Party",
+      "store": "Steam",
+      "storeUrl": "https://store.steampowered.com/app/5711280/Vampire_Party/",
+      "image": "https://www.gamerpower.com/offers/1b/6b256a77eb1bf.jpg",
+      "endsOn": "2026-12-20",
+      "publishedAt": "2026-12-18T12:18:18.000Z",
+      "gamerpowerUrl": "https://www.gamerpower.com/vampire-party-steam-giveaway",
+      "firstSeenAt": "2026-12-19T15:10:00.815Z"
+    },
+    {
+      "id": 3895,
+      "slug": "plateup",
+      "title": "PlateUp!",
+      "store": "Epic Games Store",
+      "storeUrl": "https://store.epicgames.com/p/plateup-a99631",
+      "image": "https://www.gamerpower.com/offers/1b/6b255922cf6b2.jpg",
+      "endsOn": "2026-12-19",
+      "publishedAt": "2026-12-18T11:04:07.000Z",
+      "gamerpowerUrl": "https://www.gamerpower.com/plateup-epic-games-giveaway",
+      "firstSeenAt": "2026-12-19T15:10:00.815Z"
+    },
     {
       "id": 3894,
       "slug": "circle-empires",
@@ -13,18 +37,6 @@
       "endsOn": "2026-12-21",
       "publishedAt": "2026-12-18T09:14:15.000Z",
       "gamerpowerUrl": "https://www.gamerpower.com/circle-empires-gog-giveaway",
-      "firstSeenAt": "2026-12-18T15:56:51.084Z"
-    },
-    {
-      "id": 3888,
-      "slug": "my-time-at-sandrock",
-      "title": "My Time at Sandrock",
-      "store": "Epic Games Store",
-      "storeUrl": "https://store.epicgames.com/p/my-time-at-sandrock",
-      "image": "https://www.gamerpower.com/offers/1b/6b24080c80934.jpg",
-      "endsOn": "2026-12-18",
-      "publishedAt": "2026-12-17T11:06:42.000Z",
-      "gamerpowerUrl": "https://www.gamerpower.com/my-time-at-sandrock-epic-games-giveaway",
       "firstSeenAt": "2026-12-18T15:56:51.084Z"
     },
     {
@@ -74,6 +86,19 @@
       "publishedAt": "2026-12-09T20:50:37.000Z",
       "gamerpowerUrl": "https://www.gamerpower.com/wondering-heart-epic-games-giveaway",
       "firstSeenAt": "2026-12-16T19:48:52.933Z"
+    },
+    {
+      "id": 3888,
+      "slug": "my-time-at-sandrock",
+      "title": "My Time at Sandrock",
+      "store": "Epic Games Store",
+      "storeUrl": "https://store.epicgames.com/p/my-time-at-sandrock",
+      "image": "https://www.gamerpower.com/offers/1b/6b24080c80934.jpg",
+      "endsOn": "2026-12-18",
+      "publishedAt": "2026-12-17T11:06:42.000Z",
+      "gamerpowerUrl": "https://www.gamerpower.com/my-time-at-sandrock-epic-games-giveaway",
+      "firstSeenAt": "2026-12-18T15:56:51.084Z",
+      "endedAt": "2026-12-19T15:10:00.815Z"
     },
     {
       "id": 3879,

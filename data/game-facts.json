@@ -915,5 +915,61 @@
   "tags": [],
   "mature": true,
   "at": "2026-12-18"
+ },
+ "kinguin-enshrouded": {
+  "source": "steam",
+  "year": 2026,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Indie",
+   "RPG"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-19"
+ },
+ "kinguin-europa-universalis-iv": {
+  "source": "steam",
+  "year": 2013,
+  "genres": [
+   "Simulation",
+   "Strategy"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-19"
+ },
+ "kinguin-planet-zoo": {
+  "source": "steam",
+  "year": 2019,
+  "genres": [
+   "Casual",
+   "Simulation",
+   "Strategy"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-19"
+ },
+ "kinguin-farming-simulator-22": {
+  "source": "steam",
+  "year": 2021,
+  "genres": [
+   "Simulation"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-19"
+ },
+ "kinguin-farming-simulator-19": {
+  "source": "steam",
+  "year": 2018,
+  "genres": [
+   "Simulation"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-19"
  }
 }
