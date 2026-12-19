@@ -1,0 +1,36 @@
+{
+  "account": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-retro-20261219-161547.json",
+  "approvedAt": "2026-12-19T16:52:02.770Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:lif2s56vwdzox3rjzubjdree/app.bsky.feed.post/3n4z6ak6vsk2a",
+      "url": "https://bsky.app/profile/cobaltcandle.bsky.social/post/3n4z6ak6vsk2a",
+      "author": "cobaltcandle.bsky.social",
+      "context": "15. Castlevania Aria of Sorrow (Feb 21) Dawn of Sorrow was the first Castlevania game I played, and while I tried and bounce off the other two GBA Castlevanias back in the day, this one clicked for me and is kind of awesome. Might be better than DoS? Maybe that's a good replay candidate.\nimage, no description",
+      "text": "Aria of Sorrow clicks for a lot of people, and the Tactical Soul system of collecting enemy powers is a big reason why.",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:b7vpz7mpsqoghk4etbhua3l6/app.bsky.feed.post/3n4yobfebd22j",
+      "url": "https://bsky.app/profile/basildaaurachef.lucario.social/post/3n4yobfebd22j",
+      "author": "basildaaurachef.lucario.social",
+      "context": "I remember when I got my gaming PC, friends warned me it may have issues playing triple A modern games due to having somewhat low specs But jokes on them, I don't play any triple A modern games, so it works just fine for Vtubing, Retro gaming and stuff like Cobblemon, Osu! and THUG Pro :3",
+      "text": "Low specs are no problem for classics. GOG sells many older games with compatibility fixes included, and they run fine on modest hardware.",
+      "edited": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:kf4opxveokfokrpp26vc54hz/app.bsky.feed.post/3n4ysf6b5ps2f",
+      "url": "https://bsky.app/profile/jwarksalot.bsky.social/post/3n4ysf6b5ps2f",
+      "author": "jwarksalot.bsky.social",
+      "context": "I can't wait to play my favorite retro video game, Animal Crossing New Leaf :3",
+      "text": "A great pick. Being the town's mayor is what made New Leaf feel so special.",
+      "edited": false
+    }
+  ]
+}
