@@ -4585,6 +4585,54 @@
             "id": "b90ff672af7eb4884a85aeafb42f4404cc2aad34a890bc9e3ba4569eaec95cac",
             "sig": "eb68c04c50d7db39726771da76da3819e6405305e8db8c7450e69ef604152425715b05b3474ee190b22829fa1063718f9ee69a324d4b71568a77e690253bcdf4"
           }
+        },
+        "article": {
+          "status": "done",
+          "kind": "article",
+          "id": "6957311015f5643f812823e1bccd3476a2f70e25c735200e57eee76f2d1e1d29",
+          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
+          "article": "gog-refund-policy-30-days",
+          "postedAt": "2026-12-19T20:01:09.000Z",
+          "accepted": [
+            "wss://relay.damus.io",
+            "wss://nos.lol",
+            "wss://relay.primal.net",
+            "wss://offchain.pub",
+            "wss://nostr.mom"
+          ],
+          "failed": [],
+          "event": {
+            "kind": 1,
+            "created_at": 1797710469,
+            "tags": [
+              [
+                "t",
+                "saveandplay"
+              ],
+              [
+                "t",
+                "saveandplay-article"
+              ],
+              [
+                "t",
+                "pcgaming"
+              ],
+              [
+                "t",
+                "gamedeals"
+              ],
+              [
+                "imeta",
+                "url https://saveandplay.com/og/gog-refund-policy-30-days.png",
+                "m image/png",
+                "alt Diagram comparing two refund clocks: GOG, up to 30 days after purchase, played games included; Steam, within 14 days and under 2 hours of playtime."
+              ]
+            ],
+            "content": "GOG refunds: the 30-day window, and how it differs from Steam's 14 days and 2 hours\n\nGOG says it refunds a game up to 30 days after purchase, even if you played it. Here is what GOG's own post says, what Steam's rule says, and what we could not confirm.\n\n#pcgaming #gamedeals\n\nhttps://saveandplay.com/og/gog-refund-policy-30-days.png\n\nhttps://saveandplay.com/guides/gog-refund-policy-30-days/?utm_source=nostr-prices&utm_medium=social&utm_campaign=gog-refund-policy-30-days",
+            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
+            "id": "6957311015f5643f812823e1bccd3476a2f70e25c735200e57eee76f2d1e1d29",
+            "sig": "0480f866e7ba1c6052f1b14e892cf38af0fd76c7ec68c0972179acae2f4cba58dbe0c8d1cac2035bc6fc949c50a8998984362cffe63bc6d8bbba4d8fc5f835ee"
+          }
         }
       }
     }
@@ -4730,6 +4778,10 @@
       "standard-vs-deluxe-edition-checks": {
         "day": "2026-12-17",
         "id": "f819484c0b2d912b1d4bef189b9a038a14c21918308890bccae98a31706c0752"
+      },
+      "gog-refund-policy-30-days": {
+        "day": "2026-12-19",
+        "id": "6957311015f5643f812823e1bccd3476a2f70e25c735200e57eee76f2d1e1d29"
       }
     }
   },
