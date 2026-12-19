@@ -1,57 +1,58 @@
 # Boost candidates: mastodon-boosts (@saveandplay@mastodon.social)
-Made 2026-12-19T11:58Z. Searched: sales: steamsale | sales: gamedeals | sales: steamwintersale | indie: wishlistwednesday | indie: screenshotsaturday | indie: indiedev.
-Posts below: 12. Dropped in this run: too old 118, already shown 6, shop, news or feed 13, bot account 18, skip word 16, not about games 15, own post 2, other language 13, too many hashtags 4, already boosted 1, a reply, not a post 11, heated topic 2, many links 1, low score 2, console only 1.
+Made 2026-12-19T17:00Z. Searched: sales: gamesale | sales: steamdeals | sales: freegames | indie: indiegamedev | indie: wishlistwednesday | indie: screenshotsaturday.
+Posts below: 12. Dropped in this run: too old 149, a reply, not a post 46, not about games 4, shop, news or feed 6, bot account 8, other language 7, other language (text) 3, too many hashtags 3, skip word 4, heated topic 1, earlier finds: low score 2.
 
 ## Posts to boost (shared as they are, no text of ours)
-1. @spookysquid@mastodon.social (Miguel 🦑 Sternberg) · 14h · likes 1 · replies 2 · boosts 0 · deal · sales
-   https://mastodon.social/@spookysquid/117809441906054926
-   Lots of Spooky Squid discounts right now! Time for a winter sales roundup 🧵! Both our games are 75% off in the Steam Winter Sale! They Bleed Pixels https://store.steampowered.com/app/211260/ Russian Subway Dogs https://store.steampowered.com/app/762610/ #steamsale #gamingdeals #
-   [image: Pixel art picture of the Clawed Girl building a snow squiddy thing. The Kittens from Russian Subway Dogs are frolicking around her.]
-2. @thegloaminghand@mastodon.social (The Gloaming Hand) · 1h · likes 0 · replies 0 · boosts 0 · deal · indie
-   https://mastodon.social/@thegloaminghand/117812559648523340
-   Two days until The Gloaming Hand launches, free on Steam. This morning's card: Sleepwalking Oak, from Gustave Courbet's The Oak of Flagey (1864). Courbet painted the old oak near his home town of Ornans and also named it after Vercingetorix, the Gaulish chief who fought Caesar. W
-   [link card: The Gloaming Hand on Steam]
-3. @trueheading@mastodon.social (True Heading) · 13h · likes 2 · replies 0 · boosts 0 · deal · indie
-   https://mastodon.social/@trueheading/117809750084697174
-   The winter road is out in Every Stone ❄️ Keep the lantern's line to the window clear and the gates stay open. Push a stone into its path, or stand in it yourself, and they close! It plays on iPhone, iPad and Mac, and chapter one is free. https://everystone.app/?ref=mastodon #Puzz
-   [image: A snowy stone path floats on dark water under a crescent moon. A girl in a red coat stands beside a lantern whose yellow beam crosses the path to a small windo…]
-4. @Clickteam@mastodon.gamedev.place (Clickteam) · 15h · likes 1 · replies 0 · boosts 0 · deal · indie
-   https://mastodon.social/@Clickteam@mastodon.gamedev.place/117809330357200293
-   original: https://mastodon.gamedev.place/@Clickteam/117809330273225058
-   FusionCR moves to public beta today! Anyone can play the games, Registration is free to use the editor tools. Subscription gets you access to extra features! #CF25 #MadeWithFusion #Indiedev #Clickteam Free to play, Free to Register: https://fusioncr.com
-   [image, no description]
-5. @paahtimogames@mastodon.paahtimo.games (Paahtimo Games) · 16h · likes 0 · replies 0 · boosts 0 · deal · sales
-   https://mastodon.social/@paahtimogames@mastodon.paahtimo.games/117809013362330629
-   original: https://mastodon.paahtimo.games/@paahtimogames/117809013215045667
-   Mushy Score discount during Steam Winter Sale! https://store.steampowered.com/app/2480740/Mushy_Score/ #steamwintersale
-   [image: Picture of Mushy Score steam page with 30% discount.]
-6. @ouch@lemmy.world · 16h · likes 0 · replies 0 · boosts 1 · deal · sales
-   https://mastodon.social/@ouch@lemmy.world/117808964206535663
-   original: https://lemmy.world/post/55877637
-   [GOG] Circle Empires (FREE / 100% off), until 2026-12-21 12:00 UTC https://lemmy.world/post/55877637
-   [link card: Circle Empires | GOG.com]
-7. @mimolo@mastodon.social · 17h · likes 1 · replies 0 · boosts 0 · deal · indie
+1. @gravlane@mastodon.social (Gravlane) · 3h · likes 1 · replies 0 · boosts 1 · deal · indie
+   https://mastodon.social/@gravlane/117813335466654063
+   Clearing three walls in a single jump on this five-lane road in space. GRAVLANE is a fast, brutal arcade racer with instant restart. It is free on Android with no ads, no in-app purchases, and plays offline. https://play.google.com/store/apps/details?id=com.gravlane.game&referrer
+   [image: The ship caught in an obstacle-clearing jump with ONE LEAP THREE WALLS text. 4:5 social still, 1080×1350.]
+2. @tokikostudio@mastodon.gamedev.place (Tokiko Studio) · 3h · likes 0 · replies 0 · boosts 1 · deal · indie
+   https://mastodon.social/@tokikostudio@mastodon.gamedev.place/117813370592167757
+   original: https://mastodon.gamedev.place/@tokikostudio/117813370418894881
+   Kaixo denoi! Kofoin: Swarm Defense is 30% off in the Steam Winter Sale, and bundled with Eskua on itch.io! Steam: https://store.steampowered.com/app/2418530/ itch.io: https://itch.io/s/235698/winter-sale-2026 Enjoy! #ScreenshotSaturday #SteamWinterSale #IndieDev #Bideojokoak
+   [video: Bees swarm purple ants. Steam / itch.io Winter Sale, Dec 17 - Jan 4: Kofoin -30%.]
+3. @congusbongus@mastodon.gamedev.place (congusbongusgames) · 11h · likes 1 · replies 0 · boosts 2 · deal · indie
+   https://mastodon.social/@congusbongus@mastodon.gamedev.place/117811351474959274
+   original: https://mastodon.gamedev.place/@congusbongus/117811351289568331
+   After many months of behind-the-scenes work here's a first look at Wolfstone 2D! It requires data files from New Colossus which is on a steep sale right now so pick it up if you haven't already, but until then... LoOk OuT! #CDogsSDL #GameDev #OpenSource #ScreenshotSaturday
+   [video: In game footage of Wolfstone 2D, a C-Dogs SDL mod that allows playing Wolfstone 3D levels as a top-down shooter. The player, Elite Hans, an SS soldier walks th…]
+4. @mimolo@mastodon.social · 22h · likes 1 · replies 0 · boosts 0 · deal · indie
    https://mastodon.social/@mimolo/117808922461978490
    The Myth of a Godslayer -50% off on Steam!!! #indiedev #indiegame #gamedev #pcgaming #actionrpg #zeldalike #metroidvania https://store.steampowered.com/app/3817260/The_Myth_of_a_Godslayer/
    [link card: Save 50% on The Myth of a Godslayer on Steam]
-8. @ouch@lemmy.world · 17h · likes 0 · replies 0 · boosts 1 · deal · sales
+5. @ouch@lemmy.world · 22h · likes 0 · replies 0 · boosts 1 · deal · sales
    https://mastodon.social/@ouch@lemmy.world/117808904340029528
    original: https://lemmy.world/post/55876973
    [Steam] HITMAN WOA - The Undying Pack DLC (FREE / 100% off), until 2026-12-19 18:00 UTC https://lemmy.world/post/55876973
    [link card: Save 100% on HITMAN WOA - The Undying Pack on Steam]
-9. @b_render@mastodon.social (B._.render) · 17h · likes 1 · replies 0 · boosts 0 · deal · indie
+6. @b_render@mastodon.social (B._.render) · 22h · likes 1 · replies 0 · boosts 0 · deal · indie
    https://mastodon.social/@b_render/117808898535539888
    200+ Game Ready Props 25-48% off. #lowpoly #blender #indiedev #gamedev #indiegames
    [video, no description]
-10. @myuxen@mastodon.social (Myuxen) · 20h · likes 2 · replies 0 · boosts 0 · deal · indie
-   https://mastodon.social/@myuxen/117808149814739853
-   🎄 Christmas sale: Hexarium is 70% off on Steam! Hexarium is a minimalist traffic strategy game. Lay hex tiles, build roads and bridges, and keep the cars moving while your towns keep growing. Let the traffic stop and it's game over. Lots of levels across a world map, from green 
-   [4 images: Hexarium key art: the hand-lettered Hexarium logo beside a small floating island of hex tiles with a stone watchtower, blue-roofed houses, pine trees and a dir… / Hexarium gameplay: a large green island made of hex tiles seen from above, with sandy roads connecting houses, markets, stone walls, a bridge over a small rive… / Hexarium gameplay: a desert level of sand-coloured hex tiles, with winding dirt roads, a stone bridge, grey rock formations, dark towers and small buildings un… / Hexarium level select: a colourful world map of green and sandy islands in a blue sea, with level stops joined by dotted paths. Islands are labelled Mirage, Pi…]
-11. @nervousmole@mastodon.social (NervousMole) · 20h · likes 3 · replies 0 · boosts 0 · deal · indie
-   https://mastodon.social/@nervousmole/117808144362175535
-   Heavy industry. The forge golem is the slowest thing in the Forge. It also hits the hardest. At least it shows the slam before it lands. Full game, not in the demo. The free demo has the Cellar and the Bone King: https://nervousmole.itch.io/hole-sale #roguelite #indiedev #pixelar
-   [video: Orange forge room. Caption: Heavy industry. A forge golem lumbers up, a ring marks its slam, it hits the shopkeeper, and he fights back.]
-12. @ratstudios@mastodon.social (Rat Studios (I Am Mouse)) · 23h · likes 1 · replies 0 · boosts 0 · deal · indie
-   https://mastodon.social/@ratstudios/117807503941418213
-   Steam Winter Sale is here! 🐭🔎 Hidden Tails got a 20% discount -https://store.steampowered.com/app/4134720?utm_source=mast #FollowFriday #IndieDev #IndieGameDev #IndieGame #IndieGames #gamedev
+7. @somestudiojp@mastodon.gamedev.place (Some Game Studio) · 12h · likes 0 · replies 0 · boosts 1 · deal · indie
+   https://mastodon.social/@somestudiojp@mastodon.gamedev.place/117811266106813857
+   original: https://mastodon.gamedev.place/@somestudiojp/117811265951178374
+   Saturday board check on Aethelgard: Exoplanet Frontier — our sci-fi hex-grid strategy board game you can launch straight in your browser with no download needed. Matches run 20–30 min for 3–4 players: claim territory, trade resources, and outbuild rivals. Play free: https://aethe
+   [image: Gameplay screenshot of Aethelgard: Exoplanet Frontier, a sci-fi hex-grid strategy board game in a dark space UI. A central hexagonal exoplanet map shows number…]
+8. @Kulin_Studio@mastodon.social (Kulin Studio) · 24h · likes 0 · replies 0 · boosts 0 · deal · indie
+   https://mastodon.social/@Kulin_Studio/117808460607660283
+   "On your knees, traveler! You stand before His Majesty Pinchypinch the First, king of this square... and the three next to it!" 👑🦀 Snatch the crown: +60 coins. He swears he'll be back. Kneel: +25 coins, and pick 1 of 2 potions. Fight it: it pinches first (-12% HP), then scuttle
+   [video: Animated clip of The Crowned Crab event in Die Meeple: a cheerful crab wearing a huge cracked golden crown stands on an old chessboard square in a forest. Thre…]
+9. @ChrisHolden@mastodon.social (ChrisHolden) · 42m · likes 3 · replies 0 · boosts 3 · indie
+   https://mastodon.social/@ChrisHolden/117813877908087484
+   Exploration Adventure Castle project potential start area blockout. I'm happy with how heavy and chunky it looks. #gamedev #leveldesign #lowpoly #UnrealEngine #ScreenshotSaturday
+   [2 images, no description]
+10. @MKSchmidt@mastodon.social (MKSchmidt) · 51m · likes 4 · replies 0 · boosts 1 · indie
+   https://mastodon.social/@MKSchmidt/117813842317561317
+   When exploring the Dreamlands, be very careful! You never know if you will run into a kind friend, a dangerous adversary, or the dreaded "Man of Leisure" #CRPG #RETROGAMING #SCREENSHOTSATURDAY
+   [image: Face to face with your nemesis ... the dreaded man of leisure!]
+11. @gcipar@mastodon.social (UFO Hunter PRO) · 1h · likes 1 · replies 0 · boosts 1 · indie
+   https://mastodon.social/@gcipar/117813780065519407
+   #ScreenshotSaturday: same tiny arcade shooter, two ways to fly 🚀🛸 In the browser it's classic keyboard controls (WASD/arrows + Space); on iPhone there are no on-screen buttons—you steer directly with your finger across 9 levels. System emoji keep every saucer, star, and shot re
+   [image: Screenshot of UFO Hunter PRO running in a web browser. A small emoji rocket flies through a starry black sky surrounded by grey flying saucers, yellow stars, a…]
+12. @playfruitland@mastodon.gamedev.place (Fruitland) · 1h · likes 1 · replies 1 · boosts 1 · indie
+   https://mastodon.social/@playfruitland@mastodon.gamedev.place/117813774475378693
+   original: https://mastodon.gamedev.place/@playfruitland/117813774383911785
+   Boss day in Fruitland. Burble the Terrible is a sea serpent made of dragon fruit, and Pip has to face him from a slice of watermelon. Coming to Meta Quest 3 and 3S on January 28. #ScreenshotSaturday #gamedev #VR
    [image, no description]
