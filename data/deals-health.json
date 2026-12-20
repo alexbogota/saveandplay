@@ -1,20 +1,19 @@
 {
-  "ranAt": "2026-12-19T15:07:28.240Z",
-  "deals": 46,
+  "ranAt": "2026-12-20T15:23:56.064Z",
+  "deals": 40,
   "byStore": {
     "GOG": 25,
-    "IndieGala": 10,
-    "Kinguin": 11
+    "Kinguin": 15
   },
   "errors": [
-    "IndieGala: программа IndieGala закончилась с ошибкой (код 1). Причина: Error.captureStackTrace(err);. Последняя строка перед остановкой: Feed page 1 of 8: 500 items so far"
+    "IndieGala: программа IndieGala закончилась с ошибкой (код 1). Причина: Error.captureStackTrace(err);. Последняя строка перед остановкой: Feed page 3 of 8: 1500 items so far"
   ],
   "steam": {
     "checked": 20,
     "noAnswer": 0
   },
   "kinguin": {
-    "generatedAt": "2026-12-19T14:33:41.581Z",
+    "generatedAt": "2026-12-20T14:48:10.448Z",
     "inFile": 40
   }
 }

@@ -971,5 +971,51 @@
   "tags": [],
   "mature": false,
   "at": "2026-12-19"
+ },
+ "kinguin-katana-zero": {
+  "source": "steam",
+  "year": 2019,
+  "genres": [
+   "Action",
+   "Indie"
+  ],
+  "tags": [],
+  "mature": true,
+  "at": "2026-12-20"
+ },
+ "kinguin-total-war-three-kingdoms": {
+  "source": "steam",
+  "year": 2019,
+  "genres": [
+   "Action",
+   "Strategy"
+  ],
+  "tags": [],
+  "mature": true,
+  "at": "2026-12-20"
+ },
+ "kinguin-northgard-definitive-edition": {
+  "source": "steam",
+  "year": 2018,
+  "genres": [
+   "Adventure",
+   "Indie",
+   "Simulation",
+   "Strategy"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-20"
+ },
+ "kinguin-skul-the-hero-slayer": {
+  "source": "steam",
+  "year": 2021,
+  "genres": [
+   "Action",
+   "Indie"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-20"
  }
 }
