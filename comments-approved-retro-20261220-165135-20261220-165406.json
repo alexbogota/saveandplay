@@ -1,0 +1,45 @@
+{
+  "account": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-retro-20261220-165135.json",
+  "approvedAt": "2026-12-20T16:54:06.135Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:qgyhw5kpnvyp22dd6rwy2us5/app.bsky.feed.post/3n53ntw2a6k23",
+      "url": "https://bsky.app/profile/barbatusest.bsky.social/post/3n53ntw2a6k23",
+      "author": "barbatusest.bsky.social",
+      "context": "Random game Saturday: Call it a Valis-like? The comedy action Kendo Rage for SNES, aka Makeruna Makendo. I bought it because of its Ranma-like (to my 90s eyes) anime vibes. I never got that far in it, though. It's coming back! On modern platforms, in a highly non-comprehensive compilation.\n2 images, no description",
+      "text": "Kendo Rage has such a distinct anime look for the SNES era. Nice find for a Random Game Saturday.",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:z2r2qck7n3qyqfd4unekezb3/app.bsky.feed.post/3n532ms2zkk25",
+      "url": "https://bsky.app/profile/ardeninthewild.bsky.social/post/3n532ms2zkk25",
+      "author": "ardeninthewild.bsky.social",
+      "context": "Is this meant in the way that I think Windows 95 was the peak OS, because all the best games were on it? Or was it like built diff? I hear a lot of people say that about old Nintendos and I’m so curious lol ive never had a console! #thingsthatkeepmeupatnight",
+      "text": "A bit of both. Windows 95 made PC gaming much easier to set up, and a lot of classics from that era are still great. GOG sells many of them with compatibility fixes included.",
+      "edited": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:y7xnep3v6ltpfabzncmonxw3/app.bsky.feed.post/3n52qwxf2v22e",
+      "url": "https://bsky.app/profile/sylvanrat.bsky.social/post/3n52qwxf2v22e",
+      "author": "sylvanrat.bsky.social",
+      "context": "My first ever video game that I remember was Missile Command for the Atari 2600, released in 1981 (but played by me in 1988). I think it's funny, imagining what my parents thought seeing a 3 year old having a blast playing a simplification of the realization of the ever-present nuclear threat.",
+      "text": "What a great first game memory, and playing it at three is quite the start. Missile Command is still such a tense little classic.",
+      "edited": false
+    },
+    {
+      "n": 4,
+      "uri": "at://did:plc:jghkmdgkryp6oeh6skcdggco/app.bsky.feed.post/3n525t3z7zg2s",
+      "url": "https://bsky.app/profile/playedbefore.bsky.social/post/3n525t3z7zg2s",
+      "author": "playedbefore.bsky.social",
+      "context": "Which part is your favorite? Hill Top Zone from Sonic the Hedgehog 2 (Sega Genesis, 1992). Music by Masato Nakamura. #sonic #retrogaming #videogamemusic\nvideo, no description",
+      "text": "Hill Top Zone is a classic. Masato Nakamura's soundtrack for Sonic 2 is one of the best of the Genesis era.",
+      "edited": false
+    }
+  ]
+}

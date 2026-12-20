@@ -1,0 +1,18 @@
+{
+  "account": "cozy",
+  "handle": "cozygame.bsky.social",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-cozy-20261220-165135.json",
+  "approvedAt": "2026-12-20T16:54:05.983Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:hvawc7f7vn4rme6zg7yam5hd/app.bsky.feed.post/3n53rdyoi3s2a",
+      "url": "https://bsky.app/profile/andiedeclyn.bsky.social/post/3n53rdyoi3s2a",
+      "author": "andiedeclyn.bsky.social",
+      "context": "got a laptop as a xmas-early birthday gift combo. finally. a laptop that isn't the shitty chromebook i'd been running for the last decade. the first thing i did? (besides the hour long setup that made me wanna cry) downloaded Stardew and half a dozen mods, because i can finally do that now. ^-^",
+      "text": "Congrats on the new laptop, that's a long-awaited upgrade. Stardew is a great first game to test it with, and a good mod list makes every new farm feel different.",
+      "edited": false
+    }
+  ]
+}

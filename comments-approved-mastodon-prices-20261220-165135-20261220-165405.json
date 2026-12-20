@@ -1,0 +1,18 @@
+{
+  "account": "mastodon-prices",
+  "handle": "saveandplay@mastodon.social",
+  "platform": "mastodon",
+  "drafts": "comments-drafts-mastodon-prices-20261220-165135.json",
+  "approvedAt": "2026-12-20T16:54:05.747Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "https://mastodon.social/@renwillis@mstdn.social/117814510789006775",
+      "url": "https://mastodon.social/@renwillis@mstdn.social/117814510789006775",
+      "author": "renwillis@mstdn.social",
+      "context": "What’s your Steam Winter Sale haul? #gaming #videogames #steam #steamdeck\nimage: Grim Dawn BATTLETECH The Alliance Alive HD Remastered Zefyr: A Thief's Melody Winter Burrow",
+      "text": "Nice haul. Grim Dawn is a great pick for action RPG fans, and BATTLETECH is a deep turn-based tactics game.",
+      "edited": false
+    }
+  ]
+}
