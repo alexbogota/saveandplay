@@ -1,56 +1,57 @@
 # Boost candidates: mastodon-boosts (@saveandplay@mastodon.social)
-Made 2026-12-20T12:06Z. Searched: sales: steamsale | sales: gamedeals | sales: steamwintersale | indie: wishlistwednesday | indie: screenshotsaturday | indie: indiedev.
-Posts below: 12. Dropped in this run: already boosted 3, too old 135, already shown 7, shop, news or feed 12, other language (text) 2, bot account 10, skip word 15, own post 3, too many hashtags 6, other language 10, a reply, not a post 9, not about games 18, heated topic 3, bridge or other network 3, many links 2, console only 1.
+Made 2026-12-20T17:18Z. Searched: sales: gamesale | sales: steamdeals | sales: freegames | indie: indiegamedev | indie: wishlistwednesday | indie: screenshotsaturday.
+Posts below: 12. Dropped in this run: too old 134, a reply, not a post 44, shop, news or feed 4, bot account 6, other language 7, not about games 5, other language (text) 2, skip word 6, too many hashtags 4, heated topic 1, bridge or other network 1, earlier finds: low score 2.
 
 ## Posts to boost (shared as they are, no text of ours)
-1. @alienmelon@mastodon.social (Nathalie Lawhead (alienmelon)) · 2h · likes 2 · replies 0 · boosts 5 · deal · sales
-   https://mastodon.social/@alienmelon/117817987627088873
-   😎 i keep forgetting to announce this 📣 both of my poetry games “she danced in the wind like a holographic dream” and “a butterfly” are part of the Steam Winter Sale: https://store.steampowered.com/app/4430780/she_danced_in_the_wind_like_a_holographic_dream_before_the_world_died
-   [image: a screenshot of the game with two positive steam reviews overlaid on the image.]
-2. @TournamentPK@mastodon.social (TournamentPK) · 2h · likes 0 · replies 0 · boosts 0 · deal · sales
-   https://mastodon.social/@TournamentPK/117818176272682227
-   Steam Winter Sale 2026: AAA deals under $20 are live! 🎮❄️ Kingdom Come, Cyberpunk, RDR2 and more top AAA picks are down to under $20. Which are you grabbing first? https://tournamentpk.com/steam-winter-sale-2026-aaa-deals-under-20/ #SteamWinterSale #PCGaming #Gaming
-   [image, no description]
-3. @Antidyne@mastodon.social (Antidyne) · 16h · likes 1 · replies 0 · boosts 0 · deal · sales
-   https://mastodon.social/@Antidyne/117814784367942623
-   Verto is 40% off during the #steamwintersale, check out the demo! https://store.steampowered.com/app/4272230/Verto/ #puzzlegame #pcgames #steamdeck #indiegames #pcgaming
-   [link card: Save 40% on Verto on Steam]
-4. @dionous@mastodon.social (Dionous Games) · 23h · likes 2 · replies 0 · boosts 1 · deal · sales
-   https://mastodon.social/@dionous/117813034716292033
-   ❄️ The Steam Winter Sale is on! All our games are up to 75% off until 4 January, including Murder on Space Station 52, Watch Over Christmas, Not Another Weekend and The Adventures of Tango Rio. Browse them all: https://store.steampowered.com/publisher/dionous/sale/winter_sale?utm
-   [image, no description]
-5. @thegloaminghand@mastodon.social (The Gloaming Hand) · 1h · likes 0 · replies 0 · boosts 0 · deal · indie
-   https://mastodon.social/@thegloaminghand/117818222694159586
-   Tomorrow The Gloaming Hand launches, free on Steam. This morning's card: Duskwood Stag, from Edwin Landseer's The Monarch of the Glen (1851). It was painted for the Palace of Westminster, which never bought it, and went on to become one of the most reproduced images of the Scotti
-   [link card: The Gloaming Hand on Steam]
-6. @dre_erd@mastodon.social (Andrii Zhukovskyi) · 3h · likes 0 · replies 0 · boosts 0 · deal · indie
-   https://mastodon.social/@dre_erd/117817750297784620
-   Tidy Tubes, the second of the four games I'm making for my mum, has been on the App Store since 7 December. A water sort puzzle with no ads and no lives: a solver checks all 600 levels, undo is free, and your own photo can become a level. https://zhukovskyi.space/blog/tidy-tubes-
-   [link card: Tidy Tubes for iPhone: water sort puzzle with no ads and no lives]
-7. @Alrecenk@peoplemaking.games (Alrecenk) · 9h · likes 0 · replies 1 · boosts 2 · deal · sales
-   https://mastodon.social/@Alrecenk@peoplemaking.games/117816533409553197
-   original: https://peoplemaking.games/@Alrecenk/117816533379740165
-   My first Steam game #PortalFoxesTD is 75% off for the #SteamSale . It's a seated VR maze-building tower defense game. It looks and sounds pretty rough, but it plays great, has unique pathing mechanics, a fun story, and there's #noai . #indieGame #WorldFabric https://store.steampo
-   [link card: Save 75% on Portal Foxes TD on Steam]
-8. @badgerpunch@oldbytes.space (Badger Punch Games) · 14h · likes 1 · replies 0 · boosts 5 · deal · indie
+1. @badgerpunch@oldbytes.space (Badger Punch Games) · 19h · likes 1 · replies 0 · boosts 5 · deal · indie
    https://mastodon.social/@badgerpunch@oldbytes.space/117815187589555144
    original: https://oldbytes.space/@badgerpunch/117815187529120318
    Roguecraft DX is our coffee-break turn-based dungeon crawling roguelike with beautiful chunky pixels. 😊 20% Winter Sales discount on Steam! https://thalamus.link/roguecraft Discounts on Itch for retro mahines: https://thalamusdigital.itch.io #steam #pixelart #roguelike #Screensh
    [link card: Save 20% on Roguecraft DX on Steam]
-9. @thegloaminghand@mastodon.social (The Gloaming Hand) · 17h · likes 1 · replies 0 · boosts 0 · deal · indie
+2. @thegloaminghand@mastodon.social (The Gloaming Hand) · 23h · likes 1 · replies 0 · boosts 0 · deal · indie
    https://mastodon.social/@thegloaminghand/117814447842107459
    Two days until The Gloaming Hand is out, free on Steam, and we're curious: which faction will you try first, Lanternkeep, the Moth Court or the Dawnchorus? Tell us below and we'll share the results on launch day. 👇 Free Playtest on Steam now, and wishlist to get told when it lau
    [link card: The Gloaming Hand on Steam]
-10. @nervousmole@mastodon.social (NervousMole) · 20h · likes 1 · replies 1 · boosts 0 · deal · indie
-   https://mastodon.social/@nervousmole/117813805960666849
-   Works remotely, arrives anyway. Wraiths in the Deep fade out when you keep your distance and reappear beside you. A flickering mark shows where. Full game, not in the demo. The free demo has the Cellar and the Bone King: https://nervousmole.itch.io/hole-sale #roguelite #indiedev 
-   [video: Dark blue cave. Caption: Works remotely, arrives anyway. A wraith across the room fades out and reappears beside the shopkeeper, who fights it off.]
-11. @tokikostudio@mastodon.gamedev.place (Tokiko Studio) · 22h · likes 0 · replies 0 · boosts 1 · deal · sales
-   https://mastodon.social/@tokikostudio@mastodon.gamedev.place/117813370592167757
-   original: https://mastodon.gamedev.place/@tokikostudio/117813370418894881
-   Kaixo denoi! Kofoin: Swarm Defense is 30% off in the Steam Winter Sale, and bundled with Eskua on itch.io! Steam: https://store.steampowered.com/app/2418530/ itch.io: https://itch.io/s/235698/winter-sale-2026 Enjoy! #ScreenshotSaturday #SteamWinterSale #IndieDev #Bideojokoak
-   [video: Bees swarm purple ants. Steam / itch.io Winter Sale, Dec 17 - Jan 4: Kofoin -30%.]
-12. @gravlane@mastodon.social (Gravlane) · 22h · likes 1 · replies 0 · boosts 1 · deal · indie
-   https://mastodon.social/@gravlane/117813335466654063
-   Clearing three walls in a single jump on this five-lane road in space. GRAVLANE is a fast, brutal arcade racer with instant restart. It is free on Android with no ads, no in-app purchases, and plays offline. https://play.google.com/store/apps/details?id=com.gravlane.game&referrer
-   [image: The ship caught in an obstacle-clearing jump with ONE LEAP THREE WALLS text. 4:5 social still, 1080×1350.]
+3. @hextradersgame@mastodon.social (Hex Traders) · 12h · likes 0 · replies 0 · boosts 0 · deal · indie
+   https://mastodon.social/@hextradersgame/117816996004994723
+   dice leave the hand and every hex holds its breath. then my number shows up and the wait pays off. tempting fate is free, and it all plays out on https://hextraders.com/md #BoardGame #ScreenshotSaturday #IndieGame #Gaming
+   [video: A game of Hex Traders on a small hex island in a web browser: the dice roll, then a seven is rolled, then a new outpost goes up. It ends on a card that says fr…]
+4. @NEXARDA@mastodon.social (NEXARDA™ - Game more, for less) · 33m · likes 0 · replies 0 · boosts 0 · sales
+   https://mastodon.social/@NEXARDA/117819647468430254
+   🎁 GAME FREEBIE 🎁 There's a free game currently available! Claim it now before you miss your chance. Follow for more freebie alerts. ➔ Link: https://nexarda.co/go/448 #GameFreebies #FreeGames #GameDeals
+   [image, no description]
+5. @NEXARDA@mastodon.social (NEXARDA™ - Game more, for less) · 36m · likes 0 · replies 0 · boosts 0 · sales
+   https://mastodon.social/@NEXARDA/117819635132528850
+   🎁 GAME FREEBIE 🎁 There's a free game currently available! Claim it now before you miss your chance. Follow for more freebie alerts. ➔ Link: https://nexarda.co/go/447 #GameFreebies #FreeGames #GameDeals
+   [image, no description]
+6. @nklbdev@mastodon.gamedev.place (nklbdev) · 2h · likes 2 · replies 0 · boosts 1 · indie
+   https://mastodon.social/@nklbdev@mastodon.gamedev.place/117819375207638029
+   original: https://mastodon.gamedev.place/@nklbdev/117819375049339031
+   Hands have finally arrived in the game! Sometimes they look really funny 🤣. But there's a lot of work behind them, and no less still ahead. #GameDev #IndieDev #Godot #GodotEngine #FPS #Retro #Blockbench #ScreenshotSaturday
+   [4 images: First-person view in a dim warehouse. A hand holds a combat knife low in the corner of the screen, ready to strike / The same scene mid-attack. The arm is stretched out stiffly, palm turned toward the camera, and the knife dangles between the fingers like a business card bein…]
+7. @holdtheministry@mastodon.social (Hold the Ministry) · 2h · likes 1 · replies 0 · boosts 0 · indie
+   https://mastodon.social/@holdtheministry/117819232850319982
+   5000 clones are marching on the Ministry. You have one job. Hold the Ministry: 5000 clones, one ministry. Tower defense, out January 14 on Steam. Wishlist: https://store.steampowered.com/app/5876850 #towerdefense #indiegame #gamedev #godot #screenshotsaturday
+   [video, no description]
+8. @studiopond@mastodon.gamedev.place (Studio Pond) · 5h · likes 1 · replies 0 · boosts 0 · indie
+   https://mastodon.social/@studiopond@mastodon.gamedev.place/117818528065330869
+   original: https://mastodon.gamedev.place/@studiopond/117818527887908545
+   Shadowbro's got a fix for those stuck on Spiderbro 2 puzzles. https://store.steampowered.com/app/2813290/Spiderbro_2/ #indiedev #indiegamedev #adventuregame #puzzlegame #pixelart #freegame #screenshotsunday
+   [video, no description]
+9. @spintal@mastodon.social (Spintal) · 5h · likes 0 · replies 0 · boosts 0 · indie
+   https://mastodon.social/@spintal/117818532324160582
+   Pick a color. Round 2 🎨 Yellow won round 1. Every wall hit = -1 HP and +1 atom. Can anyone stop Yellow? Comment your pick before it ends 👇 Follow so you don't miss the final round 🏆 Spintal is an incremental physics game: atoms collide, every hit pays. Free demo + wishlist on 
+   [video: Gameplay clip from Spintal, an incremental physics game about colliding atoms. Pick a color. Round 2 🎨]
+10. @noligogames@mastodon.gamedev.place (Noligo Games) · 5h · likes 0 · replies 0 · boosts 0 · indie
+   https://mastodon.social/@noligogames@mastodon.gamedev.place/117818510506769150
+   original: https://mastodon.gamedev.place/@noligogames/117818510385973779
+   Month Room is now out on iPhone. It's a focus timer with a pixel cat in a tiny room. Focus, and your room grows over the month. Here the cat walks over to the lamp, sniffs it, then settles in. https://apps.apple.com/app/id6841429635?utm_source=mastodon&utm_medium=social&utm_campa
+   [video: Screen recording of Month Room on iPhone: a pixel cat in a small cozy room walks over to a newly placed lamp, sniffs it, then settles down. Ends with the Month…]
+11. @moirazenovis@mastodon.social (Moira) · 6h · likes 0 · replies 1 · boosts 0 · indie
+   https://mastodon.social/@moirazenovis/117818406887881773
+   29 stylized fish, one rig, the same 12 clips: idle, swim, nibble, bite, hooked, leap, flop, held and more. One state machine drives the whole lake. HOOKSET has six rarity tiers, four mutation looks per fish and 145 icons, as GLB, FBX and .blend. #gamedev #indiedev #godotengine
+   [image: 29 stylized low-poly fish in six rows labelled Common, Uncommon, Rare, Epic, Legendary and Mythic, from Bluegill and Yellow Perch up to Swordfish, a reef shark…]
+12. @moirazenovis@mastodon.social (Moira) · 6h · likes 1 · replies 1 · boosts 0 · indie
+   https://mastodon.social/@moirazenovis/117818300105188304
+   Walking back toward the cab. Every bay is a 4 m module, so the car is as long as your loop needs it to be. Quiet night on the 23:58. #ScreenshotSaturday #psx #lowpoly #gamedev #indiedev
+   [image: PS1-style train interior seen from the other end: rows of seats, hand straps and fluorescent lights leading to the cab door.]
