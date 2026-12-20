@@ -1,0 +1,39 @@
+{
+  "account": "prices",
+  "handle": "saveandplay.com",
+  "platform": "bluesky",
+  "stamp": "20261220-165135",
+  "madeAt": "2026-12-20T16:52:46.138Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:kd333ymiifn4nkckxcrh6dmi/app.bsky.feed.post/3n52tuddh222c",
+      "url": "https://bsky.app/profile/probablyday.bsky.social/post/3n52tuddh222c",
+      "author": "probablyday.bsky.social",
+      "context": "I'm sick and there's a Steam Sale Who wants semi-obscure indie recs from the last decade?\nimage: 1 like = 1 indie game that deserves more attention Picture is a manic Daffy Duck",
+      "text": "Feel better soon. For a sick day, Unpacking is a gentle one with no fail state: you just settle into each new home one box at a time.",
+      "group": "waitForSale",
+      "heated": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:airyg6rpamdhuzup5atwpvgt/app.bsky.feed.post/3n52sv6mcj22v",
+      "url": "https://bsky.app/profile/trafallove.bsky.social/post/3n52sv6mcj22v",
+      "author": "trafallove.bsky.social",
+      "context": "Persona 5 is on sale on steam. Should I finally...",
+      "text": "Worth checking which version is on sale: Persona 5 Royal is the expanded edition of the original, with extra story content. It's a long game, so a deep discount makes it an easier yes.",
+      "group": "waitForSale",
+      "heated": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:4httl7ovbge6qkwhk7cjk244/app.bsky.feed.post/3n527ypbif223",
+      "url": "https://bsky.app/profile/tablepersonified.bsky.social/post/3n527ypbif223",
+      "author": "tablepersonified.bsky.social",
+      "context": "to any Final Fantasy XIII fans... is it worth getting the port on steam?? it's on sale rn and I wanna add another femc game to my collection--however I also have a ps3 so would it be more worth it to hunt down the og game? #FinalFantasyXIII\nlink card: Lightning Farron: Final Fantasy XIII Louis Vuitton",
+      "text": "The Steam version is the easier way to get it, and the sale price helps. Read the most recent reviews to see how it runs today, since PC ports can change with patches.",
+      "group": "waitForSale",
+      "heated": false
+    }
+  ]
+}

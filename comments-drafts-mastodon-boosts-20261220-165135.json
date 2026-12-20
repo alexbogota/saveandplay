@@ -1,0 +1,20 @@
+{
+  "account": "mastodon-boosts",
+  "handle": "saveandplay@mastodon.social",
+  "platform": "mastodon",
+  "kind": "boost",
+  "stamp": "20261220-165135",
+  "madeAt": "2026-12-20T16:52:46.508Z",
+  "items": [
+    {
+      "n": 1,
+      "kind": "boost",
+      "uri": "https://mastodon.social/@Antidyne/117814784367942623",
+      "url": "https://mastodon.social/@Antidyne/117814784367942623",
+      "author": "Antidyne@mastodon.social",
+      "context": "Verto is 40% off during the #steamwintersale, check out the demo! https://store.steampowered.com/app/4272230/Verto/ #puzzlegame #pcgames #steamdeck #indiegames #pcgaming\nlink card: Save 40% on Verto on Steam",
+      "group": "sales",
+      "deal": true
+    }
+  ]
+}
