@@ -1,157 +1,152 @@
 # Comment candidates: retro-wide (@retrogamedeals.bsky.social)
-Made 2026-12-20T17:19Z. Searched: childhood: childhood favorite game | childhood: games from my childhood | childhood: first video game | childhood: played this as a kid game | childhood: first pc game | classicPC: old pc games | classicPC: dos games | classicPC: classic pc games | classicPC: old pc game | classicPC: retro pc gaming | holdUp: old games hold up | holdUp: aged well game | holdUp: still worth playing old game | gogOld: good old games | gogOld: gog old games | gogOld: old games modern pc | nostalgia: nostalgia video game | nostalgia: nostalgic game | nostalgia: favorite retro game | askRetro: retro games recommend | askRetro: best retro games | askRetro: best old games | askRetro: old game recommend | askRetro: retro game recommendations | retroBuying: gog classic | retroBuying: old game on sale | retroBuying: classic game sale | retroBuying: retro game steam | retroBuying: old pc game worth buying | retroPlaying: replaying old game | retroPlaying: replaying classic game | retroPlaying: playing old game | retroPlaying: childhood game pc | retroPlaying: old game nostalgia pc | retroAsk: best dos games | retroAsk: best old pc games | retroAsk: old game recommend pc | retroAsk: games like diablo | retroAsk: games like age of empires | retroTalk: old school pc | retroTalk: 90s pc games | retroTalk: 2000s pc games | retroTalk: pc gaming memories | retroTalk: first pc game | retroFeed: feed.
-Posts below: 40 + 2 heated. Dropped in this run: not about games 108, too many hashtags 11, skip word 87, promo (link and hashtags) 3, bot, shop or studio 27, replies are limited 10, low score 3, already shown 8, adult or graphic label 4, other language (text) 12, empty 3, too short 4, other language 20, not a question 28.
+Made 2026-12-20T21:34Z. Searched: childhood: childhood game | childhood: game from my childhood | childhood: childhood favorite game | childhood: games from my childhood | childhood: first video game | classicPC: dos game | classicPC: classic pc game | classicPC: old pc games | classicPC: dos games | classicPC: classic pc games | holdUp: old games hold up | holdUp: aged well game | holdUp: still worth playing old game | gogOld: good old games | gogOld: gog old games | gogOld: old games modern pc | nostalgia: nostalgia video game | nostalgia: nostalgic game | nostalgia: favorite retro game | askRetro: old games recommend | askRetro: retro games recommend | askRetro: best retro games | askRetro: best old games | askRetro: old game recommend | retroBuying: gog classic | retroBuying: old game on sale | retroBuying: classic game sale | retroBuying: retro game steam | retroBuying: old pc game worth buying | retroPlaying: replaying old game | retroPlaying: replaying classic game | retroPlaying: playing old game | retroPlaying: childhood game pc | retroPlaying: old game nostalgia pc | retroAsk: best dos games | retroAsk: best old pc games | retroAsk: old game recommend pc | retroAsk: games like diablo | retroAsk: games like age of empires | retroTalk: old school pc | retroTalk: 90s pc games | retroTalk: 2000s pc games | retroTalk: pc gaming memories | retroTalk: first pc game | retroFeed: feed.
+Posts below: 40 + 2 heated. Dropped in this run: skip word 101, not about games 137, too many hashtags 8, adult or graphic label 4, too short 5, promo (link and hashtags) 2, bot, shop or studio 18, replies are limited 7, low score 3, already shown 6, already answered 3, other language (text) 9, empty 3, other language 26, not a question 29.
 
 ## Posts
-1. @heartofaliongames.bsky.social (Heart of a Lion Games) · 1h · likes 0 · replies 0 · question · childhood
+1. @exiaross.bsky.social (Exia Ross) · 15m · likes 1 · replies 0 · question · childhood
+   https://bsky.app/profile/exiaross.bsky.social/post/3n54x7s67hk2o
+   - that's bc I love the deep dives into video games/forgotten franchises from my childhood or deep dives into specific cultural moments. Basically minor anthropological studies into niche cultures. That take could be used to argue against music, opera, even movies. So maybe bait? 
+2. @coldwolf615.bsky.social (Cold Wolf 🎄🎁🌨️🏳️‍⚧️) · 2h · likes 1 · replies 0 · question · childhood
+   https://bsky.app/profile/coldwolf615.bsky.social/post/3n54rspah7c2c
+   I remember playing Dragon Age Origins for the first time and thinking “my god… video game graphics CANT GET better! How COULD they??”
+3. @darkhawkeye39.bsky.social (Darkhawkeye) · 3h · likes 0 · replies 0 · question · nostalgia
+   https://bsky.app/profile/darkhawkeye39.bsky.social/post/3n54oyr2oek2d
+   Yoshi's Island is still one of my favorite retro games of all time. First game I ever 100%, although that was the GBA version.
+4. @discolexia.bsky.social (Petra Zegnal) · 3h · likes 3 · replies 0 · question · childhood
+   https://bsky.app/profile/discolexia.bsky.social/post/3n54nnzpt3s2q
+   We got the winners of first BLEND JAM!!! Please go play these games, some are incredibly creative and fun!! I am extremely happy I hosted a very successful game jam on my own and I am looking forward to host next one! Video games are awesome! 🥰 Play them here 🔽🔽 itch.io/jam/bl
+   [image: list of winners of first Blend Jam]
+5. @gamerbait.bsky.social (GamerBait) · 3h · likes 3 · replies 0 · question · retroFeed
+   https://bsky.app/profile/gamerbait.bsky.social/post/3n54mloe3tb2k
+   Imagine renting Street Fighter 2010 in 1990 expecting Ryu and Ken punching each other, and getting a cyborg cop leaping through alien worlds instead. Capcom's NES oddity was a tough, fast platformer that got buried by its own title. Did it fool you too? #RetroGaming
+   [3 images, no description]
+6. @playedbefore.bsky.social (Played Before) · 4h · likes 5 · replies 0 · question · retroFeed
+   https://bsky.app/profile/playedbefore.bsky.social/post/3n54leunk2i2f
+   Which part is your favorite? All Clear from Sonic the Hedgehog 2 (Sega Genesis, 1992). Music by Masato Nakamura. #sonic #retrogaming #videogamemusic
+   [video, no description]
+7. @nineinchsandwich.bsky.social (NineInchSandwich) · 38m · likes 0 · replies 0 · question · retroFeed
+   https://bsky.app/profile/nineinchsandwich.bsky.social/post/3n54vw5myge24
+   Super Mario RPG (46% off, now $32.28) **Sale Price: $32.28** *(was $59.99 — 46% off)* The gorgeous remake of the SNES classic, full of charm, great music, and Mario's weirdest party. A short, friendly RPG that's easy to recommend… Deal link: https://www.amazon.com/dp/B0C8VMWBWB?t
+   [image: Super Mario RPG (46% off, now $32.28)]
+8. @thirdmonti.bsky.social · 2h · likes 1 · replies 0 · childhood
+   https://bsky.app/profile/thirdmonti.bsky.social/post/3n54sqww5kc2b
+   No reason not to I too have been playing older games Got Empire Earth on Steam during the sale Been replaying one of my favourite RTS’ from childhood No cut scenes, just you trying to annihilate the computer and vice versa
+9. @kuribohking.bsky.social (Juniper | semi-hiatus) · 2h · likes 3 · replies 1 · askRetro
+   https://bsky.app/profile/kuribohking.bsky.social/post/3n54sdfomqc27
+   If you're into retro video games essayists I also recommend Dungeon Chill and Majuular!
+10. @heartofaliongames.bsky.social (Heart of a Lion Games) · 6h · likes 0 · replies 0 · question · retroTalk
    https://bsky.app/profile/heartofaliongames.bsky.social/post/3hrqgu44u3r5s
    Five days to Christmas. Which game are you saving for the day everyone is finally in one room? Board, card, console or PC, they all count. https://heartofalion.games/?utm_source=bluesky&utm_medium=social&utm_campaign=heart-of-a-lion-games&utm_content=3701
    [link card: Heart of a Lion Games]
-2. @alvaromartincrespo.bsky.social (Álvaro Martín Crespo) · 2h · likes 2 · replies 0 · question · retroFeed
-   https://bsky.app/profile/alvaromartincrespo.bsky.social/post/3n54dgugnff23
-   NES defined gaming with its 8‑bit charm, but SNES’s color palette and Mega Drive’s speed showed the real evolution. If you could only keep one for a modern collector, which would survive? #Arcade #retrogaming
-3. @marshmallowdonkey.bsky.social (Donkey) · 2h · likes 1 · replies 0 · childhood
+11. @marshmallowdonkey.bsky.social (Donkey) · 6h · likes 1 · replies 0 · childhood
    https://bsky.app/profile/marshmallowdonkey.bsky.social/post/3n54dzyiwz22o
    That was one of my childhood favorites, I understand not being able to enjoy it if you didn't grow up with the original. The game's formula is from when video games were still kind of new.
-4. @jcdenden.bsky.social (JC Denden) · 2h · likes 9 · replies 1 · classicPC
+12. @alvaromartincrespo.bsky.social (Álvaro Martín Crespo) · 6h · likes 2 · replies 0 · question · retroFeed
+   https://bsky.app/profile/alvaromartincrespo.bsky.social/post/3n54dgugnff23
+   NES defined gaming with its 8‑bit charm, but SNES’s color palette and Mega Drive’s speed showed the real evolution. If you could only keep one for a modern collector, which would survive? #Arcade #retrogaming
+13. @moviemeister76.bsky.social · 13h · likes 2 · replies 1 · question · childhood
+   https://bsky.app/profile/moviemeister76.bsky.social/post/3n53npddrjk2a
+   Her performance changed my life. I was in my early thirties when the first game came out, and it was shocking to be able to play a fully voice-acted adult woman character who sounded like a grown woman. And for it to be that good? It changed what I expected from video games going
+14. @starsickle.bsky.social (Starsickle) · 20h · likes 0 · replies 0 · question · retroBuying
+   https://bsky.app/profile/starsickle.bsky.social/post/3n52wgy4jtc2d
+   Finally playing the remake of Shadow Warrior - Really enjoying it and I deeply appreciate the things I'm finding in it. Can the GOG Classic version let me fix the controls?
+15. @phk982bluskiis.bsky.social (Rareware Rcade Rchive) · 28h · likes 1 · replies 1 · question · retroFeed
+   https://bsky.app/profile/phk982bluskiis.bsky.social/post/3n522nvj5vs2n
+   @trashprofessor.bsky.social Supposing if Interplay kept that old direction with the game around the time? If they went with the idea to make the game look and feel more classic Sega Genesis EWJ instead of ditched the cartoon plot when its going to tie-in with the show, could help
+16. @kennylauderdale.bsky.social (Kenny Lauderdale) · 28h · likes 110 · replies 7 · question · classicPC
+   https://bsky.app/profile/kennylauderdale.bsky.social/post/3n4zyjtovzc2d
+   I don't care if you cover things other people covered. This whole "I have to be the only person who's played the PC-98 Golf Sim" mentality in the retro gaming space is killing people's output. Do you have any idea how many people there are on the planet? It's a lot. There's gonna
+17. @fn76.bsky.social (\\*★ FN76 ★*//) · 2h · likes 3 · replies 0 · question · retroFeed
+   https://bsky.app/profile/fn76.bsky.social/post/3n54qvciqts23
+   i need an nes controller to usb adapter badly
+18. @oldgamemags.bsky.social (Old Game Mags) · 3h · likes 4 · replies 0 · question · retroFeed
+   https://bsky.app/profile/oldgamemags.bsky.social/post/3n54o42if3s2j
+   Nintendo Magazine System AU #7, Oct '93 - Massive hate for 'Wayne's World' on the SNES. 17? Wow. Not Party Time, Not Excellent.
+   [3 images: Nintendo Magazine System AU #7, Oct '93 - Massive hate for 'Wayne's World' on the SNES. 17? Wow. Not Party Time, Not Excellent. / Nintendo Magazine System AU #7, Oct '93 - Massive hate for 'Wayne's World' on the SNES. 17? Wow. Not Party Time, Not Excellent. / Nintendo Magazine System AU #7, Oct '93 - Massive hate for 'Wayne's World' on the SNES. 17? Wow. Not Party Time, Not Excellent.]
+19. @rubyrockatansky.bsky.social (𓆩🩸Ruby M.M. Rockatansky🩸​𓆪) · 3h · likes 1 · replies 1 · retroBuying
+   https://bsky.app/profile/rubyrockatansky.bsky.social/post/3n54ndhlvs22p
+   this game is so fucking fun you guys one of those where you just know someone had a spark of inspiration one day, ran with it, and created something amazing. it's got a solid death crust OST, perfectly retro graphics, and the workshop has some fun mods too store.steampowered.com/
+   [link card: Save 60% on Motordoom on Steam]
+20. @jasonyume.bsky.social (🙂) · 3h · likes 0 · replies 1 · childhood
+   https://bsky.app/profile/jasonyume.bsky.social/post/3n54mvtlm5s2e
+   whenever i go on facebook marketplace i see people selling their childhood video game collections and im always like omg u were playing straight up ass
+21. @alissa914.bsky.social ( Ms. Trannÿ of Tÿranny 🏳️‍⚧️ (her/she/N) · 4h · likes 0 · replies 1 · classicPC
+   https://bsky.app/profile/alissa914.bsky.social/post/3n54jprnrpc2b
+   Still one of the best DOS games I used to love playing was Turbo-opoly. It's basically Monopoly except you get prompted when you land on a property to buy it or not... then you can pause it to add houses, etc.
+22. @jcdenden.bsky.social (JC Denden) · 6h · likes 9 · replies 1 · classicPC
    https://bsky.app/profile/jcdenden.bsky.social/post/3n54dcws33k22
    No retro gaming PC is complete without that which really whips the llama's ass, for when you just wanna listen to some music. #MusicSky #Winamp
    [image: Winamp player on my old Windows PC.]
-5. @nightdragonmedia.bsky.social (Night Dragon 🐉☯️) · 4h · likes 2 · replies 1 · askRetro
+23. @charredasperity.bsky.social (Charredasperity (Commissions Open)) · 6h · likes 1 · replies 0 · classicPC
+   https://bsky.app/profile/charredasperity.bsky.social/post/3n54ciu7iqc2o
+   "Dick's Last Resort" sounds like the name of a terrible DOS game
+24. @nightdragonmedia.bsky.social (Night Dragon 🐉☯️) · 8h · likes 2 · replies 1 · askRetro
    https://bsky.app/profile/nightdragonmedia.bsky.social/post/3n544dtudg22w
    Thank you to everyone that tuned in to watch me stream Klonoa : Door to Phantomile, got through the game in one playthrough and enjoyed the little trip along the way. This obscure little platformer holds memories for me and i recommend that new & old gamers alike should play it a
    [image, no description]
-6. @moviemeister76.bsky.social · 8h · likes 2 · replies 1 · question · childhood
-   https://bsky.app/profile/moviemeister76.bsky.social/post/3n53npddrjk2a
-   Her performance changed my life. I was in my early thirties when the first game came out, and it was shocking to be able to play a fully voice-acted adult woman character who sounded like a grown woman. And for it to be that good? It changed what I expected from video games going
-7. @starsickle.bsky.social (Starsickle) · 15h · likes 0 · replies 0 · question · retroBuying
-   https://bsky.app/profile/starsickle.bsky.social/post/3n52wgy4jtc2d
-   Finally playing the remake of Shadow Warrior - Really enjoying it and I deeply appreciate the things I'm finding in it. Can the GOG Classic version let me fix the controls?
-8. @phk982bluskiis.bsky.social (Rareware Rcade Rchive) · 24h · likes 1 · replies 1 · question · retroFeed
-   https://bsky.app/profile/phk982bluskiis.bsky.social/post/3n522nvj5vs2n
-   @trashprofessor.bsky.social Supposing if Interplay kept that old direction with the game around the time? If they went with the idea to make the game look and feel more classic Sega Genesis EWJ instead of ditched the cartoon plot when its going to tie-in with the show, could help
-9. @kennylauderdale.bsky.social (Kenny Lauderdale) · 24h · likes 110 · replies 7 · question · classicPC
-   https://bsky.app/profile/kennylauderdale.bsky.social/post/3n4zyjtovzc2d
-   I don't care if you cover things other people covered. This whole "I have to be the only person who's played the PC-98 Golf Sim" mentality in the retro gaming space is killing people's output. Do you have any idea how many people there are on the planet? It's a lot. There's gonna
-10. @mrscion.com (MR. Scion) · 27h · likes 1 · replies 0 · question · retroFeed
-   https://bsky.app/profile/mrscion.com/post/3n4zpfiip3c24
-   Recomp comparison: The Legend of Zelda: Ocarina of Time 3D on PC: which recomp or port is best? I compare the 2 PC versions of The Legend of Zelda: Ocarina of Time 3D (Nintendo 3DS) on graphics, player reports, completeness and upkeep. My pick: TriAevum.
-   [link card: The Legend of Zelda: Ocarina of Time 3D on PC: which recomp or port is best?]
-11. @nerdthusiast.bsky.social (Nerdthusiast) · 27h · likes 3 · replies 2 · question · retroFeed
-   https://bsky.app/profile/nerdthusiast.bsky.social/post/3n4zpbabdbc26
-   👊🔥 What are the BEST 16-Bit Beat 'Em Ups EVER?! We're revisiting the legendary brawlers that defined a generation! Which classic 16-bit beat 'em up takes the crown? 👑🎮 (LINKS 📺/🎧 IN REPLIES)👇 #RetroGaming #BeatEmUps #SNES #SegaGenesis
-   [image, no description]
-12. @sefhighwind.bsky.social (Sef Highwind ΘΔ) · 28h · likes 5 · replies 6 · question · nostalgia
-   https://bsky.app/profile/sefhighwind.bsky.social/post/3n4zl3uzqus2f
-   Listening to the Tiny Toons: Buster's Hidden Treasure OST, and it has me wondering. For all of my retro gamers out there, what was your favorite licensed video game? For me it is Buster's Hidden Treasure on the Genesis!
-13. @alissa914.bsky.social ( Ms. Trannÿ of Tÿranny 🏳️‍⚧️ (her/she/N) · 2m · likes 0 · replies 1 · classicPC
-   https://bsky.app/profile/alissa914.bsky.social/post/3n54jprnrpc2b
-   Still one of the best DOS games I used to love playing was Turbo-opoly. It's basically Monopoly except you get prompted when you land on a property to buy it or not... then you can pause it to add houses, etc.
-14. @leblooky.bsky.social (Frankie Blooky 🏳️‍🌈) · 2h · likes 5 · replies 1 · question · retroFeed
-   https://bsky.app/profile/leblooky.bsky.social/post/3n54couebi22f
-   Are there any SNES modding experts on Bluesky who can help me with my project?
-   [quotes @leblooky.bsky.social: [MSU-CD (Project)] Well, here I am in an extremely risky project (because I don't know how to code or explore in the console circuit) but t…]
-15. @mspottingshed.bsky.social (MsPottingShed) · 5h · likes 0 · replies 0 · classicPC
-   https://bsky.app/profile/mspottingshed.bsky.social/post/3n53xsivrc22v
-   This is fun! 😁 When I used to play PC games years ago I'd use MS-DOS cheat codes so I could get unlimited health vials, plus make myself indestructible with "God mode" for the big fight with the Boss monster at the end. Not much of a challenge but I just liked being in the visua
-16. @techyben.bsky.social (Techy Ben) · 6h · likes 1 · replies 0 · classicPC
+25. @techyben.bsky.social (Techy Ben) · 10h · likes 1 · replies 0 · classicPC
    https://bsky.app/profile/techyben.bsky.social/post/3n53vobgzz22c
    You can actually vibe the entire milkyway on like 200mb (Space Engine does the entire universe on like 2gb). This is how far I got on my example, which can scale to the globe also, but have not scaled yet, wanted it to look like a DOS game though:
    [4 images, no description]
-17. @squirrelsquirrel.bsky.social (Endless Mike) · 15h · likes 6 · replies 0 · askRetro
+26. @squirrelsquirrel.bsky.social (Endless Mike) · 19h · likes 6 · replies 0 · askRetro
    https://bsky.app/profile/squirrelsquirrel.bsky.social/post/3n52yik6dyc24
    The final battle is so much cooler in the remake. In general I think I'd recommend the remake over the old N64 game, and I say that as both a Zelda boomer who was there day 1 and a retro elitist who spends most of his time playing old games on OG hardware and a CRT TV
    [image: My boxed copy of The Legend of Zelda: Ocarina of Time for the N64 from 1998 and my copy of the Switch 2 remake]
-18. @landofobscusion.bsky.social (George J. Horvath) · 15h · likes 6 · replies 1 · classicPC
-   https://bsky.app/profile/landofobscusion.bsky.social/post/3n52ydch23c2e
-   Started Space Griffon VF-9 for PS1, the remake of Panther Software's PC-98 game Hamlet, and after only playing a small bit a couple of years ago I'm instantly digging its style on PS1. I soon hit a part where I had to check a guide due to the game requiring specific actions. Stil
-   [link card: Hubie Dubois Says That Makes Sense]
-19. @fdchitei.bsky.social (Rose☆ (AREIOS #1 FAN)) · 15h · likes 3 · replies 2 · childhood
-   https://bsky.app/profile/fdchitei.bsky.social/post/3n52y4dnkjk2z
-   i think so yeah! here they are LOL it’s got both 1 and 2 because they’re from the early 2000s pc ports they do have a little extra bit of Installing The Game but yeah these Are in japanese though but yknow how it is, good clear map of the final dungeon in the first game’s manual 
-   [quotes @fdchitei.bsky.social: @booky630.bsky.social and for anyone else who might want em (i forgot till rn OOPS) these are the manuals for the windows ports of legend o…]
-20. @dvnsoftware.com (DVN Software) · 21h · likes 1 · replies 0 · classicPC
+27. @ruprecht-monkeeboy.bsky.social (Illvd Comicvs Ignotvs (TM)) · 21h · likes 1 · replies 0 · classicPC
+   https://bsky.app/profile/ruprecht-monkeeboy.bsky.social/post/3n52qr2xucs2l
+   I was in heaven when the early DOS based word processors game out in my sophomore year of College. By my Senior year, there were these things called ICONS that you clicked on! It was madness I tell you!
+28. @dvnsoftware.com (DVN Software) · 25h · likes 1 · replies 0 · classicPC
    https://bsky.app/profile/dvnsoftware.com/post/3n52f2rc5qc2a
    Update 0.4.0.57 is out. Big shops run much smoother. On my test PC, a shop with 1,000 games on display went from about 29 to 53 FPS. Also new: plan your staff's route, choose where the technician leaves repaired items, and a round of fixes. store.steampowered.com/app/5295010/...
    [image: A cream 1990s PC tower with its side panel off on a wooden desk next to an old CRT monitor, with a graphics card about to slot in. Text: Retro Empire, Update 0…]
-21. @kodingnights.bsky.social (Koding Nights) · 21h · likes 2 · replies 1 · classicPC
+29. @kodingnights.bsky.social (Koding Nights) · 25h · likes 2 · replies 1 · classicPC
    https://bsky.app/profile/kodingnights.bsky.social/post/3n52eveubx62u
    Starting out on a Commodore 64 and MS-DOS gave you a front-row seat to every weird experiment in game design. Those old boxes still shape how I think about making games today.
-22. @nineinchsandwich.bsky.social (NineInchSandwich) · 21h · likes 0 · replies 0 · question · retroFeed
+30. @nineinchsandwich.bsky.social (NineInchSandwich) · 26h · likes 0 · replies 0 · question · retroFeed
    https://bsky.app/profile/nineinchsandwich.bsky.social/post/3n52bxvjqhx23
    Super Mario RPG (46% off, now $32.28) **Sale Price: $32.28** *(was $59.99 — 46% off)* The gorgeous remake of the SNES classic, with turn-based timing hits that still feel great. Nearly half off a first-party Mario game is an easy… Deal link: https://www.amazon.com/dp/B0C8VMWBWB?t
    [image: Super Mario RPG (46% off, now $32.28)]
-23. @2wayintersection.bsky.social (2-Way_Intersection) · 22h · likes 1 · replies 1 · classicPC
+31. @2wayintersection.bsky.social (2-Way_Intersection) · 26h · likes 1 · replies 1 · classicPC
    https://bsky.app/profile/2wayintersection.bsky.social/post/3n52ams2r6k25
    See, proton is weird, most games i run through it cap at, like, 15 fps even if it should run no issue (ive tested by booting in q4wine and through steam). Its an old 2012 work pc with i think an ATI tho so maybe thats it. Idk, i just know its been frustrating playing some things 
-24. @lumi.bsky.social (Lumi 🐻‍❄️) · 22h · likes 1 · replies 1 · classicPC
+32. @lumi.bsky.social (Lumi 🐻‍❄️) · 26h · likes 1 · replies 1 · classicPC
    https://bsky.app/profile/lumi.bsky.social/post/3n527ukq7ok22
    so i can play pc games on keyboard its just old deltaco gaming keyboard i got as a spare last time my older keyboard broke, haha
-25. @naomicath.bsky.social (Naomi) · 24h · likes 3 · replies 1 · classicPC
-   https://bsky.app/profile/naomicath.bsky.social/post/3n522mvyiks2p
-   I wish this Cuse-PC game wasn't as much of an old-school Big East rock fight as it was and we could gain some offensive momentum but this game does in fact rock
-26. @davidjonathanlynch.bsky.social (David Lynch) · 24h · likes 0 · replies 0 · question · retroPlaying
+33. @davidjonathanlynch.bsky.social (David Lynch) · 28h · likes 0 · replies 0 · question · retroPlaying
    https://bsky.app/profile/davidjonathanlynch.bsky.social/post/3n4zzk6v7z22q
    Christmas is for playing your favourite old games and, maybe it’s because I’m reading @daryleebaxter’s Tomb Raider book, but I’ve loved replaying the original game. Totally forgot about weird fleshy shadow Lara. What are everyone’s Christmas games? Or is the answer simply GTAVI #
    [video, no description]
-27. @andeeharry1.bsky.social (Andee Harry) · 24h · likes 1 · replies 0 · askRetro
+34. @andeeharry1.bsky.social (Andee Harry) · 28h · likes 1 · replies 0 · askRetro
    https://bsky.app/profile/andeeharry1.bsky.social/post/3n4zymmntlc26
    Today is International (10) 60s cartoonist methods 70s Celebration of the classics 70s Glitter and Tinsel retro festival 70s retro games 70s lava lamps 70s disco Santas 80s action figure exhibitions 80s wonder of the ages 80s Christmas music The Best of George Michael Day
-28. @nscottg.bsky.social (Nick The Time Miser) · 25h · likes 3 · replies 0 · childhood
-   https://bsky.app/profile/nscottg.bsky.social/post/3n4zvqsbr5c2q
-   Other problem is, Linux has many different flavors an they all have their quarks I am not trying to say Linux won't some day be a valid alternative to your average user....but the aforementioned issues have to be addressed first It's like asking a console player to play a PC game
-29. @sd-geno.bsky.social (SD_GeNo) · 26h · likes 2 · replies 0 · childhood
-   https://bsky.app/profile/sd-geno.bsky.social/post/3n4zrf55sdc27
-   36. Tigger's Honey Hunt (PS1) So I 100%'d my wife's childhood game. Its gameplay is simple and I'm obviously not the target demographic, but I at least still appreciated how good the game looked and the high quality voice acting. Not something you get much of on PS1. It's real co
-   [4 images, no description]
-30. @ladygalaga.bsky.social (LadyGalaga) · 26h · likes 2 · replies 1 · classicPC
-   https://bsky.app/profile/ladygalaga.bsky.social/post/3n4zr36t2qk2k
-   This year I am finally participating in DOSember and learned the speedrun to one of my favorite DOS games, Life & Death!
-   [video, no description]
-31. @geddy614.bsky.social (Brandon | Geddy) · 29h · likes 2 · replies 0 · childhood
-   https://bsky.app/profile/geddy614.bsky.social/post/3n4zjqlyxas2h
-   Wrapped up Ocarina of Time last night, and man, is that game still the greatest of all time. Talk about one of the defining moments of gaming from my childhood. I honestly don’t know if I’d have had the same love of gaming without that one. Fantastic remake that was exactly what 
-   [link card: Link and the Master Sword - The Legend of Zelda: Ocarina of Time (2026)]
-32. @welcometojay.bsky.social (The Jay Ever) · 10m · likes 3 · replies 1 · childhood
-   https://bsky.app/profile/welcometojay.bsky.social/post/3n54jbhk3e22s
-   ive played chrono trigger a bunch of times as a kid but never beat it all the way through, decided to finally change that recently this game is still amazing, the best of the SNES era RPGs for sure
+35. @gudgeonfish.bsky.social (Arthur Gudgeon) · 7m · likes 0 · replies 0 · gogOld
+   https://bsky.app/profile/gudgeonfish.bsky.social/post/3n54xnykhkc2n
+   Thank you Rob, my birthday was good. I like to try and pick out some old games for family members to get me. Partially because I have a genuine interest in those games, and partially because they're usually cheaper.
+36. @bluntdoblet.bsky.social (bluntdoblet) · 42m · likes 28 · replies 1 · childhood
+   https://bsky.app/profile/bluntdoblet.bsky.social/post/3n54voi6m3k25
+   About to try her first video game
    [image, no description]
-33. @wadecounty.bsky.social (wade_county) · 38m · likes 2 · replies 1 · childhood
-   https://bsky.app/profile/wadecounty.bsky.social/post/3n54hq6yzac2m
-   CFP First Round 🏈 Texas Tech Red Raiders vs. Miami Hurricanes | Full Game Highlights | @espn.com
-   [link card: CFP First Round 🏈 Texas Tech Red Raiders vs. Miami Hurricanes | Full Game Highlights | ESPN CFB]
-34. @aubreyvakarian.bsky.social (Aubrey Vakarian has vampire brain rot 🩸) · 1h · likes 2 · replies 0 · childhood
-   https://bsky.app/profile/aubreyvakarian.bsky.social/post/3n54fektgh227
-   Film of the Year: Obsession or Project Hail Mary Show of the Year: The Vampire Lestat or Off Campus Album of the Year: Pure Ecstasy by Beartooth Video Game of the Year: Hard to choose but I am torn between 007: First Light, Star Wars Zero Company, or Resident Evil: Requiem
-   [quotes @dragoncatpaw.bsky.social: Film of the Year: Project Hail Mary/Wildwood Show of the Year: The Body Album of the Year: Destroy Everything by Lee Emi Videogame of the Y…]
-35. @sharkabytes.bsky.social (Sasha's Retrobytes 🏳️‍⚧️) · 2h · likes 68 · replies 2 · question · retroFeed
-   https://bsky.app/profile/sharkabytes.bsky.social/post/3n54elwubok2c
-   Echoing out from the depths of a Sega Saturn dungeon: Happy 30th Birthday, Shining the Holy Ark! This is one of my top 'get into the Sega Saturn library' recommendations. And this is a gorgeous piece of artwork from lead artist Shin Yamanouchi. 💜
-   [image: A lovely piece of colourful artwork depicting a party of adventurers battling a huge rock monster erupting from the floor of a dungeon]
-36. @gamepricefeed.bsky.social (Game Price Feed) · 2h · likes 0 · replies 0 · question · retroFeed
-   https://bsky.app/profile/gamepricefeed.bsky.social/post/3n54cebztnd2n
-   How much is Super Mario Bros. 3 worth? The cartridge alone sells for about $18. Complete in the box: about $78, from 39 boxed sales. Still sealed: over $850, which is 47 times the loose price. (Sold-price estimates, read 14 Dec 2026.) https://gamepricefeed.com/game/nes/super-mari
-   [video, no description]
-37. @xeznaff.bsky.social (⚡Xe⚡) · 6h · likes 6 · replies 0 · childhood
-   https://bsky.app/profile/xeznaff.bsky.social/post/3n53werrww227
-   At the first annual Video Game Music Awards, a community-voted show hosted by YouTuber MarcoMeatball, Nobuo Uematsu received the Lifetime Achievement Award. Final Fantasy XIV and composer Masayoshi Soken also won Best Ongoing Game OST.
-   [image, no description]
-38. @macxi.bsky.social (Macxi: Santa’s Delivery Boy! 📦) · 7h · likes 0 · replies 0 · childhood
-   https://bsky.app/profile/macxi.bsky.social/post/3n53sf6n6f227
-   My very first Nintendo game was actually Nightmare in Dreamland for the GBA! Prior to that I mostly just had PC games and software. So I share a birth year with Kirby but he was also my first video game too~
-39. @barbatusest.bsky.social (Barbatus Bruin) · 8h · likes 0 · replies 0 · childhood
-   https://bsky.app/profile/barbatusest.bsky.social/post/3n53odcy5sk2e
-   ✅️ first game (SFC) ✅️ second game (SFC) ❎️ first game (SNES) ❎️ second game (PlayStation) ❎️ third game (PC-FX) I used to have the PS1 game as well. Now I have neither.
-40. @spladam.bsky.social (spladam) · 12h · likes 1 · replies 1 · nostalgia
-   https://bsky.app/profile/spladam.bsky.social/post/3n53ckkxpfs2p
-   Off topic, but I'm half drunk and this made me think of how I used to reply to decades old video game Usenet threads just to see if I could get the flames going again or summon Derek Smart, purely for the nostalgia high.
+37. @cozmicaztaway.bsky.social (Cozmic Caztaway) · 2h · likes 0 · replies 0 · retroBuying
+   https://bsky.app/profile/cozmicaztaway.bsky.social/post/3n54rzkukmk26
+   The references in Sprawl are extremely on point, which wouldn't matter if the rest of the game wasn't so cool when you gel with it. So it is a good thing the gameplay is also on point. store.steampowered.com/app/1549690/...
+   [link card: Save 75% on SPRAWL on Steam]
+38. @thevideogamelibrary.org (The Video Game Library 📚) · 2h · likes 32 · replies 1 · question · retroFeed
+   https://bsky.app/profile/thevideogamelibrary.org/post/3n54r7lopr222
+   Any #Plok fans out there?💥 Did you know that @stepickford.bsky.social and John Pickford followed up the #SNES game with a series of weekly web-comics that were later published? Find all 5 (and a cool Colouring Book) right here in 𝗧𝗛𝗘 𝗩𝗜𝗗𝗘𝗢 𝗚𝗔𝗠𝗘 𝗟𝗜𝗕𝗥𝗔𝗥𝗬 👇 thev
+   [image: 5 Plok books from The Video Game Library]
+39. @sheepwave.bsky.social (Sheepwave) · 3h · likes 3 · replies 1 · childhood
+   https://bsky.app/profile/sheepwave.bsky.social/post/3n54pn5tplk27
+   And then the missions, like the first vice city visit or the bus chase or the wheelchair are just actually the best sequences ever put in a video game, and then i watch a streamer play what I thought was a linear sequence they somehow take a branching route COMPLETELY unlike mine
+40. @gabrielmoonlight.com (ガブリエル🌜⛄🌛Moonlight) · 3h · likes 0 · replies 0 · question · retroFeed
+   https://bsky.app/profile/gabrielmoonlight.com/post/3n54ovjhncs2s
+   This game along with Street Fighter 2 I remember fondly when I first played em. I remember a family member brought over their new SNES with Street Fighter II in tow. I got accosted by other family peeps for letting the cousins+ know they brought it over and made the line to play 
+   [quotes @gabrielmoonlight.com: Super Mario Wonder is probably the closest modern Mario game comparable to Super Mario World. Even though Yoshi's Island is my fave 2D Mari…]
 
 ## Heated topics (AI debates etc.): reply only neutrally, with facts
-1. @duchess-van-hoof.bsky.social (Duchess Van Hoof) · 2h · likes 2 · replies 0 · question · gogOld
+1. @chris.ashworth.io (Chris Ashworth) · 6h · likes 0 · replies 1 · childhood
+   https://bsky.app/profile/chris.ashworth.io/post/3n54fg6hatt2q
+   I do not have an internally consistent set of views on AI. Like other aspects of self, I have many parts and they disagree with each other, sometimes sharply. But one year in, a part of me has feelings like the day I downloaded every game my childhood self ever wanted: emptiness.
+2. @duchess-van-hoof.bsky.social (Duchess Van Hoof) · 6h · likes 3 · replies 0 · question · gogOld
    https://bsky.app/profile/duchess-van-hoof.bsky.social/post/3n54dgucqc22d
    Remember the good old days before video games got all political? Anyhow, here's a black, disabled single dad who decided to become an anti-capitalist eco-terrorist. Basically Commander Sisco & Major Kira Nerys from Star Trek, rolled into a single character. He's a central protago
    [image, no description]
-2. @elpitazo.tierra-de-gracia.com (El Pitazo (RSS)) · 26h · likes 0 · replies 0 · question · retroFeed
-   https://bsky.app/profile/elpitazo.tierra-de-gracia.com/post/3n4zrfaxniy2o
-   ¿Quiénes quedan fuera del indulto de Delcy Rodríguez publicado en Gaceta Oficial?: https://elpitazo.net/politica/quienes-quedan-fuera-del-indulto-de-delcy-rodriguez-publicado-en-gaceta-oficial/
-   [link card: ¿Quiénes quedan fuera del indulto de Delcy Rodríguez publicado en Gaceta Oficial? - El Pitazo]
