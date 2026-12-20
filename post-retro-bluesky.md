@@ -1,8 +1,8 @@
-Anachronox: -86% at GOG
-$0.99 (was $6.99)
-Price checked Dec 19. Sale ends Jan 3.
+Syberia II: -80% at GOG
+$2.59 (was $12.99)
+Price checked Dec 20. Sale ends Jan 3. Lowest price we've tracked.
 
-https://saveandplay.com/deals/gog/anachronox/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-19
+https://saveandplay.com/deals/gog/syberia-ii/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-20
 
-#RetroGaming #GameDeals #PCGaming
+#RetroGaming #GameDeals #SyberiaII
 Ad

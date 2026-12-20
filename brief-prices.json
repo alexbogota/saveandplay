@@ -1,67 +1,10 @@
 {
   "account": "Honest prices",
-  "generatedAt": "2026-12-19T15:42:02.028Z",
-  "builtBy": "commit 94d26de, schedule, run #80 attempt 1",
-  "pricesCheckedAt": "2026-12-19T15:07:28.240Z",
+  "generatedAt": "2026-12-20T15:57:30.139Z",
+  "builtBy": "commit bdda843, schedule, run #81 attempt 1",
+  "pricesCheckedAt": "2026-12-20T15:23:56.064Z",
   "warnings": [],
   "candidates": [
-    {
-      "id": "gog-deponia",
-      "kind": "deal",
-      "title": "Deponia",
-      "store": "GOG",
-      "price": 0.99,
-      "was": 9.99,
-      "discount": 90,
-      "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 352,
-      "priceCheckedAt": "2026-12-19T15:07:28.240Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214340/header.jpg?t=1793896446",
-      "drminfo": null,
-      "coverAlt": "Cover art for Deponia",
-      "facts": {
-        "year": 2012,
-        "genres": [
-          "Modern",
-          "Adventure",
-          "Point-and-click"
-        ],
-        "tags": [
-          "Adventure",
-          "Indie",
-          "Story Rich",
-          "2D",
-          "Puzzle",
-          "Classic",
-          "Science",
-          "Great Soundtrack",
-          "Funny",
-          "Point&Click",
-          "Modern",
-          "Dystopian",
-          "Hidden Object",
-          "Steampunk"
-        ]
-      },
-      "marketplace": false,
-      "compareTo": null,
-      "score": 11,
-      "discountRank": 2,
-      "sites": 0,
-      "mentions": [],
-      "history": {
-        "days": 14,
-        "lowest": true,
-        "since": "2026-10-08"
-      },
-      "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/deponia/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-19",
-      "linkKind": "link to our site",
-      "whyToday": [
-        "lowest price we've tracked (14 days of data)",
-        "deepest-discount rank 2 of 34"
-      ]
-    },
     {
       "id": "gog-system-shock-enhanced-edition",
       "kind": "deal",
@@ -71,8 +14,8 @@
       "was": 9.99,
       "discount": 85,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 352,
-      "priceCheckedAt": "2026-12-19T15:07:28.240Z",
+      "endsInHours": 328,
+      "priceCheckedAt": "2026-12-20T15:23:56.064Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/410710/header.jpg?t=1774275834",
       "drminfo": null,
       "coverAlt": "Cover art for System Shock: Enhanced Edition",
@@ -95,20 +38,20 @@
       "marketplace": false,
       "compareTo": null,
       "score": 10.5,
-      "discountRank": 14,
+      "discountRank": 13,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 14,
+        "days": 15,
         "lowest": true,
         "since": "2026-10-10"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/system-shock-enhanced-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-19",
+      "link": "https://saveandplay.com/deals/gog/system-shock-enhanced-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-20",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (14 days of data)",
-        "deepest-discount rank 14 of 34"
+        "lowest price we've tracked (15 days of data)",
+        "deepest-discount rank 13 of 25"
       ]
     },
     {
@@ -120,8 +63,8 @@
       "was": 9.99,
       "discount": 90,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 352,
-      "priceCheckedAt": "2026-12-19T15:07:28.240Z",
+      "endsInHours": 328,
+      "priceCheckedAt": "2026-12-20T15:23:56.064Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6860/header.jpg?t=1732283123",
       "drminfo": null,
       "coverAlt": "Cover art for Hitman: Blood Money",
@@ -153,15 +96,15 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 4,
+        "days": 5,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-19",
+      "link": "https://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-20",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 4 of 34"
+        "deepest-discount rank 4 of 25"
       ]
     },
     {
@@ -173,8 +116,8 @@
       "was": 19.99,
       "discount": 90,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 352,
-      "priceCheckedAt": "2026-12-19T15:07:28.240Z",
+      "endsInHours": 328,
+      "priceCheckedAt": "2026-12-20T15:23:56.064Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219780/header.jpg?t=1765504781",
       "drminfo": null,
       "coverAlt": "Cover art for Divinity 2: Developer's Cut",
@@ -209,15 +152,15 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 5,
+        "days": 6,
         "lowest": false,
         "since": "2026-10-05"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/divinity-2-developer-s-cut/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-19",
+      "link": "https://saveandplay.com/deals/gog/divinity-2-developer-s-cut/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-20",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 5 of 34"
+        "deepest-discount rank 5 of 25"
       ]
     },
     {
@@ -229,8 +172,8 @@
       "was": 12.99,
       "discount": 80,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 352,
-      "priceCheckedAt": "2026-12-19T15:07:28.240Z",
+      "endsInHours": 328,
+      "priceCheckedAt": "2026-12-20T15:23:56.064Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/46510/header.jpg?t=1743167581",
       "drminfo": null,
       "coverAlt": "Cover art for Syberia II",
@@ -264,50 +207,102 @@
       "marketplace": false,
       "compareTo": null,
       "score": 10,
-      "discountRank": 20,
+      "discountRank": 19,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 14,
+        "days": 15,
         "lowest": true,
         "since": "2026-10-08"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/syberia-ii/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-19",
+      "link": "https://saveandplay.com/deals/gog/syberia-ii/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-20",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (14 days of data)",
-        "deepest-discount rank 20 of 34"
+        "lowest price we've tracked (15 days of data)",
+        "deepest-discount rank 19 of 25"
+      ]
+    },
+    {
+      "id": "gog-thronebreaker-the-witcher-tales",
+      "kind": "deal",
+      "title": "Thronebreaker: The Witcher Tales",
+      "store": "GOG",
+      "price": 3.99,
+      "was": 19.99,
+      "discount": 80,
+      "endsAt": "2027-01-03T10:00:00+02:00",
+      "endsInHours": 328,
+      "priceCheckedAt": "2026-12-20T15:23:56.064Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/973760/f748e07df077bb0cf4c49d4bc0f6437f510c5251/header.jpg?t=1761829221",
+      "drminfo": null,
+      "coverAlt": "Cover art for Thronebreaker: The Witcher Tales",
+      "facts": {
+        "year": 2018,
+        "genres": [
+          "Role-playing",
+          "Fantasy",
+          "Strategy"
+        ],
+        "tags": [
+          "Fantasy",
+          "Story Rich",
+          "Atmospheric",
+          "Strategy",
+          "Role-playing",
+          "Turn-Based",
+          "Puzzle",
+          "Female Protagonist",
+          "Choices Matter",
+          "Great Soundtrack",
+          "Open World",
+          "Multiplayer",
+          "Mature",
+          "Sexual Content",
+          "Isometric",
+          "Medieval",
+          "Card Game",
+          "GeForce NOW"
+        ]
+      },
+      "marketplace": false,
+      "compareTo": null,
+      "score": 10,
+      "discountRank": 14,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 29,
+        "lowest": true,
+        "since": "2026-10-07"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-20",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "lowest price we've tracked (29 days of data)",
+        "deepest-discount rank 14 of 25"
       ]
     }
   ],
-  "gogNews": [
-    {
-      "title": "Release: Circle Empires 2",
-      "game": "circle_empires_2",
-      "url": "https://www.gog.com/en/game/circle_empires_2",
-      "newsLink": "http://www.gog.com/news/release_circle_empires_2",
-      "t": 1797564208000,
-      "link": "https://qwpeg.com/g/q2orumsnydc9990a3d590704a7278f/?subid=bluesky-prices&ulp=https%3A%2F%2Fwww.gog.com%2Fen%2Fgame%2Fcircle_empires_2"
-    },
-    {
-      "title": "Release: CiniCross",
-      "game": "cinicross",
-      "url": "https://www.gog.com/en/game/cinicross",
-      "newsLink": "http://www.gog.com/news/release_cinicross",
-      "t": 1797555201000,
-      "link": "https://qwpeg.com/g/q2orumsnydc9990a3d590704a7278f/?subid=bluesky-prices&ulp=https%3A%2F%2Fwww.gog.com%2Fen%2Fgame%2Fcinicross"
-    },
-    {
-      "title": "Release: The Life and Suffering of Prince Jerian",
-      "game": "the_life_and_suffering_of_prince_jerian",
-      "url": "https://www.gog.com/en/game/the_life_and_suffering_of_prince_jerian",
-      "newsLink": "http://www.gog.com/news/release_the_life_and_suffering_of_prince_jerian",
-      "t": 1797555114000,
-      "link": "https://qwpeg.com/g/q2orumsnydc9990a3d590704a7278f/?subid=bluesky-prices&ulp=https%3A%2F%2Fwww.gog.com%2Fen%2Fgame%2Fthe_life_and_suffering_of_prince_jerian"
-    }
-  ],
+  "gogNews": [],
   "topical": [
+    {
+      "title": "The creators of Command & Conquer: Renegade X just released a free follow up inspired by Tiberian Sun, and it looks spectacularly ambitious",
+      "source": "PC Gamer",
+      "link": "https://www.pcgamer.com/games/fps/the-creators-of-command-and-conquer-renegade-x-just-released-a-free-follow-up-inspired-by-tiberian-sun-and-it-looks-spectacularly-ambitious/",
+      "t": 1797776388000,
+      "keyword": "free",
+      "summary": "Earlier this year, developer Totem Arts finally wrapped development on Command & Conquer: Renegade X, a spiritual successor to EA's hybrid FPS/Strategy game th…"
+    },
+    {
+      "title": "1000xRESIST is FREE on Epic Games Store for 24 hours",
+      "source": "Indie Game Bundles",
+      "link": "https://www.indiegamebundles.com/1000xresist-is-free-on-epic-games-store-for-24-hours/",
+      "t": 1797697718000,
+      "keyword": "free",
+      "summary": "Epic's Christmas giveaways continue with 1000xRESIST. The game normally costs €17.99, but you can grab it for free today. The post 1000xRESIST is FREE on Epic …"
+    },
     {
       "title": "Humble Handheld Verified Collection – 7 Steam Deck Games for Just $15",
       "source": "Indie Game Bundles",
@@ -323,14 +318,6 @@
       "t": 1797685360000,
       "keyword": "deal",
       "summary": "Halo is getting its first feature film and Warcraft is being turned into a TV series as part of an expanded partnership between Xbox and Skydance. Read more"
-    },
-    {
-      "title": "Humble Choice holiday deal is here: Get a full year of PC games for $114.99",
-      "source": "gg.deals News",
-      "link": "https://gg.deals/bundle/humble-choice-holiday-deal-is-here-get-a-full-year-of-pc-games-for-11499/",
-      "t": 1797676620000,
-      "keyword": "deal",
-      "summary": "Humble is giving you another chance to save $40 on an annual Choice membership."
     }
   ],
   "topics": [
@@ -381,85 +368,6 @@
       ]
     },
     {
-      "headline": "FREE Ace Combat 8 demo is now available on Steam & consoles!",
-      "score": 13,
-      "sites": [
-        "gg.deals",
-        "pcgamer.com",
-        "eurogamer.net"
-      ],
-      "keywords": [
-        "free",
-        "free to play"
-      ],
-      "games": [],
-      "items": [
-        {
-          "source": "gg.deals Freebies",
-          "title": "FREE Ace Combat 8 demo is now available on Steam & consoles!",
-          "link": "https://gg.deals/freebie/free-ace-combat-8-demo/",
-          "published": "2026-12-18T14:30:00.000Z"
-        },
-        {
-          "source": "gg.deals News",
-          "title": "FREE Ace Combat 8 demo is now available on Steam & consoles!",
-          "link": "https://gg.deals/freebie/free-ace-combat-8-demo/",
-          "published": "2026-12-18T14:30:00.000Z"
-        },
-        {
-          "source": "PC Gamer",
-          "title": "Ace Combat 8: Wings of Theve launches a free demo on Steam",
-          "link": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
-          "published": "2026-12-18T20:04:21.000Z"
-        },
-        {
-          "source": "Eurogamer",
-          "title": "After flying high this year, the first four missions of Ace Combat 8 are free to play in a new demo",
-          "link": "https://www.eurogamer.net/ace-combat-8-demo-first-four-missions-free",
-          "published": "2026-12-18T16:09:50.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "Unique RTS kingdom builder Circle Empires is FREE to keep on GOG right now!",
-      "score": 11,
-      "sites": [
-        "gamerpower.com",
-        "gg.deals",
-        "indiegamebundles.com"
-      ],
-      "keywords": [
-        "free"
-      ],
-      "games": [],
-      "items": [
-        {
-          "source": "GamerPower (PC)",
-          "title": "Circle Empires (GOG) Giveaway",
-          "link": "https://www.gamerpower.com/circle-empires-gog-giveaway",
-          "published": "2026-12-18T14:14:15.000Z"
-        },
-        {
-          "source": "gg.deals Freebies",
-          "title": "Unique RTS kingdom builder Circle Empires is FREE to keep on GOG right now!",
-          "link": "https://gg.deals/freebie/unique-rts-kingdom-builder-circle-empires-is-free-to-keep-on-gog-right-now/",
-          "published": "2026-12-18T15:45:00.000Z"
-        },
-        {
-          "source": "gg.deals News",
-          "title": "Unique RTS kingdom builder Circle Empires is FREE to keep on GOG right now!",
-          "link": "https://gg.deals/freebie/unique-rts-kingdom-builder-circle-empires-is-free-to-keep-on-gog-right-now/",
-          "published": "2026-12-18T15:45:00.000Z"
-        },
-        {
-          "source": "Indie Game Bundles",
-          "title": "Circle Empires is FREE to keep on GOG for 72 hours",
-          "link": "https://www.indiegamebundles.com/circle-empires-is-free-to-keep-on-gog-for-72-hours/",
-          "published": "2026-12-18T17:59:42.000Z"
-        }
-      ]
-    },
-    {
       "headline": "Call of Duty: Modern Warfare 4 FREE trial is now live on all platforms",
       "score": 10,
       "sites": [
@@ -489,6 +397,33 @@
           "title": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
           "link": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
           "published": "2026-12-19T15:20:50.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "Ace Combat 8: Wings of Theve launches a free demo on Steam",
+      "score": 10,
+      "sites": [
+        "pcgamer.com",
+        "eurogamer.net"
+      ],
+      "keywords": [
+        "free",
+        "free to play"
+      ],
+      "games": [],
+      "items": [
+        {
+          "source": "PC Gamer",
+          "title": "Ace Combat 8: Wings of Theve launches a free demo on Steam",
+          "link": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
+          "published": "2026-12-18T20:04:21.000Z"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "After flying high this year, the first four missions of Ace Combat 8 are free to play in a new demo",
+          "link": "https://www.eurogamer.net/ace-combat-8-demo-first-four-missions-free",
+          "published": "2026-12-18T16:09:50.000Z"
         }
       ]
     },
@@ -523,11 +458,31 @@
           "published": "2026-12-18T18:55:00.000Z"
         }
       ]
+    },
+    {
+      "headline": "Humble Choice holiday deal is here: Get a full year of PC games for $114.99",
+      "score": 7,
+      "sites": [
+        "gg.deals"
+      ],
+      "keywords": [
+        "deal",
+        "humble"
+      ],
+      "games": [],
+      "items": [
+        {
+          "source": "gg.deals News",
+          "title": "Humble Choice holiday deal is here: Get a full year of PC games for $114.99",
+          "link": "https://gg.deals/bundle/humble-choice-holiday-deal-is-here-get-a-full-year-of-pc-games-for-11499/",
+          "published": "2026-12-19T10:37:00.000Z"
+        }
+      ]
     }
   ],
   "left": {
-    "otherStore": 11,
-    "hidden": 1,
+    "otherStore": 15,
+    "hidden": 0,
     "notNiche": 0,
     "noFacts": 0,
     "taken": 0,
@@ -543,25 +498,25 @@
   },
   "posts": {
     "x": {
-      "text": "Deponia: -90% at GOG\n$0.99 (was $9.99)\nPrice checked Dec 19. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/deponia/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-19\n\n#PCGaming #Deponia\nAd",
-      "length": 153,
+      "text": "System Shock: Enhanced Edition: -85% at GOG\n$1.49 (was $9.99)\nPrice checked Dec 20. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/system-shock-enhanced-edition/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-20\n\n#PCGaming #GameDeals\nAd",
+      "length": 178,
       "max": 270,
-      "link": "https://saveandplay.com/deals/gog/deponia/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-19",
-      "deal": "gog-deponia"
+      "link": "https://saveandplay.com/deals/gog/system-shock-enhanced-edition/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-20",
+      "deal": "gog-system-shock-enhanced-edition"
     },
     "bluesky": {
-      "text": "Deponia: -90% at GOG\n$0.99 (was $9.99)\nPrice checked Dec 19. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/deponia/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-19\n\n#PCGaming #GameDeals #PCGames #GOG #Gaming\nAd",
-      "length": 179,
+      "text": "System Shock: Enhanced Edition: -85% at GOG\n$1.49 (was $9.99)\nPrice checked Dec 20. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/system-shock-enhanced-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-20\n\n#PCGaming #GameDeals #SystemShock #VideoGames #DRMFree\nAd",
+      "length": 214,
       "max": 300,
-      "link": "https://saveandplay.com/deals/gog/deponia/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-19",
-      "deal": "gog-deponia"
+      "link": "https://saveandplay.com/deals/gog/system-shock-enhanced-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-20",
+      "deal": "gog-system-shock-enhanced-edition"
     },
     "mastodon": {
-      "text": "Deponia: -90% at GOG\n$0.99 (was $9.99)\nYou save $9.00\nDRM-free\nPrice checked Dec 19. Sale ends Jan 3. Lowest price we've tracked.\nWhy today: deepest-discount rank 2 of 34.\n\nhttps://saveandplay.com/deals/gog/deponia/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-19\n\n#GameDeals #PCGaming #GOG #DRMFree #Gaming\nAd",
-      "length": 243,
+      "text": "System Shock: Enhanced Edition: -85% at GOG\n$1.49 (was $9.99)\nYou save $8.50\nDRM-free\nPrice checked Dec 20. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/system-shock-enhanced-edition/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-20\n\n#GameDeals #PCGaming #GOG #DRMFree #VideoGames\nAd",
+      "length": 228,
       "max": 500,
-      "link": "https://saveandplay.com/deals/gog/deponia/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-19",
-      "deal": "gog-deponia"
+      "link": "https://saveandplay.com/deals/gog/system-shock-enhanced-edition/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-20",
+      "deal": "gog-system-shock-enhanced-edition"
     }
   }
 }
