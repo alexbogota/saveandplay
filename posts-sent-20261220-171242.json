@@ -1,0 +1,23 @@
+{
+  "madeAt": "2026-12-20T17:12:42.861Z",
+  "run": "50655092572",
+  "private": false,
+  "entries": [
+    {
+      "key": "prices|article|/guides/steam-vpn-region-pricing-and-keys/",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "n": 6,
+      "link": "https://saveandplay.com/guides/steam-vpn-region-pricing-and-keys/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=guide-vpn-region-keys",
+      "text": "Steam's agreement names a VPN used to buy at another region's price, and says Valve may end your account access. Keys are one-account only, with no Steam refund. Our 5 checks:\nhttps://saveandplay.com/guides/steam-vpn-region-pricing-and-keys/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=guide-vpn-region-keys\n#PCGaming #GameDeals #Steam",
+      "approvedFile": "posts-approved-20261220-165402.json",
+      "approvedAt": "2026-12-20T16:54:02.507Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-20T17:12:45.632Z",
+      "postUri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n54jgs6uer2t",
+      "postUrl": "https://bsky.app/profile/saveandplay.com/post/3n54jgs6uer2t",
+      "picture": true
+    }
+  ]
+}
