@@ -1,0 +1,36 @@
+{
+  "account": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-retro-20261221-124715.json",
+  "approvedAt": "2026-12-21T12:49:11.690Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:2h3ypue2n7ze7fu7lzbp3wf7/app.bsky.feed.post/3n55mgfvrjk2h",
+      "url": "https://bsky.app/profile/json95.bsky.social/post/3n55mgfvrjk2h",
+      "author": "json95.bsky.social",
+      "context": "I think I agree. The books are good and the movies are gorgeous but they don't really set a flame in my nerd heart. The Dune II DOS game on the other hand...",
+      "text": "Dune II holds up as a piece of history. It more or less set the template for the real-time strategy games that came after.",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:ky2woc6thztcfh2fz2i7e4hc/app.bsky.feed.post/3n55ljggqz22e",
+      "url": "https://bsky.app/profile/snorbesnorb.bsky.social/post/3n55ljggqz22e",
+      "author": "snorbesnorb.bsky.social",
+      "context": "(finally survives enough of Drakkhen to find the night in the game's day/night cycle) (constellation comes to life, drops out of the sky, fries the party with eye lasers) ME: (sigh) [presses F2 to reload game] (reading) \"Load Adventure Ok.\" (sings along to the DOS version's music)",
+      "text": "That F2-and-reload ritual is so DOS-era. Respect for surviving long enough to see the night.",
+      "edited": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:p2y43fdsxzxmklxksxidmef7/app.bsky.feed.post/3n55anbtqb22e",
+      "url": "https://bsky.app/profile/metzman.bsky.social/post/3n55anbtqb22e",
+      "author": "metzman.bsky.social",
+      "context": "It should yes. My personal problem with Wolfenstein 3D is that it didn't age too well in terms of player experience. It's iconic and I played it in my childhood. But today it's hard for me to spend time in that game due to it's fairly repetitive visuals and gameplay. It \"drones on\" after a while.",
+      "text": "Fair take. Wolfenstein 3D is easier to enjoy in short sessions today, and it's the game that kicked off the first-person shooter boom.",
+      "edited": false
+    }
+  ]
+}
