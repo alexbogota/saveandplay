@@ -80,3 +80,9 @@ test('the program writes the file after a good read and keeps the old one after 
     for (const k of ['STEAM_SALES_SOURCE_FILE', 'STEAM_SALES_FILE', 'RULES_FILE', 'STEAM_SALES_NOW']) delete process.env[k];
   }
 });
+
+test('the page for a US visitor (GitHub) has the month first: the same dates are read', () => {
+  const us = PAGE.replace(/(\d{1,2}) ([A-Z][a-z]+), (\d{4}) - (\d{1,2}) ([A-Z][a-z]+), (\d{4})/g, '$2 $1, $3 - $5 $4, $6');
+  assert.match(us, /Winter Sale 2026<\/strong> \| December 17, 2026 - January 4, 2027/);
+  assert.deepEqual(parseSteamEvents(us), parseSteamEvents(PAGE));
+});

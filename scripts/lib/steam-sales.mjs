@@ -4,6 +4,7 @@
 //
 // Three kinds of lines are read from the page (anything else is ignored):
 //   seasonal sales  <strong>Winter Sale 2026</strong> | 17 December, 2026 - 4 January, 2027      (or "| TBD")
+//                   a visitor from the US (GitHub too) gets the month first: | December 17, 2026 - January 4, 2027
 //   themed fests    a table under <strong>2027 Fests</strong>: <td>Jan 14<br>Jan 18</td><td>Desktop Companion Fest</td>
 //   Next Fest       Next Fest | June 14 - 21, 2027   or   Next Fest | February 22 - March 1, 2027 | CANCELLED
 
@@ -32,7 +33,8 @@ export function parseSteamEvents(html) {
   for (const m of src.matchAll(/<strong>\s*([A-Za-z]+ Sale \d{4})\s*<\/strong>\s*\|\s*([^<]+)</g)) {
     const name = `Steam ${text(m[1])}`;
     const when = text(m[2]);
-    const d = when.match(/^(\d{1,2}) ([A-Za-z]+),? (\d{4}) ?- ?(\d{1,2}) ([A-Za-z]+),? (\d{4})/);
+    const us = when.match(/^([A-Za-z]+) (\d{1,2}),? (\d{4}) ?[-–] ?([A-Za-z]+) (\d{1,2}),? (\d{4})/);
+    const d = us ? [us[0], us[2], us[1], us[3], us[5], us[4], us[6]] : when.match(/^(\d{1,2}) ([A-Za-z]+),? (\d{4}) ?[-–] ?(\d{1,2}) ([A-Za-z]+),? (\d{4})/);
     if (d && monthOf(d[2]) && monthOf(d[5])) add({ kind: 'sale', name, start: iso(d[3], monthOf(d[2]), d[1]), end: iso(d[6], monthOf(d[5]), d[4]) });
     else if (/^TBD\b/i.test(when)) add({ kind: 'sale', name, start: null, end: null, tbd: true });
   }

@@ -47,7 +47,7 @@ export async function main(argv = process.argv.slice(2)) {
     console.log('The Steam calendar page has no seasonal sale with dates any more (the page changed?): data/steam-sales.json is left as it was. Check scripts/lib/steam-sales.mjs.');
     // what came instead, to see it in the log of the run
     const plain = page.replace(/<(script|style)[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
-    const at = Math.max(0, plain.search(/Seasonal|Sale 20\d\d/));
+    const at = Math.max(0, plain.search(/[A-Za-z]+ Sale 20\d\d \|/));
     console.log(`Got ${page.length} characters, title "${page.match(/<title>([^<]*)/)?.[1]?.trim() ?? ''}", text: ${plain.slice(at, at + 600)}`);
     return 1;
   }
