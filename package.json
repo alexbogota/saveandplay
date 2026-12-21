@@ -36,6 +36,8 @@
     "x:sheet": "node scripts/x-sheet.mjs",
     "posts:test": "node scripts/test-posts.mjs",
     "kinguin:test": "node scripts/test-kinguin.mjs",
+    "indiegala:test": "node --test scripts/test-indiegala.mjs",
+    "stores:test": "node --test scripts/test-feed-stores.mjs",
     "steam:test": "node --test scripts/test-steam.mjs",
     "loaded:fetch": "node scripts/loaded-fetch.mjs",
     "loaded:test": "node scripts/test-loaded.mjs",

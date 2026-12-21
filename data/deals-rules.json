@@ -38,6 +38,23 @@
     "linkHosts": ["ficca2021.com", "qwpeg.com", "yjfca.com"],
     "subid": "site"
   },
+  "feedStores": {
+    "about": "Магазины с товарным фидом Admitad, у которых в фиде есть номер игры в Steam (решение 21 декабря 2026, docs/decisions.md). Фид читает репозиторий saveandplay-feeds (scripts/store-deals.mjs, data/store-rules.json) и кладёт готовый маленький файл, здесь он проверяется ещё раз. Один блок = один магазин, код не меняется. store = имя на сайте; targetHost = единственный сайт, куда может вести ссылка; marketplace: false = магазин продаёт сам (на сайте показываем самое дешёвое предложение среди магазинов), true = частные продавцы (как Kinguin: пометка Marketplace key); остальное как у kinguin. minSavings = на сколько % дешевле ТЕКУЩЕЙ цены Steam: у Gamesporium 10, потому что это не серые ключи и цены в основном равны Steam.",
+    "gamesporium": {
+      "enabled": true,
+      "store": "Gamesporium",
+      "source": "https://raw.githubusercontent.com/alexbogota/saveandplay-feeds/main/data/gamesporium.json",
+      "targetHost": "gamesporium.com",
+      "marketplace": false,
+      "maxNew": 5,
+      "maxTotal": 15,
+      "minSavings": 10,
+      "maxSavings": 85,
+      "maxFileAgeHours": 36,
+      "linkHosts": ["flcoz.com"],
+      "subid": "site"
+    }
+  },
   "loaded": {
     "enabled": false,
     "file": "data/loaded.json",

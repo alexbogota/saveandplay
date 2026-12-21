@@ -3,7 +3,7 @@
 //   npm run indiegala
 //
 // 1. Downloads IndieGala's own sale feed (https://www.indiegala.com/store_games_rss?sale=true),
-//    all pages, one request every 2 seconds.
+//    all pages, one request every 2 seconds. A page that does not answer is asked again (scripts/lib/indiegala-feed.mjs).
 // 2. Keeps games only: not DLC, sold in the US, a real discount end date (not "2050"),
 //    old price from MIN_BASE dollars, discount from MIN_DISCOUNT percent,
 //    and the publisher is on the KNOWN_PUBLISHERS list.
@@ -13,11 +13,12 @@
 //    1.5 s per Steam request); answers are remembered in data/steam-cache.json.
 // 4. Writes drafts/indiegala.md (to read) and drafts/indiegala.json (deals in the site format,
 //    with our ref=... link and the feed's drminfo). The cover is left empty on purpose: run "npm run covers" after
-//    the deals are copied to data/deals.json.
+//    the deals are copied to data/deals.json. drafts/indiegala-info.json says how the reading went (missing pages, why games were left out).
 //
 
 import { mkdir, writeFile } from 'node:fs/promises';
 import { steamInfo } from './steam.mjs';
+import { readFeedPages } from './lib/indiegala-feed.mjs';
 
 const FEED = 'https://www.indiegala.com/store_games_rss?sale=true';
 const OUT = new URL('../drafts/', import.meta.url);
@@ -45,23 +46,19 @@ const KNOWN_PUBLISHERS = [
 ];
 
 const UA = { 'user-agent': 'SaveAndPlay deals script' };
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const decode = (s) =>
   s.replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 const field = (xml, tag) => decode((xml.match(new RegExp(`<${tag}>([^<]*)</${tag}>`)) || [, ''])[1].trim());
 const money = (n) => `$${n.toFixed(2)}`;
 
 // 1. Download every page of the feed.
-const items = [];
-for (let page = 1, pages = 1; page <= pages; page++) {
-  const res = await fetch(`${FEED}&page=${page}`, { headers: UA, signal: AbortSignal.timeout(60000) });
-  if (!res.ok) throw new Error(`Feed page ${page}: HTTP ${res.status}`);
-  const xml = await res.text();
-  pages = Number(field(xml, 'totalPages')) || 1;
-  items.push(...(xml.match(/<item>[\s\S]*?<\/item>/g) || []));
-  console.log(`Feed page ${page} of ${pages}: ${items.length} items so far`);
-  if (page < pages) await sleep(2000);
-}
+const { items, pages, failed } = await readFeedPages({
+  getPage: async (page, timeoutMs) => {
+    const res = await fetch(`${FEED}&page=${page}`, { headers: UA, signal: AbortSignal.timeout(timeoutMs) });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return res.text();
+  },
+});
 
 // 2. Filter.
 const now = new Date();
@@ -172,6 +169,7 @@ const md = [
 
 await mkdir(OUT, { recursive: true });
 await writeFile(new URL('indiegala.md', OUT), md);
+await writeFile(new URL('indiegala-info.json', OUT), JSON.stringify({ pages, failed, items: items.length, passed: unique.length, picked: picked.length, skipped }, null, 2) + '\n');
 await writeFile(new URL('indiegala.json', OUT), JSON.stringify(deals, null, 2) + '\n');
 
 console.log(`Candidates: ${picked.length} (of ${unique.length} games that passed all rules).`);

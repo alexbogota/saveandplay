@@ -73,13 +73,18 @@ const toDeal = (d: RawDeal): Deal => ({
   steamId: d.steamId,
 });
 
+// Three groups, in this order: sales of a store (discount from its own old price), keys of a shop compared with today's Steam price
+// (Gamesporium), marketplace keys. The percents of different groups are measured from different prices, so they are never mixed in one order.
+const group = (d: Deal) => (d.marketplace ? 2 : d.compareTo ? 1 : 0);
+
 // Real deals come from /data/deals.json. Best discount first. Marketplace keys (Kinguin) come after the sales of the official stores,
 // because their discount is measured against the Steam price, not against the store's own old price.
 export const allDeals: Deal[] = bestOffers(dealsRaw as RawDeal[])
   .map(toDeal)
-  .sort((a, b) => Number(!!a.marketplace) - Number(!!b.marketplace) || b.discount - a.discount);
+  .sort((a, b) => group(a) - group(b) || b.discount - a.discount);
 const official = allDeals.filter((d) => !d.marketplace);
 export const hasMarketplace = allDeals.some((d) => d.marketplace);
+export const hasShopKeys = allDeals.some((d) => d.compareTo && !d.marketplace);
 
 // One page per offer: /deals/<store>/<game>/. This includes the offers the cards hide as "cheaper in another store",
 // so the address of any offer in data/deals.json works. The same address rule is in scripts/daily-brief.mjs (dealPagePath).
@@ -106,6 +111,12 @@ export const money = (n: number) => `$${n.toFixed(2)}`;
 
 // Words about keys from a seller other than Steam or the publisher, in one place: the card, the deal page and the list use the same text.
 // Kinguin is a marketplace (independent sellers); Loaded is a key store. Both are compared with the CURRENT Steam price.
+// A shop that is compared with Steam but sells its keys itself (compareTo without marketplace: Gamesporium) gets the mark "Steam key" and its own notice.
+export const shopKeyNotice = (store: string) => [
+  `You buy a key from ${store} and activate it on Steam yourself. ${store} describes itself as an authorised retailer that gets its keys from developers and publishers.`,
+  `Check the region and the activation notes on the ${store} page before you pay: the list we get from the store does not name a region.`,
+  `${store}'s own terms, refund and support rules apply, not Steam's.`,
+];
 export const marketplaceTag = (store: string) => (store === 'Kinguin' ? 'Marketplace key' : 'Third-party key');
 export const marketplaceNotice = (store: string) =>
   store === 'Kinguin'
@@ -122,7 +133,7 @@ export const marketplaceNotice = (store: string) =>
         'The price at checkout can differ from the price here, for example because of taxes or a payment fee.',
       ];
 // The line under the title of a card: the store, what kind of key it is, and the region of the price when the store says one.
-export const storeLine = (d: Deal) => [d.store, d.marketplace && marketplaceTag(d.store), d.priceRegion && `${d.priceRegion} price`].filter(Boolean).join(' · ');
+export const storeLine = (d: Deal) => [d.store, d.marketplace ? marketplaceTag(d.store) : d.compareTo === 'Steam' && 'Steam key', d.priceRegion && `${d.priceRegion} price`].filter(Boolean).join(' · ');
 export const steamPageUrl = (steamId: number) => `https://store.steampowered.com/app/${steamId}/`;
 
 // All outgoing buttons go through our own redirect, so the affiliate network can be swapped in one place.

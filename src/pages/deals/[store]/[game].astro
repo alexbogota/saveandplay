@@ -1,6 +1,6 @@
 ---
 import Layout from '../../../layouts/Layout.astro';
-import { dealPages, dealPath, goUrl, money, slug, storeLine, marketplaceNotice, steamPageUrl } from '../../../lib/deals';
+import { dealPages, dealPath, goUrl, money, slug, storeLine, marketplaceNotice, shopKeyNotice, steamPageUrl } from '../../../lib/deals';
 
 // One page per offer in data/deals.json: /deals/<store>/<game>/. Mostly there so a link in a social post shows
 // the game's title and cover in its preview card.
@@ -16,11 +16,11 @@ const when = (iso?: string) =>
 const checked = when(deal.updatedAt);
 const ends = when(deal.endsAt);
 
-// A marketplace key (Kinguin) is compared with the CURRENT Steam price, so the words say "below Steam", never "% off" or "old price".
+// A key (Kinguin, Gamesporium) is compared with the CURRENT Steam price, so the words say "below Steam", never "% off" or "old price".
 const vs = deal.compareTo;
 const heading = vs ? `${deal.title} key at ${deal.store}, ${deal.discount}% below ${vs}` : `${deal.title} deal at ${deal.store}`;
 const description = vs
-  ? `${deal.title} costs ${money(deal.price)} at ${deal.store}, ${deal.discount}% below the ${vs} price of ${money(deal.was)} when we checked. This is a key from a third-party seller, not a sale by Steam or the publisher: read the notes before you buy.`
+  ? `${deal.title} costs ${money(deal.price)} at ${deal.store}, ${deal.discount}% below the ${vs} price of ${money(deal.was)} when we checked. ${deal.marketplace ? 'This is a key from a third-party seller, not a sale by Steam or the publisher' : `You buy a Steam key from ${deal.store}, not from Steam`}: read the notes before you buy.`
   : `${deal.title} is on sale at ${deal.store}, ${deal.discount}% off. See the current price and when we last checked it.`;
 const cover = deal.cover;
 const coverAlt = `Cover art for ${deal.title}`;
@@ -44,11 +44,11 @@ const buy = deal.affiliateUrl ?? deal.url ?? goUrl(deal);
       <a class="sp-btn view" href={buy} rel="sponsored nofollow noopener" target="_blank" data-deal={deal.title} data-store={deal.store} aria-label={`View deal: ${deal.title} at ${deal.store}`}>View deal</a>
     </div>
 
-    {deal.marketplace && (
+    {(deal.marketplace || vs) && (
       <div class="notice" role="note">
         <strong>Before you buy a key from {deal.store}</strong>
-        <ul>{marketplaceNotice(deal.store).map((line) => <li>{line}</li>)}</ul>
-        <a class="text-link" href="/disclosure/#marketplaces">How we treat these deals</a>
+        <ul>{(deal.marketplace ? marketplaceNotice : shopKeyNotice)(deal.store).map((line) => <li>{line}</li>)}</ul>
+        <a class="text-link" href={deal.marketplace ? '/disclosure/#marketplaces' : '/disclosure/#steam-keys'}>How we treat these deals</a>
       </div>
     )}
     <ul class="facts">

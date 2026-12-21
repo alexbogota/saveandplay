@@ -6,7 +6,10 @@
 //
 // What it does, store by store:
 //   IndieGala  runs scripts/indiegala-candidates.mjs (IndieGala's own sale feed + the rules from that script:
-//              known publisher, 60%+ off, Steam reviews) and takes its list as the new IndieGala deals.
+//              known publisher, 60%+ off, Steam reviews) and takes its list as the new IndieGala deals. A slow feed page is asked again;
+//              when a page never answers, the games of the other pages are used and the old entries stay (until dropOlderThanHours).
+//   Stores with a feed (Gamesporium)  the same way as Kinguin below: a small ready list of saveandplay-feeds, settings in "feedStores" of
+//              data/deals-rules.json. One block = one store. They run before Kinguin.
 //   GOG        asks GOG's open catalog for the current price of every GOG game already in deals.json
 //              (the sale is over -> the game is removed), reads the sale end date from the game's page,
 //              then adds up to a few new best-selling discounted games that pass the quality rules in data/deals-rules.json
@@ -26,7 +29,7 @@
 // dropOlderThanHours). Prices are never guessed. Nothing is published.
 //
 // For tests: DEALS_FILE, HISTORY_FILE, RULES_FILE, ACCOUNTS_FILE, REPORT_DIR, INDIEGALA_SCRIPT, INDIEGALA_OUT,
-// STEAM_MOCK_FILE, UPDATE_NOW, FEED_TIMEOUT_MS, FEED_PAUSE_MS, GOG_CATALOG_URL, GOG_PAGE_ORIGIN, KINGUIN_FILE (a local copy of kinguin.json), LOADED_FILE (a local copy of loaded.json).
+// STEAM_MOCK_FILE, UPDATE_NOW, FEED_TIMEOUT_MS, FEED_PAUSE_MS, GOG_CATALOG_URL, GOG_PAGE_ORIGIN, KINGUIN_FILE (a local copy of kinguin.json), FEED_STORES_DIR (a folder with <store>.json files), INDIEGALA_INFO, LOADED_FILE (a local copy of loaded.json).
 
 import { readFile, writeFile, mkdir, rm } from 'node:fs/promises';
 import { appendFileSync } from 'node:fs';
@@ -34,7 +37,8 @@ import { spawn } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { resolve, dirname } from 'node:path';
 import { makeClient, lookup, topDiscounted, endDate } from './lib/gog.mjs';
-import { updateKinguin } from './lib/kinguin.mjs';
+import { updateKinguin, updateFeedStore } from './lib/kinguin.mjs';
+import { verdict } from './lib/indiegala-feed.mjs';
 import { updateLoaded, affiliateLink as loadedLink } from './lib/loaded.mjs';
 import { gogFacts, nicheMiss } from './lib/facts.mjs';
 
@@ -72,7 +76,9 @@ export function problem(d) {
 // ---------- IndieGala ----------
 
 // The new list of IndieGala deals replaces the old one; covers already found are kept.
-export function mergeIndieGala(deals, fresh) {
+// partial = some pages of the feed did not answer: a game that is not in the new list may be on them, so its old entry stays
+// (with its old checkedAt: tidy() removes it when the price gets too old).
+export function mergeIndieGala(deals, fresh, { partial = false } = {}) {
   const old = deals.filter((d) => d.store === 'IndieGala');
   const byUrl = new Map(old.map((d) => [d.url, d]));
   const bySteam = new Map(old.filter((d) => d.steamId).map((d) => [d.steamId, d]));
@@ -81,10 +87,13 @@ export function mergeIndieGala(deals, fresh) {
     return prev?.image && !f.image ? { ...f, image: prev.image } : f;
   });
   const nextUrls = new Set(next.map((d) => d.url));
+  const nextSteam = new Set(next.map((d) => d.steamId).filter(Boolean));
+  const kept = partial ? old.filter((o) => !nextUrls.has(o.url) && !nextSteam.has(o.steamId)) : [];
   return {
-    deals: [...deals.filter((d) => d.store !== 'IndieGala'), ...next],
+    deals: [...deals.filter((d) => d.store !== 'IndieGala'), ...next, ...kept],
     added: next.filter((n) => !byUrl.has(n.url)).map((d) => d.title),
-    dropped: old.filter((o) => !nextUrls.has(o.url)).map((d) => d.title),
+    dropped: old.filter((o) => !nextUrls.has(o.url) && !kept.includes(o)).map((d) => d.title),
+    kept: kept.map((d) => d.title),
     refreshed: next.filter((n) => byUrl.has(n.url)).length,
   };
 }
@@ -93,7 +102,7 @@ export function mergeIndieGala(deals, fresh) {
 // ("Error: Feed page 1: HTTP 403", "[cause]: ...") and the last thing it said before stopping.
 export function whyFailed(said, complained) {
   const lines = complained.split('\n').map((l) => l.trim()).filter(Boolean);
-  const errors = lines.filter((l) => /^(\w*Error\b|\[cause\]|Caused by|code:)/.test(l)).slice(0, 3);
+  const errors = lines.filter((l) => /^(\w*Error\b(?!\.)|DOMException\b|\[cause\]|Caused by|code:)/.test(l)).slice(0, 3);
   const reason = (errors.length ? errors : lines.slice(-2)).join(' | ');
   const last = said.split('\n').map((l) => l.trim()).filter(Boolean).pop();
   return [reason && `Причина: ${reason.slice(0, 300)}`, last && `Последняя строка перед остановкой: ${last.slice(0, 160)}`].filter(Boolean).join('. ') || 'Программа ничего не написала.';
@@ -102,7 +111,9 @@ export function whyFailed(said, complained) {
 async function runIndieGala() {
   const script = process.env.INDIEGALA_SCRIPT ? resolve(process.env.INDIEGALA_SCRIPT) : fileURLToPath(new URL('./indiegala-candidates.mjs', import.meta.url));
   const out = path('INDIEGALA_OUT', '../drafts/indiegala.json');
+  const infoFile = path('INDIEGALA_INFO', '../drafts/indiegala-info.json');
   await rm(out, { force: true }); // an old file must never be mistaken for a new answer
+  await rm(infoFile, { force: true });
   // Its output still goes to the log, and we keep a copy so the report can say WHY it failed.
   let said = '';
   let complained = '';
@@ -116,8 +127,10 @@ async function runIndieGala() {
   });
   if (code !== 0) throw new Error(`программа IndieGala закончилась с ошибкой (код ${code}). ${whyFailed(said, complained)}`);
   const list = JSON.parse(await readFile(out, 'utf8'));
-  if (!Array.isArray(list) || !list.length) throw new Error('программа IndieGala не нашла ни одной подходящей игры (лента могла не открыться): старые записи оставлены');
-  return list;
+  if (!Array.isArray(list)) throw new Error('программа IndieGala не записала список игр: старые записи оставлены');
+  const v = verdict(await readJson(infoFile));
+  if (v.error) throw new Error(v.error);
+  return { list, notes: v.notes, partial: v.partial };
 }
 
 // ---------- GOG ----------
@@ -283,8 +296,8 @@ export async function updateGog({ deals, rules, now, get, steam, link, niches = 
 // ---------- Kinguin ----------
 
 // The ready list from the public repo (or a local file for tests). Three tries, then an error: the old entries stay as they were.
-async function loadKinguin(k) {
-  if (process.env.KINGUIN_FILE) return readJson(resolve(process.env.KINGUIN_FILE));
+async function loadList(k, localFile) {
+  if (localFile) return readJson(resolve(localFile));
   let last;
   for (let i = 1; i <= 3; i++) {
     try {
@@ -298,6 +311,11 @@ async function loadKinguin(k) {
   }
   throw new Error(`файл ${k.source} не открылся: ${last.message}`);
 }
+
+// ---------- other stores with a ready list ----------
+
+// The settings of the stores: "feedStores" of the rules, without the explanation.
+export const feedStoresOf = (rules) => Object.entries(rules.feedStores ?? {}).filter(([, k]) => k && typeof k === 'object' && k.enabled);
 
 // ---------- Loaded ----------
 
@@ -371,7 +389,7 @@ export function healthOf({ now, deals, gog, kinguinFile, errors }) {
 
 // ---------- the report ----------
 
-export function report({ now, dry, before, after, ig, gog, kg, ld, removed, errors }) {
+export function report({ now, dry, before, after, ig, gog, kg, fs = [], ld, removed, errors }) {
   const L = [];
   const list = (title, items) => items.length && L.push(`${title} (${items.length}):`, ...items.map((i) => `- ${i}`), '');
   L.push(`# Обновление цен, ${new Date(now).toISOString().slice(0, 16).replace('T', ' ')} UTC${dry ? ' (пробный запуск, ничего не записано)' : ''}`, '');
@@ -381,6 +399,8 @@ export function report({ now, dry, before, after, ig, gog, kg, ld, removed, erro
     L.push(`## IndieGala: обновлено ${ig.refreshed}, добавлено ${ig.added.length}, убрано ${ig.dropped.length}`, '');
     list('Добавлены', ig.added);
     list('Убраны (акция кончилась или игра больше не проходит правила)', ig.dropped);
+    list('Оставлены со старой ценой (часть ленты не ответила)', ig.kept ?? []);
+    list('Замечания', ig.notes ?? []);
   }
   if (gog) {
     const o = gog.out;
@@ -396,9 +416,8 @@ export function report({ now, dry, before, after, ig, gog, kg, ld, removed, erro
     const sk = o.skipped;
     L.push(`Новые игры не прошли проверку Steam: нет в Steam ${sk.notOnSteam}, мало отзывов ${sk.fewReviews}, низкая оценка ${sk.lowScore}, взрослый контент ${sk.adult}, Steam не ответил ${sk.steamError}. Найдено скидок в каталоге: ${o.found}.`, '');
   }
-  if (kg) {
-    const o = kg.out;
-    L.push(`## Kinguin: обновлено ${o.refreshed.length}, добавлено ${o.added.length}, убрано ${o.dropped.length}`, '');
+  for (const { store, out: o } of [...fs, ...(kg ? [{ store: 'Kinguin', out: kg.out }] : [])]) {
+    L.push(`## ${store}: обновлено ${o.refreshed.length}, добавлено ${o.added.length}, убрано ${o.dropped.length}`, '');
     list('Новые', o.added);
     list('Убраны', o.dropped);
     list('Цены', o.refreshed);
@@ -442,16 +461,17 @@ async function main() {
   let ig = null;
   let gog = null;
   let kg = null;
+  const fs = [];
   let ld = null;
   let kinguinFile = null;
   let updatedStores = 0;
 
   if (rules.indiegala?.enabled) {
     try {
-      const fresh = await runIndieGala();
-      const merged = mergeIndieGala(deals, fresh);
+      const { list, notes, partial } = await runIndieGala();
+      const merged = mergeIndieGala(deals, list, { partial });
       deals = merged.deals;
-      ig = merged;
+      ig = { ...merged, notes };
       updatedStores++;
     } catch (e) {
       errors.push(`IndieGala: ${e.message}`);
@@ -487,10 +507,27 @@ async function main() {
     }
   }
 
-  // Kinguin goes last: it needs the final list of GOG and IndieGala to leave out games that an official store already sells.
+  // The other stores with a ready list (Gamesporium): before Kinguin, because they are stores, not marketplaces of private sellers.
+  for (const [key, k] of feedStoresOf(rules)) {
+    try {
+      const file = await loadList(k, process.env.FEED_STORES_DIR && resolve(process.env.FEED_STORES_DIR, `${key}.json`));
+      const r = updateFeedStore({ deals, rules, now, file, isExcluded, k });
+      if (r.ok) {
+        deals = r.deals;
+        fs.push({ store: k.store, out: r.out });
+        updatedStores++;
+      } else {
+        errors.push(`${k.store}: ${r.out.problems.join('; ')}. Записи оставлены как были`);
+      }
+    } catch (e) {
+      errors.push(`${k.store ?? key}: ${e.message}. Записи оставлены как были`);
+    }
+  }
+
+  // Kinguin goes last: it needs the final list of the stores above to leave out games that a store already sells.
   if (rules.kinguin?.enabled) {
     try {
-      const file = await loadKinguin(rules.kinguin);
+      const file = await loadList(rules.kinguin, process.env.KINGUIN_FILE);
       kinguinFile = file;
       const r = updateKinguin({ deals, rules, now, file, isExcluded });
       if (r.ok) {
@@ -526,7 +563,7 @@ async function main() {
   }
 
   const { deals: finalDeals, removed } = tidy(deals, rules, now);
-  const md = report({ now, dry, before: original.length, after: finalDeals.length, ig, gog, kg, ld, removed, errors });
+  const md = report({ now, dry, before: original.length, after: finalDeals.length, ig, gog, kg, fs, ld, removed, errors });
   console.log(md);
 
   const reportDir = path('REPORT_DIR', '../drafts/');

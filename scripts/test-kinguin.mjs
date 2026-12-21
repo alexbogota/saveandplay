@@ -214,7 +214,7 @@ test('the real rules and settings: Kinguin is on, limits as decided, posted only
 
 test('the whole program on a file: writes deals, history and a report', () => {
   const dir = mkdtempSync(join(tmpdir(), 'kinguin-test-'));
-  const only = { ...realRules, gog: { ...realRules.gog, enabled: false }, indiegala: { enabled: false } };
+  const only = { ...realRules, gog: { ...realRules.gog, enabled: false }, indiegala: { enabled: false }, feedStores: {} };
   writeFileSync(join(dir, 'rules.json'), JSON.stringify(only));
   writeFileSync(join(dir, 'deals.json'), '[]');
   writeFileSync(join(dir, 'history.json'), '{}');

@@ -299,7 +299,7 @@ await test('loaded-fetch: a saved page -> data/loaded.json; a guard page or a ch
 
 await test('the whole program on files: Loaded adds games, writes deals, history and a report; off by default', () => {
   const dir = mkdtempSync(join(tmpdir(), 'loaded-test-'));
-  const only = { ...realRules, gog: { ...realRules.gog, enabled: false }, indiegala: { enabled: false }, kinguin: { ...realRules.kinguin, enabled: false }, loaded: { ...realRules.loaded, enabled: true } };
+  const only = { ...realRules, gog: { ...realRules.gog, enabled: false }, indiegala: { enabled: false }, feedStores: {}, kinguin: { ...realRules.kinguin, enabled: false }, loaded: { ...realRules.loaded, enabled: true } };
   writeFileSync(join(dir, 'rules.json'), JSON.stringify(only));
   writeFileSync(join(dir, 'deals.json'), '[]');
   writeFileSync(join(dir, 'history.json'), '{}');
