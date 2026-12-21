@@ -1,0 +1,29 @@
+{
+  "approvedAt": "2026-12-21T13:16:19.533Z",
+  "items": [
+    {
+      "n": 10,
+      "kind": "own",
+      "platform": "bluesky",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "text": "Metal fans with a PC: Voivod: The Nuclear Warrior, a pixel-art Metroidvania set in the Canadian metal band's sci-fi universe, launches Jan 26, 2027. Which band deserves a game next?\n\nhttps://store.steampowered.com/app/3589910\n\n#Metroidvania #Steam #PCGaming #IndieGames #Metal #HeavyMetal #Voivod",
+      "link": "https://store.steampowered.com/app/3589910",
+      "day": null,
+      "key": "prices|own-voivod-release-2027-01|/app/3589910",
+      "notBefore": "2026-12-21T13:16:19.533Z"
+    },
+    {
+      "n": 14,
+      "kind": "own",
+      "platform": "mastodon",
+      "account": "prices",
+      "handle": "saveandplay@mastodon.social",
+      "text": "Metal fans with a PC: Voivod: The Nuclear Warrior, a pixel-art Metroidvania set in the Canadian metal band's sci-fi universe, launches Jan 26, 2027. Which band deserves a game next?\n\nhttps://store.steampowered.com/app/3589910\n\n#Metroidvania #Steam #PCGaming #IndieGames #Metal #HeavyMetal #Voivod",
+      "link": "https://store.steampowered.com/app/3589910",
+      "day": null,
+      "key": "mastodon:prices|own-voivod-release-2027-01|/app/3589910",
+      "notBefore": "2026-12-21T13:16:19.533Z"
+    }
+  ]
+}
