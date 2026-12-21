@@ -1,64 +1,52 @@
 # Comment candidates: mastodon-prices (@saveandplay@mastodon.social)
-Made 2026-12-21T05:28Z. Searched: deck: handheldgaming | deck: steamdecklife | deck: steamdeckoled | deck: steamdeck | deck: steamos | practical: linuxgaming | practical: drmfree | practical: gog | practical: protondb | genres: coopgames | genres: citybuilder | genres: strategygames | genres: survivalgames | genres: horrorgaming | genres: cozygaming | genres: puzzlegames | genres: roguelike | genres: cozygames | genres: metroidvania | seasonal: halloweengames | seasonal: horrorgames | seasonal: spooktober | broadPlaying: videogames | broadPlaying: currentlyplaying | broadPlaying: indiegames | broadPlaying: indiegame | broadPlaying: pcgames | broadPlaying: steamgames | broadPlaying: gamer | broadPlaying: games | broadPlaying: rpg | broadPlaying: jrpg | broadPlaying: pcgaming | broadPlaying: gaming | broadPlaying: steam | broadAsk: recommendmeagame | broadAsk: gamerecommendation | broadAsk: recommendagame | broadAsk: whattoplay | broadAsk: gamesuggestion | broadAsk: hiddengem | broadAsk: underratedgames | broadAsk: gamesuggestions | gta: gta6 | gta: gtavi | gta: gta | gta: fivem | gta: gtarp | gta: redm | gta: rdr2 | backlog: gamingbacklog | backlog: backlog | backlog: pileofshame | backlog: whatshouldiplay | backlog: gamerecommendations | backlog: gamerecs.
-Posts below: 12 + 2 heated. Dropped in this run: too old 1496, promo (link and hashtags) 103, other language 216, bot, shop or studio 623, already answered 3, too long 19, skip word 193, other language (text) 197, own post 12, already shown 10, profile says no bots or promo 4, content warning 17, console only 12, not about games 14, low score 26, link post, not a question 9, many links 12, not a question 14, too short 1, earlier finds: low score 6.
+Made 2026-12-21T15:02Z. Searched: deck: handheldgaming | deck: steamdecklife | deck: steamdeckoled | deck: steamdeck | deck: steamos | practical: linuxgaming | practical: drmfree | practical: gog | practical: protondb | genres: coopgames | genres: citybuilder | genres: strategygames | genres: survivalgames | genres: horrorgaming | genres: cozygaming | genres: puzzlegames | genres: roguelike | genres: cozygames | genres: metroidvania | seasonal: halloweengames | seasonal: horrorgames | seasonal: spooktober | broadPlaying: videogames | broadPlaying: currentlyplaying | broadPlaying: indiegames | broadPlaying: indiegame | broadPlaying: pcgames | broadPlaying: steamgames | broadPlaying: gamer | broadPlaying: games | broadPlaying: rpg | broadPlaying: jrpg | broadPlaying: pcgaming | broadPlaying: gaming | broadPlaying: steam | broadAsk: recommendmeagame | broadAsk: gamerecommendation | broadAsk: recommendagame | broadAsk: whattoplay | broadAsk: gamesuggestion | broadAsk: hiddengem | broadAsk: underratedgames | broadAsk: gamesuggestions | gta: gta6 | gta: gtavi | gta: gta | gta: fivem | gta: gtarp | gta: redm | gta: rdr2 | backlog: gamingbacklog | backlog: backlog | backlog: pileofshame | backlog: whatshouldiplay | backlog: gamerecommendations | backlog: gamerecs.
+Posts below: 12. Dropped in this run: too old 1493, bot, shop or studio 777, promo (link and hashtags) 101, other language 261, already answered 2, too long 18, skip word 193, other language (text) 192, not about games 18, own post 15, already shown 12, profile says no bots or promo 5, content warning 14, console only 15, link post, not a question 13, hidden from search 3, low score 8, too short 2, many links 4, not a question 10, earlier finds: low score 3.
 
 ## Posts
-1. @ami_angelwings@urusai.social (Ami Angelwings) · 6h · likes 3 · replies 8 · question · broadPlaying
-   https://mastodon.social/@ami_angelwings@urusai.social/117821311461372334
-   original: https://urusai.social/@ami_angelwings/117821311048498352
-   #QuestionOfTheDay who is your favorite over-sexualized fan service female character in fiction that you like for reasons other than the fan service? #fiction #anime #manga #videogames #ccgs #ttrpg #books #TV #television #film #movies #musicals #comics #webcomics
-2. @rekanochi@corteximplant.com (rekanochi) · 10h · likes 6 · replies 0 · question · broadPlaying
-   https://mastodon.social/@rekanochi@corteximplant.com/117820390692225621
-   original: https://corteximplant.com/@rekanochi/117820390632674915
-   this is definitely a long-shot, but is there anyone on here who's familiar with the history of Artix Entertainment, aka the company that makes the AdventureQuest games? i'm working on a little project and i've been slowly going insane being the only one to research it :D #videoga
-3. @FlashMobOfOne@lemmy.world (FlashMobOfOne) · 2h · likes 0 · replies 10 · question · broadPlaying
-   https://mastodon.social/@FlashMobOfOne@lemmy.world/117822180411576256
-   original: https://lemmy.world/post/55981971
-   Is anyone out there picking up new games in the Steam Sale? Whatcha getting? https://lemmy.world/post/55981971
-   [link card: Is anyone out there picking up new games in the Steam Sale? Whatcha getting? - Lemmy.World]
-4. @trndgtr@mastodon.social (what's trending) · 10h · likes 0 · replies 0 · question · broadPlaying
-   https://mastodon.social/@trndgtr/117820170783004436
-   Do game skills carry into life? #gaming #mmorpg #joerogan
+1. @kevinrenskers@hachyderm.io (Kevin Renskers) · 3h · likes 1 · replies 0 · question · gta
+   https://mastodon.social/@kevinrenskers@hachyderm.io/117824085051868032
+   original: https://hachyderm.io/@kevinrenskers/117824084999003077
+   Finally finished #GTA6’s story after more than 120 hours. Overall game completion is 69%. While the ending was pretty spectacular, the overall story was underwhelming. Stupid hard drive! Lucia is the star of the game and Jason is simply boring. They even have in-game jokes betwee
+2. @MadiqIzichi@kopiti.am (✅💃Màdiq🙈🙉🙊Iźichi💃✅) · 2h · likes 0 · replies 0 · question · gta
+   https://mastodon.social/@MadiqIzichi@kopiti.am/117824340287876409
+   original: https://kopiti.am/@MadiqIzichi/117824340199565578
+   i love #GTA6 because of the ongoing pc port development. could rockstar actually be waiting for #mavericks to solve the multiplayer issues? #koptiam #singlish #gamersforlife
+3. @jitsumi@mastodon.social (Jitsumi) · 3h · likes 1 · replies 0 · question · broadPlaying
+   https://mastodon.social/@jitsumi/117824194121542017
+   Cloud gaming on PC just got smaller. Sony's PlayStation Plus app for PC is gone as of December 10. Xbox Cloud Gaming now includes 15 hours of streaming a month with Game Pass Ultimate, about half an hour a day, and 10 more hours cost $3.99. GeForce Now has a limit too, at 100 hou
+   [video: Narrated vertical video. "Cloud gaming on PC just got smaller." Over a photo of a PlayStation 5: "PlayStation Plus app for PC is gone", as of December 10; Sony…]
+4. @Aerialslayer@mastodon.social (Aerialslayer) · 2h · likes 0 · replies 0 · question · broadPlaying
+   https://mastodon.social/@Aerialslayer/117824379132054395
+   What game has the best character creator? Baldur's Gate 3 comes to mind for me! #Gaming
+5. @EmpressEevee@mastodon.social (Empress Hedley) · 2h · likes 0 · replies 0 · question · broadPlaying
+   https://mastodon.social/@EmpressEevee/117824317711077754
+   I took the waterslide and DIED?! #vtuber #envtuber #backrooms #horrorgame #gaming
    [video, no description]
-5. @coa100@mastodon.social (Coa) · 30h · likes 0 · replies 1 · question · broadPlaying
-   https://mastodon.social/@coa100/117815651665627272
-   looking for a game to play? Mediador a 3D browser very exiting multiplayer action RPG with PvP and PvE and deep character customization !! #gaming #fun #hobby #community #videogames
-   [image, no description]
-6. @renwillis@mstdn.social (ren (a they/them) 🌈🎶) · 2h · likes 2 · replies 0 · broadPlaying
-   https://mastodon.social/@renwillis@mstdn.social/117822200323299362
-   original: https://mstdn.social/@renwillis/117822199901454277
-   Cyberpunk 2077, let’s do this! Time to put all my rpg & boltgun2 training to use!!! #Cyberpunk2077 #rpg #gaming #videogames
-   [4 images: Screenshot from Cyberpunk 2077 / Screenshot from Cyberpunk 2077 / Screenshot from Cyberpunk 2077 / Screenshot from Cyberpunk 2077]
-7. @Chicken0Death@universeodon.com (Michael Z.) · 3h · likes 1 · replies 0 · broadPlaying
-   https://mastodon.social/@Chicken0Death@universeodon.com/117821827315503607
-   original: https://universeodon.com/@Chicken0Death/117821827034995924
-   I don't really see this changing any in the next two weeks. It was a good year for me in the #boardgames department. #boardgamestats #games
-   [image, no description]
-8. @wallabra@bark.lgbt (wallabra 🇧🇷) · 7h · likes 1 · replies 0 · question · broadPlaying
-   https://mastodon.social/@wallabra@bark.lgbt/117820989180174594
-   original: https://bark.lgbt/@wallabra/117820988721702658
-   what mods do y'all recommend to infuse doom with a lil more.... variable ratio reinforcement? #doom #uzdoom #gaming #RetroGaming
-9. @SewingApe@mastodon.social · 16h · likes 0 · replies 6 · question · broadPlaying
-   https://mastodon.social/@SewingApe/117818962377563901
-   I'm aware that the campaign in #Battlefield games is hardly a priority. In fact, the last Battlefield game I played didn't even have a campaign. But more modern Battlefields do. And they're not expensive during #Steam sales. So why not? 🙂
-10. @jitsumi@mastodon.social (Jitsumi) · 17h · likes 1 · replies 0 · question · broadPlaying
+6. @alex@gamerstavern.online (Alex) · 8h · likes 0 · replies 2 · question · deck
+   https://mastodon.social/@alex@gamerstavern.online/117823084173519679
+   original: https://gamerstavern.online/@alex/117823083626997195
+   I feel I criminally haven't paid attention to my Steam Deck for too long, so I'm now on the hunt of a cosy game to play between meetings and other tasks. My candidates so far: Nivalis Night (oooh new shiny, from TGT Secret Santa) Lightyear Frontier (farming and mechs? yes.) Mmh, 
+7. @RetroHax@feddit.org (Retro-Hax) · 3h · likes 0 · replies 10 · question · broadPlaying
+   https://mastodon.social/@RetroHax@feddit.org/117824111121823514
+   original: https://feddit.org/post/39621713
+   Is anyone also overwhelmed by the Amount of Game Releases? https://feddit.org/post/39621713
+   [link card: Is anyone also overwhelmed by the Amount of Game Releases? - feddit.org]
+8. @repeatro@mastodon.social (repeatro) · 36m · likes 2 · replies 1 · broadPlaying
+   https://mastodon.social/@repeatro/117824759261812932
+   #RetroGuessr No. 175 🔍️️️️️️️️️️️️️️️ What game's cover is this❓️️️️️️️️️️️️️️️ If you can name the game shown in the picture, post it in the comments. 🤔 #retrogaming #gaming #quiz #videogames #videogaming #videogame #game #games #riddle
+   [image: Game case covered by a black bar. There can only be seen a small rectangular part of the cover.]
+9. @inkedpath@mastodon.social · 2h · likes 2 · replies 0 · broadPlaying
+   https://mastodon.social/@inkedpath/117824468561545988
+   In today's twisted saying. No Tapping tells a snow string that leaves the mind wondering what is going on in the string being told. As the string twists, it does. Enjoy the game. #art #writing #comic #drawing #blogpost #illustration #photography #psychology #books #gaming #puzzle
+   [3 images: A set of three drawings that make a spot-the-difference game. Where two are black and white, and the last one is in color / A set of three drawings that make a spot-the-difference game. Where two are black and white, and the last one is in color / A set of three drawings that make a spot-the-difference game. Where two are black and white, and the last one is in color]
+10. @jitsumi@mastodon.social (Jitsumi) · 27h · likes 1 · replies 0 · question · broadPlaying
    https://mastodon.social/@jitsumi/117818525814250634
    we're down 0 - 11. bro gets one kill. bro is now giving a speech who celebrates the hardest in your squad? #GamingMemes #PCGaming #Gaming
    [video: Meme. Text: Bro after his first kill tonight (we're losing 0 - 11). A fighter in an arena shouts "Are you not entertained?" and an old man in the crowd, labell…]
-11. @pitcrewgg@mastodon.social (PitCrew) · 20h · likes 1 · replies 1 · practical
+11. @pitcrewgg@mastodon.social (PitCrew) · 30h · likes 1 · replies 1 · practical
    https://mastodon.social/@pitcrewgg/117817835743664204
    🔄 Euro Truck Simulator 2 - New Merch Store Powered by Xzone Xzone launches an official Euro Truck Simulator 2 and American Truck Simulator merchandise store, with international shipping and more items planned. 1/2 #BestCommunityEver #ETS2 #EuroTruckSimulator #Linux #LinuxGaming 
    [image, no description]
-12. @limekiller@mastodon.social · 52m · likes 0 · replies 0 · broadPlaying
-   https://mastodon.social/@limekiller/117822442773628289
-   Just finished Tomb Raider I Remastered. Recommended. Although often frustrating in its agedness, it is abundantly clear why Tomb Raider birthed one of gaming's most recognizable franchises. #games #gaming #review #tombraider
-
-## Heated topics (AI debates etc.): reply only neutrally, with facts
-1. @kitepo@mastodon.social (Kitepo) · 2h · likes 0 · replies 0 · question · broadPlaying
-   https://mastodon.social/@kitepo/117822196857880262
-   AI recreated Fortnite — one creator, no game studio 🎮 @Amirobtw says GPT-6.3 Astra built this playable Fortnite-style game (honestly: no servers, nowhere near the real thing). Who gets to make games now? Original: https://x.com/Amirobtw/status/2132180111092769076 #AI #Gaming
-   [image, no description]
-2. @kitepo@mastodon.social (Kitepo) · 1h · likes 0 · replies 0 · question · broadPlaying
-   https://mastodon.social/@kitepo/117822314834665204
-   AI tracked dice hidden under a mug 🎲 @timbidefi's simulation follows the dice from footage + sound, then the mug lifts to check. One run isn't proof — but would you trust it with real money? Original: https://x.com/timbidefi/status/2133649682362687510 #AI #Gaming
-   [image, no description]
+12. @vcallinan@mastodon.social (vcallinan) · 1h · likes 0 · replies 0 · broadPlaying
+   https://mastodon.social/@vcallinan/117824579432342613
+   🍁 #Canuckle 1682 3/6 ⬜🟨🟨🟥🟨 ⬜🟥🟨🟥🟨 🟥🟥🟥🟥🟥 #games #puzzle canucklegame.ca
