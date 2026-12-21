@@ -1,0 +1,19 @@
+{
+  "account": "cozy",
+  "handle": "cozygame.bsky.social",
+  "platform": "bluesky",
+  "stamp": "20261221-124715",
+  "madeAt": "2026-12-21T12:48:11.363Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:r3tmvkj3epsb3yrf5qiysyg3/app.bsky.feed.post/3n554hhames23",
+      "url": "https://bsky.app/profile/katxhavok.bsky.social/post/3n554hhames23",
+      "author": "katxhavok.bsky.social",
+      "context": "Where do I sign my name? (I love Stardew.)\nlink card: Stardew Valley Stardew Valley Sam",
+      "text": "Stardew Valley really does earn that kind of love. Still one of the coziest ways to spend a quiet evening.",
+      "group": "stardew",
+      "heated": false
+    }
+  ]
+}

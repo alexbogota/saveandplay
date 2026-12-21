@@ -1,0 +1,31 @@
+{
+  "account": "prices",
+  "handle": "saveandplay.com",
+  "platform": "bluesky",
+  "stamp": "20261221-124715",
+  "madeAt": "2026-12-21T12:48:11.069Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:rcnzh6a7iwaqmlqfqhs35t3g/app.bsky.feed.post/3n54fkhd44k2i",
+      "url": "https://bsky.app/profile/pepepineda95.bsky.social/post/3n54fkhd44k2i",
+      "author": "pepepineda95.bsky.social",
+      "context": "Is this worth buying if I’ve never play a destiny game before?",
+      "text": "Good question to ask before buying. Destiny 2's base game is free to play on Steam, so you can try it first and only pay for add-ons if you end up liking it.",
+      "verify": "Не видно, про какой именно продукт пост («this», возможно картинка). Откройте пост: если речь про платное дополнение, а не саму игру, ответ нужно поменять.",
+      "group": "waitForSale",
+      "heated": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:7mvvcgudbyz4izihigutr2ur/app.bsky.feed.post/3n55lvq4rq22o",
+      "url": "https://bsky.app/profile/volcynika.bsky.social/post/3n55lvq4rq22o",
+      "author": "volcynika.bsky.social",
+      "context": "Any friendos have any game recs of \"pls check out this game if you get a chance\"? Playable on Steam Deck is a nice but not required bonus.",
+      "text": "Hades and Hollow Knight are both great on the Deck. For any other game, the Steam Deck compatibility badge on its store page tells you how well it runs before you buy.",
+      "verify": "Проверьте в Steam, что у Hades и Hollow Knight стоит значок Steam Deck Verified.",
+      "group": "deck",
+      "heated": false
+    }
+  ]
+}

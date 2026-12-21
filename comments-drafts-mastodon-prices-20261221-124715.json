@@ -1,0 +1,19 @@
+{
+  "account": "mastodon-prices",
+  "handle": "saveandplay@mastodon.social",
+  "platform": "mastodon",
+  "stamp": "20261221-124715",
+  "madeAt": "2026-12-21T12:48:16.172Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "https://mastodon.social/@FlashMobOfOne@lemmy.world/117822180411576256",
+      "url": "https://mastodon.social/@FlashMobOfOne@lemmy.world/117822180411576256",
+      "author": "FlashMobOfOne@lemmy.world",
+      "context": "Is anyone out there picking up new games in the Steam Sale? Whatcha getting? https://lemmy.world/post/55981971\nlink card: Is anyone out there picking up new games in the Steam Sale? Whatcha getting? - Lemmy.World",
+      "text": "One tip for sale season: check a game's price history before buying, so you know if the discount is a real low. Wishlisting anything you're unsure about also helps.",
+      "group": "broadPlaying",
+      "heated": false
+    }
+  ]
+}
