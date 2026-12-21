@@ -131,9 +131,9 @@ test('brief file: NO POST TODAY is told, a post gives its link, day and path', (
   assert.equal(p.links, 1);
 });
 
-test('settings: the five Bluesky posts (main, second deal, Kinguin, Cozy, Retro) publish with the app password of their own account; the rules are checked', () => {
+test('settings: the six Bluesky posts (main, second deal, Kinguin, Cozy, Retro, Gamesporium) publish with the app password of their own account; the rules are checked', () => {
   const acc = Object.fromEntries(publishAccounts().map((a) => [a.id, a]));
-  assert.deepEqual(Object.keys(acc).sort(), ['cozy', 'prices', 'prices-2', 'prices-kinguin', 'retro']);
+  assert.deepEqual(Object.keys(acc).sort(), ['cozy', 'prices', 'prices-2', 'prices-gamesporium', 'prices-kinguin', 'retro']);
   assert.equal(acc['prices-2'].settings.passwordEnv, 'BSKY_APP_PASSWORD');
   assert.equal(acc['prices-2'].handle, acc.prices.handle, 'the second deal is posted by the main account');
   assert.equal(acc.prices.settings.passwordEnv, 'BSKY_APP_PASSWORD');
@@ -177,7 +177,7 @@ test('show and approve: the posts are numbered, a post with a problem cannot be 
   assert.match(r.out, /APPROVED 1: 1 \(prices\)/);
   assert.match(r.out, /Not approved: .*3\. prices-kinguin: No deal passes/);
   assert.match(r.out, /Not approved: .*4\. cozy/);
-  assert.match(r.out, /6\. guide post: no guide is waiting/);
+  assert.match(r.out, /7\. guide post: no guide is waiting/);
   assert.match(r.out, /bash scripts\/comments-branch\.sh save drafts\/posts-approved-\d{8}-\d{6}\.json && gh workflow run "Post to Bluesky"/);
   const [name] = files(root, 'posts-approved-');
   const a = read(root, name);
@@ -390,18 +390,18 @@ test('the morning: show lists the deals and the guide of the day, approve gives 
   addGuide(root);
   let r = await run(['show'], root);
   assert.equal(r.code, 0, r.out);
-  assert.match(r.out, /## 1\. prices[\s\S]*Frostpunk[\s\S]*## 2\. prices-2[\s\S]*Hades[\s\S]*## 6\. GUIDE POST: Foo guide[\s\S]*not on the site yet[\s\S]*Why a cheap key/);
+  assert.match(r.out, /## 1\. prices[\s\S]*Frostpunk[\s\S]*## 2\. prices-2[\s\S]*Hades[\s\S]*## 7\. GUIDE POST: Foo guide[\s\S]*not on the site yet[\s\S]*Why a cheap key/);
   r = await run(['approve', '--ok', 'all'], root);
   assert.equal(r.code, 0, r.out);
-  assert.match(r.out, /APPROVED 3: 1 \(prices\), 2 \(prices-2\), 6 \(guide\)/);
-  assert.match(r.out, /1\. prices \(@saveandplay\.com\): now[\s\S]*2\. prices-2 \(@saveandplay\.com\): from \d\d:\d\d[\s\S]*6\. guide post \(@saveandplay\.com\): from \d\d:\d\d/);
+  assert.match(r.out, /APPROVED 3: 1 \(prices\), 2 \(prices-2\), 7 \(guide\)/);
+  assert.match(r.out, /1\. prices \(@saveandplay\.com\): now[\s\S]*2\. prices-2 \(@saveandplay\.com\): from \d\d:\d\d[\s\S]*7\. guide post \(@saveandplay\.com\): from \d\d:\d\d/);
   const [name] = files(root, 'posts-approved-');
   const items = read(root, name).items;
   const h = Object.fromEntries(items.map((i) => [i.n, Math.round((Date.parse(i.notBefore) - Date.parse(read(root, name).approvedAt)) / 36e5)]));
   const sp = JSON.parse(readFileSync(new URL('../data/post-schedule.json', import.meta.url), 'utf8')).spacingHours; // the real setting: the test follows it
-  assert.deepEqual(h, { 1: 0, 2: sp, 6: 2 * sp });
-  assert.equal(items.find((i) => i.n === 6).kind, 'article');
-  assert.equal(items.find((i) => i.n === 6).key, 'prices|article|/guides/foo-guide/');
+  assert.deepEqual(h, { 1: 0, 2: sp, 7: 2 * sp });
+  assert.equal(items.find((i) => i.n === 7).kind, 'article');
+  assert.equal(items.find((i) => i.n === 7).key, 'prices|article|/guides/foo-guide/');
 
   const world = fakeWorld({ pages: pagesWithGuide() });
   await withWorld(world, async (base) => {
@@ -428,7 +428,7 @@ test('the morning: show lists the deals and the guide of the day, approve gives 
     assert.equal(world.created.length, 2, r.out);
     assert.match(world.created[1].record.text, /^Hades/);
     // the third hour: the guide, with its own card, without an Ad line
-    setHour(root, (it) => (it.n === 6 ? new Date(Date.now() - 60000).toISOString() : null));
+    setHour(root, (it) => (it.n === 7 ? new Date(Date.now() - 60000).toISOString() : null));
     r = await run(['send'], root, env(base));
     assert.equal(world.created.length, 3, r.out);
     const g = world.created[2];
@@ -448,9 +448,9 @@ test('the morning: a guide that is not on the site yet waits for its page; "ст
   const root = tempRoot();
   put(root, 'brief', 'post-prices-bluesky.md', brief('Frostpunk', 'GOG', '4.49', '29.99', FROST));
   addGuide(root);
-  let r = await run(['approve', '--ok', '1,6', '--now'], root);
+  let r = await run(['approve', '--ok', '1,7', '--now'], root);
   assert.equal(r.code, 0, r.out);
-  assert.match(r.out, /1\. prices \(@saveandplay\.com\): now[\s\S]*6\. guide post \(@saveandplay\.com\): now/);
+  assert.match(r.out, /1\. prices \(@saveandplay\.com\): now[\s\S]*7\. guide post \(@saveandplay\.com\): now/);
   const closed = fakeWorld({ pages: pages() }); // the page of the guide does not open yet
   await withWorld(closed, async (base) => {
     r = await run(['send'], root, env(base, { BSKY_APP_PASSWORD_COZY: '' }));

@@ -437,6 +437,95 @@
         "Use only the numbers in this brief (price, was, discount, dates). Never invent or round prices. The last line is Ad (plain text, not a hashtag)."
       ]
     },
+    "prices-gamesporium": {
+      "enabled": true,
+      "name": "Honest prices (Gamesporium Steam keys)",
+      "handle": "@saveandplay.com",
+      "topic": "prices",
+      "subid": "bluesky-prices",
+      "stores": [
+        "Gamesporium"
+      ],
+      "cadence": {
+        "everyDays": 2,
+        "startDay": "2026-12-22"
+      },
+      "minDiscount": 10,
+      "windowHours": 48,
+      "maxPriceAgeHours": 48,
+      "minHoursLeft": 6,
+      "repeatDays": 14,
+      "maxCandidates": 5,
+      "minHistoryDays": 14,
+      "dealsWithoutNews": true,
+      "gogNews": false,
+      "maxTopics": 0,
+      "channels": {
+        "bluesky": {
+          "enabled": true,
+          "publish": { "enabled": true, "passwordEnv": "BSKY_APP_PASSWORD" },
+          "subid": "bluesky-prices",
+          "utmSource": "bluesky-prices",
+          "maxChars": 300,
+          "linkChars": 25,
+          "dateFormat": "MMM D",
+          "disclosure": "Ad",
+          "baseTags": [
+            "PCGaming",
+            "GameDeals"
+          ],
+          "storeTags": {},
+          "gameTag": true,
+          "rotatingTags": [
+            "Gaming",
+            "{game}",
+            "VideoGames",
+            "Games",
+            "PCGames"
+          ],
+          "rotatingCount": 2,
+          "maxTags": 4,
+          "template": [
+            "{title}: {price} at {store}, {discount}% below the current Steam price ({was}).\nSteam key, so check the region on the store page. Price checked {checked}.",
+            "{link}",
+            "{tags}\n{disclosure}"
+          ]
+        },
+        "mastodon": {
+          "enabled": true,
+          "publish": { "enabled": true, "tokenEnv": "MASTODON_ACCESS_TOKEN", "instance": "mastodon.social", "acct": "saveandplay" },
+          "subid": "mastodon-prices",
+          "utmSource": "mastodon-prices",
+          "maxChars": 500,
+          "linkChars": 23,
+          "dateFormat": "MMM D",
+          "disclosure": "Ad",
+          "baseTags": [
+            "GameDeals",
+            "PCGaming"
+          ],
+          "storeTags": {},
+          "gameTag": true,
+          "rotatingTags": [
+            "{game}",
+            "Gaming",
+            "VideoGames"
+          ],
+          "maxTags": 5,
+          "template": [
+            "{title}: {price} at {store}\n{discount}% below the current Steam price ({was}).\nSteam key: check the region on the store page before you buy.\nPrice checked {checked}.",
+            "{link}",
+            "{tags}\n{disclosure}"
+          ]
+        }
+      },
+      "rules": [
+        "This account posts every second day, on the days when prices-kinguin does not (see cadence). The post is made by a template from data/deals.json; the owner sees the text before publishing. Admitad rules (21 December 2026): social media allowed, pop-ups forbidden.",
+        "Gamesporium calls itself an authorised retailer. Those are its own words: never write official, authorised, safe, verified or guaranteed in a post.",
+        "The price is compared with the CURRENT Steam price, never with an old price: write below the current Steam price, not was or % off. No promo codes until one is checked.",
+        "Use only the numbers of the deal. The last line is Ad (plain text). The link goes to our own page of the game."
+      ]
+    },
     "nostr": {
       "enabled": true,
       "family": "prices",

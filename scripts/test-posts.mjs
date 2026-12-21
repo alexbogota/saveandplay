@@ -294,7 +294,7 @@ test('a new channel is only a block in the settings (no code change)', () => {
 test('tag research: the tags of accounts.json are collected, the statistics are only what the server said', () => {
   const tags = collectTags(accounts).map((t) => t.tag);
   assert.deepEqual(tags, ['CityBuilder', 'CozyGames', 'DRMFree', 'FarmingSim', 'GameDeals', 'Games', 'Gaming', 'GOG', 'IndieGala', 'IndieGames', 'Kinguin', 'PCGames', 'PCGaming', 'PointAndClick', 'RetroGames', 'RetroGaming', 'VideoGames']);
-  assert.ok(collectTags(accounts).find((t) => t.tag === 'GameDeals').where.length === 10, 'used by the channels of prices (3, with X), prices-2 (2, with X), prices-kinguin (2), cozy (1) and retro (2)');
+  assert.ok(collectTags(accounts).find((t) => t.tag === 'GameDeals').where.length === 12, 'used by the channels of prices (3, with X), prices-2 (2, with X), prices-kinguin (2), cozy (1), retro (2) and prices-gamesporium (2)');
   assert.deepEqual(gameTagsOf([{ title: 'Shadow Tactics: Blades' }, { title: 'Go' }, { title: 'Shadow Tactics 2' }]).map((t) => t.tag), ['ShadowTactics', 'ShadowTactics2']);
   const now = Date.parse('2026-10-09T10:00:00Z');
   const day = (iso, uses, accounts) => ({ day: String(Date.parse(iso) / 1000), uses: String(uses), accounts: String(accounts) });

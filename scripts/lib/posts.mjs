@@ -245,5 +245,12 @@ export function buildPost({ candidate: c, channel, links, day, every = 1 }) {
     if (/\b(safe|safest|official|verified|guaranteed|trusted|legit)\b/i.test(bare)) throw new Error('A post about a marketplace key must not call it safe, official, verified, guaranteed or trusted.');
     if (/\bwas\b|\d+% off|-\d+%/i.test(bare)) throw new Error('A marketplace key has no old price: the post must not say "was", "% off" or "-NN%".');
   }
+  // A Steam key of a shop (Gamesporium) is compared with the current Steam price too: no "old price" and no words we cannot check.
+  if (c.compareTo && !c.marketplace) {
+    const bare = text.replace(title, '');
+    if (!text.includes(`current ${c.compareTo} price`)) throw new Error(`This price is compared with the current ${c.compareTo} price: the post must say "current ${c.compareTo} price".`);
+    if (/\bwas\b|\d+% off|-\d+%/i.test(bare)) throw new Error('This deal has no old price: the post must not say "was", "% off" or "-NN%".');
+    if (/\b(safe|safest|official|authori[sz]ed|verified|guaranteed|trusted|legit)\b/i.test(bare)) throw new Error('The post must not call the key safe, official, authorised, verified, guaranteed or trusted: those are the words of the store.');
+  }
   return { text, length: lengthOf(text), max: channel.maxChars, tags, link, warnings };
 }

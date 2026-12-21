@@ -8,12 +8,16 @@ import { join } from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { updateFeedStore, updateKinguin } from './lib/kinguin.mjs';
+import { buildPost, channelWithDefaults } from './lib/posts.mjs';
 
 process.env.UPDATE_DEALS_AS_MODULE = '1';
+process.env.DAILY_BRIEF_AS_MODULE = '1';
+const { isPostDay } = await import('./daily-brief.mjs');
 const { isExcluded, problem, feedStoresOf } = await import('./update-deals.mjs');
 const here = (p) => fileURLToPath(new URL(p, import.meta.url));
 const rules = JSON.parse(readFileSync(here('../data/deals-rules.json'), 'utf8'));
 const k = rules.feedStores.gamesporium;
+const { accounts } = JSON.parse(readFileSync(here('../data/accounts.json'), 'utf8'));
 const NOW = Date.now();
 const hours = (h) => new Date(NOW - h * 3600e3).toISOString();
 const link = (n, target = `https://gamesporium.com/products/game-${n}?variant=${n}`) => `https://flcoz.com/g/abc123/?f_id=26884&ulp=${encodeURIComponent(target)}`;
@@ -72,14 +76,41 @@ test('a stale or broken file changes nothing and names the store', () => {
   assert.match(r.out.problems[0], /Gamesporium/);
 });
 
-test('the real settings: every store is complete, and no account posts it (the Rules of its programme for social media are not checked yet)', () => {
+test('the real settings: every store is complete, and only its own account posts it', () => {
   assert.ok(feedStoresOf(rules).length >= 1);
-  const accounts = JSON.parse(readFileSync(here('../data/accounts.json'), 'utf8')).accounts;
   for (const [key, s] of feedStoresOf(rules)) {
     for (const f of ['store', 'source', 'targetHost', 'maxNew', 'maxTotal', 'minSavings', 'maxSavings', 'maxFileAgeHours', 'subid']) assert.ok(s[f], `${key}.${f}`);
     assert.equal(typeof s.marketplace, 'boolean');
     assert.ok(s.linkHosts.length);
-    for (const [id, a] of Object.entries(accounts)) assert.ok(!(a.stores ?? []).includes(s.store), `${id} must not post ${s.store}`);
+    for (const [id, a] of Object.entries(accounts)) if (id !== `prices-${key}`) assert.ok(!(a.stores ?? []).includes(s.store), `${id} must not post ${s.store}`);
+  }
+});
+
+const candidate = { id: 'gamesporium-avorion', kind: 'deal', title: 'Avorion', store: 'Gamesporium', price: 9.99, was: 12.49, discount: 20, endsAt: null, priceCheckedAt: '2026-12-22T15:12:00Z', history: { days: 2, lowest: false }, whyToday: [], discountRank: 1, marketplace: false, compareTo: 'Steam' };
+const channelOf = (name, over = {}) => channelWithDefaults('prices-gamesporium', name, { ...accounts['prices-gamesporium'].channels[name], ...over });
+const post = (channel) => buildPost({ candidate, channel, links: { site: 'https://saveandplay.com' }, day: '2026-12-22', every: 2 });
+
+test('the post: compared with the current Steam price, link to our page, Ad last', () => {
+  for (const name of ['bluesky', 'mastodon']) {
+    const { text, length, max } = post(channelOf(name));
+    assert.match(text, /^Avorion: \$9\.99 at Gamesporium,?\s20% below the current Steam price \(\$12\.49\)\.\nSteam key/);
+    assert.ok(text.includes('https://saveandplay.com/deals/gamesporium/avorion/'));
+    assert.equal(text.split('\n').at(-1), 'Ad');
+    assert.ok(length <= max && !/marketplace|WINTERSALE/i.test(text));
+  }
+});
+
+test('the post must not claim an old price or the words of the store', () => {
+  const t = (line) => () => post(channelOf('bluesky', { template: [line, '{link}', '{tags}\n{disclosure}'] }));
+  assert.throws(t('{title}: {price} (was {was})'), /current Steam price/);
+  assert.throws(t('{title}: {price}, -{discount}%, below the current Steam price ({was})'), /no old price/);
+  assert.throws(t('{title}: {price}, below the current Steam price ({was}), official key'), /words of the store/);
+});
+
+test('Gamesporium and Kinguin never post on the same day', () => {
+  for (let i = 0; i < 20; i++) {
+    const now = Date.parse('2026-12-22T12:00:00Z') + i * 24 * 3600e3;
+    assert.notEqual(isPostDay(accounts['prices-gamesporium'].cadence, now), isPostDay(accounts['prices-kinguin'].cadence, now));
   }
 });
 

@@ -25,7 +25,7 @@ function tempRoot({ enabled = true, deals } = {}) {
   const root = mkdtempSync(join(tmpdir(), 'mastopost-'));
   for (const d of ['data', 'drafts', 'brief']) mkdirSync(join(root, d));
   const accounts = JSON.parse(readFileSync(file('data', 'accounts.json'), 'utf8'));
-  for (const id of ['prices', 'prices-kinguin']) accounts.accounts[id].channels.mastodon.publish.enabled = enabled;
+  for (const id of ['prices', 'prices-kinguin', 'prices-gamesporium']) accounts.accounts[id].channels.mastodon.publish.enabled = enabled;
   writeFileSync(join(root, 'data', 'accounts.json'), JSON.stringify(accounts, null, 2));
   copyFileSync(file('data', 'post-schedule.json'), join(root, 'data', 'post-schedule.json'));
   writeFileSync(join(root, 'data', 'deals.json'), JSON.stringify(deals ?? [
@@ -104,7 +104,7 @@ async function approvedRoot({ both = false } = {}) {
 // ---- settings and rules ----------------------------------------------------------------------------------------------
 test('settings: Mastodon is switched on for the one account (16 Dec 2026: token on GitHub, check green); its blocks are checked', () => {
   const accs = mastodonAccounts();
-  assert.deepEqual(accs.map((a) => a.id).sort(), ['prices', 'prices-kinguin']);
+  assert.deepEqual(accs.map((a) => a.id).sort(), ['prices', 'prices-gamesporium', 'prices-kinguin']);
   for (const a of accs) { assert.equal(a.settings.enabled, true, a.id); assert.equal(a.handle, 'saveandplay@mastodon.social'); assert.equal(a.settings.tokenEnv, 'MASTODON_ACCESS_TOKEN'); }
   const on = accs;
   for (const a of on) assert.deepEqual(mastodonSettingsProblems(a), [], a.id);
@@ -289,7 +289,7 @@ test('check-mastodon: says whose token it is and that it can read the feed, post
     const root = tempRoot();
     let r = await run(['check-mastodon'], root, env(base));
     assert.equal(r.code, 0, r.out);
-    assert.match(r.out, /@saveandplay@mastodon\.social: OK: the token is of @saveandplay@mastodon\.social and can read its posts \(0 in the last 36 h\); publishing is ON for prices, prices-kinguin/);
+    assert.match(r.out, /@saveandplay@mastodon\.social: OK: the token is of @saveandplay@mastodon\.social and can read its posts \(0 in the last 36 h\); publishing is ON for prices, prices-kinguin, prices-gamesporium/);
     assert.equal((r.out.match(/@saveandplay@mastodon\.social: /g) ?? []).length, 1, 'one line for the one account, not one per block');
     r = await run(['check-mastodon'], root, env(base, { MASTODON_ACCESS_TOKEN: 'bad' }));
     assert.equal(r.code, 1);
