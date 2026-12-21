@@ -4589,6 +4589,58 @@
             "id": "e47f781f7d5017320b55c7db45acb7f769e874503b582e8c65f35764520853d8",
             "sig": "d974efa1e5873d195bc176504d0279149b91dd1db1e1300f9e001b67f3c95f1d40d1467392c6907b14767d64708ac5b9f2d8ed39fc7fdfa6ccd8626ac5083f5a"
           }
+        },
+        "article": {
+          "status": "done",
+          "kind": "article",
+          "id": "6d68a024bd1ca2f8eca585f7aab6a0352839b9b92eeb50fcfe2bb784a29afa3f",
+          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
+          "article": "steam-vpn-region-pricing-and-keys",
+          "postedAt": "2026-12-21T23:24:55.000Z",
+          "accepted": [
+            "wss://nos.lol",
+            "wss://relay.primal.net",
+            "wss://offchain.pub",
+            "wss://nostr.mom"
+          ],
+          "failed": [
+            {
+              "url": "wss://relay.damus.io",
+              "reason": "connection failed"
+            }
+          ],
+          "event": {
+            "kind": 1,
+            "created_at": 1797895495,
+            "tags": [
+              [
+                "t",
+                "saveandplay"
+              ],
+              [
+                "t",
+                "saveandplay-article"
+              ],
+              [
+                "t",
+                "pcgaming"
+              ],
+              [
+                "t",
+                "gamedeals"
+              ],
+              [
+                "imeta",
+                "url https://saveandplay.com/og/steam-vpn-region-pricing-and-keys.png",
+                "m image/png",
+                "alt Diagram of three Steam rules: no IP proxying to buy at another region's price (section 3.A), keys go to one account only (section 9.B), and no Steam refunds for keys bought from third parties."
+              ]
+            ],
+            "content": "Cheaper in another country? What the Steam agreement says about VPNs and region keys\n\nPrices differ by country, and so do keys. Here is what Steam's own agreement and refund page say about VPNs, region pricing and keys bought from other sellers.\n\n#pcgaming #gamedeals\n\nhttps://saveandplay.com/og/steam-vpn-region-pricing-and-keys.png\n\nhttps://saveandplay.com/guides/steam-vpn-region-pricing-and-keys/?utm_source=nostr-prices&utm_medium=social&utm_campaign=steam-vpn-region-pricing-and-keys",
+            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
+            "id": "6d68a024bd1ca2f8eca585f7aab6a0352839b9b92eeb50fcfe2bb784a29afa3f",
+            "sig": "a250759850950fa56cc68cc6867d6bf2b91a5d6ce401f796288411b4f42a42c9c51a74aea9f895f069d454f1c722c1213131fdc0c910c7c04f3896a31c77709e"
+          }
         }
       }
     }
@@ -4738,6 +4790,10 @@
       "gog-refund-policy-30-days": {
         "day": "2026-12-19",
         "id": "6957311015f5643f812823e1bccd3476a2f70e25c735200e57eee76f2d1e1d29"
+      },
+      "steam-vpn-region-pricing-and-keys": {
+        "day": "2026-12-21",
+        "id": "6d68a024bd1ca2f8eca585f7aab6a0352839b9b92eeb50fcfe2bb784a29afa3f"
       }
     }
   },
