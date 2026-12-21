@@ -1264,5 +1264,64 @@
   "tags": [],
   "mature": false,
   "at": "2026-12-21"
+ },
+ "gamesporium-solarpunk": {
+  "source": "steam",
+  "year": 2026,
+  "genres": [
+   "Adventure",
+   "Indie",
+   "Simulation"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-21"
+ },
+ "gamesporium-loddlenaut": {
+  "source": "steam",
+  "year": 2023,
+  "genres": [
+   "Adventure",
+   "Casual",
+   "Indie"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-21"
+ },
+ "gamesporium-crypt-custodian": {
+  "source": "steam",
+  "year": 2024,
+  "genres": [
+   "Adventure"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-21"
+ },
+ "gamesporium-reus-2": {
+  "source": "steam",
+  "year": 2024,
+  "genres": [
+   "Indie",
+   "Simulation",
+   "Strategy"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-21"
+ },
+ "gamesporium-dungeon-inn": {
+  "source": "steam",
+  "year": 2026,
+  "genres": [
+   "Casual",
+   "Indie",
+   "Simulation",
+   "Strategy"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-21"
  }
 }

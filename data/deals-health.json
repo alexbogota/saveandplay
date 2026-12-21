@@ -1,10 +1,10 @@
 {
-  "ranAt": "2026-12-21T15:18:13.393Z",
-  "deals": 72,
+  "ranAt": "2026-12-21T19:20:33.657Z",
+  "deals": 77,
   "byStore": {
     "GOG": 25,
     "IndieGala": 27,
-    "Gamesporium": 5,
+    "Gamesporium": 10,
     "Kinguin": 15
   },
   "errors": [],
@@ -13,7 +13,7 @@
     "noAnswer": 0
   },
   "kinguin": {
-    "generatedAt": "2026-12-21T15:19:27.769Z",
+    "generatedAt": "2026-12-21T18:09:09.524Z",
     "inFile": 40
   }
 }
