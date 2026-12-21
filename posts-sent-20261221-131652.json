@@ -1,0 +1,39 @@
+{
+  "madeAt": "2026-12-21T13:16:52.151Z",
+  "run": "50809070379",
+  "private": false,
+  "entries": [
+    {
+      "key": "prices|own-voivod-release-2027-01|/app/3589910",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "n": 10,
+      "link": "https://store.steampowered.com/app/3589910",
+      "text": "Metal fans with a PC: Voivod: The Nuclear Warrior, a pixel-art Metroidvania set in the Canadian metal band's sci-fi universe, launches Jan 26, 2027. Which band deserves a game next?\n\nhttps://store.steampowered.com/app/3589910\n\n#Metroidvania #Steam #PCGaming #IndieGames #Metal #HeavyMetal #Voivod",
+      "approvedFile": "posts-approved-20261221-131619.json",
+      "approvedAt": "2026-12-21T13:16:19.533Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-21T13:16:54.649Z",
+      "postUri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n56mpydrk52e",
+      "postUrl": "https://bsky.app/profile/saveandplay.com/post/3n56mpydrk52e",
+      "picture": true
+    },
+    {
+      "key": "mastodon:prices|own-voivod-release-2027-01|/app/3589910",
+      "account": "prices",
+      "platform": "mastodon",
+      "handle": "saveandplay@mastodon.social",
+      "n": 14,
+      "link": "https://store.steampowered.com/app/3589910",
+      "text": "Metal fans with a PC: Voivod: The Nuclear Warrior, a pixel-art Metroidvania set in the Canadian metal band's sci-fi universe, launches Jan 26, 2027. Which band deserves a game next?\n\nhttps://store.steampowered.com/app/3589910\n\n#Metroidvania #Steam #PCGaming #IndieGames #Metal #HeavyMetal #Voivod",
+      "approvedFile": "posts-approved-20261221-131619.json",
+      "approvedAt": "2026-12-21T13:16:19.533Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-21T13:16:57.083Z",
+      "postUri": "117824488483097150",
+      "postUrl": "https://mastodon.social/@saveandplay/117824488483097150"
+    }
+  ]
+}
