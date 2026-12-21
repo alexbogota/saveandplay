@@ -12,24 +12,6 @@ export interface Host {
   gameUrl?: (path: string) => string;
 }
 
-// Admitad link (see docs/partners.md, section 4). subid=site tells us the click came from the website.
-const godlikeBase = 'https://yjfca.com/g/n4h0en61qnc9990a3d5952f0388f55/';
-
-export const godlike: Host = {
-  name: 'Godlike.Host',
-  site: 'https://godlike.host',
-  affiliateUrl: `${godlikeBase}?subid=site`,
-  checkedOn: 'October 5, 2026',
-  games: 'Minecraft (Java and Bedrock), Palworld, ARK: Survival Evolved, Terraria, Rust, Valheim and others. Also VPS and dedicated servers.',
-  locations: 'USA (East and West), Canada, United Kingdom, Netherlands, Ukraine, Finland, Germany, Poland, Singapore, India, Australia.',
-  facts: [
-    'Support is advertised as 24/7 (Discord, tickets, email).',
-    'DDoS protection and automatic backups are listed as included.',
-    'Prices can be shown in USD, GBP, EUR or PLN.',
-    "The front page mentions a 3-day money-back guarantee. Check its terms before you buy.",
-  ],
-};
-
 // Direct affiliate program (no network, see docs/partners.md). ref = our account, trckit = campaign mark:
 // "site" for every button; src/components/ClickMark.astro swaps it for the visit source on a real click (bots keep "site").
 export const survivalServers: Host = {
@@ -50,7 +32,7 @@ export const survivalServers: Host = {
 };
 
 // Cards shown on /servers/ and under every server guide, in this order.
-export const hosts: Host[] = [survivalServers, godlike];
+export const hosts: Host[] = [survivalServers];
 
 // The same hosts by the key used in data/coop-games.json ("hosts": { "survivalServers": ... }).
-export const hostsByKey: Record<string, Host> = { survivalServers, godlike };
+export const hostsByKey: Record<string, Host> = { survivalServers };

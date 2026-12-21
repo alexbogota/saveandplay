@@ -1,8 +1,8 @@
 ---
-import { godlike, type Host } from '../lib/hosts';
+import { survivalServers, type Host } from '../lib/hosts';
 // On a game page (src/pages/servers/[game].astro) the card gets the link to the host's page of that game and what that page says.
 interface Props { host?: Host; href?: string; game?: string; gameFacts?: string[] }
-const { host = godlike, href = host.affiliateUrl, game, gameFacts = [] } = Astro.props;
+const { host = survivalServers, href = host.affiliateUrl, game, gameFacts = [] } = Astro.props;
 const titleId = `provider-${host.name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`;
 ---
 <section class="provider" aria-labelledby={titleId}>
