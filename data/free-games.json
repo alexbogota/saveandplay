@@ -1,31 +1,19 @@
 {
   "_doc": "Written by scripts/free-games.mjs (workflow «Update deals»), never by hand. Giveaways of the official stores only, from GamerPower (attribution with a link on every page that shows them). docs/free-games.md",
-  "checkedAt": "2026-12-20T15:28:54.638Z",
+  "checkedAt": "2026-12-21T15:30:35.605Z",
   "source": "https://www.gamerpower.com",
   "games": [
     {
-      "id": 3899,
-      "slug": "1000xresist",
-      "title": "1000xRESIST",
+      "id": 3901,
+      "slug": "graveyard-keeper",
+      "title": "Graveyard Keeper",
       "store": "Epic Games Store",
-      "storeUrl": "https://store.epicgames.com/p/1000xresist-fd0537",
-      "image": "https://www.gamerpower.com/offers/1b/6b26ab3809a03.jpg",
-      "endsOn": "2026-12-20",
-      "publishedAt": "2026-12-19T11:06:03.000Z",
-      "gamerpowerUrl": "https://www.gamerpower.com/1000xresist-epic-games-giveaway",
-      "firstSeenAt": "2026-12-20T15:28:54.638Z"
-    },
-    {
-      "id": 3896,
-      "slug": "vampire-party",
-      "title": "Vampire Party",
-      "store": "Steam",
-      "storeUrl": "https://store.steampowered.com/app/5711280/Vampire_Party/",
-      "image": "https://www.gamerpower.com/offers/1b/6b256a77eb1bf.jpg",
-      "endsOn": "2026-12-20",
-      "publishedAt": "2026-12-18T12:18:18.000Z",
-      "gamerpowerUrl": "https://www.gamerpower.com/vampire-party-steam-giveaway",
-      "firstSeenAt": "2026-12-19T15:10:00.815Z"
+      "storeUrl": "https://store.epicgames.com/p/graveyard-keeper-fa5116",
+      "image": "https://www.gamerpower.com/offers/1b/6b27fc3faeadd.jpg",
+      "endsOn": "2026-12-21",
+      "publishedAt": "2026-12-20T11:04:38.000Z",
+      "gamerpowerUrl": "https://www.gamerpower.com/graveyard-keeper-epic-games-giveaway",
+      "firstSeenAt": "2026-12-21T15:30:35.605Z"
     },
     {
       "id": 3894,
@@ -88,6 +76,32 @@
       "firstSeenAt": "2026-12-16T19:48:52.933Z"
     },
     {
+      "id": 3899,
+      "slug": "1000xresist",
+      "title": "1000xRESIST",
+      "store": "Epic Games Store",
+      "storeUrl": "https://store.epicgames.com/p/1000xresist-fd0537",
+      "image": "https://www.gamerpower.com/offers/1b/6b26ab3809a03.jpg",
+      "endsOn": "2026-12-20",
+      "publishedAt": "2026-12-19T11:06:03.000Z",
+      "gamerpowerUrl": "https://www.gamerpower.com/1000xresist-epic-games-giveaway",
+      "firstSeenAt": "2026-12-20T15:28:54.638Z",
+      "endedAt": "2026-12-21T15:30:35.605Z"
+    },
+    {
+      "id": 3896,
+      "slug": "vampire-party",
+      "title": "Vampire Party",
+      "store": "Steam",
+      "storeUrl": "https://store.steampowered.com/app/5711280/Vampire_Party/",
+      "image": "https://www.gamerpower.com/offers/1b/6b256a77eb1bf.jpg",
+      "endsOn": "2026-12-20",
+      "publishedAt": "2026-12-18T12:18:18.000Z",
+      "gamerpowerUrl": "https://www.gamerpower.com/vampire-party-steam-giveaway",
+      "firstSeenAt": "2026-12-19T15:10:00.815Z",
+      "endedAt": "2026-12-21T15:30:35.605Z"
+    },
+    {
       "id": 3895,
       "slug": "plateup",
       "title": "PlateUp!",
@@ -139,7 +153,6 @@
     "3346": "https://freebies.indiegala.com/my-darkest-witch",
     "3446": "https://store.onstove.com/en/games/3515",
     "3716": "https://na.alienwarearena.com/ucf/show/2175676/boards/contest-and-giveaways-global/Giveaway/dwarven-realms-steam-game-key-giveaway",
-    "3829": "https://elp3luca.itch.io/molokaust",
     "3861": "https://garagemonke.itch.io/rulebound",
     "3878": "https://store.onstove.com/en/games/107166",
     "3900": "https://www.xbox.com/en-US/games/store/bebok-invasion/9nmsm9fhgqx4"

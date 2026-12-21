@@ -1017,5 +1017,252 @@
   "tags": [],
   "mature": false,
   "at": "2026-12-20"
+ },
+ "indiegala-injustice-2-legendary-edition": {
+  "source": "steam",
+  "year": 2017,
+  "genres": [
+   "Action"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-21"
+ },
+ "indiegala-lego-star-wars-the-skywalker-saga-deluxe-edition": {
+  "source": "steam",
+  "year": 2022,
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-21"
+ },
+ "indiegala-hogwarts-legacy": {
+  "source": "steam",
+  "year": 2023,
+  "genres": [
+   "Action",
+   "Adventure",
+   "RPG"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-21"
+ },
+ "indiegala-the-king-of-fighters-xiv-steam-edition": {
+  "source": "steam",
+  "year": 2017,
+  "genres": [
+   "Action"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-21"
+ },
+ "indiegala-sackboy-a-big-adventure": {
+  "source": "steam",
+  "year": 2022,
+  "genres": [
+   "Adventure"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-21"
+ },
+ "indiegala-ratchet-clank-rift-apart": {
+  "source": "steam",
+  "year": 2023,
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-21"
+ },
+ "indiegala-hell-let-loose": {
+  "source": "steam",
+  "year": 2021,
+  "genres": [
+   "Action",
+   "Indie",
+   "Massively Multiplayer",
+   "Simulation",
+   "Strategy"
+  ],
+  "tags": [],
+  "mature": true,
+  "at": "2026-12-21"
+ },
+ "indiegala-marvel-s-spider-man-remastered": {
+  "source": "steam",
+  "year": 2022,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Casual"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-21"
+ },
+ "indiegala-assetto-corsa-competizione": {
+  "source": "steam",
+  "year": 2019,
+  "genres": [
+   "Racing",
+   "Simulation",
+   "Sports"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-21"
+ },
+ "indiegala-ghostrunner-2": {
+  "source": "steam",
+  "year": 2023,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Strategy"
+  ],
+  "tags": [],
+  "mature": true,
+  "at": "2026-12-21"
+ },
+ "indiegala-syberia-the-world-before": {
+  "source": "steam",
+  "year": 2022,
+  "genres": [
+   "Adventure"
+  ],
+  "tags": [],
+  "mature": true,
+  "at": "2026-12-21"
+ },
+ "indiegala-monster-hunter-rise": {
+  "source": "steam",
+  "year": 2022,
+  "genres": [
+   "Action"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-21"
+ },
+ "indiegala-castlevania-lords-of-shadow-2": {
+  "source": "steam",
+  "year": 2014,
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-21"
+ },
+ "indiegala-death-stranding-director-s-cut": {
+  "source": "steam",
+  "year": 2022,
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "tags": [],
+  "mature": true,
+  "at": "2026-12-21"
+ },
+ "indiegala-kerbal-space-program": {
+  "source": "steam",
+  "year": 2015,
+  "genres": [
+   "Indie",
+   "Simulation"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-21"
+ },
+ "indiegala-yu-gi-oh-legacy-of-the-duelist-link-evolution": {
+  "source": "steam",
+  "year": 2020,
+  "genres": [
+   "Simulation"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-21"
+ },
+ "indiegala-the-great-ace-attorney-chronicles": {
+  "source": "steam",
+  "year": 2021,
+  "genres": [
+   "Adventure"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-21"
+ },
+ "gamesporium-avorion": {
+  "source": "steam",
+  "year": 2020,
+  "genres": [
+   "Action",
+   "Indie",
+   "Simulation"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-21"
+ },
+ "gamesporium-coromon": {
+  "source": "steam",
+  "year": 2022,
+  "genres": [
+   "Adventure",
+   "Indie",
+   "RPG",
+   "Strategy"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-21"
+ },
+ "gamesporium-one-step-from-eden": {
+  "source": "steam",
+  "year": 2020,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Indie",
+   "Strategy"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-21"
+ },
+ "gamesporium-ancestors-legacy": {
+  "source": "steam",
+  "year": 2018,
+  "genres": [
+   "Strategy"
+  ],
+  "tags": [],
+  "mature": true,
+  "at": "2026-12-21"
+ },
+ "gamesporium-sledders": {
+  "source": "steam",
+  "year": 2025,
+  "genres": [
+   "Racing",
+   "Simulation",
+   "Sports"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-21"
  }
 }
