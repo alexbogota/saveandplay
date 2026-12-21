@@ -34,7 +34,11 @@ jobs:
       - name: Build the site into dist/
         run: npm run build
 
+      # The hosting sometimes does not pick up the phone ("Timeout (control socket)", 4 of 60 uploads in December 2026):
+      # then the upload is tried again after a minute and once more after three minutes. Only the third failure makes the run red.
       - name: Upload dist/ to the hosting over FTPS
+        id: upload1
+        continue-on-error: true
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ${{ secrets.FTP_SERVER }}
@@ -45,4 +49,38 @@ jobs:
           local-dir: ./dist/
           # Folder on the server. Default is public_html/. To change it without editing code:
           # GitHub -> Settings -> Secrets and variables -> Actions -> Variables -> FTP_SERVER_DIR
+          server-dir: ${{ vars.FTP_SERVER_DIR || 'public_html/' }}
+
+      - name: Wait a minute
+        if: steps.upload1.outcome == 'failure'
+        run: sleep 60
+
+      - name: Upload, second try
+        id: upload2
+        if: steps.upload1.outcome == 'failure'
+        continue-on-error: true
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          port: 21
+          protocol: ftps
+          local-dir: ./dist/
+          server-dir: ${{ vars.FTP_SERVER_DIR || 'public_html/' }}
+
+      - name: Wait three minutes
+        if: steps.upload2.outcome == 'failure'
+        run: sleep 180
+
+      - name: Upload, third try
+        if: steps.upload2.outcome == 'failure'
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          port: 21
+          protocol: ftps
+          local-dir: ./dist/
           server-dir: ${{ vars.FTP_SERVER_DIR || 'public_html/' }}
