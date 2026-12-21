@@ -1,105 +1,6 @@
 {
   "accounts": {
     "nostr": {
-      "2026-10-22": {
-        "deal": {
-          "status": "done",
-          "kind": "deal",
-          "id": "2dbd3ccfbdccb6b0b000db63b22576a430c03bea4114fce9fa479c7c9dc9faf0",
-          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
-          "deal": "gog-fallout-new-vegas-ultimate-edition",
-          "title": "Fallout: New Vegas Ultimate Edition",
-          "postedAt": "2026-10-22T11:58:56.000Z",
-          "accepted": [
-            "wss://relay.damus.io",
-            "wss://nos.lol",
-            "wss://relay.primal.net",
-            "wss://offchain.pub",
-            "wss://nostr.mom"
-          ],
-          "failed": [],
-          "event": {
-            "kind": 1,
-            "created_at": 1792670336,
-            "tags": [
-              [
-                "t",
-                "saveandplay"
-              ],
-              [
-                "t",
-                "saveandplay-deal"
-              ],
-              [
-                "t",
-                "pcgaming"
-              ],
-              [
-                "t",
-                "gamedeals"
-              ],
-              [
-                "imeta",
-                "url https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22380/header.jpg?t=1765992876",
-                "m image/jpeg",
-                "alt Cover art for Fallout: New Vegas Ultimate Edition"
-              ]
-            ],
-            "content": "Fallout: New Vegas Ultimate Edition: -75% at GOG\n$4.99 (was $19.99)\nPrice checked 2026-10-22 10:07 UTC. Sale ends 2026-10-24 07:00 UTC.\nWhy today: sale ends in 44 h.\nAd: we may earn a commission if you buy.\n\n#pcgaming #gamedeals\n\nhttps://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22380/header.jpg?t=1765992876\n\nhttps://saveandplay.com/deals/gog/fallout-new-vegas-ultimate-edition/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-10-22",
-            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
-            "id": "2dbd3ccfbdccb6b0b000db63b22576a430c03bea4114fce9fa479c7c9dc9faf0",
-            "sig": "093d6101422183ff1be088cb2a3dcbcd412bc219f5140bdad2bd501e43757fb1fccb3af814d0bac5429dc2d49805d2836e81579c70ce0094fe61c82d3b9927df"
-          }
-        },
-        "article": {
-          "status": "done",
-          "kind": "article",
-          "id": "72ba00557c33540649116ed9f5d361bfb1e7c71cff9dc84f0de6ce3184ebd934",
-          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
-          "article": "steam-key-reseller-risks",
-          "postedAt": "2026-10-22T17:21:43.000Z",
-          "accepted": [
-            "wss://relay.damus.io",
-            "wss://nos.lol",
-            "wss://relay.primal.net",
-            "wss://offchain.pub",
-            "wss://nostr.mom"
-          ],
-          "failed": [],
-          "event": {
-            "kind": 1,
-            "created_at": 1792689703,
-            "tags": [
-              [
-                "t",
-                "saveandplay"
-              ],
-              [
-                "t",
-                "saveandplay-article"
-              ],
-              [
-                "t",
-                "pcgaming"
-              ],
-              [
-                "t",
-                "gamedeals"
-              ],
-              [
-                "imeta",
-                "url https://saveandplay.com/og/steam-key-reseller-risks.png",
-                "m image/png",
-                "alt Two boxes. Bought on Steam: refund offer within two weeks and under two hours of playtime. Bought elsewhere: Valve says it cannot provide refunds for purchases made outside of Steam, so you ask the seller."
-              ]
-            ],
-            "content": "Buying a Steam key from a reseller: what can go wrong and who helps you\n\nThird-party Steam keys can be cheaper, but the store refund button does not cover them. Here is what Steam's own pages say, and a five-minute check before you pay.\n\n#pcgaming #gamedeals\n\nhttps://saveandplay.com/og/steam-key-reseller-risks.png\n\nhttps://saveandplay.com/guides/steam-key-reseller-risks/?utm_source=nostr-prices&utm_medium=social&utm_campaign=steam-key-reseller-risks",
-            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
-            "id": "72ba00557c33540649116ed9f5d361bfb1e7c71cff9dc84f0de6ce3184ebd934",
-            "sig": "5ca9e57c2d31bdb516b810a3cd574c56961ad12cbf03539526177386e4693c479112685ffff1d27595ffc37eb89db701e52093057ac2be61662e82be6b519dce"
-          }
-        }
-      },
       "2026-10-23": {
         "deal": {
           "status": "done",
@@ -4632,6 +4533,61 @@
             "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
             "id": "32e8dcbbaaf096155b4f50e3872e0649d4ed7a4d5cefcfab6afa7eca6c4c59db",
             "sig": "44288dd4e3ecc1cf29f5d2322956fdb776569319ec8a8f082d06ebabfb442d29889ca98f9dc201c6b67242be4c4ad038be839e0010c424208907efe0cfac9f08"
+          }
+        }
+      },
+      "2026-12-21": {
+        "deal": {
+          "status": "done",
+          "kind": "deal",
+          "id": "e47f781f7d5017320b55c7db45acb7f769e874503b582e8c65f35764520853d8",
+          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
+          "deal": "gog-hitman-blood-money",
+          "title": "Hitman: Blood Money",
+          "postedAt": "2026-12-21T20:22:15.000Z",
+          "accepted": [
+            "wss://nos.lol",
+            "wss://relay.primal.net",
+            "wss://offchain.pub",
+            "wss://nostr.mom"
+          ],
+          "failed": [
+            {
+              "url": "wss://relay.damus.io",
+              "reason": "connection failed"
+            }
+          ],
+          "event": {
+            "kind": 1,
+            "created_at": 1797884535,
+            "tags": [
+              [
+                "t",
+                "saveandplay"
+              ],
+              [
+                "t",
+                "saveandplay-deal"
+              ],
+              [
+                "t",
+                "pcgaming"
+              ],
+              [
+                "t",
+                "gamedeals"
+              ],
+              [
+                "imeta",
+                "url https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6860/header.jpg?t=1732283123",
+                "m image/jpeg",
+                "alt Cover art for Hitman: Blood Money"
+              ]
+            ],
+            "content": "Hitman: Blood Money: -90% at GOG\n$0.99 (was $9.99)\nPrice checked 2026-12-21 19:20 UTC. Sale ends 2027-01-03 07:59 UTC.\nAd: we may earn a commission if you buy.\n\n#pcgaming #gamedeals\n\nhttps://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6860/header.jpg?t=1732283123\n\nhttps://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-21",
+            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
+            "id": "e47f781f7d5017320b55c7db45acb7f769e874503b582e8c65f35764520853d8",
+            "sig": "d974efa1e5873d195bc176504d0279149b91dd1db1e1300f9e001b67f3c95f1d40d1467392c6907b14767d64708ac5b9f2d8ed39fc7fdfa6ccd8626ac5083f5a"
           }
         }
       }
