@@ -1,8 +1,8 @@
 {
   "account": "Retro game deals",
-  "generatedAt": "2026-12-20T15:57:30.139Z",
-  "builtBy": "commit bdda843, schedule, run #81 attempt 1",
-  "pricesCheckedAt": "2026-12-20T15:23:56.064Z",
+  "generatedAt": "2026-12-21T20:04:30.610Z",
+  "builtBy": "commit c2009f4, schedule, run #82 attempt 1",
+  "pricesCheckedAt": "2026-12-21T19:22:35.566Z",
   "warnings": [],
   "niche": {
     "label": "Retro",
@@ -11,62 +11,51 @@
   },
   "candidates": [
     {
-      "id": "gog-syberia-ii",
+      "id": "gog-system-shock-enhanced-edition",
       "kind": "deal",
-      "title": "Syberia II",
+      "title": "System Shock: Enhanced Edition",
       "store": "GOG",
-      "price": 2.59,
-      "was": 12.99,
-      "discount": 80,
+      "price": 1.49,
+      "was": 9.99,
+      "discount": 85,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 328,
-      "priceCheckedAt": "2026-12-20T15:23:56.064Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/46510/header.jpg?t=1743167581",
+      "endsInHours": 300,
+      "priceCheckedAt": "2026-12-21T19:20:33.657Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/410710/header.jpg?t=1774275834",
       "drminfo": null,
-      "coverAlt": "Cover art for Syberia II",
+      "coverAlt": "Cover art for System Shock: Enhanced Edition",
       "facts": {
-        "year": 2004,
+        "year": 1994,
         "genres": [
-          "Adventure",
-          "Point-and-click",
-          "Detective-mystery"
+          "Shooter",
+          "FPP",
+          "Sci-fi"
         ],
         "tags": [
-          "Adventure",
-          "Story Rich",
-          "Atmospheric",
-          "Exploration",
-          "Puzzle",
+          "Sci-fi",
           "Classic",
-          "Female Protagonist",
-          "Great Soundtrack",
-          "Third Person",
-          "Mystery",
-          "Point&Click",
-          "Logic",
-          "Emotional",
-          "Investigation",
-          "Detective-mystery",
-          "Hidden Object",
-          "Steampunk"
+          "First-Person",
+          "Science",
+          "FPS",
+          "Shooter"
         ]
       },
       "marketplace": false,
       "compareTo": null,
-      "score": 10,
+      "score": 10.5,
       "discountRank": 3,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 15,
+        "days": 16,
         "lowest": true,
-        "since": "2026-10-08"
+        "since": "2026-10-10"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/syberia-ii/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-20",
+      "link": "https://saveandplay.com/deals/gog/system-shock-enhanced-edition/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-21",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (15 days of data)",
+        "lowest price we've tracked (16 days of data)",
         "deepest-discount rank 3 of 4"
       ]
     },
@@ -79,8 +68,8 @@
       "was": 6.99,
       "discount": 86,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 328,
-      "priceCheckedAt": "2026-12-20T15:23:56.064Z",
+      "endsInHours": 300,
+      "priceCheckedAt": "2026-12-21T19:20:33.657Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7000/header.jpg?t=1729009388",
       "drminfo": null,
       "coverAlt": "Cover art for Tomb Raider: Legend",
@@ -106,12 +95,12 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 5,
+        "days": 6,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-20",
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-21",
       "linkKind": "link to our site",
       "whyToday": [
         "deepest-discount rank 1 of 4"
@@ -126,8 +115,8 @@
       "was": 9.99,
       "discount": 85,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 328,
-      "priceCheckedAt": "2026-12-20T15:23:56.064Z",
+      "endsInHours": 300,
+      "priceCheckedAt": "2026-12-21T19:20:33.657Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/245450/header.jpg?t=1774276664",
       "drminfo": null,
       "coverAlt": "Cover art for Wizardry 8",
@@ -158,12 +147,12 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 5,
+        "days": 6,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/wizardry-8/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-20",
+      "link": "https://saveandplay.com/deals/gog/wizardry-8/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-21",
       "linkKind": "link to our site",
       "whyToday": [
         "deepest-discount rank 2 of 4"
@@ -178,8 +167,8 @@
       "was": 19.99,
       "discount": 75,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 328,
-      "priceCheckedAt": "2026-12-20T15:23:56.064Z",
+      "endsInHours": 300,
+      "priceCheckedAt": "2026-12-21T19:20:33.657Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24780/header.jpg?t=1777484586",
       "drminfo": null,
       "coverAlt": "Cover art for SimCity 4 Deluxe Edition",
@@ -211,15 +200,15 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 70,
+        "days": 71,
         "lowest": true,
         "since": "2026-10-07"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-20",
+      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-21",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (70 days of data)",
+        "lowest price we've tracked (71 days of data)",
         "deepest-discount rank 4 of 4"
       ]
     }
@@ -228,12 +217,12 @@
   "topical": [],
   "topics": [],
   "left": {
-    "otherStore": 15,
-    "hidden": 0,
-    "notNiche": 16,
+    "otherStore": 52,
+    "hidden": 1,
+    "notNiche": 15,
     "noFacts": 0,
-    "taken": 1,
-    "repeat": 4,
+    "taken": 2,
+    "repeat": 3,
     "smallDiscount": 0,
     "ended": 0,
     "endsTooSoon": 0,
@@ -245,18 +234,18 @@
   },
   "posts": {
     "x": {
-      "text": "Syberia II: -80% at GOG\n$2.59 (was $12.99)\nPrice checked Dec 20. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/syberia-ii/?utm_source=x-retro&utm_medium=social&utm_campaign=deals-2026-12-20\n\n#RetroGaming #SyberiaII\nAd",
-      "length": 162,
+      "text": "System Shock: Enhanced Edition: -85% at GOG\n$1.49 (was $9.99)\nPrice checked Dec 21. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/system-shock-enhanced-edition/?utm_source=x-retro&utm_medium=social&utm_campaign=deals-2026-12-21\n\n#RetroGaming #GOG\nAd",
+      "length": 175,
       "max": 270,
-      "link": "https://saveandplay.com/deals/gog/syberia-ii/?utm_source=x-retro&utm_medium=social&utm_campaign=deals-2026-12-20",
-      "deal": "gog-syberia-ii"
+      "link": "https://saveandplay.com/deals/gog/system-shock-enhanced-edition/?utm_source=x-retro&utm_medium=social&utm_campaign=deals-2026-12-21",
+      "deal": "gog-system-shock-enhanced-edition"
     },
     "bluesky": {
-      "text": "Syberia II: -80% at GOG\n$2.59 (was $12.99)\nPrice checked Dec 20. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/syberia-ii/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-20\n\n#RetroGaming #GameDeals #SyberiaII\nAd",
-      "length": 175,
+      "text": "System Shock: Enhanced Edition: -85% at GOG\n$1.49 (was $9.99)\nPrice checked Dec 21. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/system-shock-enhanced-edition/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-21\n\n#RetroGaming #GameDeals #GOG\nAd",
+      "length": 188,
       "max": 300,
-      "link": "https://saveandplay.com/deals/gog/syberia-ii/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-20",
-      "deal": "gog-syberia-ii"
+      "link": "https://saveandplay.com/deals/gog/system-shock-enhanced-edition/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-21",
+      "deal": "gog-system-shock-enhanced-edition"
     }
   }
 }

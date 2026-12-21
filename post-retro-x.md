@@ -1,8 +1,8 @@
-Syberia II: -80% at GOG
-$2.59 (was $12.99)
-Price checked Dec 20. Sale ends Jan 3. Lowest price we've tracked.
+System Shock: Enhanced Edition: -85% at GOG
+$1.49 (was $9.99)
+Price checked Dec 21. Sale ends Jan 3. Lowest price we've tracked.
 
-https://saveandplay.com/deals/gog/syberia-ii/?utm_source=x-retro&utm_medium=social&utm_campaign=deals-2026-12-20
+https://saveandplay.com/deals/gog/system-shock-enhanced-edition/?utm_source=x-retro&utm_medium=social&utm_campaign=deals-2026-12-21
 
-#RetroGaming #SyberiaII
+#RetroGaming #GOG
 Ad

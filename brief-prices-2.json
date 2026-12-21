@@ -1,66 +1,10 @@
 {
   "account": "Honest prices (second deal of the day)",
-  "generatedAt": "2026-12-20T15:57:30.139Z",
-  "builtBy": "commit bdda843, schedule, run #81 attempt 1",
-  "pricesCheckedAt": "2026-12-20T15:23:56.064Z",
+  "generatedAt": "2026-12-21T20:04:30.610Z",
+  "builtBy": "commit c2009f4, schedule, run #82 attempt 1",
+  "pricesCheckedAt": "2026-12-21T19:22:35.566Z",
   "warnings": [],
   "candidates": [
-    {
-      "id": "gog-divinity-2-developer-s-cut",
-      "kind": "deal",
-      "title": "Divinity 2: Developer's Cut",
-      "store": "GOG",
-      "price": 1.99,
-      "was": 19.99,
-      "discount": 90,
-      "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 328,
-      "priceCheckedAt": "2026-12-20T15:23:56.064Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219780/header.jpg?t=1765504781",
-      "drminfo": null,
-      "coverAlt": "Cover art for Divinity 2: Developer's Cut",
-      "facts": {
-        "year": 2012,
-        "genres": [
-          "Role-playing",
-          "TPP",
-          "Fantasy"
-        ],
-        "tags": [
-          "Fantasy",
-          "Story Rich",
-          "Atmospheric",
-          "Role-playing",
-          "Classic",
-          "Female Protagonist",
-          "Great Soundtrack",
-          "Funny",
-          "Third Person",
-          "Open World",
-          "Difficult",
-          "Magic",
-          "Medieval",
-          "CRPG"
-        ]
-      },
-      "marketplace": false,
-      "compareTo": null,
-      "score": 10,
-      "discountRank": 5,
-      "sites": 0,
-      "mentions": [],
-      "history": {
-        "days": 6,
-        "lowest": false,
-        "since": "2026-10-05"
-      },
-      "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/divinity-2-developer-s-cut/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-20",
-      "linkKind": "link to our site",
-      "whyToday": [
-        "deepest-discount rank 5 of 24"
-      ]
-    },
     {
       "id": "gog-syberia-ii",
       "kind": "deal",
@@ -70,8 +14,8 @@
       "was": 12.99,
       "discount": 80,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 328,
-      "priceCheckedAt": "2026-12-20T15:23:56.064Z",
+      "endsInHours": 300,
+      "priceCheckedAt": "2026-12-21T19:20:33.657Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/46510/header.jpg?t=1743167581",
       "drminfo": null,
       "coverAlt": "Cover art for Syberia II",
@@ -105,20 +49,20 @@
       "marketplace": false,
       "compareTo": null,
       "score": 10,
-      "discountRank": 18,
+      "discountRank": 25,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 15,
+        "days": 16,
         "lowest": true,
         "since": "2026-10-08"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/syberia-ii/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-20",
+      "link": "https://saveandplay.com/deals/gog/syberia-ii/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-21",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (15 days of data)",
-        "deepest-discount rank 18 of 24"
+        "lowest price we've tracked (16 days of data)",
+        "deepest-discount rank 25 of 50"
       ]
     },
     {
@@ -130,8 +74,8 @@
       "was": 19.99,
       "discount": 80,
       "endsAt": "2027-01-03T10:00:00+02:00",
-      "endsInHours": 328,
-      "priceCheckedAt": "2026-12-20T15:23:56.064Z",
+      "endsInHours": 300,
+      "priceCheckedAt": "2026-12-21T19:20:33.657Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/973760/f748e07df077bb0cf4c49d4bc0f6437f510c5251/header.jpg?t=1761829221",
       "drminfo": null,
       "coverAlt": "Cover art for Thronebreaker: The Witcher Tales",
@@ -166,20 +110,20 @@
       "marketplace": false,
       "compareTo": null,
       "score": 10,
-      "discountRank": 13,
+      "discountRank": 20,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 29,
+        "days": 30,
         "lowest": true,
         "since": "2026-10-07"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-20",
+      "link": "https://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-21",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (29 days of data)",
-        "deepest-discount rank 13 of 24"
+        "lowest price we've tracked (30 days of data)",
+        "deepest-discount rank 20 of 50"
       ]
     },
     {
@@ -191,8 +135,8 @@
       "was": 8.99,
       "discount": 89,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 328,
-      "priceCheckedAt": "2026-12-20T15:23:56.064Z",
+      "endsInHours": 300,
+      "priceCheckedAt": "2026-12-21T19:20:33.657Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8000/header.jpg?t=1729009457",
       "drminfo": null,
       "coverAlt": "Cover art for Tomb Raider: Anniversary",
@@ -215,19 +159,19 @@
       "marketplace": false,
       "compareTo": null,
       "score": 9.9,
-      "discountRank": 6,
+      "discountRank": 9,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 5,
+        "days": 6,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-20",
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-21",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 6 of 24"
+        "deepest-discount rank 9 of 50"
       ]
     },
     {
@@ -239,8 +183,8 @@
       "was": 6.99,
       "discount": 86,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 328,
-      "priceCheckedAt": "2026-12-20T15:23:56.064Z",
+      "endsInHours": 300,
+      "priceCheckedAt": "2026-12-21T19:20:33.657Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242940/header.jpg?t=1783003650",
       "drminfo": null,
       "coverAlt": "Cover art for Anachronox",
@@ -266,19 +210,66 @@
       "marketplace": false,
       "compareTo": null,
       "score": 9.6,
-      "discountRank": 7,
+      "discountRank": 11,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 5,
+        "days": 6,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/anachronox/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-20",
+      "link": "https://saveandplay.com/deals/gog/anachronox/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-21",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 7 of 24"
+        "deepest-discount rank 11 of 50"
+      ]
+    },
+    {
+      "id": "gog-tomb-raider-legend",
+      "kind": "deal",
+      "title": "Tomb Raider: Legend",
+      "store": "GOG",
+      "price": 0.99,
+      "was": 6.99,
+      "discount": 86,
+      "endsAt": "2027-01-03T09:59:00+02:00",
+      "endsInHours": 300,
+      "priceCheckedAt": "2026-12-21T19:20:33.657Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7000/header.jpg?t=1729009388",
+      "drminfo": null,
+      "coverAlt": "Cover art for Tomb Raider: Legend",
+      "facts": {
+        "year": 2006,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Platformer"
+        ],
+        "tags": [
+          "Adventure",
+          "Action",
+          "Classic",
+          "Platformer",
+          "Good Old Game"
+        ]
+      },
+      "marketplace": false,
+      "compareTo": null,
+      "score": 9.6,
+      "discountRank": 12,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 6,
+        "lowest": false,
+        "since": "2026-12-16"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-21",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 12 of 50"
       ]
     }
   ],
@@ -286,8 +277,8 @@
   "topical": [],
   "topics": [],
   "left": {
-    "otherStore": 15,
-    "hidden": 0,
+    "otherStore": 25,
+    "hidden": 1,
     "notNiche": 0,
     "noFacts": 0,
     "taken": 1,
@@ -303,18 +294,18 @@
   },
   "posts": {
     "x": {
-      "text": "Divinity 2: Developer's Cut: -90% at GOG\n$1.99 (was $19.99)\nPrice checked Dec 20. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/divinity-2-developer-s-cut/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-20\n\n#PCGaming #GameDeals\nAd",
-      "length": 148,
+      "text": "Syberia II: -80% at GOG\n$2.59 (was $12.99)\nPrice checked Dec 21. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/syberia-ii/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-21\n\n#PCGaming #GOG\nAd",
+      "length": 153,
       "max": 270,
-      "link": "https://saveandplay.com/deals/gog/divinity-2-developer-s-cut/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-20",
-      "deal": "gog-divinity-2-developer-s-cut"
+      "link": "https://saveandplay.com/deals/gog/syberia-ii/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-21",
+      "deal": "gog-syberia-ii"
     },
     "bluesky": {
-      "text": "Divinity 2: Developer's Cut: -90% at GOG\n$1.99 (was $19.99)\nPrice checked Dec 20. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/divinity-2-developer-s-cut/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-20\n\n#PCGaming #GameDeals #PCGames #GOG #VideoGames\nAd",
-      "length": 176,
+      "text": "Syberia II: -80% at GOG\n$2.59 (was $12.99)\nPrice checked Dec 21. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/syberia-ii/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-21\n\n#PCGaming #GameDeals #Gaming #SyberiaII #Games\nAd",
+      "length": 187,
       "max": 300,
-      "link": "https://saveandplay.com/deals/gog/divinity-2-developer-s-cut/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-20",
-      "deal": "gog-divinity-2-developer-s-cut"
+      "link": "https://saveandplay.com/deals/gog/syberia-ii/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-21",
+      "deal": "gog-syberia-ii"
     }
   }
 }

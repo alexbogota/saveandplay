@@ -1,59 +1,10 @@
 {
   "account": "Honest prices",
-  "generatedAt": "2026-12-20T15:57:30.139Z",
-  "builtBy": "commit bdda843, schedule, run #81 attempt 1",
-  "pricesCheckedAt": "2026-12-20T15:23:56.064Z",
+  "generatedAt": "2026-12-21T20:04:30.610Z",
+  "builtBy": "commit c2009f4, schedule, run #82 attempt 1",
+  "pricesCheckedAt": "2026-12-21T19:22:35.566Z",
   "warnings": [],
   "candidates": [
-    {
-      "id": "gog-system-shock-enhanced-edition",
-      "kind": "deal",
-      "title": "System Shock: Enhanced Edition",
-      "store": "GOG",
-      "price": 1.49,
-      "was": 9.99,
-      "discount": 85,
-      "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 328,
-      "priceCheckedAt": "2026-12-20T15:23:56.064Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/410710/header.jpg?t=1774275834",
-      "drminfo": null,
-      "coverAlt": "Cover art for System Shock: Enhanced Edition",
-      "facts": {
-        "year": 1994,
-        "genres": [
-          "Shooter",
-          "FPP",
-          "Sci-fi"
-        ],
-        "tags": [
-          "Sci-fi",
-          "Classic",
-          "First-Person",
-          "Science",
-          "FPS",
-          "Shooter"
-        ]
-      },
-      "marketplace": false,
-      "compareTo": null,
-      "score": 10.5,
-      "discountRank": 12,
-      "sites": 0,
-      "mentions": [],
-      "history": {
-        "days": 15,
-        "lowest": true,
-        "since": "2026-10-10"
-      },
-      "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/system-shock-enhanced-edition/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-20",
-      "linkKind": "link to our site",
-      "whyToday": [
-        "lowest price we've tracked (15 days of data)",
-        "deepest-discount rank 12 of 22"
-      ]
-    },
     {
       "id": "gog-hitman-blood-money",
       "kind": "deal",
@@ -63,8 +14,8 @@
       "was": 9.99,
       "discount": 90,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 328,
-      "priceCheckedAt": "2026-12-20T15:23:56.064Z",
+      "endsInHours": 300,
+      "priceCheckedAt": "2026-12-21T19:20:33.657Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6860/header.jpg?t=1732283123",
       "drminfo": null,
       "coverAlt": "Cover art for Hitman: Blood Money",
@@ -92,19 +43,75 @@
       "marketplace": false,
       "compareTo": null,
       "score": 10,
-      "discountRank": 4,
+      "discountRank": 7,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 5,
+        "days": 6,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-20",
+      "link": "https://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-21",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 4 of 22"
+        "deepest-discount rank 7 of 48"
+      ]
+    },
+    {
+      "id": "gog-divinity-2-developer-s-cut",
+      "kind": "deal",
+      "title": "Divinity 2: Developer's Cut",
+      "store": "GOG",
+      "price": 1.99,
+      "was": 19.99,
+      "discount": 90,
+      "endsAt": "2027-01-03T09:59:00+02:00",
+      "endsInHours": 300,
+      "priceCheckedAt": "2026-12-21T19:20:33.657Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219780/header.jpg?t=1765504781",
+      "drminfo": null,
+      "coverAlt": "Cover art for Divinity 2: Developer's Cut",
+      "facts": {
+        "year": 2012,
+        "genres": [
+          "Role-playing",
+          "TPP",
+          "Fantasy"
+        ],
+        "tags": [
+          "Fantasy",
+          "Story Rich",
+          "Atmospheric",
+          "Role-playing",
+          "Classic",
+          "Female Protagonist",
+          "Great Soundtrack",
+          "Funny",
+          "Third Person",
+          "Open World",
+          "Difficult",
+          "Magic",
+          "Medieval",
+          "CRPG"
+        ]
+      },
+      "marketplace": false,
+      "compareTo": null,
+      "score": 10,
+      "discountRank": 8,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 7,
+        "lowest": false,
+        "since": "2026-10-05"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/gog/divinity-2-developer-s-cut/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-21",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 8 of 48"
       ]
     },
     {
@@ -116,8 +123,8 @@
       "was": 19.99,
       "discount": 80,
       "endsAt": "2027-01-03T10:00:00+02:00",
-      "endsInHours": 328,
-      "priceCheckedAt": "2026-12-20T15:23:56.064Z",
+      "endsInHours": 300,
+      "priceCheckedAt": "2026-12-21T19:20:33.657Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/973760/f748e07df077bb0cf4c49d4bc0f6437f510c5251/header.jpg?t=1761829221",
       "drminfo": null,
       "coverAlt": "Cover art for Thronebreaker: The Witcher Tales",
@@ -152,20 +159,20 @@
       "marketplace": false,
       "compareTo": null,
       "score": 10,
-      "discountRank": 13,
+      "discountRank": 20,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 29,
+        "days": 30,
         "lowest": true,
         "since": "2026-10-07"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-20",
+      "link": "https://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-21",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (29 days of data)",
-        "deepest-discount rank 13 of 22"
+        "lowest price we've tracked (30 days of data)",
+        "deepest-discount rank 20 of 48"
       ]
     },
     {
@@ -177,8 +184,8 @@
       "was": 8.99,
       "discount": 89,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 328,
-      "priceCheckedAt": "2026-12-20T15:23:56.064Z",
+      "endsInHours": 300,
+      "priceCheckedAt": "2026-12-21T19:20:33.657Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8000/header.jpg?t=1729009457",
       "drminfo": null,
       "coverAlt": "Cover art for Tomb Raider: Anniversary",
@@ -201,19 +208,19 @@
       "marketplace": false,
       "compareTo": null,
       "score": 9.9,
-      "discountRank": 5,
+      "discountRank": 10,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 5,
+        "days": 6,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-20",
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-21",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 5 of 22"
+        "deepest-discount rank 10 of 48"
       ]
     },
     {
@@ -225,8 +232,8 @@
       "was": 6.99,
       "discount": 86,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 328,
-      "priceCheckedAt": "2026-12-20T15:23:56.064Z",
+      "endsInHours": 300,
+      "priceCheckedAt": "2026-12-21T19:20:33.657Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242940/header.jpg?t=1783003650",
       "drminfo": null,
       "coverAlt": "Cover art for Anachronox",
@@ -252,166 +259,44 @@
       "marketplace": false,
       "compareTo": null,
       "score": 9.6,
-      "discountRank": 6,
+      "discountRank": 12,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 5,
+        "days": 6,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/anachronox/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-20",
+      "link": "https://saveandplay.com/deals/gog/anachronox/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-21",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 6 of 22"
+        "deepest-discount rank 12 of 48"
       ]
     }
   ],
   "gogNews": [],
   "topical": [
     {
-      "title": "The creators of Command & Conquer: Renegade X just released a free follow up inspired by Tiberian Sun, and it looks spectacularly ambitious",
-      "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/games/fps/the-creators-of-command-and-conquer-renegade-x-just-released-a-free-follow-up-inspired-by-tiberian-sun-and-it-looks-spectacularly-ambitious/",
-      "t": 1797776388000,
+      "title": "The Sims 4 is offering 13 DLCs FREE to players for a limited time (updated: two more drops now available)",
+      "source": "gg.deals Freebies",
+      "link": "https://gg.deals/freebie/the-sims-4-is-offering-13-dlcs-free-to-players-for-a-limited-time/",
+      "t": 1797880523000,
       "keyword": "free",
-      "summary": "Earlier this year, developer Totem Arts finally wrapped development on Command & Conquer: Renegade X, a spiritual successor to EA's hybrid FPS/Strategy game th…"
+      "summary": "Save yourself some serious Simoleon Moola."
     },
     {
-      "title": "1000xRESIST is FREE on Epic Games Store for 24 hours",
-      "source": "Indie Game Bundles",
-      "link": "https://www.indiegamebundles.com/1000xresist-is-free-on-epic-games-store-for-24-hours/",
-      "t": 1797697718000,
-      "keyword": "free",
-      "summary": "Epic's Christmas giveaways continue with 1000xRESIST. The game normally costs €17.99, but you can grab it for free today. The post 1000xRESIST is FREE on Epic …"
-    },
-    {
-      "title": "Humble Handheld Verified Collection – 7 Steam Deck Games for Just $15",
-      "source": "Indie Game Bundles",
-      "link": "https://www.indiegamebundles.com/humble-handheld-verified-collection-7-steam-deck-games-for-just-15/",
-      "t": 1797686285000,
-      "keyword": "humble",
-      "summary": "Humble Bundle's new Handheld Verified Collection brings together seven Steam Deck Verified games for just $15, including Legacy of Kain: Soul Reaver 1&2 Remast…"
-    },
-    {
-      "title": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
-      "source": "Eurogamer",
-      "link": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
-      "t": 1797685360000,
-      "keyword": "deal",
-      "summary": "Halo is getting its first feature film and Warcraft is being turned into a TV series as part of an expanded partnership between Xbox and Skydance. Read more"
+      "title": "Nintendo’s Play the Hits Sale offers a variety of Switch games at up to 95% off (US)",
+      "source": "gg.deals News",
+      "link": "https://gg.deals/deal/nintendo-play-the-hits-sale-2026/",
+      "t": 1797879093000,
+      "keyword": "sale",
+      "summary": "Catch deals on Hollow Knight, Kena: Bridge of Spirits, Call of Duty: Modern Warfare 4, and many more titles."
     }
   ],
   "topics": [
     {
-      "headline": "Vampire Survivors maker releases a surprise party game about throwing rocks at friends, and it's free for a short time",
-      "score": 14,
-      "sites": [
-        "gg.deals",
-        "indiegamebundles.com",
-        "pcgamer.com",
-        "eurogamer.net"
-      ],
-      "keywords": [
-        "free"
-      ],
-      "games": [],
-      "items": [
-        {
-          "source": "gg.deals Freebies",
-          "title": "Poncle's Vampire Party is FREE to keep on Steam for a limited time!",
-          "link": "https://gg.deals/freebie/poncles-vampire-party-is-free-to-keep-on-steam-for-a-limited-time/",
-          "published": "2026-12-18T17:22:09.000Z"
-        },
-        {
-          "source": "gg.deals News",
-          "title": "Poncle's Vampire Party is FREE to keep on Steam for a limited time!",
-          "link": "https://gg.deals/freebie/poncles-vampire-party-is-free-to-keep-on-steam-for-a-limited-time/",
-          "published": "2026-12-18T17:22:09.000Z"
-        },
-        {
-          "source": "Indie Game Bundles",
-          "title": "Vampire Party is FREE on Steam for 48 hours",
-          "link": "https://www.indiegamebundles.com/vampire-party-is-free-on-steam-for-48-hours/",
-          "published": "2026-12-18T17:55:40.000Z"
-        },
-        {
-          "source": "PC Gamer",
-          "title": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday",
-          "link": "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/",
-          "published": "2026-12-19T11:00:27.000Z"
-        },
-        {
-          "source": "Eurogamer",
-          "title": "Vampire Survivors maker releases a surprise party game about throwing rocks at friends, and it's free for a short time",
-          "link": "https://www.eurogamer.net/vampire-survivors-party-game-free",
-          "published": "2026-12-18T18:36:00.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "Call of Duty: Modern Warfare 4 FREE trial is now live on all platforms",
-      "score": 10,
-      "sites": [
-        "gg.deals",
-        "eurogamer.net"
-      ],
-      "keywords": [
-        "free",
-        "free to play"
-      ],
-      "games": [],
-      "items": [
-        {
-          "source": "gg.deals Freebies",
-          "title": "Call of Duty: Modern Warfare 4 FREE trial is now live on all platforms",
-          "link": "https://gg.deals/freebie/call-of-duty-modern-warfare-4-free-trial-is-now-live-on-all-platforms/",
-          "published": "2026-12-18T19:10:39.000Z"
-        },
-        {
-          "source": "gg.deals News",
-          "title": "Call of Duty: Modern Warfare 4 FREE trial is now live on all platforms",
-          "link": "https://gg.deals/freebie/call-of-duty-modern-warfare-4-free-trial-is-now-live-on-all-platforms/",
-          "published": "2026-12-18T19:10:39.000Z"
-        },
-        {
-          "source": "Eurogamer",
-          "title": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
-          "link": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
-          "published": "2026-12-19T15:20:50.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "Ace Combat 8: Wings of Theve launches a free demo on Steam",
-      "score": 10,
-      "sites": [
-        "pcgamer.com",
-        "eurogamer.net"
-      ],
-      "keywords": [
-        "free",
-        "free to play"
-      ],
-      "games": [],
-      "items": [
-        {
-          "source": "PC Gamer",
-          "title": "Ace Combat 8: Wings of Theve launches a free demo on Steam",
-          "link": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
-          "published": "2026-12-18T20:04:21.000Z"
-        },
-        {
-          "source": "Eurogamer",
-          "title": "After flying high this year, the first four missions of Ace Combat 8 are free to play in a new demo",
-          "link": "https://www.eurogamer.net/ace-combat-8-demo-first-four-missions-free",
-          "published": "2026-12-18T16:09:50.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "Hitman World of Assassination's The Undying Pack is FREE on Steam for 24 hours!",
+      "headline": "Avatar Legends: The Fighting Game Tagah Character Pack DLC is FREE to keep for a limited time",
       "score": 8,
       "sites": [
         "gamerpower.com",
@@ -424,48 +309,139 @@
       "items": [
         {
           "source": "GamerPower (PC)",
-          "title": "HITMAN WOA: The Undying Pack (Steam) Giveaway",
-          "link": "https://www.gamerpower.com/hitman-woa-the-undying-pack-steam-giveaway",
-          "published": "2026-12-18T18:07:39.000Z"
+          "title": "Avatar Legends: Tagah Character Pack (Steam) DLC Giveaway",
+          "link": "https://www.gamerpower.com/avatar-legends-the-fighting-game-tagah-character-pack-steam-dlc-giveaway",
+          "published": "2026-12-21T17:39:16.000Z"
         },
         {
           "source": "gg.deals Freebies",
-          "title": "Hitman World of Assassination's The Undying Pack is FREE on Steam for 24 hours!",
-          "link": "https://gg.deals/freebie/hitman-world-of-assassinations-the-undying-pack-is-free-on-steam-for-24-hours/",
-          "published": "2026-12-18T18:55:00.000Z"
+          "title": "Avatar Legends: The Fighting Game Tagah Character Pack DLC is FREE to keep for a limited time",
+          "link": "https://gg.deals/freebie/avatar-legends-the-fighting-game-tagah-character-pack-dlc-is-free-to-keep-for-a-limited-time/",
+          "published": "2026-12-21T18:16:15.000Z"
         },
         {
           "source": "gg.deals News",
-          "title": "Hitman World of Assassination's The Undying Pack is FREE on Steam for 24 hours!",
-          "link": "https://gg.deals/freebie/hitman-world-of-assassinations-the-undying-pack-is-free-on-steam-for-24-hours/",
-          "published": "2026-12-18T18:55:00.000Z"
+          "title": "Avatar Legends: The Fighting Game Tagah Character Pack DLC is FREE to keep for a limited time",
+          "link": "https://gg.deals/freebie/avatar-legends-the-fighting-game-tagah-character-pack-dlc-is-free-to-keep-for-a-limited-time/",
+          "published": "2026-12-21T18:16:15.000Z"
         }
       ]
     },
     {
-      "headline": "Humble Choice holiday deal is here: Get a full year of PC games for $114.99",
+      "headline": "FREE Enshrouded Twitch Drops kick off tomorrow, offering a chance to snag a cozy set",
+      "score": 8,
+      "sites": [
+        "gg.deals"
+      ],
+      "keywords": [
+        "free"
+      ],
+      "games": [
+        "Enshrouded"
+      ],
+      "items": [
+        {
+          "source": "gg.deals Freebies",
+          "title": "FREE Enshrouded Twitch Drops kick off tomorrow, offering a chance to snag a cozy set",
+          "link": "https://gg.deals/freebie/free-enshrouded-twitch-drops-december-2026/",
+          "published": "2026-12-21T16:40:00.000Z"
+        },
+        {
+          "source": "gg.deals News",
+          "title": "FREE Enshrouded Twitch Drops kick off tomorrow, offering a chance to snag a cozy set",
+          "link": "https://gg.deals/freebie/free-enshrouded-twitch-drops-december-2026/",
+          "published": "2026-12-21T16:40:00.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "Demonic Mahjong Is FREE on Epic Games Store for 24 Hours",
+      "score": 8,
+      "sites": [
+        "gamerpower.com",
+        "indiegamebundles.com"
+      ],
+      "keywords": [
+        "free"
+      ],
+      "games": [],
+      "items": [
+        {
+          "source": "GamerPower (PC)",
+          "title": "Demonic Mahjong (Epic Games) Giveaway",
+          "link": "https://www.gamerpower.com/demonic-mahjong-epic-games-giveaway",
+          "published": "2026-12-21T16:05:13.000Z"
+        },
+        {
+          "source": "GamerPower (PC)",
+          "title": "Graveyard Keeper (Epic Games) Giveaway",
+          "link": "https://www.gamerpower.com/graveyard-keeper-epic-games-giveaway",
+          "published": "2026-12-20T16:04:38.000Z"
+        },
+        {
+          "source": "Indie Game Bundles",
+          "title": "Demonic Mahjong Is FREE on Epic Games Store for 24 Hours",
+          "link": "https://www.indiegamebundles.com/demonic-mahjong-is-free-on-epic-games-store/",
+          "published": "2026-12-21T16:10:18.000Z"
+        },
+        {
+          "source": "Indie Game Bundles",
+          "title": "Graveyard Keeper is FREE on Epic Games Store",
+          "link": "https://www.indiegamebundles.com/graveyard-keeper-is-free-on-epic-games-store/",
+          "published": "2026-12-20T16:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "Humble's Shoot for Team Rubicon Bundle gets you SPORTAL, Void Reaver, and more for $15",
       "score": 7,
       "sites": [
         "gg.deals"
       ],
       "keywords": [
-        "deal",
+        "bundle",
         "humble"
       ],
       "games": [],
       "items": [
         {
           "source": "gg.deals News",
-          "title": "Humble Choice holiday deal is here: Get a full year of PC games for $114.99",
-          "link": "https://gg.deals/bundle/humble-choice-holiday-deal-is-here-get-a-full-year-of-pc-games-for-11499/",
-          "published": "2026-12-19T10:37:00.000Z"
+          "title": "Humble's Shoot for Team Rubicon Bundle gets you SPORTAL, Void Reaver, and more for $15",
+          "link": "https://gg.deals/bundle/humbles-shoot-for-team-rubicon-bundle-gets-you-sportal-void-reaver-and-more-for-15/",
+          "published": "2026-12-21T19:46:29.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "XBOX Countdown Sale 2026: the 50 Best Play Anywhere Deals Under $10",
+      "score": 7,
+      "sites": [
+        "gg.deals"
+      ],
+      "keywords": [
+        "sale",
+        "deals"
+      ],
+      "games": [],
+      "items": [
+        {
+          "source": "gg.deals News",
+          "title": "XBOX Countdown Sale 2026: the 50 Best Play Anywhere Deals Under $10",
+          "link": "https://gg.deals/wallet-friendly/xbox-countdown-sale-2026-the-50-best-play-anywhere-deals-under-10/",
+          "published": "2026-12-21T18:31:00.000Z"
+        },
+        {
+          "source": "gg.deals News",
+          "title": "Steam Winter Sale 2026: top 50 Steam Deck Verified games under $10",
+          "link": "https://gg.deals/wallet-friendly/steam-winter-sale-2026-top-50-steam-deck-verified-games-under-10/",
+          "published": "2026-12-21T13:25:00.000Z"
         }
       ]
     }
   ],
   "left": {
-    "otherStore": 15,
-    "hidden": 0,
+    "otherStore": 25,
+    "hidden": 1,
     "notNiche": 0,
     "noFacts": 0,
     "taken": 3,
