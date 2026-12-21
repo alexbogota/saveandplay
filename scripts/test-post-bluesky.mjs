@@ -10,6 +10,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { file } from './lib/comments.mjs';
+import { ownProblems, ownPostsFor, parseOwnPost, ownEntryProblems } from './lib/own-posts.mjs';
 import { shortLink, shortenForPost, facetsOf, parseBriefPost, postProblems, publishAccounts, publishProblems, dayKey, graphemes, scheduleItems, isDue, parseArticlePost, articleProblems, pendingPosts } from './lib/bsky-posts.mjs';
 
 const PW = 'test-password-not-real';
@@ -541,3 +542,57 @@ test('free game: shown with no Ad line, goes first in the hours, posted with the
   });
 });
 
+
+// ---- own posts (news by hand, data/own-posts.json, 21 Dec 2026) -------------------------------------------------------------------
+const STEAM = 'https://store.steampowered.com/app/3589910';
+const OWN_TEXT = `Metal fans with a PC: Voivod: The Nuclear Warrior, a pixel-art Metroidvania, launches Jan 26, 2027.\n\n${STEAM}\n\n#Metroidvania #Steam`;
+const ownEntry = (extra = {}) => ({ id: 'voivod-test', link: STEAM, expires: new Date(Date.now() + 9 * 864e5).toISOString().slice(0, 10), bluesky: { prices: OWN_TEXT }, mastodon: { prices: OWN_TEXT }, ...extra });
+
+test('own post: the checks (one official store link, no Ad line, no prices, English, not expired, still in the file, length)', () => {
+  const acc = publishAccounts().find((a) => a.id === 'prices');
+  const posts = [ownEntry()];
+  const check = (text, opts = {}) => ownProblems(parseOwnPost(text), { acc, posts, ...opts });
+  assert.deepEqual(check(OWN_TEXT), []);
+  assert.match(check(`${OWN_TEXT}\nAd`).join(), /no "Ad" line/);
+  assert.match(check(OWN_TEXT.replace(STEAM, 'https://example.com/x')).join(), /official page/);
+  assert.match(check(OWN_TEXT.replace(STEAM, `${STEAM}\nhttps://store.steampowered.com/app/1`)).join(), /exactly one link/);
+  assert.match(check(`${OWN_TEXT} Цена`).join(), /English only/);
+  assert.match(check(`${OWN_TEXT} Only $5`).join(), /no prices/);
+  assert.match(check(`${OWN_TEXT} #ad`).join(), /#ad is not used/);
+  assert.match(check(`${OWN_TEXT} ${'x'.repeat(300)}`).join(), /Bluesky allows 300/);
+  assert.match(check(OWN_TEXT, { now: Date.now() + 30 * 864e5 }).join(), /expired/);
+  assert.match(ownProblems(parseOwnPost(OWN_TEXT), { acc, posts: [] }).join(), /not in data\/own-posts.json/);
+  assert.deepEqual(ownEntryProblems(ownEntry()), []);
+  assert.match(ownEntryProblems(ownEntry({ link: 'https://evil.example/x', expires: 'soon', id: 'Bad Id' })).join(), /id must be[\s\S]*link must be[\s\S]*expires/);
+  assert.equal(ownPostsFor(acc, 'bluesky', { posts: [ownEntry({ expires: '2020-01-01' })] }).length, 0, 'an expired post is not offered');
+  assert.equal(ownPostsFor(acc, 'bluesky', { posts: [ownEntry()] , keys: [`prices|own-voivod-test|/app/3589910`] }).length, 0, 'each post once per account');
+});
+
+test('own post: shown with no Ad line, approved, posted with the card of the store page; the next morning it is not offered again', async () => {
+  const root = tempRoot();
+  put(root, 'data', 'own-posts.json', { posts: [ownEntry()] });
+  let r = await run(['show'], root);
+  assert.equal(r.code, 0, r.out);
+  const m = r.out.match(/## (\d+)\. OWN POST: voivod-test \(news by hand, official store link, no Ad line\) of prices \(@saveandplay\.com\)\n([\s\S]*?)\n\n/);
+  assert.ok(m, r.out);
+  assert.match(m[2], /OK: can be approved/);
+  assert.match(r.out, /## \d+\. MASTODON OWN POST: voivod-test/, 'the Mastodon copy is listed too');
+  r = await run(['approve', '--ok', m[1]], root);
+  assert.equal(r.code, 0, r.out);
+  const item = read(root, files(root, 'posts-approved-')[0]).items[0];
+  assert.equal(item.kind, 'own');
+  assert.equal(item.key, 'prices|own-voivod-test|/app/3589910');
+  const world = fakeWorld({ pages: { '/app/3589910': PAGE('Voivod: The Nuclear Warrior on Steam', 'Wishlist it') } });
+  await withWorld(world, async (base) => {
+    r = await run(['send'], root, env(base));
+    assert.equal(r.code, 0, r.out);
+    assert.equal(world.created.length, 1, r.out);
+    const post = world.created[0].record;
+    assert.equal(post.text, shortenForPost(OWN_TEXT, STEAM));
+    assert.ok(post.text.endsWith('#Metroidvania #Steam'), 'no Ad line at the end');
+    assert.equal(post.embed.external.uri, STEAM);
+    assert.equal(post.embed.external.title, 'Voivod: The Nuclear Warrior on Steam');
+    r = await run(['show'], root);
+    assert.ok(!/OWN POST: voivod-test \(news by hand, official store link, no Ad line\) of prices \(@saveandplay\.com\)/.test(r.out), 'posted once, not offered again');
+  });
+});

@@ -27,6 +27,7 @@ import { parsePosts, splitArticle } from './article-tools.mjs';
 import { mastodonAccounts, mastodonSettingsProblems, createMastodon } from './lib/mastodon-posts.mjs';
 import { coopSettings, coopSettingsProblems, coopPostFor, parseCoopPost, coopProblems, readCoopGames } from './lib/coop-posts.mjs';
 import { freeSettings, freeSettingsProblems, freePostsFor, parseFreePost, freeProblems, readFreeGames } from './lib/free-posts.mjs';
+import { readOwnPosts, ownPostsFor, parseOwnPost, ownProblems } from './lib/own-posts.mjs';
 
 const args = process.argv.slice(2);
 const cmd = args[0];
@@ -136,6 +137,19 @@ async function todaysPosts() {
       list.push({ acc, kind: 'free', post, key: m.key, problems, title: m.game, n: ++n });
     }
   }
+  // Own posts (news about a PC game and the like, data/own-posts.json, 21 Dec 2026): written by hand with the chat, no Ad line, each once per account.
+  const ownList = readOwnPosts();
+  const ownKeys = [...sent.filter((e) => e.status === 'sent').map((e) => e.key), ...pending.map((p) => p.key)];
+  const addOwn = (accs, platform) => {
+    for (const acc of accs) {
+      if (!acc.settings.enabled) continue;
+      for (const m of ownPostsFor(acc, platform, { posts: ownList, keys: ownKeys, now })) {
+        const post = parseOwnPost(m.text);
+        list.push({ acc, kind: 'own', post, key: m.key, problems: ownProblems(post, { acc, posts: ownList, now }), title: m.title, n: ++n });
+      }
+    }
+  };
+  addOwn(publishAccounts(only), 'bluesky');
   // Mastodon (the same posts, the brief's post-<account>-mastodon.md and the "Mastodon" block of the guide's posts.md). Numbered after all Bluesky posts,
   // so the numbers of the Bluesky posts do not change when Mastodon is switched on.
   const dealEntry = (acc) => {
@@ -173,6 +187,7 @@ async function todaysPosts() {
       list.push({ acc: mainMastodon, kind: 'article', post, key, problems, title: draft.title, onSite: draft.onSite, n: ++n });
     }
   }
+  addOwn(mastodonAccounts(only), 'mastodon');
   return list;
 }
 
@@ -182,7 +197,8 @@ async function cmdShow() {
   for (const it of list) {
     const label = it.kind === 'article' ? `GUIDE POST${it.title ? `: ${it.title}` : ''}${it.onSite === false ? ' (the guide is not on the site yet: publish it first or right after the approval)' : ''} of `
       : it.kind === 'coop' ? `PLAY TOGETHER${it.title ? `: ${it.title}` : ''} (game server page, affiliate) of `
-      : it.kind === 'free' ? `FREE GAME${it.title ? `: ${it.title}` : ''} (giveaway page, no affiliate link, no Ad line) of ` : '';
+      : it.kind === 'free' ? `FREE GAME${it.title ? `: ${it.title}` : ''} (giveaway page, no affiliate link, no Ad line) of `
+      : it.kind === 'own' ? `OWN POST${it.title ? `: ${it.title}` : ''} (news by hand, official store link, no Ad line) of ` : '';
     console.log(`\n## ${it.n}. ${it.acc.platform === 'mastodon' ? 'MASTODON ' : ''}${label}${it.acc.id} (@${it.acc.handle || '?'})`);
     if (it.noPost) { console.log(`   NO POST TODAY: ${it.noPost}`); continue; }
     console.log(it.post.text.split('\n').map((l) => `   | ${l}`).join('\n'));
@@ -202,7 +218,7 @@ async function cmdApprove() {
   const refused = [];
   for (const it of list) {
     if (!chosen.has(it.n)) continue;
-    if (it.noPost || it.problems.length) { refused.push(`${it.n}. ${it.acc.platform === 'mastodon' ? 'Mastodon ' : ''}${it.kind === 'article' ? 'guide post' : it.kind === 'coop' ? `play together (${it.acc.id})` : it.kind === 'free' ? `free game (${it.acc.id})` : it.acc.id}: ${it.noPost ?? it.problems.join('; ')}`); continue; }
+    if (it.noPost || it.problems.length) { refused.push(`${it.n}. ${it.acc.platform === 'mastodon' ? 'Mastodon ' : ''}${it.kind === 'article' ? 'guide post' : it.kind === 'coop' ? `play together (${it.acc.id})` : it.kind === 'free' ? `free game (${it.acc.id})` : it.kind === 'own' ? `own post (${it.acc.id})` : it.acc.id}: ${it.noPost ?? it.problems.join('; ')}`); continue; }
     items.push({ n: it.n, kind: it.kind ?? 'deal', platform: it.acc.platform ?? 'bluesky', account: it.acc.id, handle: it.acc.handle, text: it.post.text, link: it.post.link, day: it.post.day ?? null, key: it.key });
   }
   for (const n of chosen) if (!list.some((l) => l.n === n)) refused.push(`${n}: no such post`);
@@ -214,7 +230,7 @@ async function cmdApprove() {
   mkdirSync(file('drafts'), { recursive: true });
   const name = uniqueName(`posts-approved-${stampOf(now)}`);
   writeFileSync(file('drafts', name), JSON.stringify({ approvedAt: new Date(now).toISOString(), items: timed }, null, 2));
-  const what = (i, guide = 'guide post') => `${i.platform === 'mastodon' ? 'Mastodon ' : ''}${i.kind === 'article' ? guide : i.kind === 'coop' ? `play together, ${i.account}` : i.kind === 'free' ? `free game, ${i.account}` : i.account}`;
+  const what = (i, guide = 'guide post') => `${i.platform === 'mastodon' ? 'Mastodon ' : ''}${i.kind === 'article' ? guide : i.kind === 'coop' ? `play together, ${i.account}` : i.kind === 'free' ? `free game, ${i.account}` : i.kind === 'own' ? `own post, ${i.account}` : i.account}`;
   console.log(`APPROVED ${timed.length}: ${timed.map((i) => `${i.n} (${what(i, 'guide')})`).join(', ')}. Saved as drafts/${name}.`);
   const clock = (iso) => new Intl.DateTimeFormat('ru-RU', { timeZone: 'America/Bogota', hour: '2-digit', minute: '2-digit' }).format(new Date(iso));
   console.log('Hours (Bogota time; the sender looks every hour, so a post goes out within about an hour after its time):');
@@ -316,9 +332,9 @@ async function sendFor(handle, items, sent) {
     const t = Date.now();
     if (it.cancelled) { mark(it, 'skipped', 'cancelled by the owner'); continue; }
     if (t - Date.parse(it.approvedAt) > s.maxApprovalAgeHours * 36e5) { mark(it, 'skipped', `approval older than ${s.maxApprovalAgeHours} h`); continue; }
-    const post = it.kind === 'article' ? parseArticlePost(it.text) : it.kind === 'coop' ? parseCoopPost(it.text) : it.kind === 'free' ? parseFreePost(it.text) : parseBriefPost(it.text);
+    const post = it.kind === 'article' ? parseArticlePost(it.text) : it.kind === 'coop' ? parseCoopPost(it.text) : it.kind === 'free' ? parseFreePost(it.text) : it.kind === 'own' ? parseOwnPost(it.text) : parseBriefPost(it.text);
     const problems = it.kind === 'article' ? articleProblems(post, { acc }) : it.kind === 'coop' ? coopProblems(post, { acc, now: t })
-      : it.kind === 'free' ? freeProblems(post, { acc, now: t, sending: true }) : postProblems(post, { acc, deals, now: t });
+      : it.kind === 'free' ? freeProblems(post, { acc, now: t, sending: true }) : it.kind === 'own' ? ownProblems(post, { acc, now: t }) : postProblems(post, { acc, deals, now: t });
     if (problems.length) { mark(it, 'skipped', `text: ${problems.join('; ')}`); continue; }
     const path = post.path;
     const early = [...sent, ...entries].find((e) => e.status === 'sent' && lc(e.handle) === lc(handle) && e.key !== it.key && String(e.link ?? '').includes(path) && t - Date.parse(e.at) < s.duplicateHours * 36e5);
@@ -394,8 +410,8 @@ async function sendMastodonFor(handle, items, sent) {
     const t = Date.now();
     if (it.cancelled) { mark(it, 'skipped', 'cancelled by the owner'); continue; }
     if (t - Date.parse(it.approvedAt) > st.maxApprovalAgeHours * 36e5) { mark(it, 'skipped', `approval older than ${st.maxApprovalAgeHours} h`); continue; }
-    const post = it.kind === 'article' ? parseArticlePost(it.text) : parseBriefPost(it.text);
-    const problems = it.kind === 'article' ? articleProblems(post, { acc }) : postProblems(post, { acc, deals, now: t });
+    const post = it.kind === 'article' ? parseArticlePost(it.text) : it.kind === 'own' ? parseOwnPost(it.text) : parseBriefPost(it.text);
+    const problems = it.kind === 'article' ? articleProblems(post, { acc }) : it.kind === 'own' ? ownProblems(post, { acc, now: t }) : postProblems(post, { acc, deals, now: t });
     if (problems.length) { mark(it, 'skipped', `text: ${problems.join('; ')}`); continue; }
     const path = post.path;
     const early = [...sent, ...entries].find((e) => e.status === 'sent' && lc(e.handle) === lc(handle) && e.key !== it.key && String(e.link ?? '').includes(path) && t - Date.parse(e.at) < st.duplicateHours * 36e5);
@@ -477,7 +493,7 @@ function writeSummary() {
   if (later.length) {
     const clock = (iso) => new Intl.DateTimeFormat('ru-RU', { timeZone: 'America/Bogota', hour: '2-digit', minute: '2-digit' }).format(new Date(iso));
     out.push('### Ждут своего часа', '', '| № | Аккаунт | Что | Не раньше (Богота) |', '|---|---|---|---|');
-    for (const it of later) out.push(`| ${it.n} | ${it.account} | ${it.platform === 'mastodon' ? 'Mastodon: ' : ''}${it.kind === 'article' ? 'пост к статье' : it.kind === 'coop' ? 'играем вместе' : it.kind === 'free' ? 'бесплатная игра' : 'скидка'} | ${clock(it.notBefore)} |`);
+    for (const it of later) out.push(`| ${it.n} | ${it.account} | ${it.platform === 'mastodon' ? 'Mastodon: ' : ''}${it.kind === 'article' ? 'пост к статье' : it.kind === 'coop' ? 'играем вместе' : it.kind === 'free' ? 'бесплатная игра' : it.kind === 'own' ? 'свой пост' : 'скидка'} | ${clock(it.notBefore)} |`);
     out.push('');
   }
   out.push(...summary);

@@ -178,7 +178,8 @@ export function facetsOf(finalText, link) {
 }
 
 // ---- our page (the link card) -----------------------------------------------------------------------------------------
-const siteUrl = (link) => (process.env.POSTS_SITE_BASE ? link.replace(SITE, process.env.POSTS_SITE_BASE.replace(/\/$/, '')) : link);
+// POSTS_SITE_BASE (tests only): a fake server instead of every https address, ours and the store pages of own posts.
+const siteUrl = (link) => (process.env.POSTS_SITE_BASE ? link.replace(/^https:\/\/[^/]+/, process.env.POSTS_SITE_BASE.replace(/\/$/, '')) : link);
 const meta = (html, prop) => {
   const re = new RegExp(`<meta[^>]+(?:property|name)=["']${prop}["'][^>]*>`, 'i');
   const tag = html.match(re)?.[0];
@@ -234,10 +235,10 @@ export function scheduleProblems(sch) {
   return p;
 }
 
-// A play-together post has its own place per account: "coop:<account>", a free game post "free:<account>" (an account that is not in the order
+// A play-together post has its own place per account: "coop:<account>", a free game post "free:<account>", an own post "own:<account>" (an account that is not in the order
 // list goes after its own deal posts).
 const slotOf = (it) => {
-  const slot = it.kind === 'article' ? 'article' : it.kind === 'coop' || it.kind === 'free' ? `${it.kind}:${it.account}` : it.account;
+  const slot = it.kind === 'article' ? 'article' : it.kind === 'coop' || it.kind === 'free' || it.kind === 'own' ? `${it.kind}:${it.account}` : it.account;
   return it.platform === 'mastodon' ? `mastodon:${slot}` : slot;
 };
 
