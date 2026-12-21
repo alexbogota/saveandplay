@@ -1,0 +1,67 @@
+{
+  "block": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "madeAt": "2026-12-21T21:11:32.376Z",
+  "days": 14,
+  "total": 35,
+  "mature": {
+    "count": 33,
+    "withLike": 16,
+    "withReply": 5,
+    "likes": 20,
+    "replies": 5,
+    "byProgram": 33
+  },
+  "top": [
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n4prsyr4572z",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n4prsyr4572z",
+      "text": "If Die Hard counts as a Christmas movie, it's only fair that its games get to be Christmas games too. Spotting seasonal details in old DOS games is half the fun.",
+      "at": "2026-12-15T15:38:07.687Z",
+      "likes": 2,
+      "replies": 1,
+      "reposts": 0,
+      "to": "retrofreakreviews.com"
+    },
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n4xdttozgl2i",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n4xdttozgl2i",
+      "text": "It's still around in some. Bethesda's games like Skyrim and Fallout 4 open a console with the tilde key, so the tradition lives on there.",
+      "at": "2026-12-18T15:49:21.424Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "theevilmullet.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n4xdrgja6x2z",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n4xdrgja6x2z",
+      "text": "Grim Fandango deserves more respect. It's a classic adventure with a great story, and the remaster is on GOG.",
+      "at": "2026-12-18T15:48:00.515Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "qualitycobble.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n4xdodttwa2d",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n4xdodttwa2d",
+      "text": "An Amiga A1200 issue is a great one to get lost in. And Nintendo Power was a childhood staple for a lot of people.",
+      "at": "2026-12-18T15:46:17.214Z",
+      "likes": 2,
+      "replies": 0,
+      "reposts": 1,
+      "to": "nintyfan1991.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n4lh65mehb27",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n4lh65mehb27",
+      "text": "Darklands is such a memorable one. A medieval Germany setting where you pray to saints was really unusual for its time, and GOG sells it DRM-free if anyone wants to revisit it.",
+      "at": "2026-12-13T22:16:51.536Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "packbawky.bsky.social"
+    }
+  ]
+}
