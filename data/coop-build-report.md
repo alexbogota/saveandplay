@@ -1,28 +1,33 @@
-# Co-op games build, December 15, 2026
+# Co-op games build, December 21, 2026
 
-Host list: 128 games orderable, 103 on the horizon (not used). Hand-made: 4. Made by the program: 106.
+Host list: 133 games orderable, 241 on the horizon (not used). Hand-made: 4. Made by the program: 110.
 
-## Needs your answer in data/coop-steam-ids.json (Steam number or skip): 0
+## Needs your answer in data/coop-steam-ids.json (Steam number or skip): 1
+- probably_stolen  (searched: Probably Stolen NEW / probably stolen)  Steam offered: Probably Stolen - Cyberpunk Shopkeeper Sim [4348910] | Probably Stolen Soundtrack [5113870]
 
-## Not found on Steam: 0
+## Not found on Steam: 3
+- black_myth_wukong_multiplayer  (searched: Black Myth: Wukong Multiplayer NEW / black myth wukong multiplayer)  Steam offered nothing
+- kingdom_come_deliverance_2_multiplayer  (searched: Kingdom Come: Deliverance II Multiplayer NEW / kingdom come deliverance 2 multiplayer)  Steam offered nothing
+- oblivion_remastered_multiplayer  (searched: Oblivion Remastered Multiplayer NEW / oblivion remastered multiplayer)  Steam offered nothing
 
-## Check: 11
+## Check: 2
 - arma2: your number 33930 is "Arma 2: Operation Arrowhead": make sure it is the same game
-- arma3: your number 107410 is "Arma 3": make sure it is the same game
-- grounded2: your number 2661300 is "Grounded 2": make sure it is the same game
-- holdfast: your number 589290 is "Holdfast: Nations At War": make sure it is the same game
-- motor_town: your number 1369670 is "Motor Town: Behind The Wheel": make sure it is the same game
-- warband: your number 48700 is "Mount & Blade: Warband": make sure it is the same game
-- mount_and_blade_2_bannerlord: your number 261550 is "Mount & Blade II: Bannerlord": make sure it is the same game
-- mxbikes: your number 655500 is "MX Bikes": make sure it is the same game
-- sbox: your number 590830 is "s&box": make sure it is the same game
 - smalland: your number 768200 is "Smalland: Survive the Wilds": make sure it is the same game
-- stormworks: your number 573090 is "Stormworks: Build and Rescue": make sure it is the same game
 
-## News about the host list: 1
-- The host page could not be read (the page answered 403): the saved list is used.
+## News about the host list: 11
+- New game on the host: black_myth_wukong_multiplayer
+- New game on the host: blind_descent
+- New game on the host: everlast_undying_tale
+- New game on the host: kingdom_come_deliverance_2_multiplayer
+- New game on the host: oblivion_remastered_multiplayer
+- New game on the host: probably_stolen
+- New game on the host: silica
+- New game on the host: stormforge
+- No longer orderable at the host: isle_goblin (taken out)
+- No longer orderable at the host: rune_ragnarok (taken out)
+- No longer orderable at the host: wyldheart (taken out)
 
-## Left out (the reason is Steam's own answer): 18
+## Left out (the reason is Steam's own answer): 15
 - minecraft: not on Steam: no Steam facts and no cover we may use (add a hand-made block in data/coop-games.json to include it)
 - conan_exiles: the same Steam page as conan_exiles_enhanced (Steam renamed the game): one page is enough
 - counter_strike_global_offensive: the same Steam page as counter_strike_2 (Steam renamed the game): one page is enough
@@ -30,19 +35,16 @@ Host list: 128 games orderable, 103 on the horizon (not used). Hand-made: 4. Mad
 - grand_theft_auto_5: servers for this game are modded role-play servers (FiveM), not the game's own multiplayer
 - hollow_knight_silksong (Steam 1030300, Hollow Knight: Silksong): Steam lists no multiplayer mode
 - hytale: not on Steam: no Steam facts and no cover we may use
-- isle_goblin (Steam 1688640, Isle Goblin): not released yet
 - path_of_titans: no Steam page found by name; put its Steam number here if it has one
 - red_dead_redemption_2: servers for this game are modded role-play servers (RedM), not the game's own multiplayer
 - rend (Steam 4444310, Rend): Steam lists no multiplayer mode
 - rimworld (Steam 294100, RimWorld): Steam lists no multiplayer mode
-- rune_ragnarok: no Steam page found by name; put its Steam number here if it has one
 - skyrim_together: a mod, not a game on Steam
 - subnautica (Steam 264710, Subnautica): Steam lists no multiplayer mode
 - veloren: not on Steam
 - vintage_story: not on Steam
-- wyldheart (Steam 3642910, Wyldheart): not released yet
 
-## Made by the program: 106
+## Made by the program: 110
 - Counter-Strike 2
 - Rust
 - Garry's Mod
@@ -53,8 +55,8 @@ Host list: 128 games orderable, 103 on the horizon (not used). Hand-made: 4. Mad
 - Valheim
 - Palworld
 - DayZ
-- Don't Starve Together
 - Project Zomboid
+- Don't Starve Together
 - Schedule I
 - Sons Of The Forest
 - 7 Days to Die
@@ -66,14 +68,14 @@ Host list: 128 games orderable, 103 on the horizon (not used). Hand-made: 4. Mad
 - Assetto Corsa
 - Mount & Blade: Warband
 - Subnautica 2
-- Starbound
 - ASTRONEER
+- Starbound
 - The Isle
 - ARK: Survival Ascended
 - V Rising
 - Enshrouded
-- Space Engineers
 - How to Fish
+- Space Engineers
 - SCUM
 - MORDHAU
 - Conan Exiles Enhanced
@@ -81,8 +83,8 @@ Host list: 128 games orderable, 103 on the horizon (not used). Hand-made: 4. Mad
 - Barotrauma
 - ICARUS
 - Stormworks: Build and Rescue
-- Sniper Elite 4
 - Arma Reforger
+- Sniper Elite 4
 - Windrose
 - Team Fortress 2
 - Abiotic Factor
@@ -104,8 +106,8 @@ Host list: 128 games orderable, 103 on the horizon (not used). Hand-made: 4. Mad
 - Arma 2: Operation Arrowhead
 - Myth of Empires
 - Nightingale
-- Avorion
 - StarRupture
+- Avorion
 - Subsistence
 - VEIN
 - HumanitZ
@@ -123,19 +125,20 @@ Host list: 128 games orderable, 103 on the horizon (not used). Hand-made: 4. Mad
 - Smalland: Survive the Wilds
 - Unturned
 - No One Survived
-- Day of Dragons
 - s&box
+- Day of Dragons
 - Outlaws of the Old West
 - Romestead
 - Citadel: Forged with Fire
+- Silica
 - Solarpunk
 - FOUNDRY
 - Alchemy Factory
 - Dimraeth
 - Aloft
 - Ships At Sea
-- Astro Colony
 - Nomad Drive
+- Astro Colony
 - Permafrost
 - Frozen Flame
 - Voyagers of Nera
@@ -145,7 +148,10 @@ Host list: 128 games orderable, 103 on the horizon (not used). Hand-made: 4. Mad
 - Brickadia
 - Renown
 - No More Room in Hell
+- Blind Descent
 - Dead Matter
-- Zombie Survival Game Online
+- Stormforge
 - Delverium
+- Everlast: Undying Tale
 - SCP: Secret Laboratory
+- Zombie Survival online
