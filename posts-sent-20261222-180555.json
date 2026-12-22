@@ -1,0 +1,53 @@
+{
+  "madeAt": "2026-12-22T18:05:55.077Z",
+  "run": "51131332771",
+  "private": false,
+  "entries": [
+    {
+      "key": "prices-2|2026-12-21|/deals/gog/syberia-ii/",
+      "account": "prices-2",
+      "handle": "saveandplay.com",
+      "n": 2,
+      "link": "https://saveandplay.com/deals/gog/syberia-ii/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-21",
+      "text": "Syberia II: -80% at GOG\n$2.59 (was $12.99)\nPrice checked Dec 21. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/syberia-ii/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-21\n\n#PCGaming #GameDeals #Gaming #SyberiaII #Games\nAd",
+      "approvedFile": "posts-approved-20261222-160251.json",
+      "approvedAt": "2026-12-22T16:02:51.513Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-22T18:05:57.527Z",
+      "postUri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n5bndrarhl2t",
+      "postUrl": "https://bsky.app/profile/saveandplay.com/post/3n5bndrarhl2t",
+      "picture": true
+    },
+    {
+      "key": "cozy|coop-2026-12-22|/servers/stardew-valley/",
+      "account": "cozy",
+      "handle": "cozygame.bsky.social",
+      "n": 9,
+      "link": "https://saveandplay.com/servers/stardew-valley/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=coop-2026-12-22",
+      "text": "Planting season with friends? Stardew Valley has online co-op for up to 8 players.\nHere is what a Stardew Valley server gives you, in plain words.\n\nhttps://saveandplay.com/servers/stardew-valley/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=coop-2026-12-22\n\n#CozyGames #StardewValley\nAd",
+      "approvedFile": "posts-approved-20261222-160251.json",
+      "approvedAt": "2026-12-22T16:02:51.513Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-22T18:05:59.266Z",
+      "postUri": "at://did:plc:hetuk3i3qgtst7ck7zzjszq5/app.bsky.feed.post/3n5bndtdrc32p",
+      "postUrl": "https://bsky.app/profile/cozygame.bsky.social/post/3n5bndtdrc32p",
+      "picture": true
+    },
+    {
+      "key": "mastodon:prices-kinguin|2026-12-21|/deals/kinguin/ultrakill/",
+      "account": "prices-kinguin",
+      "platform": "mastodon",
+      "handle": "saveandplay@mastodon.social",
+      "n": 12,
+      "link": "https://saveandplay.com/deals/kinguin/ultrakill/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-21",
+      "text": "ULTRAKILL: $7.35 at Kinguin\n67% below the current Steam price ($22.49).\nMarketplace key from an independent seller: check the seller's rating and the region before you buy.\nPrice checked Dec 21.\n\nhttps://saveandplay.com/deals/kinguin/ultrakill/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-21\n\n#GameDeals #PCGaming #Kinguin #Ultrakill\nAd",
+      "approvedFile": "posts-approved-20261222-160251.json",
+      "approvedAt": "2026-12-22T16:02:51.513Z",
+      "status": "skipped",
+      "reason": "text: the price in the post is not the current price of the deal ($7.69)",
+      "at": "2026-12-22T18:06:00.065Z"
+    }
+  ]
+}
