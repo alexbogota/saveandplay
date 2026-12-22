@@ -1323,5 +1323,148 @@
   "tags": [],
   "mature": false,
   "at": "2026-12-21"
+ },
+ "gog-grim-dawn": {
+  "source": "gog",
+  "year": 2016,
+  "genres": [
+   "Action",
+   "Fantasy",
+   "Role-playing"
+  ],
+  "tags": [
+   "Action",
+   "Fantasy",
+   "Atmospheric",
+   "Role-playing",
+   "Dark",
+   "Multiplayer",
+   "Isometric",
+   "Hack and Slash",
+   "Post-apocalyptic",
+   "Dungeon Crawler",
+   "Zombies"
+  ],
+  "mature": false,
+  "at": "2026-12-22"
+ },
+ "gog-alan-wake": {
+  "source": "gog",
+  "year": 2012,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Horror"
+  ],
+  "tags": [
+   "Adventure",
+   "Action",
+   "Story Rich",
+   "Atmospheric",
+   "Classic",
+   "Dark",
+   "Horror",
+   "Great Soundtrack",
+   "Third Person",
+   "Mystery",
+   "Survival",
+   "Survival Horror",
+   "Psychological Horror",
+   "Supernatural",
+   "Thriller"
+  ],
+  "mature": false,
+  "at": "2026-12-22"
+ },
+ "indiegala-samurai-warriors-5": {
+  "source": "steam",
+  "year": 2021,
+  "genres": [
+   "Action"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-22"
+ },
+ "indiegala-nioh-2-the-complete-edition": {
+  "source": "steam",
+  "year": 2021,
+  "genres": [
+   "Action",
+   "RPG"
+  ],
+  "tags": [],
+  "mature": true,
+  "at": "2026-12-22"
+ },
+ "indiegala-the-pathless": {
+  "source": "steam",
+  "year": 2021,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Indie"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-22"
+ },
+ "indiegala-solar-ash": {
+  "source": "steam",
+  "year": 2022,
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-22"
+ },
+ "gamesporium-instruments-of-destruction": {
+  "source": "steam",
+  "year": 2024,
+  "genres": [
+   "Action",
+   "Casual",
+   "Indie",
+   "Simulation",
+   "Strategy"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-22"
+ },
+ "gamesporium-field-of-glory-empires": {
+  "source": "steam",
+  "year": 2019,
+  "genres": [
+   "Strategy"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-22"
+ },
+ "kinguin-barotrauma": {
+  "source": "steam",
+  "year": 2023,
+  "genres": [
+   "Action",
+   "Indie",
+   "Simulation",
+   "Strategy"
+  ],
+  "tags": [],
+  "mature": true,
+  "at": "2026-12-22"
+ },
+ "kinguin-alien-isolation": {
+  "source": "steam",
+  "year": 2014,
+  "genres": [
+   "Action"
+  ],
+  "tags": [],
+  "mature": true,
+  "at": "2026-12-22"
  }
 }

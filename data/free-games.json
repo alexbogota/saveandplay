@@ -1,31 +1,19 @@
 {
   "_doc": "Written by scripts/free-games.mjs (workflow «Update deals»), never by hand. Giveaways of the official stores only, from GamerPower (attribution with a link on every page that shows them). docs/free-games.md",
-  "checkedAt": "2026-12-21T19:24:02.292Z",
+  "checkedAt": "2026-12-22T17:21:53.563Z",
   "source": "https://www.gamerpower.com",
   "games": [
     {
-      "id": 3902,
-      "slug": "demonic-mahjong",
-      "title": "Demonic Mahjong",
+      "id": 3906,
+      "slug": "dungeon-clawler",
+      "title": "Dungeon Clawler",
       "store": "Epic Games Store",
-      "storeUrl": "https://store.epicgames.com/p/demonic-mahjong-b2778d",
-      "image": "https://www.gamerpower.com/offers/1b/6b294df24ad5d.jpg",
-      "endsOn": "2026-12-22",
-      "publishedAt": "2026-12-21T11:05:13.000Z",
-      "gamerpowerUrl": "https://www.gamerpower.com/demonic-mahjong-epic-games-giveaway",
-      "firstSeenAt": "2026-12-21T19:24:02.292Z"
-    },
-    {
-      "id": 3894,
-      "slug": "circle-empires",
-      "title": "Circle Empires",
-      "store": "GOG",
-      "storeUrl": "https://www.gog.com/en/game/circle_empires",
-      "image": "https://www.gamerpower.com/offers/1b/6b253db08cc1f.jpg",
-      "endsOn": "2026-12-21",
-      "publishedAt": "2026-12-18T09:14:15.000Z",
-      "gamerpowerUrl": "https://www.gamerpower.com/circle-empires-gog-giveaway",
-      "firstSeenAt": "2026-12-18T15:56:51.084Z"
+      "storeUrl": "https://store.epicgames.com/p/dungeon-clawler-e9f16f",
+      "image": "https://www.gamerpower.com/offers/1b/6b2a9f4876bde.jpg",
+      "endsOn": "2026-12-23",
+      "publishedAt": "2026-12-22T11:05:02.000Z",
+      "gamerpowerUrl": "https://www.gamerpower.com/dungeon-clawler-epic-games-giveaway",
+      "firstSeenAt": "2026-12-22T17:21:53.563Z"
     },
     {
       "id": 3887,
@@ -74,6 +62,32 @@
       "publishedAt": "2026-12-09T20:50:37.000Z",
       "gamerpowerUrl": "https://www.gamerpower.com/wondering-heart-epic-games-giveaway",
       "firstSeenAt": "2026-12-16T19:48:52.933Z"
+    },
+    {
+      "id": 3902,
+      "slug": "demonic-mahjong",
+      "title": "Demonic Mahjong",
+      "store": "Epic Games Store",
+      "storeUrl": "https://store.epicgames.com/p/demonic-mahjong-b2778d",
+      "image": "https://www.gamerpower.com/offers/1b/6b294df24ad5d.jpg",
+      "endsOn": "2026-12-22",
+      "publishedAt": "2026-12-21T11:05:13.000Z",
+      "gamerpowerUrl": "https://www.gamerpower.com/demonic-mahjong-epic-games-giveaway",
+      "firstSeenAt": "2026-12-21T19:24:02.292Z",
+      "endedAt": "2026-12-22T17:21:53.563Z"
+    },
+    {
+      "id": 3894,
+      "slug": "circle-empires",
+      "title": "Circle Empires",
+      "store": "GOG",
+      "storeUrl": "https://www.gog.com/en/game/circle_empires",
+      "image": "https://www.gamerpower.com/offers/1b/6b253db08cc1f.jpg",
+      "endsOn": "2026-12-21",
+      "publishedAt": "2026-12-18T09:14:15.000Z",
+      "gamerpowerUrl": "https://www.gamerpower.com/circle-empires-gog-giveaway",
+      "firstSeenAt": "2026-12-18T15:56:51.084Z",
+      "endedAt": "2026-12-22T17:21:53.563Z"
     },
     {
       "id": 3901,
@@ -167,7 +181,6 @@
     "3446": "https://store.onstove.com/en/games/3515",
     "3716": "https://na.alienwarearena.com/ucf/show/2175676/boards/contest-and-giveaways-global/Giveaway/dwarven-realms-steam-game-key-giveaway",
     "3861": "https://garagemonke.itch.io/rulebound",
-    "3878": "https://store.onstove.com/en/games/107166",
-    "3900": "https://www.xbox.com/en-US/games/store/bebok-invasion/9nmsm9fhgqx4"
+    "3878": "https://store.onstove.com/en/games/107166"
   }
 }
