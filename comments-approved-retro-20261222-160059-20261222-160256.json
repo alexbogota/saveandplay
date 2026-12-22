@@ -1,0 +1,45 @@
+{
+  "account": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-retro-20261222-160059.json",
+  "approvedAt": "2026-12-22T16:02:56.054Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:bnjpdmhxvjjfvc6cc5woq72f/app.bsky.feed.post/3n57oqyacek2j",
+      "url": "https://bsky.app/profile/geforce-jacobf.bsky.social/post/3n57oqyacek2j",
+      "author": "geforce-jacobf.bsky.social",
+      "context": "007 First Light is such an awesome game, not surprised it sold over 5 million copies! Also looks really nice with Path Tracing of course 😛 2026 was a great year for PC games, so many good games and not enough time for me to play them all 😁\n4 images, no description",
+      "text": "Too many good games and not enough time is a happy sort of problem. The holidays are a good chance to catch up on one or two 😁",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:wwgetu3gsgontf6lmpvrjv4z/app.bsky.feed.post/3n57kap6ads2m",
+      "url": "https://bsky.app/profile/greenarchetype.bsky.social/post/3n57kap6ads2m",
+      "author": "greenarchetype.bsky.social",
+      "context": "An Incremental Game is smth along the lines of Cookie clicker or smth, yes? I do remember this Game from my childhood where you were god and combined things to make new Things, starting with the 4 elements and getting more and more complex with time. Forgot the Name though sorry :c",
+      "text": "That sounds like it could be Little Alchemy or Doodle God. Both start with the four elements and let you combine them into more and more things.",
+      "edited": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:hw753x7fbyzmn5ouveyepbxx/app.bsky.feed.post/3n576fzqhd22l",
+      "url": "https://bsky.app/profile/puke.bsky.social/post/3n576fzqhd22l",
+      "author": "puke.bsky.social",
+      "context": "Oh, right. I didn't show you a video game yet today. You wanna get in on this Sord M5 action from 1982? It's a lesser known Japanese PC, but you can play some hot Pooyan on there, although it does only have around 40 games in its library. Apparently, popular in Czechia #gaming #retro #japan 🎮\nvideo: Japanese TV commercial for Sord M5 computers, software and video games",
+      "text": "Those old computer commercials are a treat. With only around 40 games, you could actually get to know a whole library.",
+      "edited": false
+    },
+    {
+      "n": 4,
+      "uri": "at://did:plc:fspcx32r4ektlhvhf6e7goh2/app.bsky.feed.post/3n5atpvv42s2p",
+      "url": "https://bsky.app/profile/colinhoad.com/post/3n5atpvv42s2p",
+      "author": "colinhoad.com",
+      "context": "I played the DOS version of Dalek Attack *to death* when I was a teenager... had no idea it had been proposed for the C64! The Amiga version was (I grudgingly admit) the best version of the game, however.\nquotes @gamesthatwerent.com: Today's Christmas update brings Commodore 64 discoveries, including Dalek Attack prototypes, the unreleased Def Dex, Wrath of Kildren RPG r…",
+      "text": "Playing it *to death* is the proper teenage way. Lovely to see those C64 prototypes surface after all this time, even if the Amiga keeps the crown.",
+      "edited": false
+    }
+  ]
+}

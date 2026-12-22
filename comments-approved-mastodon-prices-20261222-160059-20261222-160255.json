@@ -1,0 +1,27 @@
+{
+  "account": "mastodon-prices",
+  "handle": "saveandplay@mastodon.social",
+  "platform": "mastodon",
+  "drafts": "comments-drafts-mastodon-prices-20261222-160059.json",
+  "approvedAt": "2026-12-22T16:02:55.741Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "https://mastodon.social/@Aerialslayer/117830032524431404",
+      "url": "https://mastodon.social/@Aerialslayer/117830032524431404",
+      "author": "Aerialslayer@mastodon.social",
+      "context": "Do you ever start New Game Plus? Really depends on the game for me. It's rare I do. #Gaming",
+      "text": "Depends on the game is a fair answer. New Game Plus tends to shine when there are choices you want to try differently, or when keeping your gear makes early fights fun again.",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "https://mastodon.social/@jitsumi/117829853371785638",
+      "url": "https://mastodon.social/@jitsumi/117829853371785638",
+      "author": "jitsumi@mastodon.social",
+      "context": "2024 me: \"RAM is cheap, I'll upgrade later\" 2026 me: reading the price like it's a ransom note what upgrade do you regret putting off? #GamingMemes #PCGaming #Gaming #PCBuild\nvideo: Meme. Text: Me watching 2024 me say \"RAM is cheap, I'll upgrade later\". An astronaut behind a bookshelf sobs \"Don't let me leave!\" at a man in the room, labell…",
+      "text": "RAM is a painful one to have waited on. An SSD is another classic: if games still load from a hard drive, moving them over makes a very noticeable difference.",
+      "edited": false
+    }
+  ]
+}

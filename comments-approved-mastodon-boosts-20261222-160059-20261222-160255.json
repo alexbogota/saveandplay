@@ -1,0 +1,34 @@
+{
+  "account": "mastodon-boosts",
+  "handle": "saveandplay@mastodon.social",
+  "platform": "mastodon",
+  "kind": "boost",
+  "drafts": "comments-drafts-mastodon-boosts-20261222-160059.json",
+  "approvedAt": "2026-12-22T16:02:55.848Z",
+  "items": [
+    {
+      "n": 1,
+      "kind": "boost",
+      "uri": "https://mastodon.social/@deltanine/117829244556600536",
+      "url": "https://mastodon.social/@deltanine/117829244556600536",
+      "author": "deltanine@mastodon.social",
+      "context": "Got someone round for Christmas? 🎄 Gridskimmer has two-player split screen: one PC, two pads (or share the keyboard), ten anti-gravity roads. Loser makes the tea. Free on itch.io: https://mystervee.itch.io/gridskimmer #IndieDev #GameDev #IndieGame #SplitScreen #CouchCoOp\nvideo: Two-player split-screen racing in Gridskimmer: a yellow hover ship on the left, a red one on the right. They count down on a snowfield, then swap the lead up a…"
+    },
+    {
+      "n": 2,
+      "kind": "boost",
+      "uri": "https://mastodon.social/@Peli117@mastodon.gamedev.place/117830213219787775",
+      "url": "https://mastodon.social/@Peli117@mastodon.gamedev.place/117830213219787775",
+      "author": "Peli117@mastodon.gamedev.place",
+      "context": "50 characters & 9 animals so far... I'm not done yet tho who's your favorite? feel free to pick more than one! wishlist on Steam to meet them all: https://store.steampowered.com/app/4709920/Donna_the_Firebreather/ #pixelart #gamedev #indiedev #indiegame #mastoart\nimage: a lineup of pixel art characters from my upcoming game, each labeled with a number below so you can pick your favorites"
+    },
+    {
+      "n": 3,
+      "kind": "boost",
+      "uri": "https://mastodon.social/@spintal/117829861751556645",
+      "url": "https://mastodon.social/@spintal/117829861751556645",
+      "author": "spintal@mastodon.social",
+      "context": "Will the chain reaction light up the whole tree? 🎄 66 atoms shaped like a Christmas tree, one atom to start it all. Watch the last one. Spintal is an incremental physics game: atoms collide, every hit pays. Like it? Wishlist Spintal: https://store.steampowered.com/app/5175800/Spintal/?utm_source=mastodon&utm_medium=social&utm_campaign=jarvis #indiedev #gamedev #indiegame #incremental\nvideo: Gameplay clip from Spintal, an incremental physics game about colliding atoms. Will the chain reaction light up the whole tree? 🎄"
+    }
+  ]
+}
