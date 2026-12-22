@@ -1,0 +1,59 @@
+{
+  "account": "prices",
+  "handle": "saveandplay.com",
+  "platform": "bluesky",
+  "stamp": "20261222-160059",
+  "madeAt": "2026-12-22T16:01:48.413Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:xhqptj2hguystycfb6cxv5j7/app.bsky.feed.post/3n5asrhbeas26",
+      "url": "https://bsky.app/profile/trg-commentary.bsky.social/post/3n5asrhbeas26",
+      "author": "trg-commentary.bsky.social",
+      "context": "Look, I would like to download one of those GTA 6 PC port thingies, but a lot of malware is flying around, stealing your password and making downloading any of those ports, even on GitHub, entirely unsafe. You cherrish your bank account and your Steam wallet? Don't download the GTA 6 PC ports.",
+      "text": "Good warning. Rockstar hasn't announced a PC version, so any download offering one right now isn't from Rockstar.",
+      "group": "gta",
+      "heated": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:qkmcyd2cf2gkx35g7dcbuxyt/app.bsky.feed.post/3n5b3ztdnpc26",
+      "url": "https://bsky.app/profile/rickthestick83.bsky.social/post/3n5b3ztdnpc26",
+      "author": "rickthestick83.bsky.social",
+      "context": "GI just finished Chapter 1 of Tales from the Borderlands. I asked myself \"how do I not remember any of this game from when I played it on console?\" Looked up the date of unlocks there...March 2020. Yeah, that checks out. 💀 Enjoying the story a lot! Starts singing \"Feels like the fiiiiirrrst time!\"\nimage: Tales From the Borderlands screenshot",
+      "text": "Needing the unlock dates to prove you'd played it is very relatable 💀 At least the story gets to surprise you twice. Enjoy the next chapters!",
+      "group": "broadPlaying",
+      "heated": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:m5cnu4td6e3cglnlxqlmujoh/app.bsky.feed.post/3n5ayli4rtk2u",
+      "url": "https://bsky.app/profile/someawesome.com/post/3n5ayli4rtk2u",
+      "author": "someawesome.com",
+      "context": "Now I need a widescreen monitor just to have that Steam library view 😅",
+      "text": "A wide library view really does make the collection look impressive. Dangerous reason to go monitor shopping, though 😅",
+      "group": "practical",
+      "heated": false
+    },
+    {
+      "n": 4,
+      "uri": "at://did:plc:zxriru6jnpzkbnux5ey6pcgv/app.bsky.feed.post/3n5agdvjzhs2e",
+      "url": "https://bsky.app/profile/lilseb93.bsky.social/post/3n5agdvjzhs2e",
+      "author": "lilseb93.bsky.social",
+      "context": "Dinosaurs with weapons. What's not to like? It's called Dinoblade. #Steam #Indie\n4 images, no description",
+      "text": "Dinosaurs with weapons is a very easy sell. Dinoblade is a great name for it too.",
+      "group": "pcGaming",
+      "heated": false
+    },
+    {
+      "n": 5,
+      "uri": "at://did:plc:nfysuknwhseklywm4zssraws/app.bsky.feed.post/3n5a3dxndtc2s",
+      "url": "https://bsky.app/profile/gnowolfstyx.bsky.social/post/3n5a3dxndtc2s",
+      "author": "gnowolfstyx.bsky.social",
+      "context": "Why the fuck does the steam deck need an update every other day of the week",
+      "text": "Worth a look at Settings > System on the Deck: if the update channel is on Beta or Preview, updates show up more often. Stable is the calmer one.",
+      "group": "deck",
+      "heated": false
+    }
+  ]
+}
