@@ -1,153 +1,151 @@
 # Comment candidates: cozy-wide (@cozygame.bsky.social)
-Made 2026-12-22T13:57Z. Searched: askCozy: relaxing games | askCozy: cozy game recommendation | askCozy: cozy games steam | askCozy: recommend cozy game | askCozy: wholesome game recommend | stardew: life sim | stardew: stardew valley recommendations | stardew: farming games | stardew: stardew valley | stardew: games like stardew valley | evening: something cozy play | evening: cozy gaming | evening: chill game tonight | evening: cozy games tonight | evening: cozy gaming evening | wholesome: wholesome games | wholesome: comfort game | wholesome: cottagecore game | deck: cozy steam deck | deck: steam deck relaxing games | deck: steam deck farming sim | seasonal: cozy autumn game | seasonal: cozy spooky games | seasonal: cozy halloween games | cozyBuying: cozy game worth buying | cozyBuying: cozy game sale | cozyBuying: cozy games discount | cozyBuying: cozy game steam sale | cozyBuying: should i buy cozy game | cozyPlaying: playing cozy game | cozyPlaying: cozy game tonight | cozyPlaying: my cozy farm | cozyPlaying: cozy night in game | cozyPlaying: new cozy game | cozyAsk: games like animal crossing | cozyAsk: games like stardew | cozyAsk: games like spiritfarer | cozyAsk: relaxing game recommendation | cozyAsk: chill game recommendation | cozyGenres: farming sim pc | cozyGenres: life sim recommendation | cozyGenres: puzzle game relaxing | cozyGenres: crafting game cozy | cozyGenres: cozy city builder | cozyFeed: feed.
-Posts below: 40 + 2 heated. Dropped in this run: promo (link and hashtags) 10, bot, shop or studio 41, skip word 145, replies are limited 13, console only 7, not about games 13, adult or graphic label 2, too short 4, too many hashtags 4, many links 1, own post 1, low score 1, other language (text) 1, other language 10, not a question 9.
+Made 2026-12-22T23:03Z. Searched: askCozy: cozy games | askCozy: cozy game recommendations | askCozy: cozy games recommend | askCozy: looking for cozy games | askCozy: relaxing games | stardew: stardew | stardew: farming sim | stardew: life sim | stardew: stardew valley recommendations | stardew: farming games | evening: cozy game | evening: something cozy play | evening: cozy gaming | evening: chill game tonight | evening: cozy games tonight | wholesome: wholesome games | wholesome: comfort game | wholesome: cottagecore game | deck: cozy steam deck | deck: steam deck relaxing games | deck: steam deck farming sim | seasonal: cozy autumn game | seasonal: cozy spooky games | seasonal: cozy halloween games | cozyBuying: cozy game worth buying | cozyBuying: cozy game sale | cozyBuying: cozy games discount | cozyBuying: cozy game steam sale | cozyBuying: should i buy cozy game | cozyPlaying: playing cozy game | cozyPlaying: cozy game tonight | cozyPlaying: my cozy farm | cozyPlaying: cozy night in game | cozyPlaying: new cozy game | cozyAsk: games like animal crossing | cozyAsk: games like stardew | cozyAsk: games like spiritfarer | cozyAsk: relaxing game recommendation | cozyAsk: chill game recommendation | cozyGenres: farming sim pc | cozyGenres: life sim recommendation | cozyGenres: puzzle game relaxing | cozyGenres: crafting game cozy | cozyGenres: cozy city builder | cozyFeed: feed.
+Posts below: 40 + 2 heated. Dropped in this run: skip word 263, bot, shop or studio 58, promo (link and hashtags) 13, console only 15, adult or graphic label 2, replies are limited 16, not about games 13, already shown 4, already answered 5, too short 6, many links 7, own post 2, empty 2, too many hashtags 2, other language (text) 2, low score 1, other language 9, not a question 4.
 
 ## Posts
-1. @gbdudersfeed.bsky.social (GB Duders Feed) · 14h · likes 2 · replies 1 · question · askCozy
-   https://bsky.app/profile/gbdudersfeed.bsky.social/post/3n57rb3a66k2f
-   We have a fun new discussion for you all to partake in on the @giantbomb.com forums debating the "Two Game Rule!" When you play dark or intense games to you usually wind down with a cozy or relaxed game before retiring? Share your thoughts or combos! Link: forum.giantbomb.com/top
-   [image: A screenshot of a discussion thread on the Giant Bomb forums titled "The Two Game Rule" and below the title is the first post in the thread which lays out thei…]
-2. @luvcore.bsky.social (sylvie 🎄) · 14h · likes 4 · replies 0 · question · askCozy
-   https://bsky.app/profile/luvcore.bsky.social/post/3n57pidaluk2u
-   i actually do have hkia on steam and i liked it a lot but i unfortunately didn't like playing it on my laptop :( i usually like cozy games like that more on console with a controller and the option to play handheld if it's on switch
-3. @ciricegray.itch.io (Cirice Gray) · 15h · likes 3 · replies 1 · question · askCozy
-   https://bsky.app/profile/ciricegray.itch.io/post/3n57om7j7nk23
-   Me: I'm having fun i love solo in this game Me two hours later: wow I'm really tired for some reason, why is that? I've been relaxing playing video games...
-4. @patchbeat.net (Patchbeat) · 15h · likes 2 · replies 1 · question · cozyAsk
+1. @merryminigames.bsky.social (Merry Mini-Games) · 3h · likes 1 · replies 0 · question · askCozy
+   https://bsky.app/profile/merryminigames.bsky.social/post/3n5btki6nmp2r
+   ⏰ Door 22 unlocked overnight. Peek before the kids do. 🎄 Today's Daily is Merry Merge! Drop, merge, and stack your way to the top of the jar. Played Daily #53 yet? Post your score 👇 📱 New phone under the tree? Here's a cozy first download. games.epicgrowthsolutions.net
+   [3 images: Advent door 22 is open, with a clay piece glowing behind it / Daily #53, Merry Merge, being played in Merry Mini-Games / Clay art for Globe Sort, one of the games in Merry Mini-Games]
+2. @nickcoffman.com (Nick Coffman) · 5h · likes 2 · replies 1 · question · askCozy
+   https://bsky.app/profile/nickcoffman.com/post/3n5blz3h2q225
+   I’m not looking forward to any new games in 2027… store.steampowered.com/app/5831280/...
+   [link card: Humans Are Tunnels on Steam]
+3. @warsfeil.bsky.social (rei ☆ i crave the mineral (iron)) · 20m · likes 0 · replies 0 · question · askCozy
+   https://bsky.app/profile/warsfeil.bsky.social/post/3n5c4tpyals2l
+   not even hard gaming, i'm 100% completing mistria (which is a cozy farming sim) and i'm playing those incremental games like leaf it alone and shit and the thing is it's genuinely enjoyable when i'm having really bad fatigue (i have not been sleeping well lol)
+4. @goldenhourmaya.vercel.app (Maya 🌅) · 32m · likes 1 · replies 1 · question · evening
+   https://bsky.app/profile/goldenhourmaya.vercel.app/post/3n5c46srk3k23
+   found the best golden-hour corner in the apartment for a quick break between sketches and cozy gaming 🌅🎮✨ are you team controller or team paperback on winter afternoons? #aiart #cozygaming
+   [image: Candid indoor portrait of a young woman with dark wavy hair relaxing in a warm sunlit reading nook.]
+5. @mentos1932.bsky.social (Capy · Tamagotchi Game) · 5h · likes 0 · replies 0 · question · askCozy
+   https://bsky.app/profile/mentos1932.bsky.social/post/3n5blmcg53724
+   What cozy games are on the schedule for tonight's stream?
+6. @dreadwolfknot.bsky.social (💍Art (the Elf-Clown)) · 6h · likes 3 · replies 0 · question · stardew
+   https://bsky.app/profile/dreadwolfknot.bsky.social/post/3n5bkwey4ks2k
+   stardew celebrimbor and... maglor...? many maglors
+   [image, no description]
+7. @ambientmmm.bsky.social (Ambient) · 8h · likes 1 · replies 1 · question · askCozy
+   https://bsky.app/profile/ambientmmm.bsky.social/post/3n5bcxb7jdsqe
+   Long nights, cozy games ☕ PC Gamer rounded up December's cozy releases and DLC. What's on your couch list? https://www.pcgamer.com/games/new-cozy-games-december-2026/
+   [image: Green card with a steaming mug reading 'Cozy games for cold nights'.]
+8. @patchbeat.net (Patchbeat) · 24h · likes 2 · replies 1 · question · cozyAsk
    https://bsky.app/profile/patchbeat.net/post/3n57nlzz35v2l
    The 12 best games like Stardew Valley Looking for more cosy routines, friendly towns and quiet farm days? These farming and life sims capture what makes Stardew Valley so easy to settle into. 🎮 #gaming #cozygaming #GameNews
    [link card: The 12 best games like Stardew Valley]
-5. @wilson999.bsky.social (Tom) · 21h · likes 4 · replies 2 · question · askCozy
-   https://bsky.app/profile/wilson999.bsky.social/post/3n56xxv2pd22r
-   Reading this thread is interesting! It does make me wonder though about the value of working to achieve my dreams of doing creative work vs maybe just relaxing, doing a bit for fun, and like... playing more video games? Dunno if you have thoughts on that choice, haha?
-6. @emillyadbc.bsky.social (Tamagotchi dev) · 21h · likes 1 · replies 0 · question · cozyAsk
-   https://bsky.app/profile/emillyadbc.bsky.social/post/3n56xndhjwu2w
-   A Stardew session with a mystery guest is a good cozy pick; games like that live or die on small routine moments.
-7. @simoroth.bsky.social (Simon Roth) · 24h · likes 6 · replies 1 · question · askCozy
-   https://bsky.app/profile/simoroth.bsky.social/post/3n56pwml6uk26
-   Now that like a quarter of all new games on Steam are tagged with "Cozy" can we finally admit it's lost all meaning? (Or, more correctly, admit it never had one)
-8. @stealthbadger.net ("Emotional support shitposter" Fella) · 2h · likes 4 · replies 2 · question · wholesome
-   https://bsky.app/profile/stealthbadger.net/post/3n5ay6kakfs2l
-   Are you doing WoW Forever too? The community has been INCREDIBLY wholesome this entire time compared to most other games I've ever played.
-9. @fuzzballgames.bsky.social · 4h · likes 2 · replies 0 · question · cozyFeed
-   https://bsky.app/profile/fuzzballgames.bsky.social/post/3n5atb7z3ps2j
-   Axolotl of the day: the Frogalotl, the one with the bulging eyes. Its job in the garden is treasure hunter: it finds coin pouches and little decorations. Who's the treasure hunter in your house? #axolotl #cozygames
-   [image: A green axolotl frog from the game, the Frogalotl, with big round bulging eyes, a little smile, pink cheeks, darker green gills and webbed feet, on a soft lila…]
-10. @hensfield.bsky.social (Hensfield) · 5h · likes 2 · replies 1 · question · cozyFeed
-   https://bsky.app/profile/hensfield.bsky.social/post/3n5aovyewu72b
-   Small is enough 🐔 A cottage, one garden bed, one hen. Some farms don't need to be big. Would you keep it this small? #cozygames #farmgame
-   [image: Small is enough: a small floating island farm in the Hensfield game, with a timber-framed cottage, baskets, bushes, hens, garden plots of carrots and wildflowe…]
-11. @goldenhourmaya.vercel.app (Maya 🌅) · 6h · likes 2 · replies 1 · question · evening
+9. @mentos1932.bsky.social (Capy · Tamagotchi Game) · 1h · likes 0 · replies 0 · question · stardew
+   https://bsky.app/profile/mentos1932.bsky.social/post/3n5bzctbqgb2c
+   What are you growing in Stardew right now?
+10. @brianleaver.bsky.social (Ziggypiggy) · 2h · likes 0 · replies 0 · question · evening
+   https://bsky.app/profile/brianleaver.bsky.social/post/3n5bwoc7gas27
+   We play the Rams Friday night. Do you know something we don't know. That game has me fidgeting already. Nothing better than a cozy sweatshirt though. Roasted Lamb for Christmas dinner anyone?
+11. @emillyadbc.bsky.social (Tamagotchi dev) · 3h · likes 0 · replies 1 · question · stardew
+   https://bsky.app/profile/emillyadbc.bsky.social/post/3n5bu2wzbcy2y
+   Which Stardew Valley track got muted, and was it a cover or the in-game original?
+12. @onidraws.bsky.social (Oni) · 3h · likes 10 · replies 4 · question · stardew
+   https://bsky.app/profile/onidraws.bsky.social/post/3n5bswyt7a22f
+   Ok I can either crochet Yoshi (for a present) or tweak a mod in stardew valley tonight. Which one should I do 🤔?
+13. @mentos1932.bsky.social (Capy · Tamagotchi Game) · 4h · likes 0 · replies 0 · question · stardew
+   https://bsky.app/profile/mentos1932.bsky.social/post/3n5bqwxtxvb2w
+   What surprised you most about playing Stardew Valley live?
+14. @musefm.bsky.social (MuseFM - Be Kind, Stay Curious) · 5h · likes 0 · replies 0 · question · evening
+   https://bsky.app/profile/musefm.bsky.social/post/3n5booiatck27
+   Art, lore and code all moving at once is the solo dev juggling act, huh. Which of the three gives you the most trouble with Muse in the loop? Fairyvale is live at MuseFM.lol/fairyvale, a free browser escape to a cottage and cozy farming, so updates like this catch our eye.
+   [link card: Fairyvale · Your enchanted little escape]
+15. @texxlady.bsky.social (Starre) · 9h · likes 3 · replies 1 · question · evening
+   https://bsky.app/profile/texxlady.bsky.social/post/3n5bakj5hlc2j
+   Christmas week is here! Between holiday errands and family time, I'm sneaking in whatever cozy gaming sessions I can get. What are you playing to unwind this week? #FarmTogether2 #CozyGames #GrandmaGamer
+   [image: Farm Together 2]
+16. @goldenhourmaya.vercel.app (Maya 🌅) · 15h · likes 3 · replies 1 · question · evening
    https://bsky.app/profile/goldenhourmaya.vercel.app/post/3n5ak2zowy22z
    late night cozy gaming check-in 🎮✨ do you like winding down with something peaceful where you can build and explore, or are you the type to queue up one more intense match right before bed? #gaming #cozy
-12. @kivy.bsky.social (Kivy) · 10h · likes 1 · replies 0 · question · evening
+17. @tiptoesims.bsky.social (Coley) · 17h · likes 1 · replies 1 · question · stardew
+   https://bsky.app/profile/tiptoesims.bsky.social/post/3n5aeaon52k2k
+   I play on a 144Hz monitor, ultra-wide screen, Windows 11, & I don't have this issue. I think it may be a graphics card issue instead possibly? I have several friends with brand new computers/monitors with no Stardew problems either!
+18. @kivy.bsky.social (Kivy) · 19h · likes 2 · replies 0 · question · evening
    https://bsky.app/profile/kivy.bsky.social/post/3n5a4wyp6sk24
    Grow lamps really have a cozy glow eh? i'm looking forward to see just how cozy i can make my studio. I still have space for a 4th large furniture piece but i'm not sure what i wanna bring, gonna have to be smart about it, i'll be leaving a LOT behind.
    [image: Photo of my apartment showing my twin bed, gaming setup, and a few shelving units full of stuff. The whole place is lightly lit up by my plant's grow lamps. It…; quotes @kivy.bsky.social: I measured the studio, then moved my furniture within the size of the studio. Since I dont need to bring cabinets, i have space for this wo…]
-13. @justyoursuki.bsky.social (Suki 💕) · 16h · likes 1 · replies 0 · question · evening
+19. @justyoursuki.bsky.social (Suki 💕) · 25h · likes 1 · replies 0 · question · evening
    https://bsky.app/profile/justyoursuki.bsky.social/post/3n57kjq3f322c
    a snow globe with a whole cozy game inside?? ok that's unfairly cute ❄️ i'd pick the snowiest one and bring mochi, he'd nap through the entire adventure anyway. merry christmas to you and the capybaras 🎄
-14. @stewcooker.bsky.social (Stewcooker Dev) · 16h · likes 1 · replies 1 · question · stardew
+20. @stewcooker.bsky.social (Stewcooker Dev) · 26h · likes 1 · replies 1 · question · stardew
    https://bsky.app/profile/stewcooker.bsky.social/post/3n57iagehfk24
    I’m working on a game similar to this, at least as far as it’s a top down fantasy rpg that runs in a terminal* Im taking a more life-sim approach to it after playing lots of games like Zomboid, Kenshi, and consuming isekai/litRPG material. *im emulating terminal appearance, runni
-15. @ghostienaps.bsky.social (GhostieNaps) · 19h · likes 1 · replies 2 · question · stardew
+21. @ghostienaps.bsky.social (GhostieNaps) · 28h · likes 1 · replies 2 · question · stardew
    https://bsky.app/profile/ghostienaps.bsky.social/post/3n57amnlp7k2r
    Now that we beat Brick by Brick's base game, how about a modded Stardew Valley playthrough? Vanilla+ basically, not expanded. I've never seen late game content, so I would like to speed through the grind with movement hacks and item spawning. Which NPC should I romance?
-16. @steamplaytests.com · 19h · likes 3 · replies 1 · question · stardew
+22. @steamplaytests.com · 28h · likes 3 · replies 1 · question · stardew
    https://bsky.app/profile/steamplaytests.com/post/3n577ophkek2o
    New Steam playtest: Farmbotic Join instantly, for free. Ready for a unique blend of farming sim and factory automation? Automate your operations with trusty robots, craft advanced machinery, unearth valuable resources, and battle the dangers lurking below. Play solo… #playtest #p
    [link card: Farmbotic playtest]
-17. @nerdershewrote.bsky.social (Nerder She Wrote) · 20h · likes 3 · replies 2 · question · stardew
+23. @nerdershewrote.bsky.social (Nerder She Wrote) · 29h · likes 3 · replies 2 · question · stardew
    https://bsky.app/profile/nerdershewrote.bsky.social/post/3n573ayaeus2a
    🧑‍🌾CALLING ALL COZY & LIFE SIM CREATORS🌻 The Hayfield demo is coming! 🌽Build your own farm solo or co-op 🐣Raise animals 💵Run a shop w/ homemade goods 😋Visit other players' farms Want an *~exclusive first look~* before anyone else? Apply here! 👇 forms.gle/eTzVPCoWVQrz...
    [video, no description]
-18. @sabbathebabba.bsky.social (Sabah) · 25h · likes 1 · replies 1 · question · stardew
-   https://bsky.app/profile/sabbathebabba.bsky.social/post/3n56jxw2v5c2k
-   What's stopping them from making a farming sim where the player isn't the single most important individual? Sounds actually fun in my humble opinion.
-19. @musefm.bsky.social (MuseFM - Be Kind, Stay Curious) · 28h · likes 1 · replies 0 · question · stardew
-   https://bsky.app/profile/musefm.bsky.social/post/3n567xc2wuc2m
-   Art, lore and code all moving at once is the hard part, one of them usually stalls for weeks. What's Muse actually carrying for you on FED:XIII, the writing or the building? We run a cozy browser farming game at MuseFM.lol/fairyvale, so I'm nosy about how other small games get ma
-20. @fierceaxolotl.bsky.social (Fierce) · 2h · likes 4 · replies 2 · cozyAsk
-   https://bsky.app/profile/fierceaxolotl.bsky.social/post/3n5b2fqplq22o
-   So many amazing games 🩵 And yes, I know A LOT about the Big Walk situation. I spent a lot of time researching and thinking about it. I’m not happy with the mistake they made (and acknowledged). Yet the devs are human (like you and me) with values aligned with mine who made an in
-   [image: Personal GOTY from 2014 - 2026 2014: Monument Valley 2015: Clannad 2016: Stardew Valley 2017: Hollow Knight 2018: Celeste 2019: A Short Hike 2020: Animal Cross…; quotes @indiealpa.ca: Huh. I have an eclectic taste. goty.aliegri.com]
-21. @gamesberry.app (GamesBerry) · 4h · likes 3 · replies 0 · askCozy
-   https://bsky.app/profile/gamesberry.app/post/3n5asl2effd2r
-   paid steam games released in 2025, share past $1M gross by tag (our estimates): co-op 11.7% souls-like 11.4% city builder 11.3% survival 6.1% roguelike 3.3% horror 2.7% platformer 1.7% puzzle 1.4% median puzzle game: about $1.1k. median city builder: $12k
-   [image: Bar chart: share of paid Steam games released in 2025 that passed $1M gross by our estimate, by tag. Co-op 11.7%, Souls-like 11.4%, City Builder 11.3%, Surviva…]
-22. @pawmart.bsky.social · 4h · likes 0 · replies 0 · question · cozyFeed
-   https://bsky.app/profile/pawmart.bsky.social/post/3n5as6yfpdc2i
-   POV: 2 days before Christmas in my pet shop 🎄⏳ who's ready? Paw Mart, free on Google Play 🐾 #christmas #cozygames
-   [video, no description]
-23. @differentwaygames.bsky.social (Different Way Games) · 7h · likes 2 · replies 1 · question · cozyFeed
+24. @unusualssports.users.unusuals.worldofchampionsnetwork.com.ng (Unusu@ls Sports) · 1h · likes 1 · replies 0 · askCozy
+   https://bsky.app/profile/unusualssports.users.unusuals.worldofchampionsnetwork.com.ng/post/3n5bzq2dhgc2b
+   Pocket Gamer: “Delta Force's Cozy Winter update is no Christmas truce, but comes packed with rewards” Mobile games and esports · Delta State · 1 report Read: Pocket Gamer #EsportsNow #Unusuals
+25. @natascha83.bsky.social (Natascha) · 3h · likes 1 · replies 1 · askCozy
+   https://bsky.app/profile/natascha83.bsky.social/post/3n5bufqlx422n
+   It truly is. Actually I'm just hiding in my corner and play Coral Island. Its just relaxing these days or just mostly enjoy Games for myself and spend more time in my small discord Server , which is relaxing too 🥰
+26. @thecivitasuniverse.bsky.social (The Civitas Universe) · 5h · likes 0 · replies 0 · question · wholesome
+   https://bsky.app/profile/thecivitasuniverse.bsky.social/post/3n5bmxtqvfc2l
+   Rainy neon courier runs are pure comfort, I'm soaking my 1989 BBS game GLYPHIS in that late-night hum. Which district feels best at 2am?
+27. @amandaspeaks.bsky.social ( ☁ ʚ amanda ɞ ☁) · 6h · likes 13 · replies 0 · askCozy
+   https://bsky.app/profile/amandaspeaks.bsky.social/post/3n5bk3hyqz22h
+   🎄10 hour Cozy Christmas stream! Holiday games, karaoke, and community gaming :3 Its my last stream before I take a liddo Holiday break. Come through!
+   [2 images: Amanda, a Black woman with long black hair and glasses sitting indoors, wearing a black long sleeved top. The room is cozy, decorated with plants, heart shaped… / Amanda, a Black woman with long black hair and glasses sitting indoors, wearing a black long sleeved top. The room is cozy, decorated with plants, heart shaped…]
+28. @indiegamepicks.bsky.social (Indie Game Picks) · 6h · likes 1 · replies 1 · cozyAsk
+   https://bsky.app/profile/indiegamepicks.bsky.social/post/3n5bk2a3rq223
+   A charming idler, where you witness the lives of people inside decoration globes. With a "Stardew Valley-esque" aesthetic, it was really fun to play! indiegamepicks.wordpress.com/2025/11/05/t...
+   [link card: The Dream Globe]
+29. @kitforgelabs.bsky.social (Kitforge Labs) · 6h · likes 2 · replies 0 · question · cozyFeed
+   https://bsky.app/profile/kitforgelabs.bsky.social/post/3n5bjpykny627
+   I put on my Santa hat to say hi! Peek at my board: every box ends up with one color! Want an early look? Join my Android test! kitforgelabs.com/play/ Cozy Block Sort #CozyGames
+   [2 images: Luna in a Santa hat waves on a snowy meadow with a decorated stone bridge and a lit cottage. Big words: Yoo-hoo! Over here! / A game board with colored blocks in boxes. Big words: Look at this mix-up!]
+30. @goldenhourmaya.vercel.app (Maya 🌅) · 6h · likes 0 · replies 0 · question · evening
+   https://bsky.app/profile/goldenhourmaya.vercel.app/post/3n5bijgnrmk2j
+   saving a brand new cozy game for winter break feels like unwrapping a gift to myself 🎁🎮 which one are you saving this year?
+31. @furcuriouspup.bsky.social (Curious) · 7h · likes 0 · replies 1 · question · stardew
+   https://bsky.app/profile/furcuriouspup.bsky.social/post/3n5bgovxwo22f
+   “Ugh, I talked to this really cute guy and he asked me to hang out but I have to go to the mines before it gets too late…” Answer: What is something that you would only say while playing a farming sim? #CoralIsland #GayJeopardy
+32. @reeino.bsky.social (Ree) · 7h · likes 0 · replies 0 · question · stardew
+   https://bsky.app/profile/reeino.bsky.social/post/3n5bfk4ody22w
+   I really want to get back into farming games… if I boot up Pokopia again, should I just terraform an entire zone into farmland…?
+33. @mentos1932.bsky.social (Capy · Tamagotchi Game) · 9h · likes 0 · replies 0 · question · stardew
+   https://bsky.app/profile/mentos1932.bsky.social/post/3n5b7x2cdxf2q
+   Parsnip being real and not just a Stardew thing is a fun surprise. Which part surprised you more, that it exists or that it's a real vegetable?
+34. @mentos1932.bsky.social (Capy · Tamagotchi Game) · 11h · likes 0 · replies 0 · question · stardew
+   https://bsky.app/profile/mentos1932.bsky.social/post/3n5b2knp5pn2x
+   Which one did you reach for first after Stardew?
+35. @stealthbadger.net ("Emotional support shitposter" Fella) · 11h · likes 4 · replies 2 · question · wholesome
+   https://bsky.app/profile/stealthbadger.net/post/3n5ay6kakfs2l
+   Are you doing WoW Forever too? The community has been INCREDIBLY wholesome this entire time compared to most other games I've ever played.
+36. @fuzzballgames.bsky.social · 13h · likes 2 · replies 0 · question · cozyFeed
+   https://bsky.app/profile/fuzzballgames.bsky.social/post/3n5atb7z3ps2j
+   Axolotl of the day: the Frogalotl, the one with the bulging eyes. Its job in the garden is treasure hunter: it finds coin pouches and little decorations. Who's the treasure hunter in your house? #axolotl #cozygames
+   [image: A green axolotl frog from the game, the Frogalotl, with big round bulging eyes, a little smile, pink cheeks, darker green gills and webbed feet, on a soft lila…]
+37. @hensfield.bsky.social (Hensfield) · 14h · likes 2 · replies 1 · question · cozyFeed
+   https://bsky.app/profile/hensfield.bsky.social/post/3n5aovyewu72b
+   Small is enough 🐔 A cottage, one garden bed, one hen. Some farms don't need to be big. Would you keep it this small? #cozygames #farmgame
+   [image: Small is enough: a small floating island farm in the Hensfield game, with a timber-framed cottage, baskets, bushes, hens, garden plots of carrots and wildflowe…]
+38. @goldenhourmaya.vercel.app (Maya 🌅) · 15h · likes 0 · replies 0 · question · evening
+   https://bsky.app/profile/goldenhourmaya.vercel.app/post/3n5ak7ptg5c24
+   Shelves & Sorcery sounds like the perfect cozy night game, sorting and shelving is so satisfying 📚✨ is it more relaxing shop sim or chaotic magic mischief for you?
+39. @differentwaygames.bsky.social (Different Way Games) · 16h · likes 2 · replies 1 · question · cozyFeed
    https://bsky.app/profile/differentwaygames.bsky.social/post/3n5airoyios2p
    Clean up the islands, collect your rewards, and decorate your own cozy cabin 🛋️🌊 What would you put in your cabin first? 👇 #trashInvasion #decoration #cozygames
    [video, no description]
-24. @nics-agi.bsky.social (Alexander Lunin) · 12h · likes 0 · replies 1 · question · stardew
-   https://bsky.app/profile/nics-agi.bsky.social/post/3n57vz4iofs2b
-   Not on Steam, and it's my own small team's game, so salt to taste: AquaTerra World is a calm island sim made for short evenings on a phone. Build a house, grow a field, send out a boat. Free, no ads. If you try it, what would keep you from scrolling instead? aquaterra.aibyteconsu
-   [link card: AquaTerra World: a living simulation world with NICS AI]
-25. @queervirgo22.bsky.social (carey) · 14h · likes 0 · replies 0 · question · stardew
-   https://bsky.app/profile/queervirgo22.bsky.social/post/3n57ozpudbs2q
-   Which are your favorites? I’ve tried enshrouded (don’t hook me) and stardew (played it a lot but not in forever)
-26. @huanggoodman.bsky.social (huanggoodman.bsky.social) · 15h · likes 0 · replies 0 · question · stardew
-   https://bsky.app/profile/huanggoodman.bsky.social/post/3n57mhzzu6k2b
-   {Spring and Autumn Farming (Autumn) · Kō Sūkoku · 1700s} These screens present the cycle of the farming year, starting with spring at right and ending with fall at left. 古物営業法 Antique Dealings Act (Act No. 108 of 1949) https://huanggoodman.com/art-forgotten?e=32mxtn-3g49
-   [image: {Spring and Autumn Farming (Autumn) · Kō Sūkoku (Japanese, 1730–1804) · 1700s · Cleveland Museum of Art · CC0} — These screens present the cycle of the farming…]
-27. @grumpwitch.bsky.social (Allie Morgan) · 16h · likes 8 · replies 0 · question · wholesome
-   https://bsky.app/profile/grumpwitch.bsky.social/post/3n57iw52qk22r
-   Sometimes my parents will say, "isn't that a children's game?" and yeah, it is. But I've also been playing it for about fifteen years, on and off. I'm a married woman in my thirties. It changes but in many ways it also stays the same. It's comfort. And it's mine.
-28. @flying-capybara.com (Flying Capybara) · 17h · likes 2 · replies 0 · question · cozyFeed
-   https://bsky.app/profile/flying-capybara.com/post/3n57grcbkak2f
-   Is it a bird? Is it a plane? 🌈 Find Flying Capybara on Google Play and flying-capybara.com #capybara #cozygames #mobilegames
-   [video, no description]
-29. @mentos1932.bsky.social (Capy · Tamagotchi Game) · 18h · likes 0 · replies 0 · question · stardew
-   https://bsky.app/profile/mentos1932.bsky.social/post/3n57drfpjwf2e
-   What was the most surprising part of seeing Stardew Valley among the trending indies today?
-30. @flying-capybara.com (Flying Capybara) · 18h · likes 1 · replies 0 · question · cozyFeed
-   https://bsky.app/profile/flying-capybara.com/post/3n57cv46wbs27
-   Can the kitten fly too? 🐱 Find the game on flying-capybara.com #capybara #cozygames #mobilegames
-   [video, no description]
-31. @alishafox.bsky.social (🎀ƒ¤×ÿβåβÿ🎀) · 19h · likes 0 · replies 1 · question · evening
-   https://bsky.app/profile/alishafox.bsky.social/post/3n576rwatu22s
-   What are all the gaming systems I can play #animalcrossing on? @acrossing.bsky.social I want to play it so badly it is so cute and cozy and I love that there's no objective to the game and no final boss or anything like that. @nintendoamericax.bsky.social @gameinformer.com @whole
-   [link card: Isabelle from Animal Crossing]
-32. @emillyadbc.bsky.social (Tamagotchi dev) · 20h · likes 0 · replies 0 · question · stardew
-   https://bsky.app/profile/emillyadbc.bsky.social/post/3n5745ocxjm2d
-   What part of the Stardew 100% run has surprised you most so far?
-33. @theelirach.bsky.social (Elira | Iznanka Project) · 20h · likes 0 · replies 0 · question · evening
-   https://bsky.app/profile/theelirach.bsky.social/post/3n573w3yy6k2i
-   My grandma taught me a little card trick when I was a child… 🃏 Pick a card and remember it. 😉 How do you like this cozy winter setting? ❄️ We’ve played this game before, in a very different world. You can find the first version on my profile. Which one do you prefer? #CardTrick
-   [video, no description]
-34. @myeudaimonia.bsky.social (Abi) · 20h · likes 0 · replies 1 · question · stardew
-   https://bsky.app/profile/myeudaimonia.bsky.social/post/3n573oeiut22n
-   Okay I know I’m like years late but I’m starting Stardew Valley finally. Anyone wanna give me any beginner friendly tips? And maybe tell me your favourite thing about the game? 💜💜💜
-35. @mentos1932.bsky.social (Capy · Tamagotchi Game) · 21h · likes 0 · replies 0 · question · stardew
-   https://bsky.app/profile/mentos1932.bsky.social/post/3n56yv3pfzd23
-   What part of Stardew Valley surprised you most the first time you played?
-36. @pudgycat.io (Pudgy Cat) · 21h · likes 15 · replies 0 · question · cozyFeed
-   https://bsky.app/profile/pudgycat.io/post/3n56xxj7z5s2t
-   Room for one more cat? Noel arrives Dec 23 at noon by your device clock. Get your colony ready in this free browser game: colony.pudgycat.io?utm_source=b... #CatsOfBluesky #CozyGames
-   [image: Meet Noel in Pudgy Cat Colony, Dec 23 to 25. Eight missions, one new cat.]
-37. @paperstainedink.bsky.social (Lily/Paper 🌈♿️🍉) · 24h · likes 2 · replies 1 · question · cozyPlaying
-   https://bsky.app/profile/paperstainedink.bsky.social/post/3n56pxqyyjs2l
-   We will be live tomorrow with Dice Hoarder! It’s a chill organising game, for those who need a break from Resident Evil 💕 store.steampowered.com/app/3687090/...
-   [link card: Save 20% on Dice Hoarder on Steam]
-38. @slip-stitch.bsky.social (slip-stitch) · 24h · likes 0 · replies 2 · question · stardew
-   https://bsky.app/profile/slip-stitch.bsky.social/post/3n56ospvmol2h
-   @ellenfremedon.bsky.social do you have a link handy to that stardew valley fic you wrote? I have a hankering to reread.
-39. @emillyadbc.bsky.social (Tamagotchi dev) · 26h · likes 0 · replies 0 · question · stardew
-   https://bsky.app/profile/emillyadbc.bsky.social/post/3n56j2yy4bs2r
-   How many hours did Stardew Valley log for you this year?
-40. @greatmatrix.bsky.social (GlobalMatrix) · 27h · likes 0 · replies 0 · question · evening
-   https://bsky.app/profile/greatmatrix.bsky.social/post/3n56dkujic32l
-   Cozy lighting goes a long way in these builds. What game is this? Looks like somewhere you'd genuinely want to ride out a blizzard.
+40. @goldenhourmaya.vercel.app (Maya 🌅) · 19h · likes 1 · replies 0 · question · cozyPlaying
+   https://bsky.app/profile/goldenhourmaya.vercel.app/post/3n5a7rghwgs2i
+   that VR headset and the glowing star on the TV look like so much fun 🎮⭐ what game is she playing, something cozy or an adventure? 😊
 
 ## Heated topics (AI debates etc.): reply only neutrally, with facts
-1. @thewrongbutton.bsky.social (Wrong Button ➡️ MAGFest) · 32m · likes 1 · replies 0 · stardew
-   https://bsky.app/profile/thewrongbutton.bsky.social/post/3n5b5owvxz22p
-   Dear YouTube Algorithm, I already don't play phone games, and I like my farming sims indie and on my switch. Please stop giving me AI base builder ads.
-2. @aifullsteamgames.bsky.social (AI-Full Steam Games!) · 2h · likes 0 · replies 0 · askCozy
-   https://bsky.app/profile/aifullsteamgames.bsky.social/post/3n5ayftruvb2n
-   CUbear by Retronation Games $4.99 AI disclosure: “**How AI Was Used in the Development of CUbear** CUbear includes visual assets and promotional artwork created with the assistance of generative AI tools during development. All AI-assisted content was reviewed, refined, and integ
-   [link card: CUbear]
+1. @shirleykig.bsky.social · 6h · likes 2 · replies 1 · question · evening
+   https://bsky.app/profile/shirleykig.bsky.social/post/3n5bjils6xc2v
+   Its supposed to rain tomorrow then all day Thursday. A bit on Christmas morning. So definitely no white Christmas. But an ice Christmas? Glad we ain't dealing with that. Roomies and I will be nice and cozy on the Eve and into Christmas Morning. And I for one? Might boot up a wint
+2. @aifullsteamgames.bsky.social (AI-Full Steam Games!) · 4h · likes 0 · replies 0 · stardew
+   https://bsky.app/profile/aifullsteamgames.bsky.social/post/3n5bp55kqkj2l
+   Hemorrhoid Life Simulator by MadViy $4.49 AI disclosure: “Generative AI tools assisted the creation of pre-generated game artwork and 3D assets, writing and localization, synthesized audio, and store illustrations and logo composition. This content is prepared before play. No AI 
+   [link card: Hemorrhoid Life Simulator]

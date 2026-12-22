@@ -1,56 +1,53 @@
 # Comment candidates: retro (@retrogamedeals.bsky.social)
-Made 2026-12-22T13:57Z. Searched: childhood: games from my childhood | childhood: first video game | childhood: played this as a kid game | childhood: first pc game | classicPC: classic pc games | classicPC: old pc game | classicPC: retro pc gaming | classicPC: dos game | holdUp: old games hold up | holdUp: aged well game | holdUp: still worth playing old game | gogOld: good old games | gogOld: gog old games | gogOld: old games modern pc | nostalgia: nostalgia video game | nostalgia: nostalgic game | nostalgia: favorite retro game | askRetro: retro game recommendations | askRetro: old games recommend | askRetro: retro games recommend | askRetro: best retro games | retroFeed: feed.
-Posts below: 12 + 2 heated. Dropped in this run: not about games 79, adult or graphic label 1, skip word 66, many links 1, replies are limited 7, bot, shop or studio 21, low score 13, promo (link and hashtags) 2, other language (text) 11, not a question 24, other language 40, too short 5, too many hashtags 3.
+Made 2026-12-22T23:03Z. Searched: childhood: childhood game | childhood: game from my childhood | childhood: childhood favorite game | childhood: games from my childhood | classicPC: classic pc game | classicPC: old pc games | classicPC: dos games | classicPC: classic pc games | holdUp: old games hold up | holdUp: aged well game | holdUp: still worth playing old game | gogOld: good old games | gogOld: gog old games | gogOld: old games modern pc | nostalgia: nostalgia video game | nostalgia: nostalgic game | nostalgia: favorite retro game | askRetro: best old games | askRetro: old game recommend | askRetro: retro game recommendations | askRetro: old games recommend | retroFeed: feed.
+Posts below: 12 + 1 heated. Dropped in this run: skip word 44, bot, shop or studio 23, not about games 73, replies are limited 9, already answered 2, already shown 4, adult or graphic label 1, other language (text) 7, low score 5, other language 23, too short 3, not a question 30, too many hashtags 3, many links 1, promo (link and hashtags) 1, earlier finds: low score 2.
 
 ## Posts
-1. @geforce-jacobf.bsky.social (Jacob Freeman) · 15h · likes 2 · replies 0 · question · childhood
-   https://bsky.app/profile/geforce-jacobf.bsky.social/post/3n57oqyacek2j
-   007 First Light is such an awesome game, not surprised it sold over 5 million copies! Also looks really nice with Path Tracing of course 😛 2026 was a great year for PC games, so many good games and not enough time for me to play them all 😁
-   [4 images, no description]
-2. @greenarchetype.bsky.social (Green Archetype) · 16h · likes 1 · replies 1 · question · childhood
-   https://bsky.app/profile/greenarchetype.bsky.social/post/3n57kap6ads2m
-   An Incremental Game is smth along the lines of Cookie clicker or smth, yes? I do remember this Game from my childhood where you were god and combined things to make new Things, starting with the 4 elements and getting more and more complex with time. Forgot the Name though sorry 
-3. @camenwolf.bsky.social (Camenwolf) · 20h · likes 1 · replies 0 · question · childhood
-   https://bsky.app/profile/camenwolf.bsky.social/post/3n573qqu5n425
-   Four campaign missions and flight training for free! Ace Combat 8: Wings of Theve now has a demo on Xbox Series X|S and Steam. Anyone ready to scramble? #AceCombat8 #FlightGames #Xbox #PCGaming
-   [link card: Test the Skies! Play the ACE COMBAT 8: WINGS OF THEVE Demo for Free Today!]
-4. @sedablade.bsky.social (ø) · 4h · likes 0 · replies 0 · question · gogOld
-   https://bsky.app/profile/sedablade.bsky.social/post/3n5aryjxyjc2x
-   The only thing I am looking for is a new game, and even then there's no telling if it will actually be good or not, so I just have to wait and see. Not interested in playing the old games or rebuying them because I can play them already.
-5. @jamesgdouglass.bsky.social (James Douglass) · 17h · likes 0 · replies 1 · question · childhood
-   https://bsky.app/profile/jamesgdouglass.bsky.social/post/3n57f35yrmc2h
-   I remember being amazed as a kid in the early 1990s when computers first became able to display *photos*, since before that it was just DOS text on a black background or very pixelated game graphics. Similar wonder/concern now as computers realistically conjure fake photos and vi
-6. @puke.bsky.social (퓨̸크̸ Games 'n Junk - Puke) · 19h · likes 25 · replies 3 · question · classicPC
-   https://bsky.app/profile/puke.bsky.social/post/3n576fzqhd22l
-   Oh, right. I didn't show you a video game yet today. You wanna get in on this Sord M5 action from 1982? It's a lesser known Japanese PC, but you can play some hot Pooyan on there, although it does only have around 40 games in its library. Apparently, popular in Czechia #gaming #r
-   [video: Japanese TV commercial for Sord M5 computers, software and video games]
-7. @lost-engines.bsky.social (Lost Engines) · 30h · likes 0 · replies 0 · question · classicPC
-   https://bsky.app/profile/lost-engines.bsky.social/post/3n563nul2q226
-   I struggle to land on the ground as it is. Corncob 3D, a DOS flight sim, wants you to land on a floating runway at 10,000 feet, get out and collect a package from a spy. Difficulty rating? 3. lost-engines.github.io/corncob-cont...
-   [link card: World atlas · Corncob Contemplated]
-8. @eyefone7.bsky.social (B K) · 1h · likes 3 · replies 1 · childhood
-   https://bsky.app/profile/eyefone7.bsky.social/post/3n5b2wiy2ik2i
-   This brings back memories from my childhood when me and my siblings used to play burnt games on the PS1 in the summer :D
-9. @colinhoad.com (Colin Ho-Ho-Hoad) · 4h · likes 3 · replies 2 · classicPC
-   https://bsky.app/profile/colinhoad.com/post/3n5atpvv42s2p
-   I played the DOS version of Dalek Attack *to death* when I was a teenager... had no idea it had been proposed for the C64! The Amiga version was (I grudgingly admit) the best version of the game, however.
-   [quotes @gamesthatwerent.com: Today's Christmas update brings Commodore 64 discoveries, including Dalek Attack prototypes, the unreleased Def Dex, Wrath of Kildren RPG r…]
-10. @luna-naloc.bsky.mkultra.monster (ルナフィート) · 5h · likes 1 · replies 0 · childhood
-   https://bsky.app/profile/luna-naloc.bsky.mkultra.monster/post/3n5an6wfrkc2h
-   staying up late in the dark... just you, me, and a very cozy gun. 🌙🔫 #gaming #steam #ResidentEvil42005
-   [image: A dark, first-person view of a video game level featuring a held weapon, a wooden fence, and distant burning torches.]
-11. @liverando.bsky.social (Liver & O) · 6h · likes 6 · replies 1 · childhood
-   https://bsky.app/profile/liverando.bsky.social/post/3n5amhosmac2u
-   This is the very first time in my life that I've had fomo over a game so badly that I want the console just for that game. I'm trying to be patient for PC though. I'm over consoles.
-12. @ephiam.bsky.social (Ephiam) · 16h · likes 8 · replies 0 · question · retroFeed
+1. @phantom-limbs.bsky.social (Séamus) · 3h · likes 7 · replies 1 · question · childhood
+   https://bsky.app/profile/phantom-limbs.bsky.social/post/3n5butr3mz22t
+   See that cool mech milsim on Youtube recently? 100% vibecoded by American chuds horny about conquering Greenland. Frigate dogfighting game in an infinite megastructure? NFT / web3 pivot. Decomp of a classic childhood game? Entirely Claude markdown files. Videogames are so fucking
+2. @pppgrifter.bsky.social (PPP Grifter 🏴‍☠️🏴‍☠️🏴‍☠️🏴‍☠️) · 2h · likes 7 · replies 8 · question · gogOld
+   https://bsky.app/profile/pppgrifter.bsky.social/post/3n5bxnp46u22d
+   Got bored with dope wars and risk. Building a remake of Oregon trail II. Any other good old games that I’m forgetting?
+3. @getlucky12341.bsky.social (Getlucky12341) · 3h · likes 1 · replies 2 · question · retroFeed
+   https://bsky.app/profile/getlucky12341.bsky.social/post/3n5bu43cs4k2d
+   Do the SNES NSO controllers work on PC? Do they come with a USB cord?
+4. @kendric99.bsky.social (Josh Dillard (he/him)) · 3h · likes 0 · replies 0 · question · nostalgia
+   https://bsky.app/profile/kendric99.bsky.social/post/3n5bsxowe522z
+   Sort of? They both are set in a video game framework and make pop culture references. But unlike RPO, DCC primarily uses the references as humor or to provide context to the (admittedly rough) satire instead of the nostalgia being the entire point. Also the author of DCC isn't an
+5. @nineinchsandwich.bsky.social (NineInchSandwich) · 3h · likes 0 · replies 0 · question · retroFeed
+   https://bsky.app/profile/nineinchsandwich.bsky.social/post/3n5bug3fxfv2e
+   Super Mario RPG (46% off, now $32.28) **Sale Price: $32.28** *(was $59.99 — 46% off)* The beloved remake of the SNES classic, charming from the first battle to the last. Physical copies rarely sink this low, so this is a great one… Deal link: https://www.amazon.com/dp/B0C8VMWBWB?
+   [image: Super Mario RPG (46% off, now $32.28)]
+6. @ephiam.bsky.social (Ephiam) · 25h · likes 8 · replies 0 · question · retroFeed
    https://bsky.app/profile/ephiam.bsky.social/post/3n57kob4ctk2r
    Destiny Spire by @r1kgames.bsky.social is incredible! I've been loving my time playing it so far. Really enjoying this take on the ATB battle system, too. Keeps me on my toes! Feels like a classic NES JRPG meets Ultima? Anyway, it's on sale on Steam and I HIGHLY RECOMMEND IT! 👏
    [4 images, no description]
+7. @philhester.bsky.social (Phil Hester) · 20m · likes 9 · replies 1 · nostalgia
+   https://bsky.app/profile/philhester.bsky.social/post/3n5c4uxruhc2h
+   I would fail a Voight-Kampf test hinging on even a trace of nostalgia for a video game movie.
+8. @badgameszip.itch.io (./yemáko/badgames.zip) · 2h · likes 0 · replies 0 · childhood
+   https://bsky.app/profile/badgameszip.itch.io/post/3n5bwlecynk2w
+   (and also, i'm releasing another free game in a few days. its about my childhood dog, who passed away earlier this year. fair warning, its a really emotional, human project about grief and pain and the sadness that comes with knowing i'll never hug her again. if thats your thing,
+   [quotes @badgameszip.itch.io: earlier this year, in june, my childhood dog Mia died after 14 wonderful years. since then, i've been working on a game for her, to memoria…]
+9. @verachannel.bsky.social (VerA 🦑🦌) · 3h · likes 1 · replies 0 · gogOld
+   https://bsky.app/profile/verachannel.bsky.social/post/3n5buqdpe7s2w
+   store.steampowered.com/app/1462040/... Remake Intergrade (first game plus Yuffie DLC) Also disclaimer if you're not in the know, These games are part remake part sequel so there are story changes from the old game. Very cool gameplay and lot of love, but good to know if you're ju
+   [link card: Save 82% on FINAL FANTASY VII REMAKE INTERGRADE on Steam]
+10. @gamejammer.bsky.social (James Brown) · 7h · likes 2 · replies 1 · askRetro
+   https://bsky.app/profile/gamejammer.bsky.social/post/3n5bewjbtqc24
+   Defilade, one of the best selling games on Steam right now, was most likely vibecoded by a single person. Estimated 300,000 units shipped in a week, millions in revenue. I fear the old world of game development is dying or dead :(
+   [quotes @steamdb.info: #SteamTopSellers for week of 15 Dec — 22 December 2026 (No F2P): #1 - ELDEN RING #2 - Defilade #3 - EA SPORTS FC™ 27 #4 - Baldur's Gate 3 #…]
+11. @rvs-everyth-ing.bsky.social (reversing everything. for us.) · 10h · likes 1 · replies 0 · classicPC
+   https://bsky.app/profile/rvs-everyth-ing.bsky.social/post/3n5b5dnllkt2h
+   InfinityMP released v0.1.1 of FriendsOfDuty, a project that recompiles the multiplayer of the PS3 release of Call of Duty Classic into a native program for Windows, Linux and the Steam Deck. It contains none of the game, so players need their own copy, licence and console keys.
+   [link card: FriendsOfDuty recompiles Call of Duty Classic's PS3 multiplayer for PC and Steam Deck]
+12. @luna-naloc.bsky.mkultra.monster (ルナフィート) · 15h · likes 1 · replies 0 · childhood
+   https://bsky.app/profile/luna-naloc.bsky.mkultra.monster/post/3n5an6wfrkc2h
+   staying up late in the dark... just you, me, and a very cozy gun. 🌙🔫 #gaming #steam #ResidentEvil42005
+   [image: A dark, first-person view of a video game level featuring a held weapon, a wooden fence, and distant burning torches.]
 
 ## Heated topics (AI debates etc.): reply only neutrally, with facts
-1. @liao.shen-yi.org (Shen-yi Liao 廖顯禕) · 16h · likes 1 · replies 0 · classicPC
-   https://bsky.app/profile/liao.shen-yi.org/post/3n57ionmbd22t
-   As far as I can tell that was more like AI hype; the actual stuff didn't work very well. Like, it was far worse than existing open source alternatives like GIMP. I think that might still be too complicated to one-person one-shot. But we're at a place where DOS games and simple we
-2. @playnao-games.bsky.social (PlayNAO 🎮 Street Hornets 🕹️ Arcade Rac) · 18h · likes 1 · replies 0 · question · gogOld
-   https://bsky.app/profile/playnao-games.bsky.social/post/3n57d2yavi22y
-   Hope you don't leave the industry for good, we need games like SPGP, games made with passion and soul, with old-school arcade (real games) pedigree. The AI cloners are just petty thieves equipped with better unregulated tools. But that can't go on forever, something will change a
+1. @marionlasticot.bsky.social (MarionLAsticot) · 28h · likes 1 · replies 0 · childhood
+   https://bsky.app/profile/marionlasticot.bsky.social/post/3n576l6q7hs2p
+   I take year making cakes (video games) and I hate how much AI made them disappear recently. It's disturbing how I went from 50 sells without advertising the first game two years ago to exactly 1 game sold even while advertising the last game because it's flooded under TONS of AI 
