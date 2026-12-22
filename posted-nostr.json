@@ -1,57 +1,6 @@
 {
   "accounts": {
     "nostr": {
-      "2026-10-23": {
-        "deal": {
-          "status": "done",
-          "kind": "deal",
-          "id": "030a74956c34b507a61fca46521a4a1a62dca4c0ae133a08ffa45b46b627e039",
-          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
-          "deal": "gog-shadow-tactics-blades-of-the-shogun",
-          "title": "Shadow Tactics: Blades of the Shogun",
-          "postedAt": "2026-10-23T11:58:13.000Z",
-          "accepted": [
-            "wss://relay.damus.io",
-            "wss://nos.lol",
-            "wss://relay.primal.net",
-            "wss://offchain.pub",
-            "wss://nostr.mom"
-          ],
-          "failed": [],
-          "event": {
-            "kind": 1,
-            "created_at": 1792756693,
-            "tags": [
-              [
-                "t",
-                "saveandplay"
-              ],
-              [
-                "t",
-                "saveandplay-deal"
-              ],
-              [
-                "t",
-                "pcgaming"
-              ],
-              [
-                "t",
-                "gamedeals"
-              ],
-              [
-                "imeta",
-                "url https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418240/header.jpg?t=1789475696",
-                "m image/jpeg",
-                "alt Cover art for Shadow Tactics: Blades of the Shogun"
-              ]
-            ],
-            "content": "Shadow Tactics: Blades of the Shogun: -90% at GOG\n$3.99 (was $39.99)\nPrice checked 2026-10-23 10:04 UTC. Sale ends 2026-10-28 13:59 UTC.\nWhy today: lowest price we've tracked (14 days of data).\nAd: we may earn a commission if you buy.\n\n#pcgaming #gamedeals\n\nhttps://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418240/header.jpg?t=1789475696\n\nhttps://saveandplay.com/deals/gog/shadow-tactics-blades-of-the-shogun/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-10-23",
-            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
-            "id": "030a74956c34b507a61fca46521a4a1a62dca4c0ae133a08ffa45b46b627e039",
-            "sig": "1ee0eb03c594acffc30cb17d97e71c8e7663d46c107374e5cc05bd19c267dabdf754bad772e2bf23cdbfe01547882e7910a7e202c42ce839a53b9b282a6fefac"
-          }
-        }
-      },
       "2026-10-24": {
         "deal": {
           "status": "done",
@@ -4640,6 +4589,61 @@
             "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
             "id": "6d68a024bd1ca2f8eca585f7aab6a0352839b9b92eeb50fcfe2bb784a29afa3f",
             "sig": "a250759850950fa56cc68cc6867d6bf2b91a5d6ce401f796288411b4f42a42c9c51a74aea9f895f069d454f1c722c1213131fdc0c910c7c04f3896a31c77709e"
+          }
+        }
+      },
+      "2026-12-22": {
+        "deal": {
+          "status": "done",
+          "kind": "deal",
+          "id": "a8cd86dca64f3b6037dd3b0e29a4aec02c15c3be1206d538e3917ca6c892c238",
+          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
+          "deal": "gog-alan-wake",
+          "title": "Alan Wake",
+          "postedAt": "2026-12-22T18:06:44.000Z",
+          "accepted": [
+            "wss://nos.lol",
+            "wss://relay.primal.net",
+            "wss://offchain.pub",
+            "wss://nostr.mom"
+          ],
+          "failed": [
+            {
+              "url": "wss://relay.damus.io",
+              "reason": "connection failed"
+            }
+          ],
+          "event": {
+            "kind": 1,
+            "created_at": 1797962804,
+            "tags": [
+              [
+                "t",
+                "saveandplay"
+              ],
+              [
+                "t",
+                "saveandplay-deal"
+              ],
+              [
+                "t",
+                "pcgaming"
+              ],
+              [
+                "t",
+                "gamedeals"
+              ],
+              [
+                "imeta",
+                "url https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/9c1728f937c2a7e632b447b02e442f6a5d88515c/header.jpg?t=1769717716",
+                "m image/jpeg",
+                "alt Cover art for Alan Wake"
+              ]
+            ],
+            "content": "Alan Wake: -90% at GOG\n$1.49 (was $14.99)\nPrice checked 2026-12-22 17:06 UTC. Sale ends 2027-01-03 07:59 UTC.\nAd: we may earn a commission if you buy.\n\n#pcgaming #gamedeals\n\nhttps://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/9c1728f937c2a7e632b447b02e442f6a5d88515c/header.jpg?t=1769717716\n\nhttps://saveandplay.com/deals/gog/alan-wake/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
+            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
+            "id": "a8cd86dca64f3b6037dd3b0e29a4aec02c15c3be1206d538e3917ca6c892c238",
+            "sig": "ccf1ed659be0534975fcba0a14b54215801c436ee9d2673d7a66e98749d348d84cf1899ec7b687c361fd5ce631fdc8a15349da50c247be2c9eadb3e6f6c7120c"
           }
         }
       }
