@@ -1,0 +1,71 @@
+{
+  "madeAt": "2026-12-22T16:03:24.266Z",
+  "run": "51103901750",
+  "private": false,
+  "entries": [
+    {
+      "key": "prices|2026-12-21|/deals/gog/hitman-blood-money/",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "n": 1,
+      "link": "https://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-21",
+      "text": "Hitman: Blood Money: -90% at GOG\n$0.99 (was $9.99)\nPrice checked Dec 21. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-21\n\n#PCGaming #GameDeals #Games #PCGames #GOG\nAd",
+      "approvedFile": "posts-approved-20261222-160251.json",
+      "approvedAt": "2026-12-22T16:02:51.513Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-22T16:03:26.785Z",
+      "postUri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n5bgiozv5u2i",
+      "postUrl": "https://bsky.app/profile/saveandplay.com/post/3n5bgiozv5u2i",
+      "picture": true
+    },
+    {
+      "key": "cozy|2026-12-21|/deals/indiegala/jurassic-world-evolution/",
+      "account": "cozy",
+      "handle": "cozygame.bsky.social",
+      "n": 4,
+      "link": "https://saveandplay.com/deals/indiegala/jurassic-world-evolution/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-21",
+      "text": "Jurassic World Evolution: -80% at IndieGala\n$8.99 (was $44.99)\nPrice checked Dec 21. Sale ends Jan 4.\n\nhttps://saveandplay.com/deals/indiegala/jurassic-world-evolution/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-21\n\n#GameDeals #PCGaming #IndieGala\nAd",
+      "approvedFile": "posts-approved-20261222-160251.json",
+      "approvedAt": "2026-12-22T16:02:51.513Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-22T16:03:28.613Z",
+      "postUri": "at://did:plc:hetuk3i3qgtst7ck7zzjszq5/app.bsky.feed.post/3n5bgiqv64i2w",
+      "postUrl": "https://bsky.app/profile/cozygame.bsky.social/post/3n5bgiqv64i2w",
+      "picture": true
+    },
+    {
+      "key": "retro|2026-12-21|/deals/gog/system-shock-enhanced-edition/",
+      "account": "retro",
+      "handle": "retrogamedeals.bsky.social",
+      "n": 5,
+      "link": "https://saveandplay.com/deals/gog/system-shock-enhanced-edition/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-21",
+      "text": "System Shock: Enhanced Edition: -85% at GOG\n$1.49 (was $9.99)\nPrice checked Dec 21. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/system-shock-enhanced-edition/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-21\n\n#RetroGaming #GameDeals #GOG\nAd",
+      "approvedFile": "posts-approved-20261222-160251.json",
+      "approvedAt": "2026-12-22T16:02:51.513Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-22T16:03:30.273Z",
+      "postUri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n5bgisebsu2h",
+      "postUrl": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n5bgisebsu2h",
+      "picture": true
+    },
+    {
+      "key": "mastodon:prices|2026-12-21|/deals/gog/hitman-blood-money/",
+      "account": "prices",
+      "platform": "mastodon",
+      "handle": "saveandplay@mastodon.social",
+      "n": 11,
+      "link": "https://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-21",
+      "text": "Hitman: Blood Money: -90% at GOG\n$0.99 (was $9.99)\nYou save $9.00\nDRM-free\nPrice checked Dec 21. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-21\n\n#GameDeals #PCGaming #GOG #DRMFree #Hitman\nAd",
+      "approvedFile": "posts-approved-20261222-160251.json",
+      "approvedAt": "2026-12-22T16:02:51.513Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-22T16:03:35.053Z",
+      "postUri": "117830806006851282",
+      "postUrl": "https://mastodon.social/@saveandplay/117830806006851282"
+    }
+  ]
+}
