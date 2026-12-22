@@ -1,55 +1,15 @@
 {
   "account": "Cozy and calm games",
-  "generatedAt": "2026-12-21T20:04:30.610Z",
-  "builtBy": "commit c2009f4, schedule, run #82 attempt 1",
-  "pricesCheckedAt": "2026-12-21T19:22:35.566Z",
+  "generatedAt": "2026-12-22T17:51:28.659Z",
+  "builtBy": "commit e1ed9df, schedule, run #83 attempt 1",
+  "pricesCheckedAt": "2026-12-22T17:19:39.312Z",
   "warnings": [],
   "niche": {
     "label": "Cozy",
     "fit": 9,
-    "postable": 4
+    "postable": 3
   },
   "candidates": [
-    {
-      "id": "indiegala-jurassic-world-evolution",
-      "kind": "deal",
-      "title": "Jurassic World Evolution",
-      "store": "IndieGala",
-      "price": 8.99,
-      "was": 44.99,
-      "discount": 80,
-      "endsAt": "2027-01-04T23:59:00Z",
-      "endsInHours": 340,
-      "priceCheckedAt": "2026-12-21T19:22:35.566Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648350/header.jpg?t=1750957705",
-      "drminfo": "Steam key",
-      "coverAlt": "Cover art for Jurassic World Evolution",
-      "facts": {
-        "year": 2018,
-        "genres": [
-          "Simulation",
-          "Strategy"
-        ],
-        "tags": []
-      },
-      "marketplace": false,
-      "compareTo": null,
-      "score": 8,
-      "discountRank": 1,
-      "sites": 0,
-      "mentions": [],
-      "history": {
-        "days": 10,
-        "lowest": false,
-        "since": "2026-10-05"
-      },
-      "offeredOn": null,
-      "link": "https://saveandplay.com/deals/indiegala/jurassic-world-evolution/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-21",
-      "linkKind": "link to our site",
-      "whyToday": [
-        "deepest-discount rank 1 of 4"
-      ]
-    },
     {
       "id": "indiegala-kerbal-space-program",
       "kind": "deal",
@@ -59,8 +19,8 @@
       "was": 39.99,
       "discount": 75,
       "endsAt": "2027-01-04T23:59:00Z",
-      "endsInHours": 340,
-      "priceCheckedAt": "2026-12-21T19:22:35.566Z",
+      "endsInHours": 318,
+      "priceCheckedAt": "2026-12-22T17:19:39.312Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220200/header.jpg?t=1738037585",
       "drminfo": "Steam key",
       "coverAlt": "Cover art for Kerbal Space Program",
@@ -75,19 +35,19 @@
       "marketplace": false,
       "compareTo": null,
       "score": 7.5,
-      "discountRank": 3,
+      "discountRank": 2,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 7,
+        "days": 8,
         "lowest": false,
         "since": "2026-10-05"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/indiegala/kerbal-space-program/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-21",
+      "link": "https://saveandplay.com/deals/indiegala/kerbal-space-program/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-22",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 3 of 4"
+        "deepest-discount rank 2 of 3"
       ]
     },
     {
@@ -99,8 +59,8 @@
       "was": 39.99,
       "discount": 75,
       "endsAt": "2027-01-01T23:59:00Z",
-      "endsInHours": 268,
-      "priceCheckedAt": "2026-12-21T19:22:35.566Z",
+      "endsInHours": 246,
+      "priceCheckedAt": "2026-12-22T17:19:39.312Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150640/header.jpg?t=1737488349",
       "drminfo": "Steam key",
       "coverAlt": "Cover art for Yu-Gi-Oh! Legacy of the Duelist: Link Evolution",
@@ -114,19 +74,19 @@
       "marketplace": false,
       "compareTo": null,
       "score": 7.5,
-      "discountRank": 4,
+      "discountRank": 3,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 1,
+        "days": 2,
         "lowest": false,
         "since": "2026-12-21"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/indiegala/yu-gi-oh-legacy-of-the-duelist-link-evolution/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-21",
+      "link": "https://saveandplay.com/deals/indiegala/yu-gi-oh-legacy-of-the-duelist-link-evolution/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-22",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 4 of 4"
+        "deepest-discount rank 3 of 3"
       ]
     },
     {
@@ -138,8 +98,8 @@
       "was": 59.99,
       "discount": 75,
       "endsAt": "2027-01-04T23:59:00Z",
-      "endsInHours": 340,
-      "priceCheckedAt": "2026-12-21T19:22:35.566Z",
+      "endsInHours": 318,
+      "priceCheckedAt": "2026-12-22T17:19:39.312Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1244460/header.jpg?t=1750957701",
       "drminfo": "Steam key",
       "coverAlt": "Cover art for Jurassic World Evolution 2",
@@ -154,19 +114,19 @@
       "marketplace": false,
       "compareTo": null,
       "score": 7.5,
-      "discountRank": 2,
+      "discountRank": 1,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 10,
+        "days": 11,
         "lowest": false,
         "since": "2026-10-05"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/indiegala/jurassic-world-evolution-2/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-21",
+      "link": "https://saveandplay.com/deals/indiegala/jurassic-world-evolution-2/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-22",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 2 of 4"
+        "deepest-discount rank 1 of 3"
       ]
     }
   ],
@@ -174,12 +134,12 @@
   "topical": [],
   "topics": [],
   "left": {
-    "otherStore": 25,
+    "otherStore": 27,
     "hidden": 1,
-    "notNiche": 42,
+    "notNiche": 47,
     "noFacts": 0,
-    "taken": 1,
-    "repeat": 4,
+    "taken": 0,
+    "repeat": 6,
     "smallDiscount": 0,
     "ended": 0,
     "endsTooSoon": 0,
@@ -187,22 +147,27 @@
   },
   "sources": {
     "total": 11,
-    "failed": []
+    "failed": [
+      {
+        "name": "Indie Game Bundles",
+        "why": "HTTP 415"
+      }
+    ]
   },
   "posts": {
     "x": {
-      "text": "Jurassic World Evolution: -80% at IndieGala\n$8.99 (was $44.99)\nPrice checked Dec 21. Sale ends Jan 4.\n\nhttps://saveandplay.com/deals/indiegala/jurassic-world-evolution/?utm_source=x-cozy&utm_medium=social&utm_campaign=deals-2026-12-21\n\n#PCGaming #IndieGala\nAd",
-      "length": 151,
+      "text": "Kerbal Space Program: -75% at IndieGala\n$9.88 (was $39.99)\nPrice checked Dec 22. Sale ends Jan 4.\n\nhttps://saveandplay.com/deals/indiegala/kerbal-space-program/?utm_source=x-cozy&utm_medium=social&utm_campaign=deals-2026-12-22\n\n#PCGaming #KerbalSpaceProgram\nAd",
+      "length": 156,
       "max": 270,
-      "link": "https://saveandplay.com/deals/indiegala/jurassic-world-evolution/?utm_source=x-cozy&utm_medium=social&utm_campaign=deals-2026-12-21",
-      "deal": "indiegala-jurassic-world-evolution"
+      "link": "https://saveandplay.com/deals/indiegala/kerbal-space-program/?utm_source=x-cozy&utm_medium=social&utm_campaign=deals-2026-12-22",
+      "deal": "indiegala-kerbal-space-program"
     },
     "bluesky": {
-      "text": "Jurassic World Evolution: -80% at IndieGala\n$8.99 (was $44.99)\nPrice checked Dec 21. Sale ends Jan 4.\n\nhttps://saveandplay.com/deals/indiegala/jurassic-world-evolution/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-21\n\n#GameDeals #PCGaming #IndieGala\nAd",
-      "length": 164,
+      "text": "Kerbal Space Program: -75% at IndieGala\n$9.88 (was $39.99)\nPrice checked Dec 22. Sale ends Jan 4.\n\nhttps://saveandplay.com/deals/indiegala/kerbal-space-program/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-22\n\n#GameDeals #PCGaming #KerbalSpaceProgram\nAd",
+      "length": 169,
       "max": 300,
-      "link": "https://saveandplay.com/deals/indiegala/jurassic-world-evolution/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-21",
-      "deal": "indiegala-jurassic-world-evolution"
+      "link": "https://saveandplay.com/deals/indiegala/kerbal-space-program/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-22",
+      "deal": "indiegala-kerbal-space-program"
     }
   }
 }

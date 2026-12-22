@@ -1,61 +1,65 @@
 {
   "account": "Honest prices",
-  "generatedAt": "2026-12-21T20:04:30.610Z",
-  "builtBy": "commit c2009f4, schedule, run #82 attempt 1",
-  "pricesCheckedAt": "2026-12-21T19:22:35.566Z",
+  "generatedAt": "2026-12-22T17:51:28.659Z",
+  "builtBy": "commit e1ed9df, schedule, run #83 attempt 1",
+  "pricesCheckedAt": "2026-12-22T17:19:39.312Z",
   "warnings": [],
   "candidates": [
     {
-      "id": "gog-hitman-blood-money",
+      "id": "gog-alan-wake",
       "kind": "deal",
-      "title": "Hitman: Blood Money",
+      "title": "Alan Wake",
       "store": "GOG",
-      "price": 0.99,
-      "was": 9.99,
+      "price": 1.49,
+      "was": 14.99,
       "discount": 90,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 300,
-      "priceCheckedAt": "2026-12-21T19:20:33.657Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6860/header.jpg?t=1732283123",
+      "endsInHours": 278,
+      "priceCheckedAt": "2026-12-22T17:06:15.270Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/9c1728f937c2a7e632b447b02e442f6a5d88515c/header.jpg?t=1769717716",
       "drminfo": null,
-      "coverAlt": "Cover art for Hitman: Blood Money",
+      "coverAlt": "Cover art for Alan Wake",
       "facts": {
-        "year": 2006,
+        "year": 2012,
         "genres": [
           "Action",
-          "TPP",
-          "Stealth"
+          "Adventure",
+          "Horror"
         ],
         "tags": [
+          "Adventure",
           "Action",
+          "Story Rich",
           "Atmospheric",
-          "Puzzle",
           "Classic",
           "Dark",
+          "Horror",
           "Great Soundtrack",
           "Third Person",
-          "Sandbox",
-          "Difficult",
-          "Stealth",
-          "Crime"
+          "Mystery",
+          "Survival",
+          "Survival Horror",
+          "Psychological Horror",
+          "Supernatural",
+          "Thriller"
         ]
       },
       "marketplace": false,
       "compareTo": null,
       "score": 10,
-      "discountRank": 7,
+      "discountRank": 9,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 6,
+        "days": 13,
         "lowest": false,
-        "since": "2026-12-16"
+        "since": "2026-10-05"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=lemmy-prices&utm_medium=social&utm_campaign=deals-2026-12-21",
+      "link": "https://saveandplay.com/deals/gog/alan-wake/?utm_source=lemmy-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 7 of 48"
+        "deepest-discount rank 9 of 53"
       ]
     },
     {
@@ -67,8 +71,8 @@
       "was": 19.99,
       "discount": 90,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 300,
-      "priceCheckedAt": "2026-12-21T19:20:33.657Z",
+      "endsInHours": 278,
+      "priceCheckedAt": "2026-12-22T17:06:15.270Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219780/header.jpg?t=1765504781",
       "drminfo": null,
       "coverAlt": "Cover art for Divinity 2: Developer's Cut",
@@ -103,76 +107,75 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 7,
+        "days": 8,
         "lowest": false,
         "since": "2026-10-05"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/divinity-2-developer-s-cut/?utm_source=lemmy-prices&utm_medium=social&utm_campaign=deals-2026-12-21",
+      "link": "https://saveandplay.com/deals/gog/divinity-2-developer-s-cut/?utm_source=lemmy-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 8 of 48"
+        "deepest-discount rank 8 of 53"
       ]
     },
     {
-      "id": "gog-thronebreaker-the-witcher-tales",
+      "id": "gog-syberia-ii",
       "kind": "deal",
-      "title": "Thronebreaker: The Witcher Tales",
+      "title": "Syberia II",
       "store": "GOG",
-      "price": 3.99,
-      "was": 19.99,
+      "price": 2.59,
+      "was": 12.99,
       "discount": 80,
-      "endsAt": "2027-01-03T10:00:00+02:00",
-      "endsInHours": 300,
-      "priceCheckedAt": "2026-12-21T19:20:33.657Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/973760/f748e07df077bb0cf4c49d4bc0f6437f510c5251/header.jpg?t=1761829221",
+      "endsAt": "2027-01-03T09:59:00+02:00",
+      "endsInHours": 278,
+      "priceCheckedAt": "2026-12-22T17:06:15.270Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/46510/header.jpg?t=1743167581",
       "drminfo": null,
-      "coverAlt": "Cover art for Thronebreaker: The Witcher Tales",
+      "coverAlt": "Cover art for Syberia II",
       "facts": {
-        "year": 2018,
+        "year": 2004,
         "genres": [
-          "Role-playing",
-          "Fantasy",
-          "Strategy"
+          "Adventure",
+          "Point-and-click",
+          "Detective-mystery"
         ],
         "tags": [
-          "Fantasy",
+          "Adventure",
           "Story Rich",
           "Atmospheric",
-          "Strategy",
-          "Role-playing",
-          "Turn-Based",
+          "Exploration",
           "Puzzle",
+          "Classic",
           "Female Protagonist",
-          "Choices Matter",
           "Great Soundtrack",
-          "Open World",
-          "Multiplayer",
-          "Mature",
-          "Sexual Content",
-          "Isometric",
-          "Medieval",
-          "Card Game",
-          "GeForce NOW"
+          "Third Person",
+          "Mystery",
+          "Point&Click",
+          "Logic",
+          "Emotional",
+          "Investigation",
+          "Detective-mystery",
+          "Hidden Object",
+          "Steampunk"
         ]
       },
       "marketplace": false,
       "compareTo": null,
       "score": 10,
-      "discountRank": 20,
+      "discountRank": 27,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 30,
+        "days": 17,
         "lowest": true,
-        "since": "2026-10-07"
+        "since": "2026-10-08"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=lemmy-prices&utm_medium=social&utm_campaign=deals-2026-12-21",
+      "link": "https://saveandplay.com/deals/gog/syberia-ii/?utm_source=lemmy-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (30 days of data)",
-        "deepest-discount rank 20 of 48"
+        "lowest price we've tracked (17 days of data)",
+        "deepest-discount rank 27 of 53"
       ]
     },
     {
@@ -184,8 +187,8 @@
       "was": 8.99,
       "discount": 89,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 300,
-      "priceCheckedAt": "2026-12-21T19:20:33.657Z",
+      "endsInHours": 278,
+      "priceCheckedAt": "2026-12-22T17:06:15.270Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8000/header.jpg?t=1729009457",
       "drminfo": null,
       "coverAlt": "Cover art for Tomb Raider: Anniversary",
@@ -208,19 +211,19 @@
       "marketplace": false,
       "compareTo": null,
       "score": 9.9,
-      "discountRank": 10,
+      "discountRank": 11,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 6,
+        "days": 7,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=lemmy-prices&utm_medium=social&utm_campaign=deals-2026-12-21",
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=lemmy-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 10 of 48"
+        "deepest-discount rank 11 of 53"
       ]
     },
     {
@@ -232,8 +235,8 @@
       "was": 6.99,
       "discount": 86,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 300,
-      "priceCheckedAt": "2026-12-21T19:20:33.657Z",
+      "endsInHours": 278,
+      "priceCheckedAt": "2026-12-22T17:06:15.270Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242940/header.jpg?t=1783003650",
       "drminfo": null,
       "coverAlt": "Cover art for Anachronox",
@@ -259,42 +262,69 @@
       "marketplace": false,
       "compareTo": null,
       "score": 9.6,
-      "discountRank": 12,
+      "discountRank": 13,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 6,
+        "days": 7,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/anachronox/?utm_source=lemmy-prices&utm_medium=social&utm_campaign=deals-2026-12-21",
+      "link": "https://saveandplay.com/deals/gog/anachronox/?utm_source=lemmy-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 12 of 48"
+        "deepest-discount rank 13 of 53"
       ]
     }
   ],
   "gogNews": [],
   "topical": [
     {
-      "title": "The Sims 4 is offering 13 DLCs FREE to players for a limited time (updated: two more drops now available)",
-      "source": "gg.deals Freebies",
-      "link": "https://gg.deals/freebie/the-sims-4-is-offering-13-dlcs-free-to-players-for-a-limited-time/",
-      "t": 1797880523000,
-      "keyword": "free",
-      "summary": "Save yourself some serious Simoleon Moola."
+      "title": "Fanatical's Special Editions Bundle offers up cheap Complete editions & quad packs of Steam keys!",
+      "source": "gg.deals News",
+      "link": "https://gg.deals/bundle/fanaticals-new-byo-special-editions-bundle-offers-up-cheap-complete-editions-and-quad-packs-of-steam-keys/",
+      "t": 1797953700000,
+      "keyword": "bundle",
+      "summary": "Outward Definitive Edition, TES IV: Oblivion, Sniper Ghost Warrior Contracts, One Lonely Outpost, The Falconeer, Videoverse and loads more to choose from."
     },
     {
-      "title": "Nintendo’s Play the Hits Sale offers a variety of Switch games at up to 95% off (US)",
+      "title": "Resident Evil Requiem is 51% off in GamersGate's Capcom Christmas Sale alongside other hits",
       "source": "gg.deals News",
-      "link": "https://gg.deals/deal/nintendo-play-the-hits-sale-2026/",
-      "t": 1797879093000,
+      "link": "https://gg.deals/deal/gamersgate-capcom-christmas-sale-alongside-other-publisher-hits/",
+      "t": 1797951660000,
       "keyword": "sale",
-      "summary": "Catch deals on Hollow Knight, Kena: Bridge of Spirits, Call of Duty: Modern Warfare 4, and many more titles."
+      "summary": "Santa's sack seems to be filled with Capcom games this year!"
     }
   ],
   "topics": [
+    {
+      "headline": "FREE Enshrouded Twitch Drops are live now, offering a chance to snag a cozy set (updated)",
+      "score": 8,
+      "sites": [
+        "gg.deals"
+      ],
+      "keywords": [
+        "free"
+      ],
+      "games": [
+        "Enshrouded"
+      ],
+      "items": [
+        {
+          "source": "gg.deals Freebies",
+          "title": "FREE Enshrouded Twitch Drops are live now, offering a chance to snag a cozy set (updated)",
+          "link": "https://gg.deals/freebie/free-enshrouded-twitch-drops-december-2026/",
+          "published": "2026-12-22T16:07:00.000Z"
+        },
+        {
+          "source": "gg.deals News",
+          "title": "FREE Enshrouded Twitch Drops are live now, offering a chance to snag a cozy set (updated)",
+          "link": "https://gg.deals/freebie/free-enshrouded-twitch-drops-december-2026/",
+          "published": "2026-12-22T16:07:00.000Z"
+        }
+      ]
+    },
     {
       "headline": "Avatar Legends: The Fighting Game Tagah Character Pack DLC is FREE to keep for a limited time",
       "score": 8,
@@ -328,67 +358,42 @@
       ]
     },
     {
-      "headline": "FREE Enshrouded Twitch Drops kick off tomorrow, offering a chance to snag a cozy set",
-      "score": 8,
+      "headline": "Fanatical Winter Sale 2026: the 50 best Steam key deals under $2!",
+      "score": 7,
       "sites": [
         "gg.deals"
       ],
       "keywords": [
-        "free"
-      ],
-      "games": [
-        "Enshrouded"
-      ],
-      "items": [
-        {
-          "source": "gg.deals Freebies",
-          "title": "FREE Enshrouded Twitch Drops kick off tomorrow, offering a chance to snag a cozy set",
-          "link": "https://gg.deals/freebie/free-enshrouded-twitch-drops-december-2026/",
-          "published": "2026-12-21T16:40:00.000Z"
-        },
-        {
-          "source": "gg.deals News",
-          "title": "FREE Enshrouded Twitch Drops kick off tomorrow, offering a chance to snag a cozy set",
-          "link": "https://gg.deals/freebie/free-enshrouded-twitch-drops-december-2026/",
-          "published": "2026-12-21T16:40:00.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "Demonic Mahjong Is FREE on Epic Games Store for 24 Hours",
-      "score": 8,
-      "sites": [
-        "gamerpower.com",
-        "indiegamebundles.com"
-      ],
-      "keywords": [
-        "free"
+        "sale",
+        "deals"
       ],
       "games": [],
       "items": [
         {
-          "source": "GamerPower (PC)",
-          "title": "Demonic Mahjong (Epic Games) Giveaway",
-          "link": "https://www.gamerpower.com/demonic-mahjong-epic-games-giveaway",
-          "published": "2026-12-21T16:05:13.000Z"
-        },
+          "source": "gg.deals News",
+          "title": "Fanatical Winter Sale 2026: the 50 best Steam key deals under $2!",
+          "link": "https://gg.deals/wallet-friendly/fanatical-winter-sale-2026-the-50-best-steam-key-deals-under-2/",
+          "published": "2026-12-22T14:27:00.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "Steam Winter Sale features the cozy Slime Rancher at a whopping 90% discount",
+      "score": 7,
+      "sites": [
+        "gg.deals"
+      ],
+      "keywords": [
+        "sale",
+        "discount"
+      ],
+      "games": [],
+      "items": [
         {
-          "source": "GamerPower (PC)",
-          "title": "Graveyard Keeper (Epic Games) Giveaway",
-          "link": "https://www.gamerpower.com/graveyard-keeper-epic-games-giveaway",
-          "published": "2026-12-20T16:04:38.000Z"
-        },
-        {
-          "source": "Indie Game Bundles",
-          "title": "Demonic Mahjong Is FREE on Epic Games Store for 24 Hours",
-          "link": "https://www.indiegamebundles.com/demonic-mahjong-is-free-on-epic-games-store/",
-          "published": "2026-12-21T16:10:18.000Z"
-        },
-        {
-          "source": "Indie Game Bundles",
-          "title": "Graveyard Keeper is FREE on Epic Games Store",
-          "link": "https://www.indiegamebundles.com/graveyard-keeper-is-free-on-epic-games-store/",
-          "published": "2026-12-20T16:00:00.000Z"
+          "source": "gg.deals News",
+          "title": "Steam Winter Sale features the cozy Slime Rancher at a whopping 90% discount",
+          "link": "https://gg.deals/deal/steam-winter-sale-features-the-cozy-slime-rancher-at-a-whopping-90-discount/",
+          "published": "2026-12-22T13:52:00.000Z"
         }
       ]
     },
@@ -411,36 +416,10 @@
           "published": "2026-12-21T19:46:29.000Z"
         }
       ]
-    },
-    {
-      "headline": "XBOX Countdown Sale 2026: the 50 Best Play Anywhere Deals Under $10",
-      "score": 7,
-      "sites": [
-        "gg.deals"
-      ],
-      "keywords": [
-        "sale",
-        "deals"
-      ],
-      "games": [],
-      "items": [
-        {
-          "source": "gg.deals News",
-          "title": "XBOX Countdown Sale 2026: the 50 Best Play Anywhere Deals Under $10",
-          "link": "https://gg.deals/wallet-friendly/xbox-countdown-sale-2026-the-50-best-play-anywhere-deals-under-10/",
-          "published": "2026-12-21T18:31:00.000Z"
-        },
-        {
-          "source": "gg.deals News",
-          "title": "Steam Winter Sale 2026: top 50 Steam Deck Verified games under $10",
-          "link": "https://gg.deals/wallet-friendly/steam-winter-sale-2026-top-50-steam-deck-verified-games-under-10/",
-          "published": "2026-12-21T13:25:00.000Z"
-        }
-      ]
     }
   ],
   "left": {
-    "otherStore": 25,
+    "otherStore": 27,
     "hidden": 1,
     "notNiche": 0,
     "noFacts": 0,
@@ -453,7 +432,12 @@
   },
   "sources": {
     "total": 11,
-    "failed": []
+    "failed": [
+      {
+        "name": "Indie Game Bundles",
+        "why": "HTTP 415"
+      }
+    ]
   },
   "posts": {}
 }

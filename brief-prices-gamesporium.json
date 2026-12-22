@@ -1,8 +1,253 @@
 {
   "account": "Honest prices (Gamesporium Steam keys)",
-  "generatedAt": "2026-12-21T20:04:30.610Z",
-  "offDay": true,
-  "nextPostDay": "2026-12-22",
-  "candidates": [],
-  "posts": {}
+  "generatedAt": "2026-12-22T17:51:28.659Z",
+  "builtBy": "commit e1ed9df, schedule, run #83 attempt 1",
+  "pricesCheckedAt": "2026-12-22T17:19:39.312Z",
+  "warnings": [],
+  "candidates": [
+    {
+      "id": "gamesporium-ancestors-legacy",
+      "kind": "deal",
+      "title": "Ancestors Legacy",
+      "store": "Gamesporium",
+      "price": 3.48,
+      "was": 6.99,
+      "discount": 50,
+      "endsAt": null,
+      "endsInHours": null,
+      "priceCheckedAt": "2026-12-22T16:00:51.403Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620590/header.jpg?t=1787601550",
+      "drminfo": null,
+      "coverAlt": "Cover art for Ancestors Legacy",
+      "facts": {
+        "year": 2018,
+        "genres": [
+          "Strategy"
+        ],
+        "tags": []
+      },
+      "marketplace": false,
+      "compareTo": "Steam",
+      "score": 5,
+      "discountRank": 1,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 2,
+        "lowest": false,
+        "since": "2026-12-21"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/gamesporium/ancestors-legacy/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 1 of 12"
+      ]
+    },
+    {
+      "id": "gamesporium-crypt-custodian",
+      "kind": "deal",
+      "title": "Crypt Custodian",
+      "store": "Gamesporium",
+      "price": 7.99,
+      "was": 11.99,
+      "discount": 33,
+      "endsAt": null,
+      "endsInHours": null,
+      "priceCheckedAt": "2026-12-22T16:00:51.403Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2394650/header.jpg?t=1777417867",
+      "drminfo": null,
+      "coverAlt": "Cover art for Crypt Custodian",
+      "facts": {
+        "year": 2024,
+        "genres": [
+          "Adventure"
+        ],
+        "tags": []
+      },
+      "marketplace": false,
+      "compareTo": "Steam",
+      "score": 3.3,
+      "discountRank": 2,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 2,
+        "lowest": false,
+        "since": "2026-12-21"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/gamesporium/crypt-custodian/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 2 of 12"
+      ]
+    },
+    {
+      "id": "gamesporium-one-step-from-eden",
+      "kind": "deal",
+      "title": "One Step From Eden",
+      "store": "Gamesporium",
+      "price": 5.99,
+      "was": 7.99,
+      "discount": 25,
+      "endsAt": null,
+      "endsInHours": null,
+      "priceCheckedAt": "2026-12-22T16:00:51.403Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960690/header.jpg?t=1781020092",
+      "drminfo": null,
+      "coverAlt": "Cover art for One Step From Eden",
+      "facts": {
+        "year": 2020,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Indie",
+          "Strategy"
+        ],
+        "tags": []
+      },
+      "marketplace": false,
+      "compareTo": "Steam",
+      "score": 2.5,
+      "discountRank": 3,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 2,
+        "lowest": false,
+        "since": "2026-12-21"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/gamesporium/one-step-from-eden/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 3 of 12"
+      ]
+    },
+    {
+      "id": "gamesporium-reus-2",
+      "kind": "deal",
+      "title": "Reus 2",
+      "store": "Gamesporium",
+      "price": 7.49,
+      "was": 9.99,
+      "discount": 25,
+      "endsAt": null,
+      "endsInHours": null,
+      "priceCheckedAt": "2026-12-22T16:00:51.403Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1875060/5a0b85fef95e5a64b16c4edc3c143e694bee2acf/header.jpg?t=1796848226",
+      "drminfo": null,
+      "coverAlt": "Cover art for Reus 2",
+      "facts": {
+        "year": 2024,
+        "genres": [
+          "Indie",
+          "Simulation",
+          "Strategy"
+        ],
+        "tags": []
+      },
+      "marketplace": false,
+      "compareTo": "Steam",
+      "score": 2.5,
+      "discountRank": 4,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 2,
+        "lowest": false,
+        "since": "2026-12-21"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/gamesporium/reus-2/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 4 of 12"
+      ]
+    },
+    {
+      "id": "gamesporium-instruments-of-destruction",
+      "kind": "deal",
+      "title": "Instruments of Destruction",
+      "store": "Gamesporium",
+      "price": 7.99,
+      "was": 9.99,
+      "discount": 20,
+      "endsAt": null,
+      "endsInHours": null,
+      "priceCheckedAt": "2026-12-22T16:00:51.403Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1428100/header.jpg?t=1796122993",
+      "drminfo": null,
+      "coverAlt": "Cover art for Instruments of Destruction",
+      "facts": {
+        "year": 2024,
+        "genres": [
+          "Action",
+          "Casual",
+          "Indie",
+          "Simulation",
+          "Strategy"
+        ],
+        "tags": []
+      },
+      "marketplace": false,
+      "compareTo": "Steam",
+      "score": 2,
+      "discountRank": 7,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 1,
+        "lowest": false,
+        "since": "2026-12-22"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/gamesporium/instruments-of-destruction/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 7 of 12"
+      ]
+    }
+  ],
+  "gogNews": [],
+  "topical": [],
+  "topics": [],
+  "left": {
+    "otherStore": 72,
+    "hidden": 0,
+    "notNiche": 0,
+    "noFacts": 0,
+    "taken": 0,
+    "repeat": 0,
+    "smallDiscount": 0,
+    "ended": 0,
+    "endsTooSoon": 0,
+    "oldPrice": 0
+  },
+  "sources": {
+    "total": 11,
+    "failed": [
+      {
+        "name": "Indie Game Bundles",
+        "why": "HTTP 415"
+      }
+    ]
+  },
+  "posts": {
+    "bluesky": {
+      "text": "Ancestors Legacy: $3.48 at Gamesporium, 50% below the current Steam price ($6.99).\nSteam key, so check the region on the store page. Price checked Dec 22.\n\nhttps://saveandplay.com/deals/gamesporium/ancestors-legacy/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22\n\n#PCGaming #GameDeals #Games #PCGames\nAd",
+      "length": 222,
+      "max": 300,
+      "link": "https://saveandplay.com/deals/gamesporium/ancestors-legacy/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
+      "deal": "gamesporium-ancestors-legacy"
+    },
+    "mastodon": {
+      "text": "Ancestors Legacy: $3.48 at Gamesporium\n50% below the current Steam price ($6.99).\nSteam key: check the region on the store page before you buy.\nPrice checked Dec 22.\n\nhttps://saveandplay.com/deals/gamesporium/ancestors-legacy/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-22\n\n#GameDeals #PCGaming #AncestorsLegacy\nAd",
+      "length": 232,
+      "max": 500,
+      "link": "https://saveandplay.com/deals/gamesporium/ancestors-legacy/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
+      "deal": "gamesporium-ancestors-legacy"
+    }
+  }
 }

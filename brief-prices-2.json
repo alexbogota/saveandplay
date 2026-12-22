@@ -1,70 +1,10 @@
 {
   "account": "Honest prices (second deal of the day)",
-  "generatedAt": "2026-12-21T20:04:30.610Z",
-  "builtBy": "commit c2009f4, schedule, run #82 attempt 1",
-  "pricesCheckedAt": "2026-12-21T19:22:35.566Z",
+  "generatedAt": "2026-12-22T17:51:28.659Z",
+  "builtBy": "commit e1ed9df, schedule, run #83 attempt 1",
+  "pricesCheckedAt": "2026-12-22T17:19:39.312Z",
   "warnings": [],
   "candidates": [
-    {
-      "id": "gog-syberia-ii",
-      "kind": "deal",
-      "title": "Syberia II",
-      "store": "GOG",
-      "price": 2.59,
-      "was": 12.99,
-      "discount": 80,
-      "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 300,
-      "priceCheckedAt": "2026-12-21T19:20:33.657Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/46510/header.jpg?t=1743167581",
-      "drminfo": null,
-      "coverAlt": "Cover art for Syberia II",
-      "facts": {
-        "year": 2004,
-        "genres": [
-          "Adventure",
-          "Point-and-click",
-          "Detective-mystery"
-        ],
-        "tags": [
-          "Adventure",
-          "Story Rich",
-          "Atmospheric",
-          "Exploration",
-          "Puzzle",
-          "Classic",
-          "Female Protagonist",
-          "Great Soundtrack",
-          "Third Person",
-          "Mystery",
-          "Point&Click",
-          "Logic",
-          "Emotional",
-          "Investigation",
-          "Detective-mystery",
-          "Hidden Object",
-          "Steampunk"
-        ]
-      },
-      "marketplace": false,
-      "compareTo": null,
-      "score": 10,
-      "discountRank": 25,
-      "sites": 0,
-      "mentions": [],
-      "history": {
-        "days": 16,
-        "lowest": true,
-        "since": "2026-10-08"
-      },
-      "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/syberia-ii/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-21",
-      "linkKind": "link to our site",
-      "whyToday": [
-        "lowest price we've tracked (16 days of data)",
-        "deepest-discount rank 25 of 50"
-      ]
-    },
     {
       "id": "gog-thronebreaker-the-witcher-tales",
       "kind": "deal",
@@ -74,8 +14,8 @@
       "was": 19.99,
       "discount": 80,
       "endsAt": "2027-01-03T10:00:00+02:00",
-      "endsInHours": 300,
-      "priceCheckedAt": "2026-12-21T19:20:33.657Z",
+      "endsInHours": 278,
+      "priceCheckedAt": "2026-12-22T17:06:15.270Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/973760/f748e07df077bb0cf4c49d4bc0f6437f510c5251/header.jpg?t=1761829221",
       "drminfo": null,
       "coverAlt": "Cover art for Thronebreaker: The Witcher Tales",
@@ -110,20 +50,20 @@
       "marketplace": false,
       "compareTo": null,
       "score": 10,
-      "discountRank": 20,
+      "discountRank": 23,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 30,
+        "days": 31,
         "lowest": true,
         "since": "2026-10-07"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-21",
+      "link": "https://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (30 days of data)",
-        "deepest-discount rank 20 of 50"
+        "lowest price we've tracked (31 days of data)",
+        "deepest-discount rank 23 of 55"
       ]
     },
     {
@@ -135,8 +75,8 @@
       "was": 8.99,
       "discount": 89,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 300,
-      "priceCheckedAt": "2026-12-21T19:20:33.657Z",
+      "endsInHours": 278,
+      "priceCheckedAt": "2026-12-22T17:06:15.270Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8000/header.jpg?t=1729009457",
       "drminfo": null,
       "coverAlt": "Cover art for Tomb Raider: Anniversary",
@@ -159,19 +99,19 @@
       "marketplace": false,
       "compareTo": null,
       "score": 9.9,
-      "discountRank": 9,
+      "discountRank": 10,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 6,
+        "days": 7,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-21",
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 9 of 50"
+        "deepest-discount rank 10 of 55"
       ]
     },
     {
@@ -183,8 +123,8 @@
       "was": 6.99,
       "discount": 86,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 300,
-      "priceCheckedAt": "2026-12-21T19:20:33.657Z",
+      "endsInHours": 278,
+      "priceCheckedAt": "2026-12-22T17:06:15.270Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242940/header.jpg?t=1783003650",
       "drminfo": null,
       "coverAlt": "Cover art for Anachronox",
@@ -210,19 +150,19 @@
       "marketplace": false,
       "compareTo": null,
       "score": 9.6,
-      "discountRank": 11,
+      "discountRank": 12,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 6,
+        "days": 7,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/anachronox/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-21",
+      "link": "https://saveandplay.com/deals/gog/anachronox/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 11 of 50"
+        "deepest-discount rank 12 of 55"
       ]
     },
     {
@@ -234,8 +174,8 @@
       "was": 6.99,
       "discount": 86,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 300,
-      "priceCheckedAt": "2026-12-21T19:20:33.657Z",
+      "endsInHours": 278,
+      "priceCheckedAt": "2026-12-22T17:06:15.270Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7000/header.jpg?t=1729009388",
       "drminfo": null,
       "coverAlt": "Cover art for Tomb Raider: Legend",
@@ -257,19 +197,71 @@
       "marketplace": false,
       "compareTo": null,
       "score": 9.6,
-      "discountRank": 12,
+      "discountRank": 13,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 6,
+        "days": 7,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-21",
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 12 of 50"
+        "deepest-discount rank 13 of 55"
+      ]
+    },
+    {
+      "id": "gog-wizardry-8",
+      "kind": "deal",
+      "title": "Wizardry 8",
+      "store": "GOG",
+      "price": 1.49,
+      "was": 9.99,
+      "discount": 85,
+      "endsAt": "2027-01-03T09:59:00+02:00",
+      "endsInHours": 278,
+      "priceCheckedAt": "2026-12-22T17:06:15.270Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/245450/header.jpg?t=1774276664",
+      "drminfo": null,
+      "coverAlt": "Cover art for Wizardry 8",
+      "facts": {
+        "year": 2001,
+        "genres": [
+          "Role-playing",
+          "Turn-based",
+          "Fantasy"
+        ],
+        "tags": [
+          "Fantasy",
+          "Atmospheric",
+          "Role-playing",
+          "Exploration",
+          "Turn-Based",
+          "Classic",
+          "First-Person",
+          "Science",
+          "Dungeon Crawler",
+          "CRPG"
+        ]
+      },
+      "marketplace": false,
+      "compareTo": null,
+      "score": 9.5,
+      "discountRank": 17,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 7,
+        "lowest": false,
+        "since": "2026-12-16"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/gog/wizardry-8/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 17 of 55"
       ]
     }
   ],
@@ -277,7 +269,7 @@
   "topical": [],
   "topics": [],
   "left": {
-    "otherStore": 25,
+    "otherStore": 27,
     "hidden": 1,
     "notNiche": 0,
     "noFacts": 0,
@@ -290,22 +282,27 @@
   },
   "sources": {
     "total": 11,
-    "failed": []
+    "failed": [
+      {
+        "name": "Indie Game Bundles",
+        "why": "HTTP 415"
+      }
+    ]
   },
   "posts": {
     "x": {
-      "text": "Syberia II: -80% at GOG\n$2.59 (was $12.99)\nPrice checked Dec 21. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/syberia-ii/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-21\n\n#PCGaming #GOG\nAd",
-      "length": 153,
+      "text": "Thronebreaker: The Witcher Tales: -80% at GOG\n$3.99 (was $19.99)\nPrice checked Dec 22. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-22\n\n#PCGaming #Thronebreaker\nAd",
+      "length": 185,
       "max": 270,
-      "link": "https://saveandplay.com/deals/gog/syberia-ii/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-21",
-      "deal": "gog-syberia-ii"
+      "link": "https://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
+      "deal": "gog-thronebreaker-the-witcher-tales"
     },
     "bluesky": {
-      "text": "Syberia II: -80% at GOG\n$2.59 (was $12.99)\nPrice checked Dec 21. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/syberia-ii/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-21\n\n#PCGaming #GameDeals #Gaming #SyberiaII #Games\nAd",
-      "length": 187,
+      "text": "Thronebreaker: The Witcher Tales: -80% at GOG\n$3.99 (was $19.99)\nPrice checked Dec 22. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22\n\n#PCGaming #GameDeals #DRMFree #PCGames #GOG\nAd",
+      "length": 206,
       "max": 300,
-      "link": "https://saveandplay.com/deals/gog/syberia-ii/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-21",
-      "deal": "gog-syberia-ii"
+      "link": "https://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
+      "deal": "gog-thronebreaker-the-witcher-tales"
     }
   }
 }

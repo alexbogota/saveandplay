@@ -7,7 +7,8 @@
       "gog-the-saboteur": "2026-12-18",
       "gog-deponia": "2026-12-19",
       "gog-system-shock-enhanced-edition": "2026-12-20",
-      "gog-hitman-blood-money": "2026-12-21"
+      "gog-hitman-blood-money": "2026-12-21",
+      "gog-alan-wake": "2026-12-22"
     },
     "nostr": {
       "gog-simcity-4-deluxe-edition": "2026-12-11",
@@ -16,7 +17,8 @@
       "gog-the-saboteur": "2026-12-18",
       "gog-deponia": "2026-12-19",
       "gog-system-shock-enhanced-edition": "2026-12-20",
-      "gog-hitman-blood-money": "2026-12-21"
+      "gog-hitman-blood-money": "2026-12-21",
+      "gog-alan-wake": "2026-12-22"
     },
     "lemmy": {
       "gog-simcity-4-deluxe-edition": "2026-12-11",
@@ -25,7 +27,8 @@
       "gog-the-saboteur": "2026-12-18",
       "gog-deponia": "2026-12-19",
       "gog-system-shock-enhanced-edition": "2026-12-20",
-      "gog-hitman-blood-money": "2026-12-21"
+      "gog-hitman-blood-money": "2026-12-21",
+      "gog-alan-wake": "2026-12-22"
     },
     "tumblr": {
       "gog-simcity-4-deluxe-edition": "2026-12-11",
@@ -34,7 +37,8 @@
       "gog-the-saboteur": "2026-12-18",
       "gog-deponia": "2026-12-19",
       "gog-system-shock-enhanced-edition": "2026-12-20",
-      "gog-hitman-blood-money": "2026-12-21"
+      "gog-hitman-blood-money": "2026-12-21",
+      "gog-alan-wake": "2026-12-22"
     },
     "cozy": {
       "gog-simcity-4-deluxe-edition": "2026-12-16",
@@ -42,7 +46,8 @@
       "indiegala-my-time-at-sandrock": "2026-12-18",
       "gog-syberia-ii": "2026-12-19",
       "gog-day-of-the-tentacle-remastered": "2026-12-20",
-      "indiegala-jurassic-world-evolution": "2026-12-21"
+      "indiegala-jurassic-world-evolution": "2026-12-21",
+      "indiegala-kerbal-space-program": "2026-12-22"
     },
     "retro": {
       "gog-hitman-blood-money": "2026-12-16",
@@ -50,7 +55,8 @@
       "gog-tomb-raider-anniversary": "2026-12-18",
       "gog-anachronox": "2026-12-19",
       "gog-syberia-ii": "2026-12-20",
-      "gog-system-shock-enhanced-edition": "2026-12-21"
+      "gog-system-shock-enhanced-edition": "2026-12-21",
+      "gog-tomb-raider-legend": "2026-12-22"
     },
     "prices-kinguin": {
       "kinguin-subnautica": "2026-12-17",
@@ -64,7 +70,11 @@
       "gog-hitman-blood-money": "2026-12-18",
       "gog-system-shock-enhanced-edition": "2026-12-19",
       "gog-divinity-2-developer-s-cut": "2026-12-20",
-      "gog-syberia-ii": "2026-12-21"
+      "gog-syberia-ii": "2026-12-21",
+      "gog-thronebreaker-the-witcher-tales": "2026-12-22"
+    },
+    "prices-gamesporium": {
+      "gamesporium-ancestors-legacy": "2026-12-22"
     }
   }
 }
