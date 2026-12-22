@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<rect width="1200" height="630" fill="#0D1117"/>
+<rect x="56" y="22" width="1088" height="586" rx="28" fill="#161B22" stroke="#262D38"/>
+<text x="104" y="106" font-size="50" font-weight="800" fill="#FFFFFF">Twitch Drops: check the hours</text>
+<text x="104" y="178" font-size="32" font-weight="700" fill="#E8ECF1">Rust: six items (hours watched)</text>
+<g fill="none" stroke="#3DDC97" stroke-width="4">
+<rect x="104" y="200" width="150" height="84" rx="12"/><rect x="270" y="200" width="150" height="84" rx="12"/><rect x="436" y="200" width="150" height="84" rx="12"/><rect x="602" y="200" width="150" height="84" rx="12"/><rect x="768" y="200" width="150" height="84" rx="12"/><rect x="934" y="200" width="150" height="84" rx="12"/>
+</g>
+<g font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">
+<text x="179" y="253">1 h</text><text x="345" y="253">2 h</text><text x="511" y="253">3 h</text><text x="677" y="253">4 h</text><text x="843" y="253">5 h</text><text x="1009" y="253">6 h</text>
+</g>
+<text x="104" y="356" font-size="32" font-weight="700" fill="#E8ECF1">Enshrouded: six rewards (minutes watched)</text>
+<g fill="none" stroke="#3DDC97" stroke-width="4">
+<rect x="104" y="378" width="150" height="84" rx="12"/><rect x="270" y="378" width="150" height="84" rx="12"/><rect x="436" y="378" width="150" height="84" rx="12"/><rect x="602" y="378" width="150" height="84" rx="12"/><rect x="768" y="378" width="150" height="84" rx="12"/><rect x="934" y="378" width="150" height="84" rx="12"/>
+</g>
+<g font-size="32" font-weight="700" fill="#FFFFFF" text-anchor="middle">
+<text x="179" y="431">60</text><text x="345" y="431">90</text><text x="511" y="431">120</text><text x="677" y="431">180</text><text x="843" y="431">240</text><text x="1009" y="431">300</text>
+</g>
+<rect x="104" y="504" width="980" height="64" rx="12" fill="#FFB454"/>
+<text x="594" y="546" font-size="30" font-weight="700" fill="#1B1203" text-anchor="middle">Link accounts, watch, then claim</text>
+</svg>
