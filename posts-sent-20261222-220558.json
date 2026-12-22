@@ -1,0 +1,20 @@
+{
+  "madeAt": "2026-12-22T22:05:58.923Z",
+  "run": "51182004550",
+  "private": false,
+  "entries": [
+    {
+      "key": "prices-kinguin|2026-12-21|/deals/kinguin/ultrakill/",
+      "account": "prices-kinguin",
+      "handle": "saveandplay.com",
+      "n": 3,
+      "link": "https://saveandplay.com/deals/kinguin/ultrakill/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-21",
+      "text": "ULTRAKILL: $7.35 at Kinguin, 67% below the current Steam price ($22.49).\nMarketplace key from an independent seller, so check the seller and region. Price checked Dec 21.\n\nhttps://saveandplay.com/deals/kinguin/ultrakill/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-21\n\n#PCGaming #GameDeals #Kinguin #Gaming\nAd",
+      "approvedFile": "posts-approved-20261222-160251.json",
+      "approvedAt": "2026-12-22T16:02:51.513Z",
+      "status": "skipped",
+      "reason": "text: the price in the post is not the current price of the deal ($7.69)",
+      "at": "2026-12-22T22:05:59.983Z"
+    }
+  ]
+}
