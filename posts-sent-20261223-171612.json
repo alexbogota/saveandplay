@@ -1,0 +1,23 @@
+{
+  "madeAt": "2026-12-23T17:16:12.202Z",
+  "run": "51391930229",
+  "private": false,
+  "entries": [
+    {
+      "key": "prices-gamesporium|2026-12-22|/deals/gamesporium/ancestors-legacy/",
+      "account": "prices-gamesporium",
+      "handle": "saveandplay.com",
+      "n": 6,
+      "link": "https://saveandplay.com/deals/gamesporium/ancestors-legacy/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
+      "text": "Ancestors Legacy: $3.48 at Gamesporium, 50% below the current Steam price ($6.99).\nSteam key, so check the region on the store page. Price checked Dec 22.\n\nhttps://saveandplay.com/deals/gamesporium/ancestors-legacy/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22\n\n#PCGaming #GameDeals #Games #PCGames\nAd",
+      "approvedFile": "posts-approved-20261223-111158.json",
+      "approvedAt": "2026-12-23T11:11:58.070Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-23T17:16:14.453Z",
+      "postUri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n5e2zrsifk2p",
+      "postUrl": "https://bsky.app/profile/saveandplay.com/post/3n5e2zrsifk2p",
+      "picture": true
+    }
+  ]
+}
