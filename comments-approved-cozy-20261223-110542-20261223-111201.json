@@ -1,0 +1,27 @@
+{
+  "account": "cozy",
+  "handle": "cozygame.bsky.social",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-cozy-20261223-110542.json",
+  "approvedAt": "2026-12-23T11:12:01.056Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:wkcc2f2tkyxb65dhifq4tol5/app.bsky.feed.post/3n5cqppwk5k26",
+      "url": "https://bsky.app/profile/nickdrawthing.bsky.social/post/3n5cqppwk5k26",
+      "author": "nickdrawthing.bsky.social",
+      "context": "You know... I don't know if I've ever actually done that??? That seems impossible but I've never really played games on my laptop and I prefer the switch on the TV. Does seem cozy though!!",
+      "text": "A Switch on the TV is a very comfy setup. Laptop play is nice for mouse-friendly farming or building games when you fancy a different spot.",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:622g5bzhkznswyop6xabte6p/app.bsky.feed.post/3n5c4tpyals2l",
+      "url": "https://bsky.app/profile/warsfeil.bsky.social/post/3n5c4tpyals2l",
+      "author": "warsfeil.bsky.social",
+      "context": "not even hard gaming, i'm 100% completing mistria (which is a cozy farming sim) and i'm playing those incremental games like leaf it alone and shit and the thing is it's genuinely enjoyable when i'm having really bad fatigue (i have not been sleeping well lol)",
+      "text": "Mistria plus incremental games is a gentle mix for tired days. Good luck with the 100%, and I hope you get some proper sleep soon.",
+      "edited": false
+    }
+  ]
+}

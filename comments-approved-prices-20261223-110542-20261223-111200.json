@@ -1,0 +1,63 @@
+{
+  "account": "prices",
+  "handle": "saveandplay.com",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-prices-20261223-110542.json",
+  "approvedAt": "2026-12-23T11:12:00.736Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:yarxfsntdh63gvkw3wlfpy4h/app.bsky.feed.post/3n5bm6566ak2n",
+      "url": "https://bsky.app/profile/ennea.bsky.social/post/3n5bm6566ak2n",
+      "author": "ennea.bsky.social",
+      "context": "Does anyone have any suggestion for steam games on the winter sale that can be played almost exclusively with the mouse, isn't too intimidating to get into (kinda casual), not much story? Idk",
+      "text": "Dorfromantik, Mini Metro and Islanders could all fit: easy to pick up, comfortable with just a mouse and no story to follow.",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:t3df6lm3mzx5buqpuexlzwkf/app.bsky.feed.post/3n5cn2ifpnk2c",
+      "url": "https://bsky.app/profile/fearcontrolsme.bsky.social/post/3n5cn2ifpnk2c",
+      "author": "fearcontrolsme.bsky.social",
+      "context": "yes!! ive played it before this was like my 4th? time through!! played it on my steam deck :3 still gotta finish the data fights",
+      "text": "Four times through says a lot! Good luck finishing those data fights :3",
+      "edited": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:3xbpdl77nveddk5bsm7h6ey2/app.bsky.feed.post/3n5cgguxau223",
+      "url": "https://bsky.app/profile/brahvim.bsky.social/post/3n5cgguxau223",
+      "author": "brahvim.bsky.social",
+      "context": "I'm no fan of horror. In fact, I avoid it! I've played HL2, though! I'm also fine with... all our... modern-day \"psychological horror games\"! ...But if you're someone who knows me: Would you recommend *Alan Wake* to me?",
+      "text": "If Half-Life 2's creepy parts were fine, Alan Wake is worth a try. It leans thriller more than gore, with light as your main defense, though the dark woods do get tense.",
+      "edited": false
+    },
+    {
+      "n": 4,
+      "uri": "at://did:plc:pvnxf3l5e2bvov2lsfabl6ej/app.bsky.feed.post/3n5ccg37onk2x",
+      "url": "https://bsky.app/profile/kadenramstack.bsky.social/post/3n5ccg37onk2x",
+      "author": "kadenramstack.bsky.social",
+      "context": "I just finished this up today and what a game!! Deffo something you should check out if you are looking for something a little avant-garde and super chill to play\nquotes @spacetwinks.bsky.social: Blippo+ ($7.49) - a sim of TV's stranger days, but now beamed to you from the other side of the universe. this feels like something from th…",
+      "text": "A sim of TV from the other side of the universe is a wonderfully odd idea. Sounds perfect for a slow evening.",
+      "edited": false
+    },
+    {
+      "n": 5,
+      "uri": "at://did:plc:ihq66iubhna5hoh35rnornis/app.bsky.feed.post/3n5c4ieepok25",
+      "url": "https://bsky.app/profile/bishiebunny.bsky.social/post/3n5c4ieepok25",
+      "author": "bishiebunny.bsky.social",
+      "context": "So a bun is still coughing up lungs like a clown pulling scarfs from their sleeves. Will it ever stop? Who's to say? But no murder bots this festive evening. Ah well. Going to play some games with our usual crew, unstreamed so you don't have to listen to my death rattle ^^;;\nimage: A bun in need of TLC",
+      "text": "Hope that cough clears up soon. A relaxed game night with your usual crew sounds like a nice break.",
+      "edited": false
+    },
+    {
+      "n": 6,
+      "uri": "at://did:plc:7vxc3yoceuyvktvtzyno7qkp/app.bsky.feed.post/3n5c4gpf3w22e",
+      "url": "https://bsky.app/profile/cuteherobunny.bsky.social/post/3n5c4gpf3w22e",
+      "author": "cuteherobunny.bsky.social",
+      "context": "Not my smartest moment to look into a game AFTER I've bought it but- It seems this is a remaster of one game, then two small games to bridge the content from the anime and mobile game, and then the most recent release And is maybe like 100 hours in total? That seems very streamable!\nquotes @cuteherobunny.bsky.social: This game collection was on sale and is supposed to be pretty yuri heavy so I picked it up! Maybe we'll play some of it on stream in the ne…",
+      "text": "Looking it up after buying still counts 😄 A collection split into separate games also gives you natural stopping points for streams.",
+      "edited": false
+    }
+  ]
+}

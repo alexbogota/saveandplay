@@ -1,0 +1,101 @@
+{
+  "approvedAt": "2026-12-23T11:11:58.070Z",
+  "items": [
+    {
+      "n": 1,
+      "kind": "deal",
+      "platform": "bluesky",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "text": "Alan Wake: -90% at GOG\n$1.49 (was $14.99)\nPrice checked Dec 22. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/alan-wake/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22\n\n#PCGaming #GameDeals #Gaming #AlanWake #VideoGames\nAd",
+      "link": "https://saveandplay.com/deals/gog/alan-wake/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
+      "day": "2026-12-22",
+      "key": "prices|2026-12-22|/deals/gog/alan-wake/",
+      "notBefore": "2026-12-23T11:11:58.070Z"
+    },
+    {
+      "n": 2,
+      "kind": "deal",
+      "platform": "bluesky",
+      "account": "prices-2",
+      "handle": "saveandplay.com",
+      "text": "Thronebreaker: The Witcher Tales: -80% at GOG\n$3.99 (was $19.99)\nPrice checked Dec 22. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22\n\n#PCGaming #GameDeals #DRMFree #PCGames #GOG\nAd",
+      "link": "https://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
+      "day": "2026-12-22",
+      "key": "prices-2|2026-12-22|/deals/gog/thronebreaker-the-witcher-tales/",
+      "notBefore": "2026-12-23T13:11:58.070Z"
+    },
+    {
+      "n": 4,
+      "kind": "deal",
+      "platform": "bluesky",
+      "account": "cozy",
+      "handle": "cozygame.bsky.social",
+      "text": "Kerbal Space Program: -75% at IndieGala\n$9.88 (was $39.99)\nPrice checked Dec 22. Sale ends Jan 4.\n\nhttps://saveandplay.com/deals/indiegala/kerbal-space-program/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-22\n\n#GameDeals #PCGaming #KerbalSpaceProgram\nAd",
+      "link": "https://saveandplay.com/deals/indiegala/kerbal-space-program/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-22",
+      "day": "2026-12-22",
+      "key": "cozy|2026-12-22|/deals/indiegala/kerbal-space-program/",
+      "notBefore": "2026-12-23T11:11:58.070Z"
+    },
+    {
+      "n": 5,
+      "kind": "deal",
+      "platform": "bluesky",
+      "account": "retro",
+      "handle": "retrogamedeals.bsky.social",
+      "text": "Tomb Raider: Legend: -86% at GOG\n$0.99 (was $6.99)\nPrice checked Dec 22. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-22\n\n#RetroGaming #GameDeals #PCGaming\nAd",
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-22",
+      "day": "2026-12-22",
+      "key": "retro|2026-12-22|/deals/gog/tomb-raider-legend/",
+      "notBefore": "2026-12-23T11:11:58.070Z"
+    },
+    {
+      "n": 6,
+      "kind": "deal",
+      "platform": "bluesky",
+      "account": "prices-gamesporium",
+      "handle": "saveandplay.com",
+      "text": "Ancestors Legacy: $3.48 at Gamesporium, 50% below the current Steam price ($6.99).\nSteam key, so check the region on the store page. Price checked Dec 22.\n\nhttps://saveandplay.com/deals/gamesporium/ancestors-legacy/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22\n\n#PCGaming #GameDeals #Games #PCGames\nAd",
+      "link": "https://saveandplay.com/deals/gamesporium/ancestors-legacy/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
+      "day": "2026-12-22",
+      "key": "prices-gamesporium|2026-12-22|/deals/gamesporium/ancestors-legacy/",
+      "notBefore": "2026-12-23T17:11:58.070Z"
+    },
+    {
+      "n": 7,
+      "kind": "article",
+      "platform": "bluesky",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "text": "Rust's drop page says drops claimed more than 180 days ago expire. Watching is only one step.\nOur 5 checks:\nhttps://saveandplay.com/guides/twitch-drops-what-to-check/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=guide-twitch-drops\n#PCGaming #GameDeals #TwitchDrops",
+      "link": "https://saveandplay.com/guides/twitch-drops-what-to-check/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=guide-twitch-drops",
+      "day": null,
+      "key": "prices|article|/guides/twitch-drops-what-to-check/",
+      "notBefore": "2026-12-23T15:11:58.070Z"
+    },
+    {
+      "n": 11,
+      "kind": "deal",
+      "platform": "mastodon",
+      "account": "prices",
+      "handle": "saveandplay@mastodon.social",
+      "text": "Alan Wake: -90% at GOG\n$1.49 (was $14.99)\nYou save $13.50\nDRM-free\nPrice checked Dec 22. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/alan-wake/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-22\n\n#GameDeals #PCGaming #GOG #DRMFree #Gaming\nAd",
+      "link": "https://saveandplay.com/deals/gog/alan-wake/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
+      "day": "2026-12-22",
+      "key": "mastodon:prices|2026-12-22|/deals/gog/alan-wake/",
+      "notBefore": "2026-12-23T11:11:58.070Z"
+    },
+    {
+      "n": 13,
+      "kind": "deal",
+      "platform": "mastodon",
+      "account": "prices-gamesporium",
+      "handle": "saveandplay@mastodon.social",
+      "text": "Ancestors Legacy: $3.48 at Gamesporium\n50% below the current Steam price ($6.99).\nSteam key: check the region on the store page before you buy.\nPrice checked Dec 22.\n\nhttps://saveandplay.com/deals/gamesporium/ancestors-legacy/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-22\n\n#GameDeals #PCGaming #AncestorsLegacy\nAd",
+      "link": "https://saveandplay.com/deals/gamesporium/ancestors-legacy/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
+      "day": "2026-12-22",
+      "key": "mastodon:prices-gamesporium|2026-12-22|/deals/gamesporium/ancestors-legacy/",
+      "notBefore": "2026-12-23T13:11:58.070Z"
+    }
+  ]
+}
