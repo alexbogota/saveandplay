@@ -1,0 +1,71 @@
+{
+  "madeAt": "2026-12-23T11:12:23.457Z",
+  "run": "51317898082",
+  "private": false,
+  "entries": [
+    {
+      "key": "prices|2026-12-22|/deals/gog/alan-wake/",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "n": 1,
+      "link": "https://saveandplay.com/deals/gog/alan-wake/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
+      "text": "Alan Wake: -90% at GOG\n$1.49 (was $14.99)\nPrice checked Dec 22. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/alan-wake/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22\n\n#PCGaming #GameDeals #Gaming #AlanWake #VideoGames\nAd",
+      "approvedFile": "posts-approved-20261223-111158.json",
+      "approvedAt": "2026-12-23T11:11:58.070Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-23T11:12:25.663Z",
+      "postUri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n5dgpadekj2n",
+      "postUrl": "https://bsky.app/profile/saveandplay.com/post/3n5dgpadekj2n",
+      "picture": true
+    },
+    {
+      "key": "cozy|2026-12-22|/deals/indiegala/kerbal-space-program/",
+      "account": "cozy",
+      "handle": "cozygame.bsky.social",
+      "n": 4,
+      "link": "https://saveandplay.com/deals/indiegala/kerbal-space-program/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-22",
+      "text": "Kerbal Space Program: -75% at IndieGala\n$9.88 (was $39.99)\nPrice checked Dec 22. Sale ends Jan 4.\n\nhttps://saveandplay.com/deals/indiegala/kerbal-space-program/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-22\n\n#GameDeals #PCGaming #KerbalSpaceProgram\nAd",
+      "approvedFile": "posts-approved-20261223-111158.json",
+      "approvedAt": "2026-12-23T11:11:58.070Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-23T11:12:27.448Z",
+      "postUri": "at://did:plc:hetuk3i3qgtst7ck7zzjszq5/app.bsky.feed.post/3n5dgpby2gi2s",
+      "postUrl": "https://bsky.app/profile/cozygame.bsky.social/post/3n5dgpby2gi2s",
+      "picture": true
+    },
+    {
+      "key": "retro|2026-12-22|/deals/gog/tomb-raider-legend/",
+      "account": "retro",
+      "handle": "retrogamedeals.bsky.social",
+      "n": 5,
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-22",
+      "text": "Tomb Raider: Legend: -86% at GOG\n$0.99 (was $6.99)\nPrice checked Dec 22. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-22\n\n#RetroGaming #GameDeals #PCGaming\nAd",
+      "approvedFile": "posts-approved-20261223-111158.json",
+      "approvedAt": "2026-12-23T11:11:58.070Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-23T11:12:29.235Z",
+      "postUri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n5dgpdoyzv2m",
+      "postUrl": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n5dgpdoyzv2m",
+      "picture": true
+    },
+    {
+      "key": "mastodon:prices|2026-12-22|/deals/gog/alan-wake/",
+      "account": "prices",
+      "platform": "mastodon",
+      "handle": "saveandplay@mastodon.social",
+      "n": 11,
+      "link": "https://saveandplay.com/deals/gog/alan-wake/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
+      "text": "Alan Wake: -90% at GOG\n$1.49 (was $14.99)\nYou save $13.50\nDRM-free\nPrice checked Dec 22. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/alan-wake/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-22\n\n#GameDeals #PCGaming #GOG #DRMFree #Gaming\nAd",
+      "approvedFile": "posts-approved-20261223-111158.json",
+      "approvedAt": "2026-12-23T11:11:58.070Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-23T11:12:31.053Z",
+      "postUri": "117835323853354409",
+      "postUrl": "https://mastodon.social/@saveandplay/117835323853354409"
+    }
+  ]
+}
