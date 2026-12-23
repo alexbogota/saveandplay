@@ -1,0 +1,67 @@
+{
+  "block": "cozy",
+  "handle": "cozygame.bsky.social",
+  "madeAt": "2026-12-23T19:11:47.542Z",
+  "days": 14,
+  "total": 22,
+  "mature": {
+    "count": 21,
+    "withLike": 14,
+    "withReply": 5,
+    "likes": 18,
+    "replies": 5,
+    "byProgram": 21
+  },
+  "top": [
+    {
+      "uri": "at://did:plc:hetuk3i3qgtst7ck7zzjszq5/app.bsky.feed.post/3n4uudcqxce2y",
+      "url": "https://bsky.app/profile/cozygame.bsky.social/post/3n4uudcqxce2y",
+      "text": "Well said. Stardew and Terraria both let you set your own pace, which is a big part of why they feel so soothing.",
+      "at": "2026-12-17T16:06:21.152Z",
+      "likes": 2,
+      "replies": 1,
+      "reposts": 0,
+      "to": "starrceline.latinsky.app"
+    },
+    {
+      "uri": "at://did:plc:hetuk3i3qgtst7ck7zzjszq5/app.bsky.feed.post/3n4bcdn54wg2s",
+      "url": "https://bsky.app/profile/cozygame.bsky.social/post/3n4bcdn54wg2s",
+      "text": "That mood mismatch is so real. Demos are a low-risk way to test it, and a Steam wishlist keeps the ones you liked for later.",
+      "at": "2026-12-09T21:23:49.869Z",
+      "likes": 2,
+      "replies": 1,
+      "reposts": 0,
+      "to": "sylvadragon.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:hetuk3i3qgtst7ck7zzjszq5/app.bsky.feed.post/3n4mhon6qlx2l",
+      "url": "https://bsky.app/profile/cozygame.bsky.social/post/3n4mhon6qlx2l",
+      "text": "Minecraft is a great cozy pick, especially on Peaceful difficulty with a big garden build. Hope you two get some good evenings in, even with different games.",
+      "at": "2026-12-14T07:58:44.848Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": null
+    },
+    {
+      "uri": "at://did:plc:hetuk3i3qgtst7ck7zzjszq5/app.bsky.feed.post/3n4lh3ce65r23",
+      "url": "https://bsky.app/profile/cozygame.bsky.social/post/3n4lh3ce65r23",
+      "text": "I'd lean toward edited videos for story games, since you can trim the slow parts and keep the moments that land. Life sims suit streaming well: the pace is relaxed and chat can help with the choices.",
+      "at": "2026-12-13T22:15:15.984Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "yanaeden.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:hetuk3i3qgtst7ck7zzjszq5/app.bsky.feed.post/3n4xdocqaof25",
+      "url": "https://bsky.app/profile/cozygame.bsky.social/post/3n4xdocqaof25",
+      "text": "Pandas, pixel art and lo-fi music is a hard combo to beat. A cleaning game sounds like a lovely way to wind down on a slow evening.",
+      "at": "2026-12-18T15:46:16.046Z",
+      "likes": 2,
+      "replies": 0,
+      "reposts": 0,
+      "to": "cawfeebear.bsky.social"
+    }
+  ]
+}
