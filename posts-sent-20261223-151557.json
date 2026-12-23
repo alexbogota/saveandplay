@@ -1,0 +1,23 @@
+{
+  "madeAt": "2026-12-23T15:15:57.533Z",
+  "run": "51366219384",
+  "private": false,
+  "entries": [
+    {
+      "key": "prices|article|/guides/twitch-drops-what-to-check/",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "n": 7,
+      "link": "https://saveandplay.com/guides/twitch-drops-what-to-check/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=guide-twitch-drops",
+      "text": "Rust's drop page says drops claimed more than 180 days ago expire. Watching is only one step.\nOur 5 checks:\nhttps://saveandplay.com/guides/twitch-drops-what-to-check/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=guide-twitch-drops\n#PCGaming #GameDeals #TwitchDrops",
+      "approvedFile": "posts-approved-20261223-111158.json",
+      "approvedAt": "2026-12-23T11:11:58.070Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-23T15:16:00.017Z",
+      "postUri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n5ducrng5s2n",
+      "postUrl": "https://bsky.app/profile/saveandplay.com/post/3n5ducrng5s2n",
+      "picture": true
+    }
+  ]
+}
