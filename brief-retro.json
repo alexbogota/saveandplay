@@ -1,60 +1,66 @@
 {
   "account": "Retro game deals",
-  "generatedAt": "2026-12-22T17:51:28.659Z",
-  "builtBy": "commit e1ed9df, schedule, run #83 attempt 1",
-  "pricesCheckedAt": "2026-12-22T17:19:39.312Z",
+  "generatedAt": "2026-12-23T17:45:09.869Z",
+  "builtBy": "commit dd5d48d, schedule, run #84 attempt 1",
+  "pricesCheckedAt": "2026-12-23T16:50:07.364Z",
   "warnings": [],
   "niche": {
     "label": "Retro",
     "fit": 9,
-    "postable": 3
+    "postable": 2
   },
   "candidates": [
     {
-      "id": "gog-tomb-raider-legend",
+      "id": "gog-hitman-blood-money",
       "kind": "deal",
-      "title": "Tomb Raider: Legend",
+      "title": "Hitman: Blood Money",
       "store": "GOG",
       "price": 0.99,
-      "was": 6.99,
-      "discount": 86,
+      "was": 9.99,
+      "discount": 90,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 278,
-      "priceCheckedAt": "2026-12-22T17:06:15.270Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7000/header.jpg?t=1729009388",
+      "endsInHours": 254,
+      "priceCheckedAt": "2026-12-23T16:49:21.119Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6860/header.jpg?t=1732283123",
       "drminfo": null,
-      "coverAlt": "Cover art for Tomb Raider: Legend",
+      "coverAlt": "Cover art for Hitman: Blood Money",
       "facts": {
         "year": 2006,
         "genres": [
           "Action",
-          "Adventure",
-          "Platformer"
+          "TPP",
+          "Stealth"
         ],
         "tags": [
-          "Adventure",
           "Action",
+          "Atmospheric",
+          "Puzzle",
           "Classic",
-          "Platformer",
-          "Good Old Game"
+          "Dark",
+          "Great Soundtrack",
+          "Third Person",
+          "Sandbox",
+          "Difficult",
+          "Stealth",
+          "Crime"
         ]
       },
       "marketplace": false,
       "compareTo": null,
-      "score": 9.6,
+      "score": 10,
       "discountRank": 1,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 7,
+        "days": 8,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-22",
+      "link": "https://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-23",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 1 of 3"
+        "deepest-discount rank 1 of 2"
       ]
     },
     {
@@ -66,8 +72,8 @@
       "was": 9.99,
       "discount": 85,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 278,
-      "priceCheckedAt": "2026-12-22T17:06:15.270Z",
+      "endsInHours": 254,
+      "priceCheckedAt": "2026-12-23T16:49:21.119Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/245450/header.jpg?t=1774276664",
       "drminfo": null,
       "coverAlt": "Cover art for Wizardry 8",
@@ -98,69 +104,15 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 7,
+        "days": 8,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/wizardry-8/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-22",
+      "link": "https://saveandplay.com/deals/gog/wizardry-8/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-23",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 2 of 3"
-      ]
-    },
-    {
-      "id": "gog-simcity-4-deluxe-edition",
-      "kind": "deal",
-      "title": "SimCity 4 Deluxe Edition",
-      "store": "GOG",
-      "price": 4.99,
-      "was": 19.99,
-      "discount": 75,
-      "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 278,
-      "priceCheckedAt": "2026-12-22T17:06:15.270Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24780/header.jpg?t=1777484586",
-      "drminfo": null,
-      "coverAlt": "Cover art for SimCity 4 Deluxe Edition",
-      "facts": {
-        "year": 2003,
-        "genres": [
-          "Simulation",
-          "Building",
-          "Managerial"
-        ],
-        "tags": [
-          "Atmospheric",
-          "Simulation",
-          "Classic",
-          "Great Soundtrack",
-          "Management",
-          "Sandbox",
-          "Real-Time",
-          "Isometric",
-          "Building",
-          "Managerial",
-          "City builder"
-        ]
-      },
-      "marketplace": false,
-      "compareTo": null,
-      "score": 9.5,
-      "discountRank": 3,
-      "sites": 0,
-      "mentions": [],
-      "history": {
-        "days": 72,
-        "lowest": true,
-        "since": "2026-10-07"
-      },
-      "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-22",
-      "linkKind": "link to our site",
-      "whyToday": [
-        "lowest price we've tracked (72 days of data)",
-        "deepest-discount rank 3 of 3"
+        "deepest-discount rank 2 of 2"
       ]
     }
   ],
@@ -172,8 +124,8 @@
     "hidden": 1,
     "notNiche": 17,
     "noFacts": 0,
-    "taken": 0,
-    "repeat": 6,
+    "taken": 3,
+    "repeat": 4,
     "smallDiscount": 0,
     "ended": 0,
     "endsTooSoon": 0,
@@ -181,27 +133,22 @@
   },
   "sources": {
     "total": 11,
-    "failed": [
-      {
-        "name": "Indie Game Bundles",
-        "why": "HTTP 415"
-      }
-    ]
+    "failed": []
   },
   "posts": {
     "x": {
-      "text": "Tomb Raider: Legend: -86% at GOG\n$0.99 (was $6.99)\nPrice checked Dec 22. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=x-retro&utm_medium=social&utm_campaign=deals-2026-12-22\n\n#RetroGaming #PCGaming\nAd",
-      "length": 141,
+      "text": "Hitman: Blood Money: -90% at GOG\n$0.99 (was $9.99)\nPrice checked Dec 23. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=x-retro&utm_medium=social&utm_campaign=deals-2026-12-23\n\n#RetroGaming #Hitman\nAd",
+      "length": 139,
       "max": 270,
-      "link": "https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=x-retro&utm_medium=social&utm_campaign=deals-2026-12-22",
-      "deal": "gog-tomb-raider-legend"
+      "link": "https://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=x-retro&utm_medium=social&utm_campaign=deals-2026-12-23",
+      "deal": "gog-hitman-blood-money"
     },
     "bluesky": {
-      "text": "Tomb Raider: Legend: -86% at GOG\n$0.99 (was $6.99)\nPrice checked Dec 22. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-22\n\n#RetroGaming #GameDeals #PCGaming\nAd",
-      "length": 154,
+      "text": "Hitman: Blood Money: -90% at GOG\n$0.99 (was $9.99)\nPrice checked Dec 23. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-23\n\n#RetroGaming #GameDeals #Hitman\nAd",
+      "length": 152,
       "max": 300,
-      "link": "https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-22",
-      "deal": "gog-tomb-raider-legend"
+      "link": "https://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-23",
+      "deal": "gog-hitman-blood-money"
     }
   }
 }

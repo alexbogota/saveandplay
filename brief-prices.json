@@ -1,65 +1,58 @@
 {
   "account": "Honest prices",
-  "generatedAt": "2026-12-22T17:51:28.659Z",
-  "builtBy": "commit e1ed9df, schedule, run #83 attempt 1",
-  "pricesCheckedAt": "2026-12-22T17:19:39.312Z",
+  "generatedAt": "2026-12-23T17:45:09.869Z",
+  "builtBy": "commit dd5d48d, schedule, run #84 attempt 1",
+  "pricesCheckedAt": "2026-12-23T16:50:07.364Z",
   "warnings": [],
   "candidates": [
     {
-      "id": "gog-alan-wake",
+      "id": "gog-hitman-2-silent-assassin",
       "kind": "deal",
-      "title": "Alan Wake",
+      "title": "Hitman 2: Silent Assassin",
       "store": "GOG",
-      "price": 1.49,
-      "was": 14.99,
+      "price": 0.89,
+      "was": 8.99,
       "discount": 90,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 278,
-      "priceCheckedAt": "2026-12-22T17:06:15.270Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/9c1728f937c2a7e632b447b02e442f6a5d88515c/header.jpg?t=1769717716",
+      "endsInHours": 254,
+      "priceCheckedAt": "2026-12-23T16:49:21.119Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6850/header.jpg?t=1732293077",
       "drminfo": null,
-      "coverAlt": "Cover art for Alan Wake",
+      "coverAlt": "Cover art for Hitman 2: Silent Assassin",
       "facts": {
-        "year": 2012,
+        "year": 2002,
         "genres": [
           "Action",
-          "Adventure",
-          "Horror"
+          "Simulation",
+          "Stealth"
         ],
         "tags": [
-          "Adventure",
           "Action",
-          "Story Rich",
-          "Atmospheric",
+          "Simulation",
           "Classic",
-          "Dark",
-          "Horror",
-          "Great Soundtrack",
           "Third Person",
-          "Mystery",
-          "Survival",
-          "Survival Horror",
-          "Psychological Horror",
-          "Supernatural",
+          "Gore",
+          "Stealth",
+          "Modern",
           "Thriller"
         ]
       },
       "marketplace": false,
       "compareTo": null,
       "score": 10,
-      "discountRank": 9,
+      "discountRank": 6,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 13,
+        "days": 8,
         "lowest": false,
-        "since": "2026-10-05"
+        "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/alan-wake/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
+      "link": "https://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-23",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 9 of 56"
+        "deepest-discount rank 6 of 56"
       ]
     },
     {
@@ -71,8 +64,8 @@
       "was": 19.99,
       "discount": 90,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 278,
-      "priceCheckedAt": "2026-12-22T17:06:15.270Z",
+      "endsInHours": 254,
+      "priceCheckedAt": "2026-12-23T16:49:21.119Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219780/header.jpg?t=1765504781",
       "drminfo": null,
       "coverAlt": "Cover art for Divinity 2: Developer's Cut",
@@ -107,12 +100,12 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 8,
+        "days": 9,
         "lowest": false,
         "since": "2026-10-05"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/divinity-2-developer-s-cut/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
+      "link": "https://saveandplay.com/deals/gog/divinity-2-developer-s-cut/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-23",
       "linkKind": "link to our site",
       "whyToday": [
         "deepest-discount rank 8 of 56"
@@ -127,8 +120,8 @@
       "was": 12.99,
       "discount": 80,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 278,
-      "priceCheckedAt": "2026-12-22T17:06:15.270Z",
+      "endsInHours": 254,
+      "priceCheckedAt": "2026-12-23T16:49:21.119Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/46510/header.jpg?t=1743167581",
       "drminfo": null,
       "coverAlt": "Cover art for Syberia II",
@@ -166,15 +159,15 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 17,
+        "days": 18,
         "lowest": true,
         "since": "2026-10-08"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/syberia-ii/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
+      "link": "https://saveandplay.com/deals/gog/syberia-ii/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-23",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (17 days of data)",
+        "lowest price we've tracked (18 days of data)",
         "deepest-discount rank 29 of 56"
       ]
     },
@@ -187,8 +180,8 @@
       "was": 19.99,
       "discount": 80,
       "endsAt": "2027-01-03T10:00:00+02:00",
-      "endsInHours": 278,
-      "priceCheckedAt": "2026-12-22T17:06:15.270Z",
+      "endsInHours": 254,
+      "priceCheckedAt": "2026-12-23T16:49:21.119Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/973760/f748e07df077bb0cf4c49d4bc0f6437f510c5251/header.jpg?t=1761829221",
       "drminfo": null,
       "coverAlt": "Cover art for Thronebreaker: The Witcher Tales",
@@ -227,15 +220,15 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 31,
+        "days": 32,
         "lowest": true,
         "since": "2026-10-07"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
+      "link": "https://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-23",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (31 days of data)",
+        "lowest price we've tracked (32 days of data)",
         "deepest-discount rank 24 of 56"
       ]
     },
@@ -248,8 +241,8 @@
       "was": 8.99,
       "discount": 89,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 278,
-      "priceCheckedAt": "2026-12-22T17:06:15.270Z",
+      "endsInHours": 254,
+      "priceCheckedAt": "2026-12-23T16:49:21.119Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8000/header.jpg?t=1729009457",
       "drminfo": null,
       "coverAlt": "Cover art for Tomb Raider: Anniversary",
@@ -276,12 +269,12 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 7,
+        "days": 8,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-23",
       "linkKind": "link to our site",
       "whyToday": [
         "deepest-discount rank 11 of 56"
@@ -290,49 +283,122 @@
   ],
   "gogNews": [
     {
-      "title": "Release: Songs of Rats",
-      "game": "songs_of_rats",
-      "url": "https://www.gog.com/en/game/songs_of_rats",
-      "newsLink": "http://www.gog.com/news/release_songs_of_rats",
-      "t": 1797821347000,
-      "link": "https://qwpeg.com/g/q2orumsnydc9990a3d590704a7278f/?subid=bluesky-prices&ulp=https%3A%2F%2Fwww.gog.com%2Fen%2Fgame%2Fsongs_of_rats"
+      "title": "Release: Roah",
+      "game": "roah",
+      "url": "https://www.gog.com/en/game/roah",
+      "newsLink": "http://www.gog.com/news/release_roah",
+      "t": 1797931092000,
+      "link": "https://qwpeg.com/g/q2orumsnydc9990a3d590704a7278f/?subid=bluesky-prices&ulp=https%3A%2F%2Fwww.gog.com%2Fen%2Fgame%2Froah"
     },
     {
-      "title": "Release: Locomoto",
-      "game": "locomoto",
-      "url": "https://www.gog.com/en/game/locomoto",
-      "newsLink": "http://www.gog.com/news/release_locomoto",
-      "t": 1797821237000,
-      "link": "https://qwpeg.com/g/q2orumsnydc9990a3d590704a7278f/?subid=bluesky-prices&ulp=https%3A%2F%2Fwww.gog.com%2Fen%2Fgame%2Flocomoto"
-    },
-    {
-      "title": "Release: Advent NEON®",
-      "game": "advent_neon",
-      "url": "https://www.gog.com/en/game/advent_neon",
-      "newsLink": "http://www.gog.com/news/release_advent_neon_r",
-      "t": 1797821111000,
-      "link": "https://qwpeg.com/g/q2orumsnydc9990a3d590704a7278f/?subid=bluesky-prices&ulp=https%3A%2F%2Fwww.gog.com%2Fen%2Fgame%2Fadvent_neon"
+      "title": "Release: Wings of Vi",
+      "game": "wings_of_vi",
+      "url": "https://www.gog.com/en/game/wings_of_vi",
+      "newsLink": "http://www.gog.com/news/release_wings_of_vi",
+      "t": 1797930928000,
+      "link": "https://qwpeg.com/g/q2orumsnydc9990a3d590704a7278f/?subid=bluesky-prices&ulp=https%3A%2F%2Fwww.gog.com%2Fen%2Fgame%2Fwings_of_vi"
     }
   ],
   "topical": [
     {
-      "title": "Fanatical's Special Editions Bundle offers up cheap Complete editions & quad packs of Steam keys!",
-      "source": "gg.deals News",
-      "link": "https://gg.deals/bundle/fanaticals-new-byo-special-editions-bundle-offers-up-cheap-complete-editions-and-quad-packs-of-steam-keys/",
-      "t": 1797953700000,
-      "keyword": "bundle",
-      "summary": "Outward Definitive Edition, TES IV: Oblivion, Sniper Ghost Warrior Contracts, One Lonely Outpost, The Falconeer, Videoverse and loads more to choose from."
+      "title": "New card battler The Gloaming Hand's first DLC pack is FREE to keep on Steam for a limited time",
+      "source": "gg.deals Freebies",
+      "link": "https://gg.deals/freebie/new-card-battler-the-gloaming-hands-first-dlc-pack-is-free-to-keep-on-steam-for-a-limited-time/",
+      "t": 1798046100000,
+      "keyword": "free",
+      "summary": "Developer Offworld Corporation is giving away the First Light Pack free on Steam to say thank you to early players."
     },
     {
-      "title": "Resident Evil Requiem is 51% off in GamersGate's Capcom Christmas Sale alongside other hits",
+      "title": "FREE Prey Steam key drop is now live on Lenovo Gaming (updated)",
+      "source": "gg.deals Freebies",
+      "link": "https://gg.deals/freebie/lenovos-mystery-giveaway-revealed-free-prey-steam-keys-will-be-up-for-grabs-later-today/",
+      "t": 1798045221000,
+      "keyword": "free",
+      "summary": "A whopping 9,500 Steam keys for Arkane's acclaimed sci-fi adventure await you."
+    },
+    {
+      "title": "Hades drops to 75% off in the latest wave of Nintendo eShop deals (Europe)",
       "source": "gg.deals News",
-      "link": "https://gg.deals/deal/gamersgate-capcom-christmas-sale-alongside-other-publisher-hits/",
-      "t": 1797951660000,
-      "keyword": "sale",
-      "summary": "Santa's sack seems to be filled with Capcom games this year!"
+      "link": "https://gg.deals/deal/hades-drops-to-75-off-in-the-latest-wave-of-nintendo-eshop-deals/",
+      "t": 1798043854000,
+      "keyword": "deals",
+      "summary": "Coming alongside discounts on Brotato, Transistor, Minami Lane, and more Switch games."
+    },
+    {
+      "title": "Fanatical Special Editions Bundle – Build Your Own Collection from $6.99",
+      "source": "Indie Game Bundles",
+      "link": "https://www.indiegamebundles.com/fanatical-special-editions-bundle-build-your-own-collection-from-6-99/",
+      "t": 1798041792000,
+      "keyword": "bundle",
+      "summary": "Fanatical has launched its new Build Your Own Special Editions Bundle (Winter Edition), offering a huge selection of Deluxe, Complete, and Game of the Year edi…"
     }
   ],
   "topics": [
+    {
+      "headline": "Humble Party Games for the Holidays Bundle – 8 Multiplayer Games for Just $10",
+      "score": 10,
+      "sites": [
+        "gg.deals",
+        "indiegamebundles.com"
+      ],
+      "keywords": [
+        "bundle",
+        "humble"
+      ],
+      "games": [],
+      "items": [
+        {
+          "source": "gg.deals News",
+          "title": "Humble Party Games for the Holidays Bundle offers eight games to enjoy with pals for just $10",
+          "link": "https://gg.deals/bundle/humble-party-games-for-the-holidays-bundle/",
+          "published": "2026-12-23T10:15:00.000Z"
+        },
+        {
+          "source": "Indie Game Bundles",
+          "title": "Humble Party Games for the Holidays Bundle – 8 Multiplayer Games for Just $10",
+          "link": "https://www.indiegamebundles.com/humble-party-games-for-the-holidays-bundle/",
+          "published": "2026-12-23T15:49:18.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "Fortune Seller is FREE on Epic Games Store for 24 hours",
+      "score": 8,
+      "sites": [
+        "gamerpower.com",
+        "indiegamebundles.com"
+      ],
+      "keywords": [
+        "free"
+      ],
+      "games": [],
+      "items": [
+        {
+          "source": "GamerPower (PC)",
+          "title": "Fortune Seller (Epic Games) Giveaway",
+          "link": "https://www.gamerpower.com/fortune-seller-epic-games-giveaway",
+          "published": "2026-12-23T16:04:56.000Z"
+        },
+        {
+          "source": "GamerPower (PC)",
+          "title": "Dungeon Clawler (Epic Games) Giveaway",
+          "link": "https://www.gamerpower.com/dungeon-clawler-epic-games-giveaway",
+          "published": "2026-12-22T16:05:02.000Z"
+        },
+        {
+          "source": "Indie Game Bundles",
+          "title": "Fortune Seller is FREE on Epic Games Store for 24 hours",
+          "link": "https://www.indiegamebundles.com/fortune-seller-is-free-on-epic-games-store-for-24-hours/",
+          "published": "2026-12-23T16:08:15.000Z"
+        },
+        {
+          "source": "Indie Game Bundles",
+          "title": "Dungeon Clawler is FREE on Epic Games Store",
+          "link": "https://www.indiegamebundles.com/dungeon-clawler-is-free-on-epic-games-store/",
+          "published": "2026-12-22T16:17:55.000Z"
+        }
+      ]
+    },
     {
       "headline": "FREE Enshrouded Twitch Drops are live now, offering a chance to snag a cozy set (updated)",
       "score": 8,
@@ -361,94 +427,42 @@
       ]
     },
     {
-      "headline": "Avatar Legends: The Fighting Game Tagah Character Pack DLC is FREE to keep for a limited time",
-      "score": 8,
-      "sites": [
-        "gamerpower.com",
-        "gg.deals"
-      ],
-      "keywords": [
-        "free"
-      ],
-      "games": [],
-      "items": [
-        {
-          "source": "GamerPower (PC)",
-          "title": "Avatar Legends: Tagah Character Pack (Steam) DLC Giveaway",
-          "link": "https://www.gamerpower.com/avatar-legends-the-fighting-game-tagah-character-pack-steam-dlc-giveaway",
-          "published": "2026-12-21T17:39:16.000Z"
-        },
-        {
-          "source": "gg.deals Freebies",
-          "title": "Avatar Legends: The Fighting Game Tagah Character Pack DLC is FREE to keep for a limited time",
-          "link": "https://gg.deals/freebie/avatar-legends-the-fighting-game-tagah-character-pack-dlc-is-free-to-keep-for-a-limited-time/",
-          "published": "2026-12-21T18:16:15.000Z"
-        },
-        {
-          "source": "gg.deals News",
-          "title": "Avatar Legends: The Fighting Game Tagah Character Pack DLC is FREE to keep for a limited time",
-          "link": "https://gg.deals/freebie/avatar-legends-the-fighting-game-tagah-character-pack-dlc-is-free-to-keep-for-a-limited-time/",
-          "published": "2026-12-21T18:16:15.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "Fanatical Winter Sale 2026: the 50 best Steam key deals under $2!",
+      "headline": "Steam's Winter Sale bundles both Ghostrunner games together at their best-ever price from official stores!",
       "score": 7,
       "sites": [
         "gg.deals"
       ],
       "keywords": [
         "sale",
+        "price"
+      ],
+      "games": [],
+      "items": [
+        {
+          "source": "gg.deals News",
+          "title": "Steam's Winter Sale bundles both Ghostrunner games together at their best-ever price from official stores!",
+          "link": "https://gg.deals/deal/steams-winter-sale-bundles-both-ghostrunner-games-together-at-their-best-ever-price-from-official-stores/",
+          "published": "2026-12-23T15:27:00.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "The best gaming headset deals today - the biggest discounts at Amazon, Newegg, Best Buy and beyond",
+      "score": 7,
+      "sites": [
+        "pcgamer.com"
+      ],
+      "keywords": [
+        "discounts",
         "deals"
       ],
       "games": [],
       "items": [
         {
-          "source": "gg.deals News",
-          "title": "Fanatical Winter Sale 2026: the 50 best Steam key deals under $2!",
-          "link": "https://gg.deals/wallet-friendly/fanatical-winter-sale-2026-the-50-best-steam-key-deals-under-2/",
-          "published": "2026-12-22T14:27:00.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "Steam Winter Sale features the cozy Slime Rancher at a whopping 90% discount",
-      "score": 7,
-      "sites": [
-        "gg.deals"
-      ],
-      "keywords": [
-        "sale",
-        "discount"
-      ],
-      "games": [],
-      "items": [
-        {
-          "source": "gg.deals News",
-          "title": "Steam Winter Sale features the cozy Slime Rancher at a whopping 90% discount",
-          "link": "https://gg.deals/deal/steam-winter-sale-features-the-cozy-slime-rancher-at-a-whopping-90-discount/",
-          "published": "2026-12-22T13:52:00.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "Humble's Shoot for Team Rubicon Bundle gets you SPORTAL, Void Reaver, and more for $15",
-      "score": 7,
-      "sites": [
-        "gg.deals"
-      ],
-      "keywords": [
-        "bundle",
-        "humble"
-      ],
-      "games": [],
-      "items": [
-        {
-          "source": "gg.deals News",
-          "title": "Humble's Shoot for Team Rubicon Bundle gets you SPORTAL, Void Reaver, and more for $15",
-          "link": "https://gg.deals/bundle/humbles-shoot-for-team-rubicon-bundle-gets-you-sportal-void-reaver-and-more-for-15/",
-          "published": "2026-12-21T19:46:29.000Z"
+          "source": "PC Gamer",
+          "title": "The best gaming headset deals today - the biggest discounts at Amazon, Newegg, Best Buy and beyond",
+          "link": "https://www.pcgamer.com/hardware/gaming-headsets/the-best-gaming-headset-deals-today-the-biggest-discounts-at-amazon-newegg-best-buy-and-beyond/",
+          "published": "2026-12-23T11:00:59.000Z"
         }
       ]
     }
@@ -467,34 +481,29 @@
   },
   "sources": {
     "total": 11,
-    "failed": [
-      {
-        "name": "Indie Game Bundles",
-        "why": "HTTP 415"
-      }
-    ]
+    "failed": []
   },
   "posts": {
     "x": {
-      "text": "Alan Wake: -90% at GOG\n$1.49 (was $14.99)\nPrice checked Dec 22. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/alan-wake/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-22\n\n#PCGaming #AlanWake\nAd",
-      "length": 129,
+      "text": "Hitman 2: Silent Assassin: -90% at GOG\n$0.89 (was $8.99)\nPrice checked Dec 23. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-23\n\n#PCGaming #GameDeals\nAd",
+      "length": 145,
       "max": 270,
-      "link": "https://saveandplay.com/deals/gog/alan-wake/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
-      "deal": "gog-alan-wake"
+      "link": "https://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-23",
+      "deal": "gog-hitman-2-silent-assassin"
     },
     "bluesky": {
-      "text": "Alan Wake: -90% at GOG\n$1.49 (was $14.99)\nPrice checked Dec 22. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/alan-wake/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22\n\n#PCGaming #GameDeals #Gaming #AlanWake #VideoGames\nAd",
-      "length": 162,
+      "text": "Hitman 2: Silent Assassin: -90% at GOG\n$0.89 (was $8.99)\nPrice checked Dec 23. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-23\n\n#PCGaming #GameDeals #DRMFree #Games #PCGames\nAd",
+      "length": 172,
       "max": 300,
-      "link": "https://saveandplay.com/deals/gog/alan-wake/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
-      "deal": "gog-alan-wake"
+      "link": "https://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-23",
+      "deal": "gog-hitman-2-silent-assassin"
     },
     "mastodon": {
-      "text": "Alan Wake: -90% at GOG\n$1.49 (was $14.99)\nYou save $13.50\nDRM-free\nPrice checked Dec 22. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/alan-wake/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-22\n\n#GameDeals #PCGaming #GOG #DRMFree #Gaming\nAd",
-      "length": 177,
+      "text": "Hitman 2: Silent Assassin: -90% at GOG\n$0.89 (was $8.99)\nYou save $8.10\nDRM-free\nPrice checked Dec 23. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-23\n\n#GameDeals #PCGaming #GOG #DRMFree #VideoGames\nAd",
+      "length": 195,
       "max": 500,
-      "link": "https://saveandplay.com/deals/gog/alan-wake/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
-      "deal": "gog-alan-wake"
+      "link": "https://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-23",
+      "deal": "gog-hitman-2-silent-assassin"
     }
   }
 }

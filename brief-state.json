@@ -2,7 +2,7 @@
   "top": {
     "prices": {
       "gog-simcity-4-deluxe-edition": "2026-12-11",
-      "gog-hitman-2-silent-assassin": "2026-12-16",
+      "gog-hitman-2-silent-assassin": "2026-12-23",
       "indiegala-my-time-at-sandrock": "2026-12-17",
       "gog-the-saboteur": "2026-12-18",
       "gog-deponia": "2026-12-19",
@@ -12,7 +12,7 @@
     },
     "nostr": {
       "gog-simcity-4-deluxe-edition": "2026-12-11",
-      "gog-hitman-2-silent-assassin": "2026-12-16",
+      "gog-hitman-2-silent-assassin": "2026-12-23",
       "indiegala-my-time-at-sandrock": "2026-12-17",
       "gog-the-saboteur": "2026-12-18",
       "gog-deponia": "2026-12-19",
@@ -22,7 +22,7 @@
     },
     "lemmy": {
       "gog-simcity-4-deluxe-edition": "2026-12-11",
-      "gog-hitman-2-silent-assassin": "2026-12-16",
+      "gog-hitman-2-silent-assassin": "2026-12-23",
       "indiegala-my-time-at-sandrock": "2026-12-17",
       "gog-the-saboteur": "2026-12-18",
       "gog-deponia": "2026-12-19",
@@ -32,7 +32,7 @@
     },
     "tumblr": {
       "gog-simcity-4-deluxe-edition": "2026-12-11",
-      "gog-hitman-2-silent-assassin": "2026-12-16",
+      "gog-hitman-2-silent-assassin": "2026-12-23",
       "indiegala-my-time-at-sandrock": "2026-12-17",
       "gog-the-saboteur": "2026-12-18",
       "gog-deponia": "2026-12-19",
@@ -41,7 +41,7 @@
       "gog-alan-wake": "2026-12-22"
     },
     "cozy": {
-      "gog-simcity-4-deluxe-edition": "2026-12-16",
+      "gog-simcity-4-deluxe-edition": "2026-12-23",
       "gog-deponia": "2026-12-17",
       "indiegala-my-time-at-sandrock": "2026-12-18",
       "gog-syberia-ii": "2026-12-19",
@@ -50,7 +50,7 @@
       "indiegala-kerbal-space-program": "2026-12-22"
     },
     "retro": {
-      "gog-hitman-blood-money": "2026-12-16",
+      "gog-hitman-blood-money": "2026-12-23",
       "gog-hitman-2-silent-assassin": "2026-12-17",
       "gog-tomb-raider-anniversary": "2026-12-18",
       "gog-anachronox": "2026-12-19",
@@ -61,7 +61,8 @@
     "prices-kinguin": {
       "kinguin-subnautica": "2026-12-17",
       "kinguin-farming-simulator-22": "2026-12-19",
-      "kinguin-ultrakill": "2026-12-21"
+      "kinguin-ultrakill": "2026-12-21",
+      "kinguin-alien-isolation": "2026-12-23"
     },
     "prices-2": {
       "gog-this-war-of-mine": "2026-12-11",
@@ -71,7 +72,8 @@
       "gog-system-shock-enhanced-edition": "2026-12-19",
       "gog-divinity-2-developer-s-cut": "2026-12-20",
       "gog-syberia-ii": "2026-12-21",
-      "gog-thronebreaker-the-witcher-tales": "2026-12-22"
+      "gog-thronebreaker-the-witcher-tales": "2026-12-22",
+      "gog-tomb-raider-anniversary": "2026-12-23"
     },
     "prices-gamesporium": {
       "gamesporium-ancestors-legacy": "2026-12-22"

@@ -1,8 +1,8 @@
-Thronebreaker: The Witcher Tales: -80% at GOG
-$3.99 (was $19.99)
-Price checked Dec 22. Sale ends Jan 3. Lowest price we've tracked.
+Tomb Raider: Anniversary: -89% at GOG
+$0.99 (was $8.99)
+Price checked Dec 23. Sale ends Jan 3.
 
-https://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-22
+https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-23
 
-#PCGaming #Thronebreaker
+#PCGaming #GameDeals
 Ad

@@ -1,8 +1,8 @@
-Tomb Raider: Legend: -86% at GOG
-$0.99 (was $6.99)
-Price checked Dec 22. Sale ends Jan 3.
+Hitman: Blood Money: -90% at GOG
+$0.99 (was $9.99)
+Price checked Dec 23. Sale ends Jan 3.
 
-https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-22
+https://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-23
 
-#RetroGaming #GameDeals #PCGaming
+#RetroGaming #GameDeals #Hitman
 Ad

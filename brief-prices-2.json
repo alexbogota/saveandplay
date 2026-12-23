@@ -1,71 +1,10 @@
 {
   "account": "Honest prices (second deal of the day)",
-  "generatedAt": "2026-12-22T17:51:28.659Z",
-  "builtBy": "commit e1ed9df, schedule, run #83 attempt 1",
-  "pricesCheckedAt": "2026-12-22T17:19:39.312Z",
+  "generatedAt": "2026-12-23T17:45:09.869Z",
+  "builtBy": "commit dd5d48d, schedule, run #84 attempt 1",
+  "pricesCheckedAt": "2026-12-23T16:50:07.364Z",
   "warnings": [],
   "candidates": [
-    {
-      "id": "gog-thronebreaker-the-witcher-tales",
-      "kind": "deal",
-      "title": "Thronebreaker: The Witcher Tales",
-      "store": "GOG",
-      "price": 3.99,
-      "was": 19.99,
-      "discount": 80,
-      "endsAt": "2027-01-03T10:00:00+02:00",
-      "endsInHours": 278,
-      "priceCheckedAt": "2026-12-22T17:06:15.270Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/973760/f748e07df077bb0cf4c49d4bc0f6437f510c5251/header.jpg?t=1761829221",
-      "drminfo": null,
-      "coverAlt": "Cover art for Thronebreaker: The Witcher Tales",
-      "facts": {
-        "year": 2018,
-        "genres": [
-          "Role-playing",
-          "Fantasy",
-          "Strategy"
-        ],
-        "tags": [
-          "Fantasy",
-          "Story Rich",
-          "Atmospheric",
-          "Strategy",
-          "Role-playing",
-          "Turn-Based",
-          "Puzzle",
-          "Female Protagonist",
-          "Choices Matter",
-          "Great Soundtrack",
-          "Open World",
-          "Multiplayer",
-          "Mature",
-          "Sexual Content",
-          "Isometric",
-          "Medieval",
-          "Card Game",
-          "GeForce NOW"
-        ]
-      },
-      "marketplace": false,
-      "compareTo": null,
-      "score": 10,
-      "discountRank": 23,
-      "sites": 0,
-      "mentions": [],
-      "history": {
-        "days": 31,
-        "lowest": true,
-        "since": "2026-10-07"
-      },
-      "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
-      "linkKind": "link to our site",
-      "whyToday": [
-        "lowest price we've tracked (31 days of data)",
-        "deepest-discount rank 23 of 55"
-      ]
-    },
     {
       "id": "gog-tomb-raider-anniversary",
       "kind": "deal",
@@ -75,8 +14,8 @@
       "was": 8.99,
       "discount": 89,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 278,
-      "priceCheckedAt": "2026-12-22T17:06:15.270Z",
+      "endsInHours": 254,
+      "priceCheckedAt": "2026-12-23T16:49:21.119Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8000/header.jpg?t=1729009457",
       "drminfo": null,
       "coverAlt": "Cover art for Tomb Raider: Anniversary",
@@ -103,12 +42,12 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 7,
+        "days": 8,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-23",
       "linkKind": "link to our site",
       "whyToday": [
         "deepest-discount rank 10 of 55"
@@ -123,8 +62,8 @@
       "was": 6.99,
       "discount": 86,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 278,
-      "priceCheckedAt": "2026-12-22T17:06:15.270Z",
+      "endsInHours": 254,
+      "priceCheckedAt": "2026-12-23T16:49:21.119Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242940/header.jpg?t=1783003650",
       "drminfo": null,
       "coverAlt": "Cover art for Anachronox",
@@ -154,12 +93,12 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 7,
+        "days": 8,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/anachronox/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
+      "link": "https://saveandplay.com/deals/gog/anachronox/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-23",
       "linkKind": "link to our site",
       "whyToday": [
         "deepest-discount rank 12 of 55"
@@ -174,8 +113,8 @@
       "was": 6.99,
       "discount": 86,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 278,
-      "priceCheckedAt": "2026-12-22T17:06:15.270Z",
+      "endsInHours": 254,
+      "priceCheckedAt": "2026-12-23T16:49:21.119Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7000/header.jpg?t=1729009388",
       "drminfo": null,
       "coverAlt": "Cover art for Tomb Raider: Legend",
@@ -201,12 +140,12 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 7,
+        "days": 8,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-23",
       "linkKind": "link to our site",
       "whyToday": [
         "deepest-discount rank 13 of 55"
@@ -221,8 +160,8 @@
       "was": 9.99,
       "discount": 85,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 278,
-      "priceCheckedAt": "2026-12-22T17:06:15.270Z",
+      "endsInHours": 254,
+      "priceCheckedAt": "2026-12-23T16:49:21.119Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/245450/header.jpg?t=1774276664",
       "drminfo": null,
       "coverAlt": "Cover art for Wizardry 8",
@@ -253,15 +192,74 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 7,
+        "days": 8,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/wizardry-8/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
+      "link": "https://saveandplay.com/deals/gog/wizardry-8/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-23",
       "linkKind": "link to our site",
       "whyToday": [
         "deepest-discount rank 17 of 55"
+      ]
+    },
+    {
+      "id": "gog-this-war-of-mine",
+      "kind": "deal",
+      "title": "This War of Mine",
+      "store": "GOG",
+      "price": 2.99,
+      "was": 19.99,
+      "discount": 85,
+      "endsAt": "2027-01-03T09:59:00+02:00",
+      "endsInHours": 254,
+      "priceCheckedAt": "2026-12-23T16:49:21.119Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/26fb8c9bb7b9e3a17469d8026ee3fa510ee7f8f5/header.jpg?t=1792057984",
+      "drminfo": null,
+      "coverAlt": "Cover art for This War of Mine",
+      "facts": {
+        "year": 2014,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Survival"
+        ],
+        "tags": [
+          "Adventure",
+          "Action",
+          "Indie",
+          "Story Rich",
+          "Atmospheric",
+          "Choices Matter",
+          "Management",
+          "Survival",
+          "Resource Management",
+          "Real-Time",
+          "War",
+          "Crafting",
+          "Base Building",
+          "Emotional",
+          "Post-apocalyptic",
+          "Stealth",
+          "Psychological"
+        ]
+      },
+      "marketplace": false,
+      "compareTo": null,
+      "score": 9.5,
+      "discountRank": 14,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 64,
+        "lowest": false,
+        "since": "2026-10-19"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-23",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 14 of 55"
       ]
     }
   ],
@@ -282,27 +280,22 @@
   },
   "sources": {
     "total": 11,
-    "failed": [
-      {
-        "name": "Indie Game Bundles",
-        "why": "HTTP 415"
-      }
-    ]
+    "failed": []
   },
   "posts": {
     "x": {
-      "text": "Thronebreaker: The Witcher Tales: -80% at GOG\n$3.99 (was $19.99)\nPrice checked Dec 22. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-22\n\n#PCGaming #Thronebreaker\nAd",
-      "length": 185,
+      "text": "Tomb Raider: Anniversary: -89% at GOG\n$0.99 (was $8.99)\nPrice checked Dec 23. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-23\n\n#PCGaming #GameDeals\nAd",
+      "length": 144,
       "max": 270,
-      "link": "https://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
-      "deal": "gog-thronebreaker-the-witcher-tales"
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-23",
+      "deal": "gog-tomb-raider-anniversary"
     },
     "bluesky": {
-      "text": "Thronebreaker: The Witcher Tales: -80% at GOG\n$3.99 (was $19.99)\nPrice checked Dec 22. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22\n\n#PCGaming #GameDeals #DRMFree #PCGames #GOG\nAd",
-      "length": 206,
+      "text": "Tomb Raider: Anniversary: -89% at GOG\n$0.99 (was $8.99)\nPrice checked Dec 23. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-23\n\n#PCGaming #GameDeals #VideoGames #Gaming #TombRaider\nAd",
+      "length": 178,
       "max": 300,
-      "link": "https://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-22",
-      "deal": "gog-thronebreaker-the-witcher-tales"
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-23",
+      "deal": "gog-tomb-raider-anniversary"
     }
   }
 }
