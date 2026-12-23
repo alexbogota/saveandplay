@@ -1,0 +1,34 @@
+{
+  "account": "mastodon-boosts",
+  "handle": "saveandplay@mastodon.social",
+  "platform": "mastodon",
+  "kind": "boost",
+  "drafts": "comments-drafts-mastodon-boosts-20261223-110542.json",
+  "approvedAt": "2026-12-23T16:30:40.083Z",
+  "items": [
+    {
+      "n": 1,
+      "kind": "boost",
+      "uri": "https://mastodon.social/@studiochahut@mastodon.gamedev.place/117831874359163480",
+      "url": "https://mastodon.social/@studiochahut@mastodon.gamedev.place/117831874359163480",
+      "author": "studiochahut@mastodon.gamedev.place",
+      "context": "Two portals, zero escape routes. 🌀 In Dog in the Machine the whole board is your weapon: set it up, pull the trigger, enjoy the domino effect. −20% in the Steam Winter Sale until January 4: https://store.steampowered.com/app/4613180/?l=english #IndieGames #GameDev #Tactics #MadeWithUnity #SteamWinterSale\nvideo, no description"
+    },
+    {
+      "n": 2,
+      "kind": "boost",
+      "uri": "https://mastodon.social/@cosmicvoid@mastodon.gamedev.place/117830899058119650",
+      "url": "https://mastodon.social/@cosmicvoid@mastodon.gamedev.place/117830899058119650",
+      "author": "cosmicvoid@mastodon.gamedev.place",
+      "context": "A missing girl. Hunted androids. One detective in way too deep. 🌃 Neon Hearts City is a fully voiced cyberpunk point-and-click, 50% off in the Steam Winter Sale! https://store.steampowered.com/app/3316640/Neon_Hearts_City/ #SteamSale #SteamWinterSale #WinterSale #indiegame #indiegamedev #adventuregame #pointandclick\n4 images, no description"
+    },
+    {
+      "n": 3,
+      "kind": "boost",
+      "uri": "https://mastodon.social/@chappington@peoplemaking.games/117830665009675022",
+      "url": "https://mastodon.social/@chappington@peoplemaking.games/117830665009675022",
+      "author": "chappington@peoplemaking.games",
+      "context": "Made it through a terrible week of sickness & awful life events, but I'm still here! You can grab Iron Village for 50% off on Steam (and Itch & Google Play), and then go wishlist Iron Voyage! https://store.steampowered.com/app/3011060/Iron_Village https://store.steampowered.com/app/4734370/Iron_Voyage/ #indiegame #indiedev #indiegamedev #gamedev #indiegames #pixelart\nimage: Steam Winter Sale Dec 17 - Jan 4 at 10am PT Iron Village -50% $3.99 USD"
+    }
+  ]
+}
