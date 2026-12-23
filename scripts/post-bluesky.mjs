@@ -122,21 +122,24 @@ async function todaysPosts() {
   // (scripts/lib/free-posts.mjs, 16 Dec 2026). Each giveaway once per account: only posts that really went out (or wait) count, so an expired approval is offered again.
   const giveaways = readFreeGames();
   const freeKeys = [...sent.filter((e) => e.status === 'sent').map((e) => e.key), ...pending.map((p) => p.key)];
-  for (const acc of publishAccounts(only)) {
-    const fs = freeSettings(acc);
-    if (!acc.settings.enabled || !fs?.enabled) continue;
-    const bad = freeSettingsProblems(fs);
-    if (bad.length) { list.push({ acc, kind: 'free', problems: [`settings: ${bad.join('; ')}`], n: ++n }); continue; }
-    const made = freePostsFor(acc, { games: giveaways, keys: freeKeys, now });
-    if (made.noPost) { list.push({ acc, kind: 'free', noPost: made.noPost, n: ++n }); continue; }
-    for (const m of made) {
-      const post = parseFreePost(m.text);
-      const problems = freeProblems(post, { acc, games: giveaways, now });
-      const was = sent.find((e) => e.key === m.key && FINAL.has(e.status));
-      if (was) problems.push(was.status === 'sent' ? `already posted (${was.postUrl ?? 'see the sent report'})` : `already handled by the sender: ${was.reason}`);
-      list.push({ acc, kind: 'free', post, key: m.key, problems, title: m.game, n: ++n });
+  const addFree = (accs) => {
+    for (const acc of accs) {
+      const fs = freeSettings(acc);
+      if (!acc.settings.enabled || !fs?.enabled) continue;
+      const bad = freeSettingsProblems(fs);
+      if (bad.length) { list.push({ acc, kind: 'free', problems: [`settings: ${bad.join('; ')}`], n: ++n }); continue; }
+      const made = freePostsFor(acc, { games: giveaways, keys: freeKeys, now });
+      if (made.noPost) { list.push({ acc, kind: 'free', noPost: made.noPost, n: ++n }); continue; }
+      for (const m of made) {
+        const post = parseFreePost(m.text);
+        const problems = freeProblems(post, { acc, games: giveaways, now });
+        const was = sent.find((e) => e.key === m.key && FINAL.has(e.status));
+        if (was) problems.push(was.status === 'sent' ? `already posted (${was.postUrl ?? 'see the sent report'})` : `already handled by the sender: ${was.reason}`);
+        list.push({ acc, kind: 'free', post, key: m.key, problems, title: m.game, n: ++n });
+      }
     }
-  }
+  };
+  addFree(publishAccounts(only));
   // Own posts (news about a PC game and the like, data/own-posts.json, 21 Dec 2026): written by hand with the chat, no Ad line, each once per account.
   const ownList = readOwnPosts();
   const ownKeys = [...sent.filter((e) => e.status === 'sent').map((e) => e.key), ...pending.map((p) => p.key)];
@@ -190,6 +193,7 @@ async function todaysPosts() {
       list.push({ acc: mainMastodon, kind: 'article', post, key, problems, title: draft.title, onSite: draft.onSite, n: ++n });
     }
   }
+  addFree(mastodonAccounts(only)); // channels.mastodon.free (23 Dec 2026): the same giveaways, counted apart from Bluesky
   addOwn(mastodonAccounts(only), 'mastodon');
   return list;
 }
@@ -413,8 +417,9 @@ async function sendMastodonFor(handle, items, sent) {
     const t = Date.now();
     if (it.cancelled) { mark(it, 'skipped', 'cancelled by the owner'); continue; }
     if (t - Date.parse(it.approvedAt) > st.maxApprovalAgeHours * 36e5) { mark(it, 'skipped', `approval older than ${st.maxApprovalAgeHours} h`); continue; }
-    const post = it.kind === 'article' ? parseArticlePost(it.text) : it.kind === 'own' ? parseOwnPost(it.text) : parseBriefPost(it.text);
-    const problems = it.kind === 'article' ? articleProblems(post, { acc }) : it.kind === 'own' ? ownProblems(post, { acc, now: t }) : postProblems(post, { acc, deals, now: t });
+    const post = it.kind === 'article' ? parseArticlePost(it.text) : it.kind === 'free' ? parseFreePost(it.text) : it.kind === 'own' ? parseOwnPost(it.text) : parseBriefPost(it.text);
+    const problems = it.kind === 'article' ? articleProblems(post, { acc }) : it.kind === 'free' ? freeProblems(post, { acc, now: t, sending: true })
+      : it.kind === 'own' ? ownProblems(post, { acc, now: t }) : postProblems(post, { acc, deals, now: t });
     if (problems.length) { mark(it, 'skipped', `text: ${problems.join('; ')}`); continue; }
     const path = post.path;
     const early = [...sent, ...entries].find((e) => e.status === 'sent' && lc(e.handle) === lc(handle) && e.key !== it.key && String(e.link ?? '').includes(path) && t - Date.parse(e.at) < st.duplicateHours * 36e5);

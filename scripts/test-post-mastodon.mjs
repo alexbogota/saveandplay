@@ -352,6 +352,59 @@ test('guide post: the "Mastodon" block of the guide goes to Mastodon, with its o
   });
 });
 
+test('free game: offered on Mastodon with its own link mark and no Ad line, first in the hours, posted as approved; Bluesky and Mastodon count apart', async () => {
+  const root = tempRoot();
+  put(root, 'brief', 'post-prices-mastodon.md', post('Frostpunk', '4.49', '29.99', FROST));
+  const giveaway = { id: 1, slug: 'bunnyhop', title: 'Bunnyhop', store: 'Epic Games Store', storeUrl: 'https://store.epicgames.com/p/bunnyhop', image: null, endsOn: inDays(5).slice(0, 10), publishedAt: '2026-12-14T00:00:00.000Z', firstSeenAt: '2026-12-15T00:00:00.000Z' };
+  put(root, 'data', 'free-games.json', { games: [giveaway] });
+  const FREE = '/free/bunnyhop/';
+  let r = await run(['show'], root);
+  assert.equal(r.code, 0, r.out);
+  const m = r.out.match(/## (\d+)\. MASTODON FREE GAME: Bunnyhop \(giveaway page, no affiliate link, no Ad line\) of prices \(@saveandplay@mastodon\.social\)\n([\s\S]*?)\n\n/);
+  assert.ok(m, r.out);
+  assert.match(m[2], /\| Bunnyhop is free on Epic Games Store until \w{3} \d+\.[\s\S]*OK: can be approved/);
+  assert.ok(!/\| Ad$/m.test(m[2]), 'no Ad line');
+  const blue = Number(r.out.match(/## (\d+)\. FREE GAME: Bunnyhop /)[1]);
+  const deal = r.out.match(/## (\d+)\. MASTODON prices /)[1];
+  assert.ok(Number(m[1]) > blue && Number(deal) > blue, 'numbered after all Bluesky posts');
+  r = await run(['approve', '--ok', `${deal},${m[1]}`], root);
+  assert.equal(r.code, 0, r.out);
+  assert.match(r.out, new RegExp(`${m[1]} \\(Mastodon free game, prices\\)`));
+  const items = read(root, files(root, 'posts-approved-')[0]).items;
+  const free = items.find((i) => i.kind === 'free');
+  assert.equal(free.platform, 'mastodon');
+  assert.equal(free.key, `mastodon:prices|free-${DAY}|${FREE}`);
+  assert.equal(free.link, `https://saveandplay.com${FREE}?utm_source=mastodon-prices&utm_medium=social&utm_campaign=free-${DAY}`);
+  assert.ok(Date.parse(free.notBefore) < Date.parse(items.find((i) => i.kind === 'deal').notBefore), 'the giveaway goes first, the deal after it');
+  const world = fakeWorld({ pages: { ...pages(), [FREE]: PAGE('Bunnyhop is free on Epic Games Store', 'Free to claim') } });
+  await withWorld(world, async (base) => {
+    r = await run(['send'], root, env(base));
+    assert.equal(r.code, 0, r.out);
+    assert.equal(world.created.length, 1, r.out);
+    assert.equal(world.created[0].status, free.text, 'the exact text the owner saw');
+    assert.ok(world.created[0].status.endsWith('#PCGaming #FreeGames #EpicGames'), 'no Ad line at the end');
+    r = await run(['show'], root);
+    assert.match(r.out, /MASTODON FREE GAME \(giveaway page[^\n]*\n   NO POST TODAY: today's free game posts are already approved or sent \(1\)/, 'each giveaway once');
+    assert.match(r.out, /## \d+\. FREE GAME: Bunnyhop [\s\S]*?OK: can be approved/, 'on Bluesky, where it did not go, it is still offered');
+  });
+});
+
+test('free game: a giveaway that ended after the approval is not posted on Mastodon', async () => {
+  const root = tempRoot();
+  const giveaway = { id: 1, slug: 'bunnyhop', title: 'Bunnyhop', store: 'Epic Games Store', storeUrl: 'https://store.epicgames.com/p/bunnyhop', image: null, endsOn: inDays(5).slice(0, 10), publishedAt: '2026-12-14T00:00:00.000Z', firstSeenAt: '2026-12-15T00:00:00.000Z' };
+  put(root, 'data', 'free-games.json', { games: [giveaway] });
+  let r = await run(['show'], root);
+  r = await run(['approve', '--ok', r.out.match(/## (\d+)\. MASTODON FREE GAME/)[1]], root);
+  assert.equal(r.code, 0, r.out);
+  put(root, 'data', 'free-games.json', { games: [{ ...giveaway, endedAt: new Date().toISOString() }] });
+  const world = fakeWorld({ pages: { '/free/bunnyhop/': PAGE('Bunnyhop', 'x') } });
+  await withWorld(world, async (base) => {
+    r = await run(['send'], root, env(base));
+    assert.equal(world.created.length, 0, r.out);
+    assert.match(read(root, files(root, 'posts-sent-')[0]).entries[0].reason, /the giveaway of Bunnyhop has ended/);
+  });
+});
+
 test('workflow: the Mastodon token is passed to the sender as a secret, only to that step', () => {
   const wf = readFileSync(new URL('../.github/workflows/post-bluesky.yml', import.meta.url), 'utf8');
   assert.ok(wf.includes('secrets.MASTODON_ACCESS_TOKEN'));

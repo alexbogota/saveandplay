@@ -70,6 +70,7 @@
         "mastodon": {
           "enabled": true,
           "publish": { "enabled": true, "tokenEnv": "MASTODON_ACCESS_TOKEN", "instance": "mastodon.social", "acct": "saveandplay" },
+          "free": { "enabled": true, "maxPerDay": 2, "baseTags": ["PCGaming", "FreeGames"], "storeTags": { "Epic Games Store": "EpicGames", "Steam": "Steam", "GOG": "GOG" }, "template": ["{line}", "{link}", "{tags}"] },
           "subid": "mastodon-prices",
           "utmSource": "mastodon-prices",
           "maxChars": 500,

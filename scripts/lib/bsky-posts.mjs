@@ -220,7 +220,7 @@ export async function loadCard(link, { fetchImpl = globalThis.fetch, timeoutMs =
 // The owner approves everything at once in the morning; the posts of ONE Bluesky account go out one after another, spacingHours apart
 // (first now, then +3 h, +6 h ...), in the order of "order" (account ids; "article" = the post about a guide). The sender (GitHub, every hour)
 // posts what is due. Each approved post carries its own "notBefore".
-export const SCHEDULE_DEFAULTS = { spacingHours: 2, order: ['free:prices', 'prices', 'prices-2', 'article', 'coop:prices', 'prices-kinguin', 'mastodon:prices', 'mastodon:article', 'mastodon:prices-kinguin'] };
+export const SCHEDULE_DEFAULTS = { spacingHours: 2, order: ['free:prices', 'prices', 'prices-2', 'article', 'coop:prices', 'prices-kinguin', 'mastodon:free:prices', 'mastodon:prices', 'mastodon:article', 'mastodon:prices-kinguin'] };
 
 export function readSchedule() {
   let raw = {};

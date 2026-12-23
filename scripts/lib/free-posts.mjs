@@ -1,9 +1,9 @@
-// "Free game" posts for Bluesky: a giveaway of an official store (data/free-games.json) and a link to our page /free/<slug>/
+// "Free game" posts for Bluesky and Mastodon: a giveaway of an official store (data/free-games.json) and a link to our page /free/<slug>/
 // (decided 16 Dec 2026, docs/free-games.md). Posts people can share: no affiliate link (our page has none), so no "Ad" line, and no prices.
 // Used by scripts/post-bluesky.mjs: `show` adds the posts of the day, the owner approves them with the others («ок все»), the sender checks
 // each again right before it goes (the giveaway is still running, our page opens) and posts it. No model writes anything.
 //
-// Settings (data/accounts.json): accounts.<id>.channels.bluesky.free = {
+// Settings (data/accounts.json): accounts.<id>.channels.bluesky.free, and the same block in channels.mastodon.free (23 Dec 2026) = {
 //   enabled: true,
 //   maxPerDay: 2,              at most this many such posts a day (the day in Bogota, like the other posts)
 //   baseTags: ["PCGaming", "FreeGames"],   hashtags of every such post
@@ -14,10 +14,12 @@
 // }
 // Which giveaway: each one once per account, while at least one whole day is left (its last day is never posted: the store may end it in
 // the morning). Ending soonest first, then the newest. The link has utm_campaign=free-YYYY-MM-DD: the day of the post.
+// Bluesky and Mastodon count separately (the key of a Mastodon post starts with "mastodon:"): a giveaway posted on one is still offered on the other.
 
 import { readFileSync } from 'node:fs';
 import { file } from './comments.mjs';
 import { SITE, graphemes, MAX_GRAPHEMES, shortenForPost, dayKey, itemKey } from './bsky-posts.mjs';
+import { countedLength, MASTODON_MAX_CHARS } from './mastodon-posts.mjs';
 
 export const FREE_POST_DEFAULTS = {
   enabled: false,
@@ -68,6 +70,8 @@ export function freeHistory(accountId, keys) {
 }
 
 export const freeKey = (accountId, day, path) => itemKey(accountId, `free-${day}`, path);
+// The account's name inside the key: "prices" on Bluesky, "mastodon:prices" on Mastodon (as in the other Mastodon posts).
+export const freeAccountKey = (acc) => (acc?.platform === 'mastodon' ? `mastodon:${acc.id}` : acc.id);
 
 // A giveaway may be posted on `today` when it has not ended and at least one whole day is left (its last day is never posted).
 export const postable = (g, today) => !g.endedAt && (!g.endsOn || g.endsOn > today);
@@ -78,7 +82,8 @@ export function freePostsFor(acc, { games = readFreeGames(), keys = [], now = Da
   const s = freeSettings(acc);
   if (!s || !s.enabled) return null;
   const today = dayKey(now);
-  const history = freeHistory(acc.id, keys);
+  const me = freeAccountKey(acc);
+  const history = freeHistory(me, keys);
   const done = new Set(history.map((h) => h.slug));
   const todays = history.filter((h) => h.day === today);
   const room = s.maxPerDay - todays.length;
@@ -99,7 +104,7 @@ export function freePostsFor(acc, { games = readFreeGames(), keys = [], now = Da
     const text = s.template
       .map((b) => String(b).replaceAll('{line}', line).replaceAll('{link}', link).replaceAll('{tags}', tags).replaceAll('{title}', g.title))
       .join('\n\n').replace(/\n{3,}/g, '\n\n').trim();
-    return { text, link, path, day: today, slug: g.slug, key: freeKey(acc.id, today, path), game: g.title };
+    return { text, link, path, day: today, slug: g.slug, key: freeKey(me, today, path), game: g.title };
   });
 }
 
@@ -135,8 +140,14 @@ export function freeProblems(post, { acc, games = readFreeGames(), now = Date.no
   if (/lowest (price )?ever|all[- ]time low|best price ever/i.test(text)) p.push('"lowest ever" is not allowed');
   if (/[Ѐ-ӿ]/.test(text)) p.push('English only');
   if (/\$\d/.test(text)) p.push('no prices in a free game post');
-  const shown = shortenForPost(text, post.link);
-  if (graphemes(shown) > MAX_GRAPHEMES) p.push(`the post is ${graphemes(shown)} characters, Bluesky allows ${MAX_GRAPHEMES}`);
+  if (acc.platform === 'mastodon') {
+    const max = Math.min(Number(acc.channel.maxChars) || MASTODON_MAX_CHARS, MASTODON_MAX_CHARS);
+    const n = countedLength(text, acc.channel.linkChars ?? 23);
+    if (n > max) p.push(`the post is ${n} characters, Mastodon allows ${max}`);
+  } else {
+    const n = graphemes(shortenForPost(text, post.link));
+    if (n > MAX_GRAPHEMES) p.push(`the post is ${n} characters, Bluesky allows ${MAX_GRAPHEMES}`);
+  }
   const maxDayAge = acc.settings?.maxDayAge ?? 1;
   if (!post.day) p.push('the link has no date (utm_campaign=free-YYYY-MM-DD)');
   else if (daysBetween(post.day, today) > maxDayAge) p.push(`the post is for ${post.day}, too old`);

@@ -520,7 +520,9 @@ test('free game: shown with no Ad line, goes first in the hours, posted with the
   assert.match(m[2], /\| Bunnyhop is free on Epic Games Store until \w{3} \d+\.[\s\S]*OK: can be approved/);
   assert.ok(!/\| Ad$/m.test(m[2]), 'no Ad line');
   assert.ok(!r.out.includes('Over'), 'an ended giveaway is never offered');
-  r = await run(['approve', '--ok', 'all'], root);
+  const copy = r.out.match(/## (\d+)\. MASTODON FREE GAME: Bunnyhop /);
+  assert.ok(copy, 'the Mastodon copy is listed too (its own test: test-post-mastodon.mjs)');
+  r = await run(['approve', '--ok', 'all', '--skip', copy[1]], root);
   assert.equal(r.code, 0, r.out);
   const items = read(root, files(root, 'posts-approved-')[0]).items;
   const free = items.find((i) => i.kind === 'free');
@@ -536,9 +538,10 @@ test('free game: shown with no Ad line, goes first in the hours, posted with the
     assert.ok(post.text.endsWith('#PCGaming #FreeGames #EpicGames'), 'no Ad line at the end');
     assert.equal(post.embed.external.uri, freeLink);
     assert.equal(post.embed.external.title, 'Bunnyhop is free on Epic Games Store');
-    // the next morning the same giveaway is not offered again
+    // the next morning the same giveaway is not offered again (on Mastodon, where it did not go, it still is)
     r = await run(['show'], root);
     assert.match(r.out, /FREE GAME \(giveaway page[^\n]* of prices \(@saveandplay\.com\)\n   NO POST TODAY: today's free game posts are already approved or sent \(1\)/);
+    assert.match(r.out, /MASTODON FREE GAME: Bunnyhop [\s\S]*?OK: can be approved/);
   });
 });
 

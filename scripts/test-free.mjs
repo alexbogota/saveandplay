@@ -174,3 +174,19 @@ test('the checks: a good post passes; each problem is named; the sender lets the
   assert.deepEqual(freeSettingsProblems(FREE_POST_DEFAULTS), []);
   assert.match(freeSettingsProblems({ ...FREE_POST_DEFAULTS, maxPerDay: 0, lines: ['no title here'] }).join(), /maxPerDay[\s\S]*free\.lines/);
 });
+
+test('Mastodon: its own key and its own count, its own length limit (500, a link is 23), the same rules', () => {
+  const masto = { id: 'prices', platform: 'mastodon', channel: { utmSource: 'mastodon-prices', disclosure: 'Ad', maxChars: 500, linkChars: 23, free: { enabled: true, maxPerDay: 2 } }, settings: { maxDayAge: 1 } };
+  const blue = freePostsFor(acc, { games: GAMES, keys: [], now: NOW }).map((p) => p.key);
+  const made = freePostsFor(masto, { games: GAMES, keys: blue, now: NOW });
+  assert.deepEqual(made.map((p) => p.game), ['Skull and Bones Deluxe Edition', 'Bunnyhop'], 'what went out on Bluesky is still offered on Mastodon');
+  assert.equal(made[0].key, `mastodon:prices|free-${TODAY}|/free/skull-and-bones/`);
+  assert.match(made[0].link, /utm_source=mastodon-prices&/);
+  assert.match(freePostsFor(masto, { games: GAMES, keys: made.map((p) => p.key), now: NOW }).noPost, /maxPerDay = 2/);
+  assert.equal(freePostsFor(acc, { games: GAMES, keys: made.map((p) => p.key), now: NOW }).length, 2, 'and the other way round');
+  const check = (text) => freeProblems(parseFreePost(text), { acc: masto, games: GAMES, now: NOW }).join(' | ');
+  assert.equal(check(made[0].text), '');
+  assert.equal(check(`${'x'.repeat(300)}\n${made[0].text}`), '', 'longer than 300 is fine, the 300 is only Bluesky');
+  assert.match(check(`${'x'.repeat(480)}\n${made[0].text}`), /characters, Mastodon allows 500/);
+  assert.match(check(`${made[0].text}\nAd`), /no "Ad" line/);
+});
