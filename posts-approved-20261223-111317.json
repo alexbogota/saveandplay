@@ -1,0 +1,17 @@
+{
+  "approvedAt": "2026-12-23T11:13:17.933Z",
+  "items": [
+    {
+      "n": 14,
+      "kind": "article",
+      "platform": "mastodon",
+      "account": "prices",
+      "handle": "saveandplay@mastodon.social",
+      "text": "Rust's drop page says drops claimed more than 180 days ago expire, and you need to own the game on Steam to receive the items. Watching a stream is only one step.\nOur 5 checks before you start:\nhttps://saveandplay.com/guides/twitch-drops-what-to-check/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=guide-twitch-drops\n#PCGaming #GameDeals #TwitchDrops #Steam\nDo you let streams run for drops?",
+      "link": "https://saveandplay.com/guides/twitch-drops-what-to-check/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=guide-twitch-drops",
+      "day": null,
+      "key": "mastodon:prices|article|/guides/twitch-drops-what-to-check/",
+      "notBefore": "2026-12-23T11:13:17.933Z"
+    }
+  ]
+}
