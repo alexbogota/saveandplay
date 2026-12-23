@@ -1,0 +1,17 @@
+{
+  "approvedAt": "2026-12-23T21:05:14.344Z",
+  "items": [
+    {
+      "n": 15,
+      "kind": "free",
+      "platform": "mastodon",
+      "account": "prices",
+      "handle": "saveandplay@mastodon.social",
+      "text": "Fortune Seller is free on Epic Games Store until Dec 24.\n\nhttps://saveandplay.com/free/fortune-seller/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=free-2026-12-23\n\n#PCGaming #FreeGames #EpicGames",
+      "link": "https://saveandplay.com/free/fortune-seller/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=free-2026-12-23",
+      "day": "2026-12-23",
+      "key": "mastodon:prices|free-2026-12-23|/free/fortune-seller/",
+      "notBefore": "2026-12-23T21:05:14.344Z"
+    }
+  ]
+}
