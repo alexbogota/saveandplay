@@ -1,105 +1,6 @@
 {
   "accounts": {
     "nostr": {
-      "2026-10-24": {
-        "deal": {
-          "status": "done",
-          "kind": "deal",
-          "id": "9f37560e8f2b2b8a52969de0a9539ad3c05dbd99ce10ec15b423fdd30d685bd2",
-          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
-          "deal": "gog-hitman-absolution",
-          "title": "Hitman: Absolution",
-          "postedAt": "2026-10-24T11:54:44.000Z",
-          "accepted": [
-            "wss://relay.damus.io",
-            "wss://nos.lol",
-            "wss://relay.primal.net",
-            "wss://offchain.pub",
-            "wss://nostr.mom"
-          ],
-          "failed": [],
-          "event": {
-            "kind": 1,
-            "created_at": 1792842884,
-            "tags": [
-              [
-                "t",
-                "saveandplay"
-              ],
-              [
-                "t",
-                "saveandplay-deal"
-              ],
-              [
-                "t",
-                "pcgaming"
-              ],
-              [
-                "t",
-                "gamedeals"
-              ],
-              [
-                "imeta",
-                "url https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/203140/header.jpg?t=1734461136",
-                "m image/jpeg",
-                "alt Cover art for Hitman: Absolution"
-              ]
-            ],
-            "content": "Hitman: Absolution: -90% at GOG\n$1.99 (was $19.99)\nPrice checked 2026-10-24 09:58 UTC. Sale ends 2026-10-29 07:59 UTC.\nWhy today: 1 news site wrote about the game in the last 48 h.\nAd: we may earn a commission if you buy.\n\n#pcgaming #gamedeals\n\nhttps://shared.akamai.steamstatic.com/store_item_assets/steam/apps/203140/header.jpg?t=1734461136\n\nhttps://saveandplay.com/deals/gog/hitman-absolution/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-10-24",
-            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
-            "id": "9f37560e8f2b2b8a52969de0a9539ad3c05dbd99ce10ec15b423fdd30d685bd2",
-            "sig": "48dc8fd97c12c68ec9c9bd0888788a39d515d73fe594f605e9c1f2a3ef2e57b0528b1c580843d90665f097ee3e7a36851df15afe1ae4d24ccc30eb646f074540"
-          }
-        },
-        "article": {
-          "status": "done",
-          "kind": "article",
-          "id": "724f51e91540a3e24a0ad0703f450ab8ecb4d104cf9d84fc71afb9f9dc14b8a2",
-          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
-          "article": "steam-demos-and-next-fest",
-          "postedAt": "2026-10-24T17:17:01.000Z",
-          "accepted": [
-            "wss://relay.damus.io",
-            "wss://nos.lol",
-            "wss://relay.primal.net",
-            "wss://offchain.pub",
-            "wss://nostr.mom"
-          ],
-          "failed": [],
-          "event": {
-            "kind": 1,
-            "created_at": 1792862221,
-            "tags": [
-              [
-                "t",
-                "saveandplay"
-              ],
-              [
-                "t",
-                "saveandplay-article"
-              ],
-              [
-                "t",
-                "pcgaming"
-              ],
-              [
-                "t",
-                "gamedeals"
-              ],
-              [
-                "imeta",
-                "url https://saveandplay.com/og/steam-demos-and-next-fest.png",
-                "m image/png",
-                "alt Diagram: a Steam demo is a separate App ID linked to the full game. Steam Next Fest runs October 19 to 26, 2026, February 22 to March 1, 2027 and June 14 to 21, 2027."
-              ]
-            ],
-            "content": "Steam demos and Next Fest: how to try a game before you pay\n\nA Steam demo is free and has its own App ID. Here is what Steam's own pages say about demos, Next Fest dates, wishlists and what can disappear, plus five checks.\n\n#pcgaming #gamedeals\n\nhttps://saveandplay.com/og/steam-demos-and-next-fest.png\n\nhttps://saveandplay.com/guides/steam-demos-and-next-fest/?utm_source=nostr-prices&utm_medium=social&utm_campaign=steam-demos-and-next-fest",
-            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
-            "id": "724f51e91540a3e24a0ad0703f450ab8ecb4d104cf9d84fc71afb9f9dc14b8a2",
-            "sig": "59c6dd0b6122c61c594aa228d6e42e056d47ddf880756612cd4078b221b5bdaab68553971a883e093462969ea52d72cc2d99b0b33c0ccb9bdc3c295238310085"
-          }
-        }
-      },
       "2026-10-25": {
         "deal": {
           "status": "done",
@@ -4644,6 +4545,61 @@
             "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
             "id": "a8cd86dca64f3b6037dd3b0e29a4aec02c15c3be1206d538e3917ca6c892c238",
             "sig": "ccf1ed659be0534975fcba0a14b54215801c436ee9d2673d7a66e98749d348d84cf1899ec7b687c361fd5ce631fdc8a15349da50c247be2c9eadb3e6f6c7120c"
+          }
+        }
+      },
+      "2026-12-23": {
+        "deal": {
+          "status": "done",
+          "kind": "deal",
+          "id": "90eab2c9c781a5912aefad5737e0a09344b4d07e47b05a2ea50e9916713db395",
+          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
+          "deal": "gog-hitman-2-silent-assassin",
+          "title": "Hitman 2: Silent Assassin",
+          "postedAt": "2026-12-23T18:02:51.000Z",
+          "accepted": [
+            "wss://nos.lol",
+            "wss://relay.primal.net",
+            "wss://offchain.pub",
+            "wss://nostr.mom"
+          ],
+          "failed": [
+            {
+              "url": "wss://relay.damus.io",
+              "reason": "connection failed"
+            }
+          ],
+          "event": {
+            "kind": 1,
+            "created_at": 1798048971,
+            "tags": [
+              [
+                "t",
+                "saveandplay"
+              ],
+              [
+                "t",
+                "saveandplay-deal"
+              ],
+              [
+                "t",
+                "pcgaming"
+              ],
+              [
+                "t",
+                "gamedeals"
+              ],
+              [
+                "imeta",
+                "url https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6850/header.jpg?t=1732293077",
+                "m image/jpeg",
+                "alt Cover art for Hitman 2: Silent Assassin"
+              ]
+            ],
+            "content": "Hitman 2: Silent Assassin: -90% at GOG\n$0.89 (was $8.99)\nPrice checked 2026-12-23 16:49 UTC. Sale ends 2027-01-03 07:59 UTC.\nAd: we may earn a commission if you buy.\n\n#pcgaming #gamedeals\n\nhttps://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6850/header.jpg?t=1732293077\n\nhttps://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-23",
+            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
+            "id": "90eab2c9c781a5912aefad5737e0a09344b4d07e47b05a2ea50e9916713db395",
+            "sig": "71f019aa3aa7cbe7a57f175bc1cb1b25456ef0bb3fc00c65d98b47f6f735163563865ff748fdab33e13e1cd870a892b51646078c907834dabaaa7056da570596"
           }
         }
       }
