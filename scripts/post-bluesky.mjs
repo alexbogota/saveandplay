@@ -173,7 +173,10 @@ async function todaysPosts() {
   }
   if (mainMastodon && art) {
     const wanted = arg('--article');
-    const draft = wanted ? art.list.find((d) => d.slug === wanted) : art.list.find((d) => !d.onSite);
+    // Same rule as Bluesky: a guide published before the approval (or whose post never went out) is offered for RECENT_GUIDE_DAYS.
+    const draftKey = (d) => { const p = parseArticlePost(d.mastodon); return p.path ? articleKey(`mastodon:${mainMastodon.id}`, p.path) : null; };
+    const missed = (d) => d.onSite && d.mastodon && (now - Date.parse(String(d.name).slice(0, 10))) / 864e5 <= RECENT_GUIDE_DAYS && !sent.some((e) => e.key === draftKey(d) && e.status === 'sent');
+    const draft = wanted ? art.list.find((d) => d.slug === wanted) : art.list.find((d) => !d.onSite) ?? art.list.find(missed);
     if (!draft) list.push({ acc: mainMastodon, kind: 'article', noPost: art.note ?? 'no guide is waiting: the daily writer has no draft that is not on the site yet', n: ++n });
     else {
       const post = parseArticlePost(draft.mastodon);
