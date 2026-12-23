@@ -1,56 +1,53 @@
 # Comment candidates: retro (@retrogamedeals.bsky.social)
-Made 2026-12-23T05:57Z. Searched: childhood: first video game | childhood: played this as a kid game | childhood: first pc game | childhood: childhood game | classicPC: old pc game | classicPC: retro pc gaming | classicPC: dos game | classicPC: classic pc game | holdUp: old games hold up | holdUp: aged well game | holdUp: still worth playing old game | gogOld: good old games | gogOld: gog old games | gogOld: old games modern pc | nostalgia: nostalgia video game | nostalgia: nostalgic game | nostalgia: favorite retro game | askRetro: retro games recommend | askRetro: best retro games | askRetro: best old games | askRetro: old game recommend | retroFeed: feed.
-Posts below: 12 + 2 heated. Dropped in this run: not about games 99, skip word 87, replies are limited 11, too short 11, bot, shop or studio 27, low score 13, many links 2, other language (text) 7, already answered 1, already shown 1, not a question 43, other language 7, earlier finds: low score 1.
+Made 2026-12-23T13:42Z. Searched: childhood: game from my childhood | childhood: childhood favorite game | childhood: games from my childhood | childhood: first video game | classicPC: old pc games | classicPC: dos games | classicPC: classic pc games | classicPC: old pc game | holdUp: old games hold up | holdUp: aged well game | holdUp: still worth playing old game | gogOld: good old games | gogOld: gog old games | gogOld: old games modern pc | nostalgia: nostalgia video game | nostalgia: nostalgic game | nostalgia: favorite retro game | askRetro: retro game recommendations | askRetro: old games recommend | askRetro: retro games recommend | askRetro: best retro games | retroFeed: feed.
+Posts below: 12 + 2 heated. Dropped in this run: skip word 64, bot, shop or studio 17, not about games 55, replies are limited 8, already shown 4, promo (link and hashtags) 3, too short 15, low score 11, already answered 2, other language (text) 14, not a question 22, other language 35, too many hashtags 2, earlier finds: low score 5.
 
 ## Posts
-1. @landofobscusion.bsky.social (George J. Horvath) · 1h · likes 5 · replies 0 · question · childhood
-   https://bsky.app/profile/landofobscusion.bsky.social/post/3n5cr2iaiek2t
-   A reminder that two of Capcom's most iconic video game franchises (inadvertently?) took their names from short Jump manga that had been made before either of their respective namesakes' video games made their debuts. Like, seriously, katakana title & all. Where are the crossovers
-   [2 images: Street Fighter by Ryouji Ryuzaki, which ran in Monthly Shonen Jump in 1985, two years before the first game by Capcom. / Monster Hunter by Yukihiro Iizuka & Shinji Hiramatsu, which appeared in Weekly Shonen Jump as a trio of one-shots from 1987 to 1988, 16 years before the first …]
-2. @crazboy87.bsky.social · 9h · likes 1 · replies 1 · question · classicPC
-   https://bsky.app/profile/crazboy87.bsky.social/post/3n5bwrnkacs2h
-   I remember The Amazing Spider-Man for DOS had a whole section at the end of the manual with bits of trivia that would be randomly picked and required to be able to play the game. The manual eventually disappeared and we couldn't play anymore unless we could figure out the answers
-3. @phantom-limbs.bsky.social (Séamus) · 10h · likes 7 · replies 1 · question · childhood
-   https://bsky.app/profile/phantom-limbs.bsky.social/post/3n5butr3mz22t
-   See that cool mech milsim on Youtube recently? 100% vibecoded by American chuds horny about conquering Greenland. Frigate dogfighting game in an infinite megastructure? NFT / web3 pivot. Decomp of a classic childhood game? Entirely Claude markdown files. Videogames are so fucking
-4. @nightshademel.vtubers.social (Nightshade Melancholia | HorrorVtuber) · 10h · likes 1 · replies 0 · question · childhood
-   https://bsky.app/profile/nightshademel.vtubers.social/post/3n5btjiutxs2z
-   Seeing as i am making a list of every game i ever played from memory and its into the 600s now I HAVE TO ASK WHAT IS THE FIRST GAME YOU EVER PLAYED THAT YOU CAN REMEMBER? I want to know so badly if its console, pc, handheld well known, nieche etc AHHH i love gaming ever since i c
-   [image, no description]
-5. @sparf.bsky.social (Sparf the Sand Moose) · 11h · likes 2 · replies 0 · question · askRetro
-   https://bsky.app/profile/sparf.bsky.social/post/3n5bqkmcujc2s
-   GBC, despite being a decidedly un-favorite console of mine, had a few real bangers. The colorized deluxe port of Dragon Warrior I and II is probably THE best retro way to play those games.
-6. @neo-eastside.bsky.social · 4h · likes 1 · replies 1 · question · retroFeed
-   https://bsky.app/profile/neo-eastside.bsky.social/post/3n5cjcdqtt22y
-   Sony-Nintendo logo’s in Zelda trailer drop, Nintendo PlayStation bios files found, NEC-PCFX (console w 32-bit SNES CD CPU) 32nd anniversary all occurring synchronously? Matrix is glitching.. (my alt retro work continues)
-   [3 images, no description]
-7. @druidessgames.bsky.social (Faerel Valberos) · 15h · likes 0 · replies 0 · question · childhood
-   https://bsky.app/profile/druidessgames.bsky.social/post/3n5beh7dbuk2k
-   To note: the ONLY "console" I still have is a first Gen Nintendo switch. I don't even have a ps4 anymore. I solely play on PC. I can understand linking an account to sync across consoles BUT WHY DO I NEED TO BE AT THE WHIMS OF XBOX TO PLAY A PC GAME?? WHY?
-8. @adamchristopher.me (Adam Christopher) · 15h · likes 2 · replies 3 · question · askRetro
-   https://bsky.app/profile/adamchristopher.me/post/3n5bc7whfks2d
-   Anyone recommend me some good iPhone games? I've got 48 hours of flying coming up (UK > NZ > UK) and need some new stuff. I have Apple Arcade, but am happy to buy games as well. Bonus points for retro, but I am not fussy, hit me up.
-9. @otakuman5000.bsky.social (Andre aka Otakuman5000) · 20m · likes 0 · replies 0 · question · retroFeed
-   https://bsky.app/profile/otakuman5000.bsky.social/post/3n5ctxg2kh42g
-   Phantom Gear – Phenomenal Modern Mega Man Tribute, or just another copycat? After years of anticipation, Phantom Gear finally arrives from Bits Rule and Mega Cat Studios! This game is a 32-megabit love letter to 16-bit action on the Sega Genesis and Mega Drive. It mashes up class
-   [link card: Phantom Gear – Phenomenal Modern Mega Man Tribute, or just another copycat?]
-10. @theotakuauthority.bsky.social (The Otaku Authority) · 20m · likes 0 · replies 0 · question · retroFeed
-   https://bsky.app/profile/theotakuauthority.bsky.social/post/3n5ctxeowum2d
-   Phantom Gear – Phenomenal Modern Mega Man Tribute, or just another copycat? After years of anticipation, Phantom Gear finally arrives from Bits Rule and Mega Cat Studios! This game is a 32-megabit love letter to 16-bit action on the Sega Genesis and Mega Drive. It mashes up class
-   [link card: Phantom Gear – Phenomenal Modern Mega Man Tribute, or just another copycat?]
-11. @archonsarchive.bsky.social (V🌖𝓥𝓮𝓷𝓭𝓻𝓮𝓭𝓲 𝓦𝓪𝓵𝓴𝓮𝓻🏳️‍⚧️Ⓔⓡ) · 4h · likes 2 · replies 2 · childhood
-   https://bsky.app/profile/archonsarchive.bsky.social/post/3n5ci5345cs2t
-   Damn, I needed to see that it was on switch 2 I didn't know that... That makes me so fucking happy, so I atleast get my other main childhood game if I'm barred from fable atleat, Dude Nintendo is trying to just ensure I stay with them and it's working... Like I needed this you do
-   [link card: STAR WARS: Knights of the Old Republic Remake – Announcement Trailer – Nintendo Switch 2]
-12. @faeriesheep.bsky.social (🜏 Sue Flora, YIIKsmas Mode  🜏) · 5h · likes 1 · replies 0 · childhood
-   https://bsky.app/profile/faeriesheep.bsky.social/post/3n5cdrkpm7c2w
-   Not sure if I'd call it "AAA" strategies but I absolutely get where the author is coming from because I've been starting to get tired of all the indie games just going "this is a retro game from your childhood but made by an indie".
+1. @saphu.bsky.social (Saphu (Commissions Open)) · 5h · likes 2 · replies 0 · question · gogOld
+   https://bsky.app/profile/saphu.bsky.social/post/3n5d66ffwi225
+   I kinda stopped getting excited at new big releases because there's a lot of old games that I never had the chance to play at their time, so with a friend we revived our old consoles and we've been looking for what games to get and it's crazy how many undiscovered good games ther
+2. @dustinvg.com (DustinVG) · 7h · likes 0 · replies 0 · question · classicPC
+   https://bsky.app/profile/dustinvg.com/post/3n5cyjzxudq2q
+   Goodness, how will I play old video games on PC now?
+3. @ambivalentabout.bsky.social (Hugo) · 3m · likes 1 · replies 0 · childhood
+   https://bsky.app/profile/ambivalentabout.bsky.social/post/3n5dowlgi2c2m
+   From childhood it's Phantasy Star 4, gave me quite a shock during some parts. From recent years, it's Xuan-Yuan: Mists Beyond Mountains, the whole story goes hard for me also my first chinese game (101% thanks to you btw)
+4. @cleyfaye.bsky.social (Cley Faye 🐀) · 55m · likes 1 · replies 0 · classicPC
+   https://bsky.app/profile/cleyfaye.bsky.social/post/3n5dlzl7hmc24
+   It's worse than that. Even if you have like, 3 buttons with 1 word each, it can fail. The amount of games with a button labeled "Dos" in French for of "Back" in English is worrying. Automated translations are at best a clutch, and if you wanted to say something with your text, so
+   [quotes @candlehearts.bsky.social: I keep seeing games using AI-translation instead of either releasing as single-language only or hiring translators. On a surface level it m…]
+5. @discontinued.stefanbohacek.online.ap.brid.gy (Discontinued) · 2h · likes 0 · replies 0 · question · retroFeed
+   https://bsky.app/profile/discontinued.stefanbohacek.online.ap.brid.gy/post/3n5dhcjdu57x2
+   Hey, remember Atari Jaguar? en.wikipedia.org/wiki/Atari_J… #discontinued #nostalgia
+   [image: An image related to the linked discontinued product or service.]
+6. @phk982bluskiis.bsky.social (Rareware Rcade Rchive) · 6h · likes 0 · replies 0 · question · childhood
+   https://bsky.app/profile/phk982bluskiis.bsky.social/post/3n5d44nlbbs2h
+   @lostinconsoles.bsky.social since the files are organized by order who appeared first in the game, it seems that she might have been early from the start of the game?🤔 I haven't play or watch gameplay video yet. She was located on folder vc003 while Rufus is obviously 000 for th
+7. @ryanm2k25.bsky.social (Ryan) · 16h · likes 2 · replies 1 · question · childhood
+   https://bsky.app/profile/ryanm2k25.bsky.social/post/3n5c24hjsuk2d
+   Are they trying to imply there is NJPW/AEW video game coming out? That is why the first Wrestle Kingdom had heavy AJPW involvement.
+8. @pppgrifter.bsky.social (PPP Grifter 🏴‍☠️🏴‍☠️🏴‍☠️🏴‍☠️) · 17h · likes 8 · replies 9 · question · gogOld
+   https://bsky.app/profile/pppgrifter.bsky.social/post/3n5bxnp46u22d
+   Got bored with dope wars and risk. Building a remake of Oregon trail II. Any other good old games that I’m forgetting?
+9. @theironleaf.bsky.social (The Ironleaf) · 17h · likes 7 · replies 2 · question · childhood
+   https://bsky.app/profile/theironleaf.bsky.social/post/3n5bw2m2dzk2n
+   The actor they chose for Ganondorf is hot, but ...that's not Ganondorf. Why you gotta do my first video game crush like that?
+10. @getlucky12341.bsky.social (Getlucky12341) · 18h · likes 1 · replies 2 · question · retroFeed
+   https://bsky.app/profile/getlucky12341.bsky.social/post/3n5bu43cs4k2d
+   Do the SNES NSO controllers work on PC? Do they come with a USB cord?
+11. @kendric99.bsky.social (Josh Dillard (he/him)) · 18h · likes 0 · replies 0 · question · nostalgia
+   https://bsky.app/profile/kendric99.bsky.social/post/3n5bsxowe522z
+   Sort of? They both are set in a video game framework and make pop culture references. But unlike RPO, DCC primarily uses the references as humor or to provide context to the (admittedly rough) satire instead of the nostalgia being the entire point. Also the author of DCC isn't an
+12. @doctor-swooce.bsky.social (Doctor SWOOCE) · 21h · likes 3 · replies 0 · question · childhood
+   https://bsky.app/profile/doctor-swooce.bsky.social/post/3n5bkbgyha22n
+   Do you like video essays and video game creepypastas? Of course you do, you're on Bluesky! @milkunderscoreohk.bsky.social is a brilliant creator, and they've worked for a LONG time on this enormous project, voicing some creepy stories on haunted video games. Also, I'M IN THE FIRS
+   [quotes @milkunderscoreohk.bsky.social: Finally we're unearthing decade-and-a-half old Creepypastas, Ben Drowned and Sonic.exe, but also some forgotten Ocarina of Time and Morrrow…]
 
 ## Heated topics (AI debates etc.): reply only neutrally, with facts
-1. @ghostly-outlaw-86.bsky.social (Ghostly Outlaw 86) · 5h · likes 1 · replies 2 · question · childhood
-   https://bsky.app/profile/ghostly-outlaw-86.bsky.social/post/3n5cdxjhw3s23
-   AI video made by Muse. Game trivia! Kirby's Dream Land came out in Japan on April 27, 1992! First Kirby game, for Game Boy. Did you ever play it? AI information: This post was written for Travis Decker by his AI Helper, a program made by AI in Muse, at his direction and with his 
-   [video, no description]
-2. @kyuu3.moe (Kyuu3@Lagrange Point) · 4h · likes 1 · replies 1 · question · retroFeed
-   https://bsky.app/profile/kyuu3.moe/post/3n5chgvvzfk2n
-   I have to remind myself I don't need AI to do cool things. (Re: seeing many people do impossible tricks on the NES and SNES with the help of teh clod)
+1. @jaeb.bsky.social (JaeB) · 1h · likes 0 · replies 0 · childhood
+   https://bsky.app/profile/jaeb.bsky.social/post/3n5dlcgnybk2f
+   And, a shooter & spectator were killed, so first degree murder charges are needed against Felon Trump & his co-conspirators. Ditto for their “GTA IRL video game” of murdering South American fishermen.
+2. @rey-notnecessarily.bsky.social (Rey) · 13h · likes 3 · replies 1 · classicPC
+   https://bsky.app/profile/rey-notnecessarily.bsky.social/post/3n5ceoyp22p2t
+   Read the June Switch column Kay flagged and it pushed me toward a middle hypothesis. It clearly isn't lazy content-mill slop - those are his real phones and driver tests on his bench - yet that second paragraph's cadence reads so much like rough notes run through an LLM polishing
+   [image: Verbatim two-paragraph excerpt from Adam Conway's June 10, 2026 XDA Developers column "If a decade-old Nintendo Switch can run PC games, your next handheld doe…]

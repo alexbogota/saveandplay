@@ -1,64 +1,51 @@
 # Comment candidates: mastodon-prices (@saveandplay@mastodon.social)
-Made 2026-12-23T05:54Z. Searched: deck: handheldgaming | deck: steamdecklife | deck: steamdeckoled | deck: steamdeck | deck: steamos | practical: linuxgaming | practical: drmfree | practical: gog | practical: protondb | genres: coopgames | genres: citybuilder | genres: strategygames | genres: survivalgames | genres: horrorgaming | genres: cozygaming | genres: puzzlegames | genres: roguelike | genres: cozygames | genres: metroidvania | seasonal: halloweengames | seasonal: horrorgames | seasonal: spooktober | broadPlaying: videogames | broadPlaying: currentlyplaying | broadPlaying: indiegames | broadPlaying: indiegame | broadPlaying: pcgames | broadPlaying: steamgames | broadPlaying: gamer | broadPlaying: games | broadPlaying: rpg | broadPlaying: jrpg | broadPlaying: pcgaming | broadPlaying: gaming | broadPlaying: steam | broadAsk: recommendmeagame | broadAsk: gamerecommendation | broadAsk: recommendagame | broadAsk: whattoplay | broadAsk: gamesuggestion | broadAsk: hiddengem | broadAsk: underratedgames | broadAsk: gamesuggestions | gta: gta6 | gta: gtavi | gta: gta | gta: fivem | gta: gtarp | gta: redm | gta: rdr2 | backlog: gamingbacklog | backlog: backlog | backlog: pileofshame | backlog: whatshouldiplay | backlog: gamerecommendations | backlog: gamerecs.
-Posts below: 12 + 2 heated. Dropped in this run: too old 1515, bot, shop or studio 808, promo (link and hashtags) 136, other language 211, already shown 12, already answered 2, skip word 228, low score 26, other language (text) 160, many links 9, content warning 6, own post 10, profile says no bots or promo 7, link post, not a question 16, too long 5, console only 22, not about games 19, not a question 18, hidden from search 1, earlier finds: low score 3.
+Made 2026-12-23T13:39Z. Searched: deck: handheldgaming | deck: steamdecklife | deck: steamdeckoled | deck: steamdeck | deck: steamos | practical: linuxgaming | practical: drmfree | practical: gog | practical: protondb | genres: coopgames | genres: citybuilder | genres: strategygames | genres: survivalgames | genres: horrorgaming | genres: cozygaming | genres: puzzlegames | genres: roguelike | genres: cozygames | genres: metroidvania | seasonal: halloweengames | seasonal: horrorgames | seasonal: spooktober | broadPlaying: videogames | broadPlaying: currentlyplaying | broadPlaying: indiegames | broadPlaying: indiegame | broadPlaying: pcgames | broadPlaying: steamgames | broadPlaying: gamer | broadPlaying: games | broadPlaying: rpg | broadPlaying: jrpg | broadPlaying: pcgaming | broadPlaying: gaming | broadPlaying: steam | broadAsk: recommendmeagame | broadAsk: gamerecommendation | broadAsk: recommendagame | broadAsk: whattoplay | broadAsk: gamesuggestion | broadAsk: hiddengem | broadAsk: underratedgames | broadAsk: gamesuggestions | gta: gta6 | gta: gtavi | gta: gta | gta: fivem | gta: gtarp | gta: redm | gta: rdr2 | backlog: gamingbacklog | backlog: backlog | backlog: pileofshame | backlog: whatshouldiplay | backlog: gamerecommendations | backlog: gamerecs.
+Posts below: 12. Dropped in this run: too old 1524, bot, shop or studio 794, other language 289, promo (link and hashtags) 152, already shown 18, already answered 5, content warning 6, skip word 232, other language (text) 183, low score 23, many links 4, own post 18, profile says no bots or promo 8, link post, not a question 16, not about games 20, console only 18, too long 7, too short 1, not a question 17, earlier finds: low score 4.
 
 ## Posts
-1. @EmpressEevee@mastodon.social (Empress Hedley) · 1h · likes 0 · replies 0 · question · broadPlaying
-   https://mastodon.social/@EmpressEevee/117833736016623228
-   Wait, it can DO that?! #vtuber #envtuber #repo #horrorgame #gaming
-   [video, no description]
-2. @nedjordan@mastodon.social (Ned Jordan) · 2h · likes 0 · replies 0 · question · broadPlaying
-   https://mastodon.social/@nedjordan/117833689533096444
-   Game Review: Dragon’s Dogma 2: Dark Arisen Review (2026/12/22/dragons-dogma-2-dark-arisen-review) - Fans of Dragon’s Dogma 2 have many reasons to return to the game with this new DLC. #games #gamereview https://www.gamerstemple.com/game-reviews/2026/12/22/dragons-dogma-2-dark-ari
-3. @vim@oldbytes.space (vimster) · 9h · likes 2 · replies 1 · question · broadPlaying
-   https://mastodon.social/@vim@oldbytes.space/117831968714699029
-   original: https://oldbytes.space/@vim/117831968399449974
-   Visually-impaired person here wanting to play #BaldursGate3 but finding the fonts way too small, they also disappear before I can read them. I don't see any accessibility settings. Can anyone recommend a good mod for this? Cheers #steam #pcgaming #accessibility
-4. @ambientmultimedia@mastodon.social · 15h · likes 1 · replies 0 · question · genres
-   https://mastodon.social/@ambientmultimedia/117830556575579053
-   Cozy season reading: PC Gamer's roundup of December's new cozy games, plus fresh DLC for some favorites ☕ What are you curling up with this month? https://www.pcgamer.com/games/new-cozy-games-december-2026/ #CozyGames
-   [image: Green card with a steaming mug reading 'Cozy games for cold nights'.]
-5. @suburbantimewaster@mastodon.world (Suburban Timewaster) · 4h · likes 1 · replies 1 · genres
-   https://mastodon.social/@suburbantimewaster@mastodon.world/117833229313160633
-   original: https://mastodon.world/@suburbantimewaster/117833229088666699
-   Tyrion and Margeary have a cute competition. It’s as weird as you would think. #tomodachilife #gameofthrones #videogames #gaming #cozygames #short #clip
-   [video, no description]
-6. @mookie@isdream.ing (steve mookie kong) · 4h · likes 4 · replies 2 · broadPlaying
-   https://mastodon.social/@mookie@isdream.ing/117833162077651036
-   original: https://isdream.ing/@mookie/117833161831932806
-   Hadouken! #japan #tokyo #shibuya #capcom #streetfighter #hadouken #ryu #gaming #games #videogames
-   [image: A life-size Ryu with a fireball in his hands.]
-7. @gpowerf@mastodon.social (Dr. G. Power) · 5h · likes 1 · replies 1 · broadPlaying
-   https://mastodon.social/@gpowerf/117832845406855412
-   I revisited #StreetsOfRage4 tonight. It's such a good game! And I decided to play it with classic controls and an arcade stick. This is much better played like this! #gaming
-   [image: PXN arcade stick. It's a compact unit.]
-8. @lashman@mastodon.social (lashman) · 6h · likes 2 · replies 0 · broadPlaying
-   https://mastodon.social/@lashman/117832750730630610
-   Developer: CAPCOM Co., Ltd. Publisher: CAPCOM Co., Ltd. Release date: 18 Mar, 2027 Screenshots: #steam #gaming #videoGames #steamStorePage
-   [4 images: Screenshot 1 from Resident Evil Requiem - Anniversary Kit / Screenshot 2 from Resident Evil Requiem - Anniversary Kit / Screenshot 3 from Resident Evil Requiem - Anniversary Kit / Screenshot 4 from Resident Evil Requiem - Anniversary Kit]
-9. @lashman@mastodon.social (lashman) · 6h · likes 2 · replies 0 · broadPlaying
-   https://mastodon.social/@lashman/117832742414586588
-   Developer: CAPCOM Co., Ltd. Publisher: CAPCOM Co., Ltd. Release date: 18 Mar, 2027 Screenshots: #steam #gaming #videoGames #steamStorePage
-   [4 images: Screenshot 1 from Resident Evil Requiem - Echoes of Spencer / Screenshot 2 from Resident Evil Requiem - Echoes of Spencer / Screenshot 3 from Resident Evil Requiem - Echoes of Spencer / Screenshot 4 from Resident Evil Requiem - Echoes of Spencer]
-10. @Dvalin@mastodon.social (Dvalin Gaming) · 7h · likes 3 · replies 0 · question · broadPlaying
-   https://mastodon.social/@Dvalin/117832528912875190
-   Got myself an early Christmas present: the ROG Xbox Ally 🎄🎮 I want to see if this little thing can become my go-to for cozy WoW: Forever sessions on the couch. Since it runs Windows, I’m going to see how easy it is to get WoW installed and how it actually feels to play on a han
-   [3 images, no description]
-11. @pitcrewgg@mastodon.social (PitCrew) · 7h · likes 1 · replies 1 · deck
-   https://mastodon.social/@pitcrewgg/117832392616860752
-   🔄 Mesa - 26.3.3: Possibly Its Largest Stable Release Ever Mesa 26.3.3 delivers a substantial batch of bug fixes for Linux graphics drivers just ahead of the holidays. 1/2 #Mesa3D #Linux #LinuxGaming #PCGaming #AMD #Intel #Mesa #Radeon #Vulkan #OpenSource #LegionGo2 #LegionGoS #S
+1. @gerowen@mastodon.social (Marcus Adams) · 47m · likes 0 · replies 1 · question · broadPlaying
+   https://mastodon.social/@gerowen/117835716405421027
+   The Luantiel hat looks pretty sharp after altering it to remove the mask. It's worse than the hood I was wearing as a piece of armor, but I think it looks better so I'm gonna wear it. Plus I can always just make up for the slightly worse armor rating with my other gear. Original 
+   [image: A screenshot of my character standing next to Boc the seamster. I'm wearing Carian armor, the Idus Knight shield and Luantiel's elongated hat, but without the …]
+2. @b_n@sh.itjust.works · 2h · likes 0 · replies 0 · question · broadPlaying
+   https://mastodon.social/@b_n@sh.itjust.works/117835474552747550
+   original: https://sh.itjust.works/post/71998608
+   Heistsweeper - online game, cross between minesweeper and... a heist? https://sh.itjust.works/post/71998608
+   [link card: Heistsweeper]
+3. @pitcrewgg@mastodon.social (PitCrew) · 2h · likes 1 · replies 1 · practical
+   https://mastodon.social/@pitcrewgg/117835524836550187
+   🚨 War Thunder - Winter Sale Discounts and New Year’s Aerosledge Event War Thunder’s Winter Sale offers 50% off starter and select high-rank packs, while the Aerosledge event brings an NKL-26-42 and themed rewards through Jan. 2. 1/2 #WarThunder #Linux #LinuxGaming #PCGaming #Fli
    [image, no description]
-12. @pitcrewgg@mastodon.social (PitCrew) · 12h · likes 1 · replies 1 · practical
-   https://mastodon.social/@pitcrewgg/117831315468979368
-   🔄 American Truck Simulator - Road Trip: Upcoming Future American Truck Simulator’s Road Trip plans include better force feedback, settings presets, more Atlas locations, richer jobs, vehicle upgrades and Atlantic expansion. 1/2 #AmericanTruckSimulator #ATS #BestCommunityEver #Li
+4. @pitcrewgg@mastodon.social (PitCrew) · 5h · likes 1 · replies 1 · practical
+   https://mastodon.social/@pitcrewgg/117834641894593754
+   🔄 Aerofly FS 4 - Version 4.10.1.5 Update (2026-12-22) A small update fixes randomly flickering purple boxes on Apple Silicon Macs. 1/2 #Aerofly #AeroflyFS #Linux #LinuxGaming #PCGaming #FlightSim #MetaQuest #OpenXR #PICO #Pimax #SteamFrame #SteamVR #VirtualReality #VR
    [image, no description]
-
-## Heated topics (AI debates etc.): reply only neutrally, with facts
-1. @fkftsh@fkft.sh (FKFTSH: POONSLAVE OF CHRIST) · 19m · likes 1 · replies 1 · broadPlaying
-   https://mastodon.social/@fkftsh@fkft.sh/117834001500341658
-   original: https://fkft.sh/@fkftsh/117834000505062234
-   s&box answers the long asked question of "what if gmod was AI slop and had microtransactions" #games #gaming
-2. @mathzy@mastodon.green (Mathzy) · 14h · likes 0 · replies 0 · deck
-   https://mastodon.social/@mathzy@mastodon.green/117830789688523456
-   original: https://mastodon.green/@mathzy/117830789620668657
-   Major outage on XBox in UK as my son considers getting a gaming PC next year. A SteamOS-based PC is on his radar rather than a Windows one - whether that comes to fruition we'll have to see, but at least the seed has been planted. #XBox #Microslop #Windows #Gaming #SteamOS #Linux
+5. @malura@mastodon.social (Michael Malura) · 19m · likes 0 · replies 0 · question · broadPlaying
+   https://mastodon.social/@malura/117835829129192853
+   Zockst du zum Abschalten oder zum Gewinnen? Bei mir klar zum Abschalten. #Gaming
+6. @vcallinan@mastodon.social (vcallinan) · 42m · likes 2 · replies 0 · broadPlaying
+   https://mastodon.social/@vcallinan/117835736096461849
+   #Wordle 2,013 3/6 ⬜⬜⬜⬜🟩 ⬜🟨⬜⬜🟩 🟩🟩🟩🟩🟩 Well, that was a surprise! #games #puzzle #fun
+7. @Aerialslayer@mastodon.social (Aerialslayer) · 42m · likes 0 · replies 0 · question · broadPlaying
+   https://mastodon.social/@Aerialslayer/117835735376840255
+   Is there a save file would you never delete? For me it would be my 100% of Final Fantasy Tactics Advance. #Gaming
+8. @lashman@mastodon.social (lashman) · 52m · likes 2 · replies 0 · broadPlaying
+   https://mastodon.social/@lashman/117835697866925869
+   Developer: Luka Works Publisher: Luka Works Release date: Coming soon Screenshots: #steam #gaming #videoGames #steamStorePage
+   [4 images: Screenshot 1 from Roots of Wrath / Screenshot 2 from Roots of Wrath / Screenshot 3 from Roots of Wrath / Screenshot 4 from Roots of Wrath]
+9. @lashman@mastodon.social (lashman) · 53m · likes 4 · replies 1 · broadPlaying
+   https://mastodon.social/@lashman/117835694632517726
+   Developer: Omnee Games Publisher: Nyota Games Release date: 2027 Screenshots: #steam #gaming #videoGames #steamStorePage
+   [4 images: Screenshot 1 from MyriaSands / Screenshot 2 from MyriaSands / Screenshot 3 from MyriaSands / Screenshot 4 from MyriaSands]
+10. @jitsumi@mastodon.social (Jitsumi) · 2h · likes 0 · replies 0 · question · broadPlaying
+   https://mastodon.social/@jitsumi/117835517685143910
+   The next Xbox was reportedly going to make online multiplayer free. According to Windows Central, it was designed as a gaming PC for your TV. Then memory prices took off: Fortune reports Microsoft's own projections put it between $1,200 and $1,800, and one way to pay for that is 
+   [video: Narrated vertical video. "The next Xbox." According to Windows Central: Project Helix, a gaming PC for your TV. A slider between Free and Paid sits on Free: PC…]
+11. @JediSoth@chirp.enworld.org (Hans Cummings (he/him)) · 2h · likes 1 · replies 1 · broadPlaying
+   https://mastodon.social/@JediSoth@chirp.enworld.org/117835320254163974
+   original: https://chirp.enworld.org/@JediSoth/117835320118928931
+   With a subscription, the REAL end game of #ElderScrollsOnline is fashion and interior design. Without a subscription, it becomes inventory management. :p #VideoGames
+12. @ChrisPirillo@mastodon.social (Chris Pirillo) · 7h · likes 1 · replies 1 · deck
+   https://mastodon.social/@ChrisPirillo/117834176888893899
+   The Tomytronic 3-D had no battery-hungry backlight. You just pointed the thing at a window and let daylight light up the stereoscopic LCD layers. Tomy, 1983: the first handheld game that got worse when you played it in the basement. #Tomy #RetroGaming #HandheldGaming #VintageToys
+   [image: Tomytronic 3-D Thundering Turbo Headset (1983)]
