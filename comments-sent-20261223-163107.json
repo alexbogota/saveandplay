@@ -1,0 +1,55 @@
+{
+  "madeAt": "2026-12-23T16:31:07.684Z",
+  "run": "51382435490",
+  "private": false,
+  "entries": [
+    {
+      "block": "mastodon-boosts",
+      "handle": "saveandplay@mastodon.social",
+      "kind": "boost",
+      "n": 1,
+      "uri": "https://mastodon.social/@studiochahut@mastodon.gamedev.place/117831874359163480",
+      "url": "https://mastodon.social/@studiochahut@mastodon.gamedev.place/117831874359163480",
+      "author": "studiochahut@mastodon.gamedev.place",
+      "approvedFile": "comments-approved-mastodon-boosts-20261223-110542-20261223-163040.json",
+      "approvedAt": "2026-12-23T16:30:40.083Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-23T16:31:19.005Z",
+      "boostId": "117836577392605941",
+      "replyUrl": "https://mastodon.social/@studiochahut@mastodon.gamedev.place/117831874359163480"
+    },
+    {
+      "block": "mastodon-boosts",
+      "handle": "saveandplay@mastodon.social",
+      "kind": "boost",
+      "n": 2,
+      "uri": "https://mastodon.social/@cosmicvoid@mastodon.gamedev.place/117830899058119650",
+      "url": "https://mastodon.social/@cosmicvoid@mastodon.gamedev.place/117830899058119650",
+      "author": "cosmicvoid@mastodon.gamedev.place",
+      "approvedFile": "comments-approved-mastodon-boosts-20261223-110542-20261223-163040.json",
+      "approvedAt": "2026-12-23T16:30:40.083Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-23T16:32:24.463Z",
+      "boostId": "117836581684271783",
+      "replyUrl": "https://mastodon.social/@cosmicvoid@mastodon.gamedev.place/117830899058119650"
+    },
+    {
+      "block": "mastodon-boosts",
+      "handle": "saveandplay@mastodon.social",
+      "kind": "boost",
+      "n": 3,
+      "uri": "https://mastodon.social/@chappington@peoplemaking.games/117830665009675022",
+      "url": "https://mastodon.social/@chappington@peoplemaking.games/117830665009675022",
+      "author": "chappington@peoplemaking.games",
+      "approvedFile": "comments-approved-mastodon-boosts-20261223-110542-20261223-163040.json",
+      "approvedAt": "2026-12-23T16:30:40.083Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-23T16:34:32.657Z",
+      "boostId": "117836590121808549",
+      "replyUrl": "https://mastodon.social/@chappington@peoplemaking.games/117830665009675022"
+    }
+  ]
+}
