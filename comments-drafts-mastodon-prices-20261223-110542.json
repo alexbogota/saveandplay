@@ -1,0 +1,39 @@
+{
+  "account": "mastodon-prices",
+  "handle": "saveandplay@mastodon.social",
+  "platform": "mastodon",
+  "stamp": "20261223-110542",
+  "madeAt": "2026-12-23T11:06:29.176Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "https://mastodon.social/@vim@oldbytes.space/117831968714699029",
+      "url": "https://mastodon.social/@vim@oldbytes.space/117831968714699029",
+      "author": "vim@oldbytes.space",
+      "context": "Visually-impaired person here wanting to play #BaldursGate3 but finding the fonts way too small, they also disappear before I can read them. I don't see any accessibility settings. Can anyone recommend a good mod for this? Cheers #steam #pcgaming #accessibility",
+      "text": "Until you find a good mod, Windows Magnifier (Windows key and +) may help. It tends to work best with the game set to borderless window.",
+      "group": "broadPlaying",
+      "heated": false
+    },
+    {
+      "n": 2,
+      "uri": "https://mastodon.social/@mookie@isdream.ing/117833162077651036",
+      "url": "https://mastodon.social/@mookie@isdream.ing/117833162077651036",
+      "author": "mookie@isdream.ing",
+      "context": "Hadouken! #japan #tokyo #shibuya #capcom #streetfighter #hadouken #ryu #gaming #games #videogames\nimage: A life-size Ryu with a fireball in his hands.",
+      "text": "A life-size Ryu mid-Hadouken is a great thing to come across. Hard to walk past without taking a picture.",
+      "group": "broadPlaying",
+      "heated": false
+    },
+    {
+      "n": 3,
+      "uri": "https://mastodon.social/@gpowerf/117832845406855412",
+      "url": "https://mastodon.social/@gpowerf/117832845406855412",
+      "author": "gpowerf@mastodon.social",
+      "context": "I revisited #StreetsOfRage4 tonight. It's such a good game! And I decided to play it with classic controls and an arcade stick. This is much better played like this! #gaming\nimage: PXN arcade stick. It's a compact unit.",
+      "text": "Streets of Rage 4 and an arcade stick is a great pairing. It must bring back a bit of that cabinet feel.",
+      "group": "broadPlaying",
+      "heated": false
+    }
+  ]
+}
