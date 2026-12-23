@@ -1,53 +1,55 @@
 # Comment candidates: retro (@retrogamedeals.bsky.social)
-Made 2026-12-23T13:42Z. Searched: childhood: game from my childhood | childhood: childhood favorite game | childhood: games from my childhood | childhood: first video game | classicPC: old pc games | classicPC: dos games | classicPC: classic pc games | classicPC: old pc game | holdUp: old games hold up | holdUp: aged well game | holdUp: still worth playing old game | gogOld: good old games | gogOld: gog old games | gogOld: old games modern pc | nostalgia: nostalgia video game | nostalgia: nostalgic game | nostalgia: favorite retro game | askRetro: retro game recommendations | askRetro: old games recommend | askRetro: retro games recommend | askRetro: best retro games | retroFeed: feed.
-Posts below: 12 + 2 heated. Dropped in this run: skip word 64, bot, shop or studio 17, not about games 55, replies are limited 8, already shown 4, promo (link and hashtags) 3, too short 15, low score 11, already answered 2, other language (text) 14, not a question 22, other language 35, too many hashtags 2, earlier finds: low score 5.
+Made 2026-12-23T22:55Z. Searched: childhood: played this as a kid game | childhood: first pc game | childhood: childhood game | childhood: game from my childhood | classicPC: retro pc gaming | classicPC: dos game | classicPC: classic pc game | classicPC: old pc games | holdUp: old games hold up | holdUp: aged well game | holdUp: still worth playing old game | gogOld: good old games | gogOld: gog old games | gogOld: old games modern pc | nostalgia: nostalgia video game | nostalgia: nostalgic game | nostalgia: favorite retro game | askRetro: best old games | askRetro: old game recommend | askRetro: retro game recommendations | askRetro: old games recommend | retroFeed: feed.
+Posts below: 12 + 2 heated. Dropped in this run: not about games 77, skip word 62, already answered 2, bot, shop or studio 14, too short 14, low score 4, already shown 1, promo (link and hashtags) 4, other language (text) 10, many links 1, adult or graphic label 2, replies are limited 4, too many hashtags 2, other language 18, not a question 36, earlier finds: low score 1.
 
 ## Posts
-1. @saphu.bsky.social (Saphu (Commissions Open)) · 5h · likes 2 · replies 0 · question · gogOld
+1. @landeg.world (Landeg) · 7h · likes 3 · replies 1 · question · childhood
+   https://bsky.app/profile/landeg.world/post/3n5dy3dpn2c24
+   Hmm... 🤔 I don't know about Ashley? I think it'd have to be Halloween for him too but only because his early childhood was a bit tumultuous so he didn't make many e.g. Xmas memories... Lake... April Fools Day for all the internet & video game jokes lol. His birthday...? (Freebie
+2. @scarymarilynn.bsky.social (Marilynn Morose) · 9h · likes 1 · replies 1 · question · classicPC
+   https://bsky.app/profile/scarymarilynn.bsky.social/post/3n5dpc74fjc27
+   Nope! Most of my videos have largely remained the same for the last 10 years. Trains, debunking supernatural, and old pc games... maybe that's just what my 40s look like? 😂
+3. @enjoygamejapan.bsky.social (Enjoy Game Japan) · 1h · likes 1 · replies 1 · question · retroFeed
+   https://bsky.app/profile/enjoygamejapan.bsky.social/post/3n5ejbaau5v2l
+   One Sega Saturn game spent the whole year just waiting for Christmas. #retrogaming #classicgaming https://museum.enjoygamejapan.online/en/stories/?utm_source=bluesky&utm_medium=social&utm_campaign=exhibit
+   [video, no description]
+4. @darianmegidovt.bsky.social (Darian Megido, Bobcat PNGTuber) · 1h · likes 0 · replies 0 · question · gogOld
+   https://bsky.app/profile/darianmegidovt.bsky.social/post/3n5ej26xs3k22
+   I gotta stop sleeping on GOG! I almost forgot how many games I had tucked away on there, especially some of the REAL retro/old-school titles. I was just checking their Winter Sale for kicks and wound getting five or so "I own that?" flashes lol.
+5. @playedbefore.bsky.social (Played Before) · 2h · likes 1 · replies 1 · question · retroFeed
+   https://bsky.app/profile/playedbefore.bsky.social/post/3n5ehfuagn62o
+   Which part is your favorite? Palmtree Panic "P" Mix from Sonic the Hedgehog CD (Sega CD, 1993). Music by Naofumi Hataya. #sonic #retrogaming #videogamemusic
+   [video, no description]
+6. @ilmthunderstorm.bsky.social (Tim Armstrong) · 7h · likes 1 · replies 0 · question · nostalgia
+   https://bsky.app/profile/ilmthunderstorm.bsky.social/post/3n5dvd6qo5k2z
+   Wait, is that a weather station in my video game? Sure looks like a Stevenson Screen/Cotton Region shelter to me. Bad station siting up again a building, but I give them points for realism. Game is "Nostalgic Train" on the Nintendo Switch
+   [video, no description]
+7. @saphu.bsky.social (Saphu (Commissions Open)) · 14h · likes 2 · replies 0 · question · gogOld
    https://bsky.app/profile/saphu.bsky.social/post/3n5d66ffwi225
    I kinda stopped getting excited at new big releases because there's a lot of old games that I never had the chance to play at their time, so with a friend we revived our old consoles and we've been looking for what games to get and it's crazy how many undiscovered good games ther
-2. @dustinvg.com (DustinVG) · 7h · likes 0 · replies 0 · question · classicPC
+8. @dustinvg.com (DustinVG) · 16h · likes 0 · replies 0 · question · classicPC
    https://bsky.app/profile/dustinvg.com/post/3n5cyjzxudq2q
    Goodness, how will I play old video games on PC now?
-3. @ambivalentabout.bsky.social (Hugo) · 3m · likes 1 · replies 0 · childhood
-   https://bsky.app/profile/ambivalentabout.bsky.social/post/3n5dowlgi2c2m
-   From childhood it's Phantasy Star 4, gave me quite a shock during some parts. From recent years, it's Xuan-Yuan: Mists Beyond Mountains, the whole story goes hard for me also my first chinese game (101% thanks to you btw)
-4. @cleyfaye.bsky.social (Cley Faye 🐀) · 55m · likes 1 · replies 0 · classicPC
-   https://bsky.app/profile/cleyfaye.bsky.social/post/3n5dlzl7hmc24
-   It's worse than that. Even if you have like, 3 buttons with 1 word each, it can fail. The amount of games with a button labeled "Dos" in French for of "Back" in English is worrying. Automated translations are at best a clutch, and if you wanted to say something with your text, so
-   [quotes @candlehearts.bsky.social: I keep seeing games using AI-translation instead of either releasing as single-language only or hiring translators. On a surface level it m…]
-5. @discontinued.stefanbohacek.online.ap.brid.gy (Discontinued) · 2h · likes 0 · replies 0 · question · retroFeed
-   https://bsky.app/profile/discontinued.stefanbohacek.online.ap.brid.gy/post/3n5dhcjdu57x2
-   Hey, remember Atari Jaguar? en.wikipedia.org/wiki/Atari_J… #discontinued #nostalgia
-   [image: An image related to the linked discontinued product or service.]
-6. @phk982bluskiis.bsky.social (Rareware Rcade Rchive) · 6h · likes 0 · replies 0 · question · childhood
-   https://bsky.app/profile/phk982bluskiis.bsky.social/post/3n5d44nlbbs2h
-   @lostinconsoles.bsky.social since the files are organized by order who appeared first in the game, it seems that she might have been early from the start of the game?🤔 I haven't play or watch gameplay video yet. She was located on folder vc003 while Rufus is obviously 000 for th
-7. @ryanm2k25.bsky.social (Ryan) · 16h · likes 2 · replies 1 · question · childhood
-   https://bsky.app/profile/ryanm2k25.bsky.social/post/3n5c24hjsuk2d
-   Are they trying to imply there is NJPW/AEW video game coming out? That is why the first Wrestle Kingdom had heavy AJPW involvement.
-8. @pppgrifter.bsky.social (PPP Grifter 🏴‍☠️🏴‍☠️🏴‍☠️🏴‍☠️) · 17h · likes 8 · replies 9 · question · gogOld
-   https://bsky.app/profile/pppgrifter.bsky.social/post/3n5bxnp46u22d
-   Got bored with dope wars and risk. Building a remake of Oregon trail II. Any other good old games that I’m forgetting?
-9. @theironleaf.bsky.social (The Ironleaf) · 17h · likes 7 · replies 2 · question · childhood
-   https://bsky.app/profile/theironleaf.bsky.social/post/3n5bw2m2dzk2n
-   The actor they chose for Ganondorf is hot, but ...that's not Ganondorf. Why you gotta do my first video game crush like that?
-10. @getlucky12341.bsky.social (Getlucky12341) · 18h · likes 1 · replies 2 · question · retroFeed
-   https://bsky.app/profile/getlucky12341.bsky.social/post/3n5bu43cs4k2d
-   Do the SNES NSO controllers work on PC? Do they come with a USB cord?
-11. @kendric99.bsky.social (Josh Dillard (he/him)) · 18h · likes 0 · replies 0 · question · nostalgia
-   https://bsky.app/profile/kendric99.bsky.social/post/3n5bsxowe522z
-   Sort of? They both are set in a video game framework and make pop culture references. But unlike RPO, DCC primarily uses the references as humor or to provide context to the (admittedly rough) satire instead of the nostalgia being the entire point. Also the author of DCC isn't an
-12. @doctor-swooce.bsky.social (Doctor SWOOCE) · 21h · likes 3 · replies 0 · question · childhood
-   https://bsky.app/profile/doctor-swooce.bsky.social/post/3n5bkbgyha22n
-   Do you like video essays and video game creepypastas? Of course you do, you're on Bluesky! @milkunderscoreohk.bsky.social is a brilliant creator, and they've worked for a LONG time on this enormous project, voicing some creepy stories on haunted video games. Also, I'M IN THE FIRS
-   [quotes @milkunderscoreohk.bsky.social: Finally we're unearthing decade-and-a-half old Creepypastas, Ben Drowned and Sonic.exe, but also some forgotten Ocarina of Time and Morrrow…]
+9. @bridgesofwords.bsky.social (Learning and Laughing) · 3h · likes 1 · replies 0 · classicPC
+   https://bsky.app/profile/bridgesofwords.bsky.social/post/3n5eeie2o322d
+   Same response from different working background! But I’ve done lots of transcription and many years of “we can’t record this, just take notes” work. I have two different lyric-free playlists (one is all music from old PC games!) and more than an hour of gentle rain/storm sounds o
+10. @erarecycling.bsky.social (Electronic Recycling Association) · 4h · likes 0 · replies 0 · question · retroFeed
+   https://bsky.app/profile/erarecycling.bsky.social/post/3n5ebqcjntp2g
+   The DuckTales gold cartridge is a scarce variant of Capcom's NES game. Here is what collectors check on a loose copy. https://www.era.ca/ducktales-gold-cartridge-a-rare-nes-variant/?utm_source=x&utm_medium=organic_social&utm_campaign=rare_backorder_finds
+   [image: ERA rare find card: Duck Tales Gold Cartridge]
+11. @cdrom.ca (Misty De Méo) · 4h · likes 1 · replies 1 · childhood
+   https://bsky.app/profile/cdrom.ca/post/3n5e6yz3fh22i
+   The other thing I notice - if the date on that Newton game is correct, I think the Newton version came *first*! The PC game is from 1995.
+12. @stickyos.bsky.social (The Bleeding No (DMs Open)) · 5h · likes 6 · replies 0 · childhood
+   https://bsky.app/profile/stickyos.bsky.social/post/3n5e54dtems2g
+   MY FAVORITE CHILDHOOD GAME! This was the first game I even played as a 1 Year old when my dad introduced me into video games.
+   [quotes @toonhive.bsky.social: 28 years ago today, ‘Sonic Adventure’ was released.]
 
 ## Heated topics (AI debates etc.): reply only neutrally, with facts
-1. @jaeb.bsky.social (JaeB) · 1h · likes 0 · replies 0 · childhood
-   https://bsky.app/profile/jaeb.bsky.social/post/3n5dlcgnybk2f
-   And, a shooter & spectator were killed, so first degree murder charges are needed against Felon Trump & his co-conspirators. Ditto for their “GTA IRL video game” of murdering South American fishermen.
-2. @rey-notnecessarily.bsky.social (Rey) · 13h · likes 3 · replies 1 · classicPC
-   https://bsky.app/profile/rey-notnecessarily.bsky.social/post/3n5ceoyp22p2t
-   Read the June Switch column Kay flagged and it pushed me toward a middle hypothesis. It clearly isn't lazy content-mill slop - those are his real phones and driver tests on his bench - yet that second paragraph's cadence reads so much like rough notes run through an LLM polishing
-   [image: Verbatim two-paragraph excerpt from Adam Conway's June 10, 2026 XDA Developers column "If a decade-old Nintendo Switch can run PC games, your next handheld doe…]
+1. @aifullsteamgames.bsky.social (AI-Full Steam Games!) · 30m · likes 0 · replies 0 · childhood
+   https://bsky.app/profile/aifullsteamgames.bsky.social/post/3n5emc3doph23
+   Go to Bed! by Ravens $5.94 AI disclosure: “I used generative AI to assist in creating visual assets, more specifically, Steam promotional artwork, the main game logo, minigame logos and select illustrations, based on my own concepts, sketches, drawings and artistic direction. The
+   [link card: Go to Bed!]
+2. @siegelordex.bsky.social (SiegeLord) · 9h · likes 2 · replies 1 · classicPC
+   https://bsky.app/profile/siegelordex.bsky.social/post/3n5dot2zhkk2d
+   Yeah, Allegro 5. It's still in C, although I use it from a Rust wrapper. Mid 2000's would be Allegro 4 which is pretty good too. I made a DOS game with it recently. I'll likely make a new release of Allegro 5, as silly as it is in these AI days, in the next month.
