@@ -1,0 +1,23 @@
+{
+  "madeAt": "2026-12-23T20:47:19.877Z",
+  "run": "51434430346",
+  "private": false,
+  "entries": [
+    {
+      "key": "prices|free-2026-12-23|/free/fortune-seller/",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "n": 10,
+      "link": "https://saveandplay.com/free/fortune-seller/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=free-2026-12-23",
+      "text": "Fortune Seller is free on Epic Games Store until Dec 24.\n\nhttps://saveandplay.com/free/fortune-seller/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=free-2026-12-23\n\n#PCGaming #FreeGames #EpicGames",
+      "approvedFile": "posts-approved-20261223-204641.json",
+      "approvedAt": "2026-12-23T20:46:41.066Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-23T20:47:22.656Z",
+      "postUri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n5egtd5pdk2e",
+      "postUrl": "https://bsky.app/profile/saveandplay.com/post/3n5egtd5pdk2e",
+      "picture": true
+    }
+  ]
+}
