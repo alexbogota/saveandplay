@@ -1,19 +1,19 @@
 {
   "_doc": "Written by scripts/free-games.mjs (workflow «Update deals»), never by hand. Giveaways of the official stores only, from GamerPower (attribution with a link on every page that shows them). docs/free-games.md",
-  "checkedAt": "2026-12-22T17:21:53.563Z",
+  "checkedAt": "2026-12-23T16:51:35.600Z",
   "source": "https://www.gamerpower.com",
   "games": [
     {
-      "id": 3906,
-      "slug": "dungeon-clawler",
-      "title": "Dungeon Clawler",
+      "id": 3907,
+      "slug": "fortune-seller",
+      "title": "Fortune Seller",
       "store": "Epic Games Store",
-      "storeUrl": "https://store.epicgames.com/p/dungeon-clawler-e9f16f",
-      "image": "https://www.gamerpower.com/offers/1b/6b2a9f4876bde.jpg",
-      "endsOn": "2026-12-23",
-      "publishedAt": "2026-12-22T11:05:02.000Z",
-      "gamerpowerUrl": "https://www.gamerpower.com/dungeon-clawler-epic-games-giveaway",
-      "firstSeenAt": "2026-12-22T17:21:53.563Z"
+      "storeUrl": "https://store.epicgames.com/p/fortune-seller-218103",
+      "image": "https://www.gamerpower.com/offers/1b/6b2bf0e2338ad.jpg",
+      "endsOn": "2026-12-24",
+      "publishedAt": "2026-12-23T11:04:56.000Z",
+      "gamerpowerUrl": "https://www.gamerpower.com/fortune-seller-epic-games-giveaway",
+      "firstSeenAt": "2026-12-23T16:51:35.600Z"
     },
     {
       "id": 3887,
@@ -62,6 +62,19 @@
       "publishedAt": "2026-12-09T20:50:37.000Z",
       "gamerpowerUrl": "https://www.gamerpower.com/wondering-heart-epic-games-giveaway",
       "firstSeenAt": "2026-12-16T19:48:52.933Z"
+    },
+    {
+      "id": 3906,
+      "slug": "dungeon-clawler",
+      "title": "Dungeon Clawler",
+      "store": "Epic Games Store",
+      "storeUrl": "https://store.epicgames.com/p/dungeon-clawler-e9f16f",
+      "image": "https://www.gamerpower.com/offers/1b/6b2a9f4876bde.jpg",
+      "endsOn": "2026-12-23",
+      "publishedAt": "2026-12-22T11:05:02.000Z",
+      "gamerpowerUrl": "https://www.gamerpower.com/dungeon-clawler-epic-games-giveaway",
+      "firstSeenAt": "2026-12-22T17:21:53.563Z",
+      "endedAt": "2026-12-23T16:51:35.600Z"
     },
     {
       "id": 3902,
