@@ -1466,5 +1466,26 @@
   "tags": [],
   "mature": true,
   "at": "2026-12-22"
+ },
+ "indiegala-resident-evil-4-gold-edition": {
+  "source": "steam",
+  "year": 2023,
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "tags": [],
+  "mature": true,
+  "at": "2026-12-24"
+ },
+ "indiegala-resident-evil-3": {
+  "source": "steam",
+  "year": 2020,
+  "genres": [
+   "Action"
+  ],
+  "tags": [],
+  "mature": true,
+  "at": "2026-12-24"
  }
 }
