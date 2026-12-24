@@ -1,0 +1,71 @@
+{
+  "madeAt": "2026-12-24T13:03:06.781Z",
+  "run": "51590587885",
+  "private": false,
+  "entries": [
+    {
+      "key": "prices|2026-12-23|/deals/gog/hitman-2-silent-assassin/",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "n": 1,
+      "link": "https://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-23",
+      "text": "Hitman 2: Silent Assassin: -90% at GOG\n$0.89 (was $8.99)\nPrice checked Dec 23. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-23\n\n#PCGaming #GameDeals #DRMFree #Games #PCGames\nAd",
+      "approvedFile": "posts-approved-20261224-051621.json",
+      "approvedAt": "2026-12-24T05:16:21.442Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-24T13:03:08.620Z",
+      "postUri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n5g5e5glgq22",
+      "postUrl": "https://bsky.app/profile/saveandplay.com/post/3n5g5e5glgq22",
+      "picture": true
+    },
+    {
+      "key": "cozy|2026-12-23|/deals/gog/simcity-4-deluxe-edition/",
+      "account": "cozy",
+      "handle": "cozygame.bsky.social",
+      "n": 4,
+      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-23",
+      "text": "SimCity 4 Deluxe Edition: -75% at GOG\n$4.99 (was $19.99)\nPrice checked Dec 23. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-23\n\n#GameDeals #PCGaming #CityBuilder #GOG\nAd",
+      "approvedFile": "posts-approved-20261224-051621.json",
+      "approvedAt": "2026-12-24T05:16:21.442Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-24T13:03:09.896Z",
+      "postUri": "at://did:plc:hetuk3i3qgtst7ck7zzjszq5/app.bsky.feed.post/3n5g5e6mu7t2s",
+      "postUrl": "https://bsky.app/profile/cozygame.bsky.social/post/3n5g5e6mu7t2s",
+      "picture": true
+    },
+    {
+      "key": "retro|2026-12-23|/deals/gog/hitman-blood-money/",
+      "account": "retro",
+      "handle": "retrogamedeals.bsky.social",
+      "n": 5,
+      "link": "https://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-23",
+      "text": "Hitman: Blood Money: -90% at GOG\n$0.99 (was $9.99)\nPrice checked Dec 23. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-23\n\n#RetroGaming #GameDeals #Hitman\nAd",
+      "approvedFile": "posts-approved-20261224-051621.json",
+      "approvedAt": "2026-12-24T05:16:21.442Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-24T13:03:11.093Z",
+      "postUri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n5g5e7rigu22",
+      "postUrl": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n5g5e7rigu22",
+      "picture": true
+    },
+    {
+      "key": "mastodon:prices|free-2026-12-23|/free/bunnyhop/",
+      "account": "prices",
+      "platform": "mastodon",
+      "handle": "saveandplay@mastodon.social",
+      "n": 15,
+      "link": "https://saveandplay.com/free/bunnyhop/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=free-2026-12-23",
+      "text": "Free on Epic Games Store until Dec 31: Bunnyhop.\n\nhttps://saveandplay.com/free/bunnyhop/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=free-2026-12-23\n\n#PCGaming #FreeGames #EpicGames",
+      "approvedFile": "posts-approved-20261224-051621.json",
+      "approvedAt": "2026-12-24T05:16:21.442Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-24T13:03:14.891Z",
+      "postUri": "117841421580871218",
+      "postUrl": "https://mastodon.social/@saveandplay/117841421580871218"
+    }
+  ]
+}
