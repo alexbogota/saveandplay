@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<rect width="1200" height="630" fill="#0D1117"/>
+<rect x="56" y="22" width="1088" height="586" rx="28" fill="#161B22" stroke="#262D38"/>
+<text x="104" y="106" font-size="50" font-weight="800" fill="#FFFFFF">Bought DLC on PC Game Pass?</text>
+<text x="104" y="160" font-size="30" fill="#9AA5B4">What it takes to keep using it</text>
+<rect x="104" y="204" width="420" height="120" rx="18" fill="none" stroke="#3DDC97" stroke-width="4"/>
+<text x="134" y="276" font-size="34" font-weight="700" fill="#E8ECF1">Subscription ends</text>
+<text x="548" y="278" font-size="44" fill="#9AA5B4">&#8594;</text>
+<rect x="616" y="204" width="480" height="120" rx="18" fill="#FFB454"/>
+<text x="646" y="276" font-size="34" font-weight="700" fill="#1B1203">Reactivate it</text>
+<rect x="104" y="356" width="420" height="120" rx="18" fill="none" stroke="#3DDC97" stroke-width="4"/>
+<text x="134" y="428" font-size="34" font-weight="700" fill="#E8ECF1">Game leaves library</text>
+<text x="548" y="430" font-size="44" fill="#9AA5B4">&#8594;</text>
+<rect x="616" y="356" width="480" height="120" rx="18" fill="#FFB454"/>
+<text x="646" y="428" font-size="34" font-weight="700" fill="#1B1203">Buy the game</text>
+<text x="104" y="538" font-size="30" fill="#E8ECF1">Member discount: up to 20% on select games</text>
+<text x="104" y="580" font-size="26" fill="#9AA5B4">From Microsoft's pages, read December 24, 2026</text>
+</svg>
