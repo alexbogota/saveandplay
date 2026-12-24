@@ -1,0 +1,45 @@
+{
+  "account": "cozy",
+  "handle": "cozygame.bsky.social",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-cozy-20261224-044923.json",
+  "approvedAt": "2026-12-24T05:16:25.136Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:3cspasdcnmrx2mbwojcsb4t7/app.bsky.feed.post/3n5ej4wxvd22a",
+      "url": "https://bsky.app/profile/chloroformtea.bsky.social/post/3n5ej4wxvd22a",
+      "author": "chloroformtea.bsky.social",
+      "context": "Looking at my steam roundup for the year and slightly surprised by some of my spidergram. \"Choices matter\" is 0% a surprise, sure, but souls-like? I genuinely don't know what I have in my library that counts. And I would claim I don't like roguelikes but... I guess people do keep making exceptions?\nimage: Spidergram titled \"You are what you play: this spider graph shows the kind of games you spent the most time in 2026\" The poles are: - LGBTQ+ - Villain Protagon…",
+      "text": "That's probably the store tags at work. Players add many of them themselves, so one odd tag on a game you spent ages in can bend the whole graph. The store page of your most played game may reveal the culprit.",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:4fq6aczw5ltxnhbi7clkfxnn/app.bsky.feed.post/3n5ebi6rbn22l",
+      "url": "https://bsky.app/profile/dramaletsnot.bsky.social/post/3n5ebi6rbn22l",
+      "author": "dramaletsnot.bsky.social",
+      "context": "My Christmas present to myself was Coral Island for the Switch. Is it yet another farming/life sim? Yes. But it’s very very pretty.",
+      "text": "Yet another farming sim is a perfectly good present. The diving is what sets this one apart: cleaning up the reef makes the whole island feel cared for.",
+      "edited": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:a5ag75fjejzaffvobpgjkbf2/app.bsky.feed.post/3n5eibrpffc2c",
+      "url": "https://bsky.app/profile/ishtarinbrief.bsky.social/post/3n5eibrpffc2c",
+      "author": "ishtarinbrief.bsky.social",
+      "context": "As someone who doesn't game beyond Stardew Valley/Indie games like Life is Strange, learning modern game mechanics through GTA 6 is certainly a trip",
+      "text": "From watering parsnips to driving around Vice City is quite the jump. It's fine to spend the first evenings just wandering and getting used to the buttons, the story will wait.",
+      "edited": false
+    },
+    {
+      "n": 4,
+      "uri": "at://did:plc:hny22fhmsca7k67gb4ask6ab/app.bsky.feed.post/3n5e6v7lu3c2r",
+      "url": "https://bsky.app/profile/awesomaze.bsky.social/post/3n5e6v7lu3c2r",
+      "author": "awesomaze.bsky.social",
+      "context": "I've been feeling an ick hearing \"cozy\" tossed around as a descriptor. Is it a rustic life sim or am I being suspended in piles of fluffy pillows? bsky.app/profile/awes...\nquotes @awesomaze.bsky.social: Tired of cozy marketing for games. Make me feel less comfortable",
+      "text": "The pillow pile sounds more honest. Cozy works better as a mood than a genre: no rush, no punishment for slowing down. By that test, a few farming sims with a ticking clock don't quite make it.",
+      "edited": false
+    }
+  ]
+}

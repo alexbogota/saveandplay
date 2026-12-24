@@ -1,0 +1,26 @@
+{
+  "account": "mastodon-boosts",
+  "handle": "saveandplay@mastodon.social",
+  "platform": "mastodon",
+  "kind": "boost",
+  "drafts": "comments-drafts-mastodon-boosts-20261224-044923.json",
+  "approvedAt": "2026-12-24T05:16:25.442Z",
+  "items": [
+    {
+      "n": 1,
+      "kind": "boost",
+      "uri": "https://mastodon.social/@Ranarh@mastodon.gamedev.place/117836632558632756",
+      "url": "https://mastodon.social/@Ranarh@mastodon.gamedev.place/117836632558632756",
+      "author": "Ranarh@mastodon.gamedev.place",
+      "context": "Gentle reminder that winter sale has my summer game A Thousand bees (and its DLCs) on discount: https://store.steampowered.com/curator/46076741-Make-it-a-Triple/ #wishlistwednesday #miat #hiddenobjects\n2 images: The steam '26 winter sale ad for the game A Thousand Bees / The steam '26 winter sale ad for the game The Moon my Destination"
+    },
+    {
+      "n": 2,
+      "kind": "boost",
+      "uri": "https://mastodon.social/@thegloaminghand/117837095608029869",
+      "url": "https://mastodon.social/@thegloaminghand/117837095608029869",
+      "author": "thegloaminghand@mastodon.social",
+      "context": "A small evening thank-you to the old masters in our deck. Every card in The Gloaming Hand wears a public-domain painting, credited on the card: Bruegel's hunters in the snow, Blake's Ancient of Days, Rembrandt's man in armour, Dürer's knight riding past Death and the Devil, van Gogh's giant peacock moth. Standing on the shoulders of giants. Which painter did you spot first in your duels? Out now, free on Steam. https://store.steampowered.com/app/5485540/?utm_source=mastodon&utm_medium=social #ArtHistory #IndieDev #CardGame\nlink card: The Gloaming Hand on Steam"
+    }
+  ]
+}
