@@ -1,0 +1,29 @@
+{
+  "account": "mastodon-prices",
+  "handle": "saveandplay@mastodon.social",
+  "platform": "mastodon",
+  "stamp": "20261224-044923",
+  "madeAt": "2026-12-24T04:51:58.432Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "https://mastodon.social/@ItalianSkeletonGaming/117837925604770053",
+      "url": "https://mastodon.social/@ItalianSkeletonGaming/117837925604770053",
+      "author": "ItalianSkeletonGaming@mastodon.social",
+      "context": "Here's my personal Christmas gift: Not too much comedy this time around, but a lot of them are rich in story #gog #gogpurchases\nimage, no description",
+      "text": "Story-heavy games suit the quiet days after Christmas. And since it's GOG, you can save the installers too, so the gift stays yours. Enjoy!",
+      "group": "practical",
+      "heated": false
+    },
+    {
+      "n": 2,
+      "uri": "https://mastodon.social/@gerowen/117835716405421027",
+      "url": "https://mastodon.social/@gerowen/117835716405421027",
+      "author": "gerowen@mastodon.social",
+      "context": "The Luantiel hat looks pretty sharp after altering it to remove the mask. It's worse than the hood I was wearing as a piece of armor, but I think it looks better so I'm gonna wear it. Plus I can always just make up for the slightly worse armor rating with my other gear. Original screenshot link: https://steamcommunity.com/sharedfiles/filedetails/?id=3861584036 #Gaming #EldenRing\nimage: A screenshot of my character standing next to Boc the seamster. I'm wearing Carian armor, the Idus Knight shield and Luantiel's elongated hat, but without the …",
+      "text": "Looking good is a valid stat. A hat is only a small part of your total defense anyway, so you give up very little, and Boc gets some work out of it.",
+      "group": "broadPlaying",
+      "heated": false
+    }
+  ]
+}

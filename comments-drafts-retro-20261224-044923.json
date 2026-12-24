@@ -1,0 +1,49 @@
+{
+  "account": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "platform": "bluesky",
+  "stamp": "20261224-044923",
+  "madeAt": "2026-12-24T04:51:58.721Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:2mhvh3pq7xzrnn2wz4byotrj/app.bsky.feed.post/3n5ej26xs3k22",
+      "url": "https://bsky.app/profile/darianmegidovt.bsky.social/post/3n5ej26xs3k22",
+      "author": "darianmegidovt.bsky.social",
+      "context": "I gotta stop sleeping on GOG! I almost forgot how many games I had tucked away on there, especially some of the REAL retro/old-school titles. I was just checking their Winter Sale for kicks and wound getting five or so \"I own that?\" flashes lol.",
+      "text": "The \"I own that?\" moment is half the fun of an old GOG library. Many of the really old ones come with the fixes already built in, so they're worth a click even on a new PC.",
+      "group": "gogOld",
+      "heated": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:3hpm7fliqrr6x2jzritryrzk/app.bsky.feed.post/3n5d66ffwi225",
+      "url": "https://bsky.app/profile/saphu.bsky.social/post/3n5d66ffwi225",
+      "author": "saphu.bsky.social",
+      "context": "I kinda stopped getting excited at new big releases because there's a lot of old games that I never had the chance to play at their time, so with a friend we revived our old consoles and we've been looking for what games to get and it's crazy how many undiscovered good games there are.",
+      "text": "Playing them years later has its perks: the hype is gone and people still talk about the good ones. Digging through it with a friend on the old consoles sounds like the best way to do it.",
+      "group": "gogOld",
+      "heated": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:pswuq3wt7a6cddmhzwu47h3w/app.bsky.feed.post/3n5dpc74fjc27",
+      "url": "https://bsky.app/profile/scarymarilynn.bsky.social/post/3n5dpc74fjc27",
+      "author": "scarymarilynn.bsky.social",
+      "context": "Nope! Most of my videos have largely remained the same for the last 10 years. Trains, debunking supernatural, and old pc games... maybe that's just what my 40s look like? 😂",
+      "text": "Trains, debunking ghosts and old PC games sounds like a great way to spend your 40s 😄 The Last Express covers two of the three: a 1997 adventure set on the Orient Express.",
+      "group": "classicPC",
+      "heated": false
+    },
+    {
+      "n": 4,
+      "uri": "at://did:plc:zk7pqwhw3hf3bssx2em53bqm/app.bsky.feed.post/3n5dvd6qo5k2z",
+      "url": "https://bsky.app/profile/ilmthunderstorm.bsky.social/post/3n5dvd6qo5k2z",
+      "author": "ilmthunderstorm.bsky.social",
+      "context": "Wait, is that a weather station in my video game? Sure looks like a Stevenson Screen/Cotton Region shelter to me. Bad station siting up again a building, but I give them points for realism. Game is \"Nostalgic Train\" on the Nintendo Switch\nvideo, no description",
+      "text": "Bad siting, but bonus points for putting one in at all. That's a lovely detail to find in a small train game, and you may be the first player to give it a proper inspection.",
+      "group": "nostalgia",
+      "heated": false
+    }
+  ]
+}

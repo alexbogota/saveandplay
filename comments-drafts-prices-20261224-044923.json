@@ -1,0 +1,79 @@
+{
+  "account": "prices",
+  "handle": "saveandplay.com",
+  "platform": "bluesky",
+  "stamp": "20261224-044923",
+  "madeAt": "2026-12-24T04:51:58.214Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:hl6byyfcg5ckkvhc3ynzvlyn/app.bsky.feed.post/3n5eekqeuhk2u",
+      "url": "https://bsky.app/profile/ashley.pikachannel.xyz/post/3n5eekqeuhk2u",
+      "author": "ashley.pikachannel.xyz",
+      "context": "chat give me game recs to buy on steam during the winter sale DO IT NOW!",
+      "text": "On it! Hades for action, Slay the Spire for \"one more run\", Outer Wilds for a mystery you should go into knowing nothing. That's the whole holiday sorted.",
+      "group": "waitForSale",
+      "heated": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:zgzmeh6oniefrylkwmyu5eok/app.bsky.feed.post/3n5enmq33os2p",
+      "url": "https://bsky.app/profile/primulaone.bsky.social/post/3n5enmq33os2p",
+      "author": "primulaone.bsky.social",
+      "context": "anyone have any cool steam winter sale recommendations? swinging for obscure immsims, stuff like king's field, and neato indie games... nothing else!",
+      "text": "Lunacid is the easy answer for King's Field. For immsims, Ctrl Alt Ego is one of the best that hardly anyone talks about. Monomyth sits between the two: a first-person dungeon crawler with plenty of systems to poke at.",
+      "group": "backlog",
+      "heated": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:3an567circ37eudyk7qefcf4/app.bsky.feed.post/3n5ececri3c2a",
+      "url": "https://bsky.app/profile/cristopia.bsky.social/post/3n5ececri3c2a",
+      "author": "cristopia.bsky.social",
+      "context": "I feel I need game recommendations but I don't know what type of genre I would need right now",
+      "text": "Picking by mood can be easier than picking a genre. Something short and calm: A Short Hike. A good story: Firewatch. Quick runs while a podcast plays: Vampire Survivors.",
+      "group": "backlog",
+      "heated": false
+    },
+    {
+      "n": 4,
+      "uri": "at://did:plc:qvtnwkhowk5f5uzdlh5qejtg/app.bsky.feed.post/3n5el5peaek2j",
+      "url": "https://bsky.app/profile/hackkitten.bsky.social/post/3n5el5peaek2j",
+      "author": "hackkitten.bsky.social",
+      "context": "I'd rather get shot in the face, repeatedly, than browse games on mobile app stores. Seems like Steam has basically hit that phase too. Unless you know what you're looking for, you'll be wading through low-effort trash for days. RIP gaming industry. www.pcgamer.com/software/pla...\nlink card: Steam is a strip mall now",
+      "text": "Browsing the front page really is the worst way to find anything there. Steam's search lets you exclude tags as well as pick them, and sort by user reviews, which clears out a lot of the filler.",
+      "group": "backlog",
+      "heated": false
+    },
+    {
+      "n": 5,
+      "uri": "at://did:plc:vrraxcpeur2o2wcotb67ovdw/app.bsky.feed.post/3n5e76gizw72o",
+      "url": "https://bsky.app/profile/memorycardgg.bsky.social/post/3n5e76gizw72o",
+      "author": "memorycardgg.bsky.social",
+      "context": "Are you getting anything in the Steam Winter Sale? #steam #steamsale #videogames\n4 images, no description",
+      "text": "Wishlist first, front page second. Sort it by discount and you see right away what's worth a look, and anything that's sat there untouched for two years can probably go.",
+      "group": "pcGaming",
+      "heated": false
+    },
+    {
+      "n": 6,
+      "uri": "at://did:plc:fvbddmltp2l75bfpyjrpfesg/app.bsky.feed.post/3n5encujeqc25",
+      "url": "https://bsky.app/profile/roosterboostee.bsky.social/post/3n5encujeqc25",
+      "author": "roosterboostee.bsky.social",
+      "context": "I’m shocked Mixtape ran alright on Steam Deck, it was indie GTA 6 for me in the sense that I was constantly floored by the presentation. The fuckin Dinopark?? Indie games shouldn’t be able to look that good!",
+      "text": "The same studio made The Artful Escape, and that one is also a nonstop \"how does this look like this\" trip. Worth a look if Mixtape got you that hard.",
+      "group": "deck",
+      "heated": false
+    },
+    {
+      "n": 7,
+      "uri": "at://did:plc:w3gk7htvfl4gzmmzepzoushp/app.bsky.feed.post/3n5emsyrpl22t",
+      "url": "https://bsky.app/profile/qassim.uk/post/3n5emsyrpl22t",
+      "author": "qassim.uk",
+      "context": "GTA VI story finished. Loads of thoughts, but it was brilliant. I think the early chapters in the game feel a lot more cohesive than the last couple of chapters, but I overall really enjoyed the ride nonetheless. Got some side stuff to do, but looking forward to replaying on PC.",
+      "text": "Finishing the story and already planning the replay says a lot. Rockstar hasn't announced a PC version yet, so there's time for the side stuff first.",
+      "group": "gta",
+      "heated": false
+    }
+  ]
+}
