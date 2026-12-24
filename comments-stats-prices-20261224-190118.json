@@ -1,0 +1,67 @@
+{
+  "block": "prices",
+  "handle": "saveandplay.com",
+  "madeAt": "2026-12-24T19:01:18.460Z",
+  "days": 14,
+  "total": 44,
+  "mature": {
+    "count": 37,
+    "withLike": 14,
+    "withReply": 5,
+    "likes": 15,
+    "replies": 5,
+    "byProgram": 37
+  },
+  "top": [
+    {
+      "uri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n4zxz6shae2p",
+      "url": "https://bsky.app/profile/saveandplay.com/post/3n4zxz6shae2p",
+      "text": "Famous last words, haha. Reading the recent reviews before you click buy is the cheapest way to talk yourself out of a bad impulse.",
+      "at": "2026-12-19T16:55:35.322Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "localspacebears.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n4mhjo6o2f2x",
+      "url": "https://bsky.app/profile/saveandplay.com/post/3n4mhjo6o2f2x",
+      "text": "It's worth it if you like playing on the couch or in bed and most of your library is on Steam. Before buying, check the Deck Verified labels on the games you care about most. Games that need a mouse and keyboard are the weak spot.",
+      "at": "2026-12-14T07:55:58.123Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "silchasruinme.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n4lgwmtt5n2r",
+      "url": "https://bsky.app/profile/saveandplay.com/post/3n4lgwmtt5n2r",
+      "text": "Not a sure thing, since publishers choose whether to join the seasonal sale. If the current price is one you'd be happy with, that's the safe move. Otherwise check the game's price history first.",
+      "at": "2026-12-13T22:12:39.175Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "laeti.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n5dgpa5pcw2r",
+      "url": "https://bsky.app/profile/saveandplay.com/post/3n5dgpa5pcw2r",
+      "text": "Dorfromantik, Mini Metro and Islanders could all fit: easy to pick up, comfortable with just a mouse and no story to follow.",
+      "at": "2026-12-23T11:12:24.992Z",
+      "likes": 0,
+      "replies": 1,
+      "reposts": 0,
+      "to": "ennea.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n4zxtx3xl72l",
+      "url": "https://bsky.app/profile/saveandplay.com/post/3n4zxtx3xl72l",
+      "text": "Starting with 1 is a solid plan. It's the original, so you learn the card-and-relic loop that the sequel builds on.",
+      "at": "2026-12-19T16:52:39.509Z",
+      "likes": 2,
+      "replies": 0,
+      "reposts": 0,
+      "to": "cauenapier.com"
+    }
+  ]
+}
