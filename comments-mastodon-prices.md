@@ -1,58 +1,59 @@
 # Comment candidates: mastodon-prices (@saveandplay@mastodon.social)
-Made 2026-12-24T05:58Z. Searched: deck: handheldgaming | deck: steamdecklife | deck: steamdeckoled | deck: steamdeck | deck: steamos | practical: linuxgaming | practical: drmfree | practical: gog | practical: protondb | genres: coopgames | genres: citybuilder | genres: strategygames | genres: survivalgames | genres: horrorgaming | genres: cozygaming | genres: puzzlegames | genres: roguelike | genres: cozygames | genres: metroidvania | seasonal: halloweengames | seasonal: horrorgames | seasonal: spooktober | broadPlaying: videogames | broadPlaying: currentlyplaying | broadPlaying: indiegames | broadPlaying: indiegame | broadPlaying: pcgames | broadPlaying: steamgames | broadPlaying: gamer | broadPlaying: games | broadPlaying: rpg | broadPlaying: jrpg | broadPlaying: pcgaming | broadPlaying: gaming | broadPlaying: steam | broadAsk: recommendmeagame | broadAsk: gamerecommendation | broadAsk: recommendagame | broadAsk: whattoplay | broadAsk: gamesuggestion | broadAsk: hiddengem | broadAsk: underratedgames | broadAsk: gamesuggestions | gta: gta6 | gta: gtavi | gta: gta | gta: fivem | gta: gtarp | gta: redm | gta: rdr2 | backlog: gamingbacklog | backlog: backlog | backlog: pileofshame | backlog: whatshouldiplay | backlog: gamerecommendations | backlog: gamerecs.
-Posts below: 12 + 1 heated. Dropped in this run: too old 1518, bot, shop or studio 717, many links 9, promo (link and hashtags) 144, other language 260, not about games 16, already shown 14, too long 10, skip word 270, low score 14, content warning 17, other language (text) 130, own post 13, already answered 2, profile says no bots or promo 2, link post, not a question 13, console only 15, hidden from search 1, not a question 15.
+Made 2026-12-24T13:45Z. Searched: deck: handheldgaming | deck: steamdecklife | deck: steamdeckoled | deck: steamdeck | deck: steamos | practical: linuxgaming | practical: drmfree | practical: gog | practical: protondb | genres: coopgames | genres: citybuilder | genres: strategygames | genres: survivalgames | genres: horrorgaming | genres: cozygaming | genres: puzzlegames | genres: roguelike | genres: cozygames | genres: metroidvania | seasonal: halloweengames | seasonal: horrorgames | seasonal: spooktober | broadPlaying: videogames | broadPlaying: currentlyplaying | broadPlaying: indiegames | broadPlaying: indiegame | broadPlaying: pcgames | broadPlaying: steamgames | broadPlaying: gamer | broadPlaying: games | broadPlaying: rpg | broadPlaying: jrpg | broadPlaying: pcgaming | broadPlaying: gaming | broadPlaying: steam | broadAsk: recommendmeagame | broadAsk: gamerecommendation | broadAsk: recommendagame | broadAsk: whattoplay | broadAsk: gamesuggestion | broadAsk: hiddengem | broadAsk: underratedgames | broadAsk: gamesuggestions | gta: gta6 | gta: gtavi | gta: gta | gta: fivem | gta: gtarp | gta: redm | gta: rdr2 | backlog: gamingbacklog | backlog: backlog | backlog: pileofshame | backlog: whatshouldiplay | backlog: gamerecommendations | backlog: gamerecs.
+Posts below: 12 + 1 heated. Dropped in this run: bot, shop or studio 718, too old 1433, other language 313, promo (link and hashtags) 156, many links 6, not about games 22, too long 11, skip word 223, already shown 12, low score 20, content warning 14, other language (text) 177, own post 13, already answered 1, profile says no bots or promo 4, link post, not a question 22, console only 19, too short 3, not a question 12, earlier finds: low score 7.
 
 ## Posts
-1. @kentich@mastodon.social (Kentich) · 2h · likes 2 · replies 0 · question · broadPlaying
+1. @jitsumi@mastodon.social (Jitsumi) · 2h · likes 1 · replies 0 · question · backlog
+   https://mastodon.social/@jitsumi/117841175555177600
+   me with 214 unplayed games when the winter sale starts honest number: how many games in your library have you never opened? #GamingMemes #PCGaming #Gaming #Backlog
+   [video: Meme. Text: Me, with 214 unplayed games, when the winter sale starts. A man in an elf costume, labelled me, screams with joy at "Santa's coming", while a store…]
+2. @watchgameplay@mastodon.social (Watch Gameplay) · 5h · likes 1 · replies 0 · question · gta
+   https://mastodon.social/@watchgameplay/117840431617854105
+   A little piece of GTA 6’s fictional television: the Buck Me “Quickie” commercial. 📺 Do you spend time watching in-game TV and listening to the radio, or mostly stick to the missions? Captured by Watch Gameplay. Game content by Rockstar Games. #GTA6 #Gaming #VideoGames
+   [video: Short clip from GTA 6’s fictional Buck Me “Quickie” TV commercial. A delivery worker wearing a purple cap and polo shirt stands at a doorway holding a pizza bo…]
+3. @gpowerf@mastodon.social (Dr. G. Power) · 57m · likes 1 · replies 1 · question · broadPlaying
+   https://mastodon.social/@gpowerf/117841361138984526
+   Does anyone know if there are any rubber or hard foam CX40 ball toppers? I see many for sale but they are all hard 3D printed things that I fear will damge the rubber cover of the joystick. #gaming #retrogaming
+   [image: Typical 3D printed example I see for sale.]
+4. @kAlvaro@mastodon.social (🇵🇸 Álvaro González) · 2h · likes 1 · replies 1 · question · broadPlaying
+   https://mastodon.social/@kAlvaro/117841157812790161
+   My non-favourite feature of #MicrosoftStore is that you need to remember what exact games you purchased, and then look them up in the store so you can install them, because the list of games you own is nowhere to be seen. Why would people prefer #Steam?
+5. @kentich@mastodon.social (Kentich) · 10h · likes 2 · replies 0 · question · broadPlaying
    https://mastodon.social/@kentich/117839193409153391
    Coexist while gaming 🎮 Want a relaxed video hangout in MeetingGlass for gamers playing our own stuff? Sometimes "playing together" = your own game, your own pace, a video lounge quietly open in the background. No spotlight, no agenda, no pressure to be "on." Just friends doing t
    [video: A relaxed video hangout with shared frosted glass in MeetingGlass.]
-2. @ChrisJagged@mastodon.social (Chris Jags) · 5h · likes 2 · replies 2 · question · broadPlaying
+6. @ChrisJagged@mastodon.social (Chris Jags) · 13h · likes 2 · replies 2 · question · broadPlaying
    https://mastodon.social/@ChrisJagged/117838501434509462
    So what are you all's favorites of 2026? Movie or TV Show? Music? Video game? Book or comic? Skipping or adding any categories you like. Be more interesting to read than any critics' awards list. #movies #TV #gaming #books #music #comics
-3. @kekoakiki@vt.social (Kekoa Kiki 🎣 Mesugaki VTuber) · 7h · likes 2 · replies 0 · question · broadPlaying
+7. @kekoakiki@vt.social (Kekoa Kiki 🎣 Mesugaki VTuber) · 15h · likes 5 · replies 0 · question · broadPlaying
    https://mastodon.social/@kekoakiki@vt.social/117838116095020805
    original: https://vt.social/@kekoakiki/117838115836105508
    What's your favorite oddball #gaming #console, zako? Obviously Kiki likes her #Playdate #videogames #retrogaming #KekoaKiki #Vtuber #EnVtuber #Vsky
    [2 images: a playdate console / ditto, covered by a purple screen protector]
-4. @ChrisJagged@mastodon.social (Chris Jags) · 2h · likes 4 · replies 0 · question · broadPlaying
-   https://mastodon.social/@ChrisJagged/117839236439919982
-   Do you have an age range preference for the MAIN characters in any entertainment that you enjoy? #poll #movies #tv #gaming #books #comics #writingCommunity #bookstodon
-5. @suburbantimewaster@mastodon.world (Suburban Timewaster) · 2h · likes 3 · replies 1 · genres
-   https://mastodon.social/@suburbantimewaster@mastodon.world/117839254261969696
-   original: https://mastodon.world/@suburbantimewaster/117839254125022247
-   I did it! I got Oogie Boogie! #DisneyDreamlightValley #videogames #gaming #cozygames #short #clip
+8. @pixelworship@gamepad.club (Tobias, or?) · 29m · likes 0 · replies 0 · practical
+   https://mastodon.social/@pixelworship@gamepad.club/117841472454963092
+   original: https://gamepad.club/@pixelworship/117841472403024601
+   Accidentally bought the new Thief remaster on Steam instead of GOG, good thing getting a refund isn't a problem. #ThiefTheDarkProjectRemastered #Steam #GOG
+9. @NEMOBeatrice@mastodon.social (Nemo Umbranox) · 1h · likes 0 · replies 1 · question · broadPlaying
+   https://mastodon.social/@NEMOBeatrice/117841315160146788
+   DmC Devil May Cry Screenshots 26/? #DevilMayCry #DmCDevilMayCry #Gaming #GamingPhotography #Dante #DanteDMC #Lilith #LilithDMC
+   [4 images: Lilith in the club. She looks like she's in pain. / Dante in some blue hallway. / Some rats on the walls. / Lilith in the club.]
+10. @glen_malley@mstdn.ca (Glen Malley) · 1h · likes 1 · replies 1 · broadPlaying
+   https://mastodon.social/@glen_malley@mstdn.ca/117841259351169394
+   original: https://mstdn.ca/@glen_malley/117841259180492329
+   Highlights of my Steam Replay information #gaming #steam #replay #2026
+   [3 images: Steam Replay Info "You are what you Play" A radar chart showing strong points toward Survival and Action Roguelike, with lesser points extending to Bullet Hell… / Steam Replay Info You unlocked 175 achievements Steam median 6 You played 11 games Steam median 4 Your longest streak was 18 days Steam median 6 / Steam Replay Info "New, Recent, and Classic Games" A radial bar chart showing 36% Classic Games, 35% New Releases, and 29% Recent Favorites]
+11. @playlootlore@mastodon.social (Loot Lore) · 2h · likes 0 · replies 0 · question · broadPlaying
+   https://mastodon.social/@playlootlore/117841144517549676
+   29 FREE Roblox gifts are hiding?! Which gift would YOU open first? #lootlore #gaming #roblox
    [video, no description]
-6. @Chertograd@mastodon.social (𝕮𝖍𝖊𝖗𝖙𝖔𝖌𝖗𝖆𝖉) · 5h · likes 0 · replies 0 · deck
-   https://mastodon.social/@Chertograd/117838566532796827
-   As underpowered as the Steam Deck is oftentimes described, it cannot be understated how insanely cool it feels to be able to play Age of Empires 4 on that thing. Sure, it was 800p and with low settings, but it was completely playable and smooth. I'd love to play AOE2 on it too, b
-7. @pitcrewgg@mastodon.social (PitCrew) · 18h · likes 1 · replies 1 · practical
-   https://mastodon.social/@pitcrewgg/117835524836550187
-   🚨 War Thunder - Winter Sale Discounts and New Year’s Aerosledge Event War Thunder’s Winter Sale offers 50% off starter and select high-rank packs, while the Aerosledge event brings an NKL-26-42 and themed rewards through Jan. 2. 1/2 #WarThunder #Linux #LinuxGaming #PCGaming #Fli
-   [image, no description]
-8. @pitcrewgg@mastodon.social (PitCrew) · 22h · likes 1 · replies 1 · practical
-   https://mastodon.social/@pitcrewgg/117834641894593754
-   🔄 Aerofly FS 4 - Version 4.10.1.5 Update (2026-12-22) A small update fixes randomly flickering purple boxes on Apple Silicon Macs. 1/2 #Aerofly #AeroflyFS #Linux #LinuxGaming #PCGaming #FlightSim #MetaQuest #OpenXR #PICO #Pimax #SteamFrame #SteamVR #VirtualReality #VR
-   [image, no description]
-9. @ChrisPirillo@mastodon.social (Chris Pirillo) · 24h · likes 2 · replies 2 · deck
-   https://mastodon.social/@ChrisPirillo/117834176888893899
-   The Tomytronic 3-D had no battery-hungry backlight. You just pointed the thing at a window and let daylight light up the stereoscopic LCD layers. Tomy, 1983: the first handheld game that got worse when you played it in the basement. #Tomy #RetroGaming #HandheldGaming #VintageToys
-   [image: Tomytronic 3-D Thundering Turbo Headset (1983)]
-10. @coa100@mastodon.social (Coa) · 31m · likes 0 · replies 0 · broadPlaying
-   https://mastodon.social/@coa100/117839631186176214
-   Mediador MMORPG has deep character customisation to name some features. #gaming #games
-   [image, no description]
-11. @coa100@mastodon.social (Coa) · 36m · likes 0 · replies 0 · broadPlaying
-   https://mastodon.social/@coa100/117839609504756024
-   Mediador Screenshot! #gaming #games
-   [image, no description]
-12. @EmpressEevee@mastodon.social (Empress Hedley) · 2h · likes 0 · replies 0 · broadPlaying
-   https://mastodon.social/@EmpressEevee/117839386892721376
-   Playing harmonica for the monsters! #vtuber #envtuber #repo #horrorgame #gaming
-   [video, no description]
+12. @Netzblockierer@kolektiva.social (Netzblockierer) · 7h · likes 1 · replies 0 · practical
+   https://mastodon.social/@Netzblockierer@kolektiva.social/117839974470434084
+   original: https://kolektiva.social/@Netzblockierer/117839974219268438
+   @canadaduane I personally have a strict ethics code re: #DRM! I won't pirate content that I can get #DRMfree - period! And by DRM free I mean nothing preventing me from consuming it the way I want to. But anything laced with DRM is fair game!
 
 ## Heated topics (AI debates etc.): reply only neutrally, with facts
-1. @fkftsh@fkft.sh (FKFTSH: POONSLAVE OF CHRIST) · 5h · likes 6 · replies 1 · broadPlaying
+1. @fkftsh@fkft.sh (FKFTSH: POONSLAVE OF CHRIST) · 13h · likes 6 · replies 1 · broadPlaying
    https://mastodon.social/@fkftsh@fkft.sh/117838581144932146
    original: https://fkft.sh/@fkftsh/117838580286894694
    AI bros are actual manifestations of Satan #AI #games #gaming #antiai #fuckai
