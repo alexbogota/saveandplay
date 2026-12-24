@@ -1,60 +1,10 @@
 {
   "account": "Honest prices",
-  "generatedAt": "2026-12-23T17:45:09.869Z",
-  "builtBy": "commit dd5d48d, schedule, run #84 attempt 1",
-  "pricesCheckedAt": "2026-12-23T16:50:07.364Z",
+  "generatedAt": "2026-12-24T17:34:14.196Z",
+  "builtBy": "commit b08062a, schedule, run #85 attempt 1",
+  "pricesCheckedAt": "2026-12-24T16:46:24.424Z",
   "warnings": [],
   "candidates": [
-    {
-      "id": "gog-hitman-2-silent-assassin",
-      "kind": "deal",
-      "title": "Hitman 2: Silent Assassin",
-      "store": "GOG",
-      "price": 0.89,
-      "was": 8.99,
-      "discount": 90,
-      "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 254,
-      "priceCheckedAt": "2026-12-23T16:49:21.119Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6850/header.jpg?t=1732293077",
-      "drminfo": null,
-      "coverAlt": "Cover art for Hitman 2: Silent Assassin",
-      "facts": {
-        "year": 2002,
-        "genres": [
-          "Action",
-          "Simulation",
-          "Stealth"
-        ],
-        "tags": [
-          "Action",
-          "Simulation",
-          "Classic",
-          "Third Person",
-          "Gore",
-          "Stealth",
-          "Modern",
-          "Thriller"
-        ]
-      },
-      "marketplace": false,
-      "compareTo": null,
-      "score": 10,
-      "discountRank": 6,
-      "sites": 0,
-      "mentions": [],
-      "history": {
-        "days": 8,
-        "lowest": false,
-        "since": "2026-12-16"
-      },
-      "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=lemmy-prices&utm_medium=social&utm_campaign=deals-2026-12-23",
-      "linkKind": "link to our site",
-      "whyToday": [
-        "deepest-discount rank 6 of 53"
-      ]
-    },
     {
       "id": "gog-divinity-2-developer-s-cut",
       "kind": "deal",
@@ -64,8 +14,8 @@
       "was": 19.99,
       "discount": 90,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 254,
-      "priceCheckedAt": "2026-12-23T16:49:21.119Z",
+      "endsInHours": 230,
+      "priceCheckedAt": "2026-12-24T16:44:55.321Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219780/header.jpg?t=1765504781",
       "drminfo": null,
       "coverAlt": "Cover art for Divinity 2: Developer's Cut",
@@ -96,19 +46,19 @@
       "marketplace": false,
       "compareTo": null,
       "score": 10,
-      "discountRank": 7,
+      "discountRank": 6,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 9,
+        "days": 10,
         "lowest": false,
         "since": "2026-10-05"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/divinity-2-developer-s-cut/?utm_source=lemmy-prices&utm_medium=social&utm_campaign=deals-2026-12-23",
+      "link": "https://saveandplay.com/deals/gog/divinity-2-developer-s-cut/?utm_source=lemmy-prices&utm_medium=social&utm_campaign=deals-2026-12-24",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 7 of 53"
+        "deepest-discount rank 6 of 53"
       ]
     },
     {
@@ -120,8 +70,8 @@
       "was": 12.99,
       "discount": 80,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 254,
-      "priceCheckedAt": "2026-12-23T16:49:21.119Z",
+      "endsInHours": 230,
+      "priceCheckedAt": "2026-12-24T16:44:55.321Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/46510/header.jpg?t=1743167581",
       "drminfo": null,
       "coverAlt": "Cover art for Syberia II",
@@ -155,20 +105,20 @@
       "marketplace": false,
       "compareTo": null,
       "score": 10,
-      "discountRank": 27,
+      "discountRank": 26,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 18,
+        "days": 19,
         "lowest": true,
         "since": "2026-10-08"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/syberia-ii/?utm_source=lemmy-prices&utm_medium=social&utm_campaign=deals-2026-12-23",
+      "link": "https://saveandplay.com/deals/gog/syberia-ii/?utm_source=lemmy-prices&utm_medium=social&utm_campaign=deals-2026-12-24",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (18 days of data)",
-        "deepest-discount rank 27 of 53"
+        "lowest price we've tracked (19 days of data)",
+        "deepest-discount rank 26 of 53"
       ]
     },
     {
@@ -180,8 +130,8 @@
       "was": 19.99,
       "discount": 80,
       "endsAt": "2027-01-03T10:00:00+02:00",
-      "endsInHours": 254,
-      "priceCheckedAt": "2026-12-23T16:49:21.119Z",
+      "endsInHours": 230,
+      "priceCheckedAt": "2026-12-24T16:44:55.321Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/973760/f748e07df077bb0cf4c49d4bc0f6437f510c5251/header.jpg?t=1761829221",
       "drminfo": null,
       "coverAlt": "Cover art for Thronebreaker: The Witcher Tales",
@@ -216,53 +166,97 @@
       "marketplace": false,
       "compareTo": null,
       "score": 10,
-      "discountRank": 22,
+      "discountRank": 21,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 32,
+        "days": 33,
         "lowest": true,
         "since": "2026-10-07"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=lemmy-prices&utm_medium=social&utm_campaign=deals-2026-12-23",
+      "link": "https://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=lemmy-prices&utm_medium=social&utm_campaign=deals-2026-12-24",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (32 days of data)",
-        "deepest-discount rank 22 of 53"
+        "lowest price we've tracked (33 days of data)",
+        "deepest-discount rank 21 of 53"
       ]
     },
     {
-      "id": "gog-anachronox",
+      "id": "gog-tomb-raider-anniversary",
       "kind": "deal",
-      "title": "Anachronox",
+      "title": "Tomb Raider: Anniversary",
+      "store": "GOG",
+      "price": 0.99,
+      "was": 8.99,
+      "discount": 89,
+      "endsAt": "2027-01-03T09:59:00+02:00",
+      "endsInHours": 230,
+      "priceCheckedAt": "2026-12-24T16:44:55.321Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8000/header.jpg?t=1729009457",
+      "drminfo": null,
+      "coverAlt": "Cover art for Tomb Raider: Anniversary",
+      "facts": {
+        "year": 2007,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Platformer"
+        ],
+        "tags": [
+          "Adventure",
+          "Action",
+          "2D",
+          "Classic",
+          "Platformer",
+          "Good Old Game"
+        ]
+      },
+      "marketplace": false,
+      "compareTo": null,
+      "score": 9.9,
+      "discountRank": 9,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 9,
+        "lowest": false,
+        "since": "2026-12-16"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=lemmy-prices&utm_medium=social&utm_campaign=deals-2026-12-24",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 9 of 53"
+      ]
+    },
+    {
+      "id": "gog-tomb-raider-legend",
+      "kind": "deal",
+      "title": "Tomb Raider: Legend",
       "store": "GOG",
       "price": 0.99,
       "was": 6.99,
       "discount": 86,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 254,
-      "priceCheckedAt": "2026-12-23T16:49:21.119Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242940/header.jpg?t=1783003650",
+      "endsInHours": 230,
+      "priceCheckedAt": "2026-12-24T16:44:55.321Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7000/header.jpg?t=1729009388",
       "drminfo": null,
-      "coverAlt": "Cover art for Anachronox",
+      "coverAlt": "Cover art for Tomb Raider: Legend",
       "facts": {
-        "year": 2001,
+        "year": 2006,
         "genres": [
-          "Role-playing",
           "Action",
-          "Sci-fi"
+          "Adventure",
+          "Platformer"
         ],
         "tags": [
+          "Adventure",
           "Action",
-          "Story Rich",
-          "Role-playing",
-          "Sci-fi",
           "Classic",
-          "Science",
-          "Funny",
-          "Third Person",
-          "Tactical RPG"
+          "Platformer",
+          "Good Old Game"
         ]
       },
       "marketplace": false,
@@ -272,12 +266,12 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 8,
+        "days": 9,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/anachronox/?utm_source=lemmy-prices&utm_medium=social&utm_campaign=deals-2026-12-23",
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=lemmy-prices&utm_medium=social&utm_campaign=deals-2026-12-24",
       "linkKind": "link to our site",
       "whyToday": [
         "deepest-discount rank 11 of 53"
@@ -287,45 +281,68 @@
   "gogNews": [],
   "topical": [
     {
-      "title": "New card battler The Gloaming Hand's first DLC pack is FREE to keep on Steam for a limited time",
-      "source": "gg.deals Freebies",
-      "link": "https://gg.deals/freebie/new-card-battler-the-gloaming-hands-first-dlc-pack-is-free-to-keep-on-steam-for-a-limited-time/",
-      "t": 1798046100000,
-      "keyword": "free",
-      "summary": "Developer Offworld Corporation is giving away the First Light Pack free on Steam to say thank you to early players."
-    },
-    {
-      "title": "FREE Prey Steam key drop is now live on Lenovo Gaming (updated)",
-      "source": "gg.deals Freebies",
-      "link": "https://gg.deals/freebie/lenovos-mystery-giveaway-revealed-free-prey-steam-keys-will-be-up-for-grabs-later-today/",
-      "t": 1798045221000,
-      "keyword": "free",
-      "summary": "A whopping 9,500 Steam keys for Arkane's acclaimed sci-fi adventure await you."
-    },
-    {
-      "title": "Hades drops to 75% off in the latest wave of Nintendo eShop deals (Europe)",
+      "title": "Steam Winter Sale 2026: 50 games at 90% off or more that are hard to resist",
       "source": "gg.deals News",
-      "link": "https://gg.deals/deal/hades-drops-to-75-off-in-the-latest-wave-of-nintendo-eshop-deals/",
-      "t": 1798043854000,
-      "keyword": "deals",
-      "summary": "Coming alongside discounts on Brotato, Transistor, Minami Lane, and more Switch games."
+      "link": "https://gg.deals/wallet-friendly/steam-winter-sale-2026-50-games-at-90-off-or-more-that-are-hard-to-resist/",
+      "t": 1798124400000,
+      "keyword": "sale",
+      "summary": "After all, who can resist a 90% discount?"
     },
     {
-      "title": "Fanatical Special Editions Bundle – Build Your Own Collection from $6.99",
-      "source": "Indie Game Bundles",
-      "link": "https://www.indiegamebundles.com/fanatical-special-editions-bundle-build-your-own-collection-from-6-99/",
-      "t": 1798041792000,
-      "keyword": "bundle",
-      "summary": "Fanatical has launched its new Build Your Own Special Editions Bundle (Winter Edition), offering a huge selection of Deluxe, Complete, and Game of the Year edi…"
+      "title": "Soulslike shooter Remnant 2 is 90% off on Steam during Winter Sale",
+      "source": "gg.deals News",
+      "link": "https://gg.deals/deal/soulslike-shooter-remnant-2-is-90-off-on-steam-during-winter-sale/",
+      "t": 1798110000000,
+      "keyword": "sale",
+      "summary": "Select official stores and keyshops offer it for even less."
+    },
+    {
+      "title": "Lego Incredibles game delisted from Steam in the middle of a 95% off sale",
+      "source": "PC Gamer",
+      "link": "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/",
+      "t": 1798070370000,
+      "keyword": "sale",
+      "summary": "It's annoying enough that licensed games get delisted when the licence runs out, but even more so when it happens without warning. Lego: The Incredibles, a 201…"
     }
   ],
   "topics": [
     {
-      "headline": "Humble Party Games for the Holidays Bundle – 8 Multiplayer Games for Just $10",
-      "score": 10,
+      "headline": "FREE Hollow Knight: Silksong Steelslayer DLC has been announced!",
+      "score": 8,
       "sites": [
         "gg.deals",
-        "indiegamebundles.com"
+        "eurogamer.net"
+      ],
+      "keywords": [
+        "free"
+      ],
+      "games": [],
+      "items": [
+        {
+          "source": "gg.deals Freebies",
+          "title": "FREE Hollow Knight: Silksong Steelslayer DLC has been announced!",
+          "link": "https://gg.deals/freebie/free-hollow-knight-silksong-steelslayer-dlc-has-been-announced/",
+          "published": "2026-12-23T13:57:35.000Z"
+        },
+        {
+          "source": "gg.deals News",
+          "title": "FREE Hollow Knight: Silksong Steelslayer DLC has been announced!",
+          "link": "https://gg.deals/freebie/free-hollow-knight-silksong-steelslayer-dlc-has-been-announced/",
+          "published": "2026-12-23T13:57:35.000Z"
+        },
+        {
+          "source": "Eurogamer",
+          "title": "Hollow Knight: Silksong's second free expansion, Steelslayer, is coming next year with \"new lethal boss fights, new tools,\" and much more",
+          "link": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer",
+          "published": "2026-12-23T18:53:00.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "Humble’s Tidy Up Clean Up Bundle unleashes your inner neat freak with seven games for $11.99",
+      "score": 7,
+      "sites": [
+        "gg.deals"
       ],
       "keywords": [
         "bundle",
@@ -335,80 +352,30 @@
       "items": [
         {
           "source": "gg.deals News",
-          "title": "Humble Party Games for the Holidays Bundle offers eight games to enjoy with pals for just $10",
-          "link": "https://gg.deals/bundle/humble-party-games-for-the-holidays-bundle/",
-          "published": "2026-12-23T10:15:00.000Z"
-        },
-        {
-          "source": "Indie Game Bundles",
-          "title": "Humble Party Games for the Holidays Bundle – 8 Multiplayer Games for Just $10",
-          "link": "https://www.indiegamebundles.com/humble-party-games-for-the-holidays-bundle/",
-          "published": "2026-12-23T15:49:18.000Z"
+          "title": "Humble’s Tidy Up Clean Up Bundle unleashes your inner neat freak with seven games for $11.99",
+          "link": "https://gg.deals/bundle/humbles-tidy-up-clean-up-bundle-unleashes-your-inner-neat-freak-with-seven-games-for-1199/",
+          "published": "2026-12-23T19:39:45.000Z"
         }
       ]
     },
     {
-      "headline": "Fortune Seller is FREE on Epic Games Store for 24 hours",
-      "score": 8,
+      "headline": "GOG Winter Sale 2026: the 50 Best DRM-Free Deals Under $5",
+      "score": 7,
       "sites": [
-        "gamerpower.com",
-        "indiegamebundles.com"
+        "gg.deals"
       ],
       "keywords": [
+        "sale",
+        "deals",
         "free"
       ],
       "games": [],
       "items": [
         {
-          "source": "GamerPower (PC)",
-          "title": "Fortune Seller (Epic Games) Giveaway",
-          "link": "https://www.gamerpower.com/fortune-seller-epic-games-giveaway",
-          "published": "2026-12-23T16:04:56.000Z"
-        },
-        {
-          "source": "GamerPower (PC)",
-          "title": "Dungeon Clawler (Epic Games) Giveaway",
-          "link": "https://www.gamerpower.com/dungeon-clawler-epic-games-giveaway",
-          "published": "2026-12-22T16:05:02.000Z"
-        },
-        {
-          "source": "Indie Game Bundles",
-          "title": "Fortune Seller is FREE on Epic Games Store for 24 hours",
-          "link": "https://www.indiegamebundles.com/fortune-seller-is-free-on-epic-games-store-for-24-hours/",
-          "published": "2026-12-23T16:08:15.000Z"
-        },
-        {
-          "source": "Indie Game Bundles",
-          "title": "Dungeon Clawler is FREE on Epic Games Store",
-          "link": "https://www.indiegamebundles.com/dungeon-clawler-is-free-on-epic-games-store/",
-          "published": "2026-12-22T16:17:55.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "FREE Enshrouded Twitch Drops are live now, offering a chance to snag a cozy set (updated)",
-      "score": 8,
-      "sites": [
-        "gg.deals"
-      ],
-      "keywords": [
-        "free"
-      ],
-      "games": [
-        "Enshrouded"
-      ],
-      "items": [
-        {
-          "source": "gg.deals Freebies",
-          "title": "FREE Enshrouded Twitch Drops are live now, offering a chance to snag a cozy set (updated)",
-          "link": "https://gg.deals/freebie/free-enshrouded-twitch-drops-december-2026/",
-          "published": "2026-12-22T16:07:00.000Z"
-        },
-        {
           "source": "gg.deals News",
-          "title": "FREE Enshrouded Twitch Drops are live now, offering a chance to snag a cozy set (updated)",
-          "link": "https://gg.deals/freebie/free-enshrouded-twitch-drops-december-2026/",
-          "published": "2026-12-22T16:07:00.000Z"
+          "title": "GOG Winter Sale 2026: the 50 Best DRM-Free Deals Under $5",
+          "link": "https://gg.deals/deal/gog-winter-sale-2026-the-50-best-drm-free-deals-under-5/",
+          "published": "2026-12-23T19:19:00.000Z"
         }
       ]
     },
@@ -467,7 +434,12 @@
   },
   "sources": {
     "total": 11,
-    "failed": []
+    "failed": [
+      {
+        "name": "Indie Game Bundles",
+        "why": "HTTP 415"
+      }
+    ]
   },
   "posts": {}
 }

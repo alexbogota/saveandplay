@@ -1,58 +1,10 @@
 {
   "account": "Honest prices (second deal of the day)",
-  "generatedAt": "2026-12-23T17:45:09.869Z",
-  "builtBy": "commit dd5d48d, schedule, run #84 attempt 1",
-  "pricesCheckedAt": "2026-12-23T16:50:07.364Z",
+  "generatedAt": "2026-12-24T17:34:14.196Z",
+  "builtBy": "commit b08062a, schedule, run #85 attempt 1",
+  "pricesCheckedAt": "2026-12-24T16:46:24.424Z",
   "warnings": [],
   "candidates": [
-    {
-      "id": "gog-tomb-raider-anniversary",
-      "kind": "deal",
-      "title": "Tomb Raider: Anniversary",
-      "store": "GOG",
-      "price": 0.99,
-      "was": 8.99,
-      "discount": 89,
-      "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 254,
-      "priceCheckedAt": "2026-12-23T16:49:21.119Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8000/header.jpg?t=1729009457",
-      "drminfo": null,
-      "coverAlt": "Cover art for Tomb Raider: Anniversary",
-      "facts": {
-        "year": 2007,
-        "genres": [
-          "Action",
-          "Adventure",
-          "Platformer"
-        ],
-        "tags": [
-          "Adventure",
-          "Action",
-          "2D",
-          "Classic",
-          "Platformer",
-          "Good Old Game"
-        ]
-      },
-      "marketplace": false,
-      "compareTo": null,
-      "score": 9.9,
-      "discountRank": 10,
-      "sites": 0,
-      "mentions": [],
-      "history": {
-        "days": 8,
-        "lowest": false,
-        "since": "2026-12-16"
-      },
-      "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-23",
-      "linkKind": "link to our site",
-      "whyToday": [
-        "deepest-discount rank 10 of 55"
-      ]
-    },
     {
       "id": "gog-anachronox",
       "kind": "deal",
@@ -62,8 +14,8 @@
       "was": 6.99,
       "discount": 86,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 254,
-      "priceCheckedAt": "2026-12-23T16:49:21.119Z",
+      "endsInHours": 230,
+      "priceCheckedAt": "2026-12-24T16:44:55.321Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242940/header.jpg?t=1783003650",
       "drminfo": null,
       "coverAlt": "Cover art for Anachronox",
@@ -93,12 +45,12 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 8,
+        "days": 9,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/anachronox/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-23",
+      "link": "https://saveandplay.com/deals/gog/anachronox/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-24",
       "linkKind": "link to our site",
       "whyToday": [
         "deepest-discount rank 12 of 55"
@@ -113,8 +65,8 @@
       "was": 6.99,
       "discount": 86,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 254,
-      "priceCheckedAt": "2026-12-23T16:49:21.119Z",
+      "endsInHours": 230,
+      "priceCheckedAt": "2026-12-24T16:44:55.321Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7000/header.jpg?t=1729009388",
       "drminfo": null,
       "coverAlt": "Cover art for Tomb Raider: Legend",
@@ -140,12 +92,12 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 8,
+        "days": 9,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-23",
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-24",
       "linkKind": "link to our site",
       "whyToday": [
         "deepest-discount rank 13 of 55"
@@ -160,8 +112,8 @@
       "was": 9.99,
       "discount": 85,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 254,
-      "priceCheckedAt": "2026-12-23T16:49:21.119Z",
+      "endsInHours": 230,
+      "priceCheckedAt": "2026-12-24T16:44:55.321Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/245450/header.jpg?t=1774276664",
       "drminfo": null,
       "coverAlt": "Cover art for Wizardry 8",
@@ -192,12 +144,12 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 8,
+        "days": 9,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/wizardry-8/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-23",
+      "link": "https://saveandplay.com/deals/gog/wizardry-8/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-24",
       "linkKind": "link to our site",
       "whyToday": [
         "deepest-discount rank 17 of 55"
@@ -212,8 +164,8 @@
       "was": 19.99,
       "discount": 85,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 254,
-      "priceCheckedAt": "2026-12-23T16:49:21.119Z",
+      "endsInHours": 230,
+      "priceCheckedAt": "2026-12-24T16:44:55.321Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/26fb8c9bb7b9e3a17469d8026ee3fa510ee7f8f5/header.jpg?t=1792057984",
       "drminfo": null,
       "coverAlt": "Cover art for This War of Mine",
@@ -251,15 +203,63 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 64,
+        "days": 65,
         "lowest": false,
         "since": "2026-10-19"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-23",
+      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-24",
       "linkKind": "link to our site",
       "whyToday": [
         "deepest-discount rank 14 of 55"
+      ]
+    },
+    {
+      "id": "gog-sleeping-dogs-definitive-edition",
+      "kind": "deal",
+      "title": "Sleeping Dogs: Definitive Edition",
+      "store": "GOG",
+      "price": 2.99,
+      "was": 19.99,
+      "discount": 85,
+      "endsAt": "2027-01-03T09:59:00+02:00",
+      "endsInHours": 230,
+      "priceCheckedAt": "2026-12-24T16:44:55.321Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307690/header.jpg?t=1796919136",
+      "drminfo": null,
+      "coverAlt": "Cover art for Sleeping Dogs: Definitive Edition",
+      "facts": {
+        "year": 2014,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Open World"
+        ],
+        "tags": [
+          "Adventure",
+          "Action",
+          "Classic",
+          "Open World",
+          "Mature",
+          "Gore"
+        ]
+      },
+      "marketplace": false,
+      "compareTo": null,
+      "score": 9.5,
+      "discountRank": 16,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 10,
+        "lowest": false,
+        "since": "2026-10-07"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/gog/sleeping-dogs-definitive-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-24",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 16 of 55"
       ]
     }
   ],
@@ -280,22 +280,27 @@
   },
   "sources": {
     "total": 11,
-    "failed": []
+    "failed": [
+      {
+        "name": "Indie Game Bundles",
+        "why": "HTTP 415"
+      }
+    ]
   },
   "posts": {
     "x": {
-      "text": "Tomb Raider: Anniversary: -89% at GOG\n$0.99 (was $8.99)\nPrice checked Dec 23. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-23\n\n#PCGaming #GameDeals\nAd",
-      "length": 144,
+      "text": "Anachronox: -86% at GOG\n$0.99 (was $6.99)\nPrice checked Dec 24. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/anachronox/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-24\n\n#PCGaming #GOG\nAd",
+      "length": 124,
       "max": 270,
-      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-23",
-      "deal": "gog-tomb-raider-anniversary"
+      "link": "https://saveandplay.com/deals/gog/anachronox/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-24",
+      "deal": "gog-anachronox"
     },
     "bluesky": {
-      "text": "Tomb Raider: Anniversary: -89% at GOG\n$0.99 (was $8.99)\nPrice checked Dec 23. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-23\n\n#PCGaming #GameDeals #VideoGames #Gaming #TombRaider\nAd",
-      "length": 178,
+      "text": "Anachronox: -86% at GOG\n$0.99 (was $6.99)\nPrice checked Dec 24. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/anachronox/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-24\n\n#PCGaming #GameDeals #Games #DRMFree #PCGames\nAd",
+      "length": 157,
       "max": 300,
-      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-23",
-      "deal": "gog-tomb-raider-anniversary"
+      "link": "https://saveandplay.com/deals/gog/anachronox/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-24",
+      "deal": "gog-anachronox"
     }
   }
 }

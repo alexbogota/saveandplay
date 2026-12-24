@@ -1,8 +1,8 @@
-Hitman 2: Silent Assassin: -90% at GOG
-$0.89 (was $8.99)
-Price checked Dec 23. Sale ends Jan 3.
+Divinity 2: Developer's Cut: -90% at GOG
+$1.99 (was $19.99)
+Price checked Dec 24. Sale ends Jan 3.
 
-https://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-23
+https://saveandplay.com/deals/gog/divinity-2-developer-s-cut/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-24
 
-#PCGaming #GameDeals
+#PCGaming #GOG
 Ad

@@ -8,7 +8,8 @@
       "gog-deponia": "2026-12-19",
       "gog-system-shock-enhanced-edition": "2026-12-20",
       "gog-hitman-blood-money": "2026-12-21",
-      "gog-alan-wake": "2026-12-22"
+      "gog-alan-wake": "2026-12-22",
+      "gog-divinity-2-developer-s-cut": "2026-12-24"
     },
     "nostr": {
       "gog-simcity-4-deluxe-edition": "2026-12-11",
@@ -18,7 +19,8 @@
       "gog-deponia": "2026-12-19",
       "gog-system-shock-enhanced-edition": "2026-12-20",
       "gog-hitman-blood-money": "2026-12-21",
-      "gog-alan-wake": "2026-12-22"
+      "gog-alan-wake": "2026-12-22",
+      "gog-divinity-2-developer-s-cut": "2026-12-24"
     },
     "lemmy": {
       "gog-simcity-4-deluxe-edition": "2026-12-11",
@@ -28,7 +30,8 @@
       "gog-deponia": "2026-12-19",
       "gog-system-shock-enhanced-edition": "2026-12-20",
       "gog-hitman-blood-money": "2026-12-21",
-      "gog-alan-wake": "2026-12-22"
+      "gog-alan-wake": "2026-12-22",
+      "gog-divinity-2-developer-s-cut": "2026-12-24"
     },
     "tumblr": {
       "gog-simcity-4-deluxe-edition": "2026-12-11",
@@ -38,11 +41,12 @@
       "gog-deponia": "2026-12-19",
       "gog-system-shock-enhanced-edition": "2026-12-20",
       "gog-hitman-blood-money": "2026-12-21",
-      "gog-alan-wake": "2026-12-22"
+      "gog-alan-wake": "2026-12-22",
+      "gog-divinity-2-developer-s-cut": "2026-12-24"
     },
     "cozy": {
       "gog-simcity-4-deluxe-edition": "2026-12-23",
-      "gog-deponia": "2026-12-17",
+      "gog-deponia": "2026-12-24",
       "indiegala-my-time-at-sandrock": "2026-12-18",
       "gog-syberia-ii": "2026-12-19",
       "gog-day-of-the-tentacle-remastered": "2026-12-20",
@@ -51,7 +55,7 @@
     },
     "retro": {
       "gog-hitman-blood-money": "2026-12-23",
-      "gog-hitman-2-silent-assassin": "2026-12-17",
+      "gog-hitman-2-silent-assassin": "2026-12-24",
       "gog-tomb-raider-anniversary": "2026-12-18",
       "gog-anachronox": "2026-12-19",
       "gog-syberia-ii": "2026-12-20",
@@ -73,10 +77,12 @@
       "gog-divinity-2-developer-s-cut": "2026-12-20",
       "gog-syberia-ii": "2026-12-21",
       "gog-thronebreaker-the-witcher-tales": "2026-12-22",
-      "gog-tomb-raider-anniversary": "2026-12-23"
+      "gog-tomb-raider-anniversary": "2026-12-23",
+      "gog-anachronox": "2026-12-24"
     },
     "prices-gamesporium": {
-      "gamesporium-ancestors-legacy": "2026-12-22"
+      "gamesporium-ancestors-legacy": "2026-12-22",
+      "gamesporium-crypt-custodian": "2026-12-24"
     }
   }
 }

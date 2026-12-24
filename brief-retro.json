@@ -1,48 +1,45 @@
 {
   "account": "Retro game deals",
-  "generatedAt": "2026-12-23T17:45:09.869Z",
-  "builtBy": "commit dd5d48d, schedule, run #84 attempt 1",
-  "pricesCheckedAt": "2026-12-23T16:50:07.364Z",
+  "generatedAt": "2026-12-24T17:34:14.196Z",
+  "builtBy": "commit b08062a, schedule, run #85 attempt 1",
+  "pricesCheckedAt": "2026-12-24T16:46:24.424Z",
   "warnings": [],
   "niche": {
     "label": "Retro",
     "fit": 9,
-    "postable": 2
+    "postable": 3
   },
   "candidates": [
     {
-      "id": "gog-hitman-blood-money",
+      "id": "gog-hitman-2-silent-assassin",
       "kind": "deal",
-      "title": "Hitman: Blood Money",
+      "title": "Hitman 2: Silent Assassin",
       "store": "GOG",
-      "price": 0.99,
-      "was": 9.99,
+      "price": 0.89,
+      "was": 8.99,
       "discount": 90,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 254,
-      "priceCheckedAt": "2026-12-23T16:49:21.119Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6860/header.jpg?t=1732283123",
+      "endsInHours": 230,
+      "priceCheckedAt": "2026-12-24T16:44:55.321Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6850/header.jpg?t=1732293077",
       "drminfo": null,
-      "coverAlt": "Cover art for Hitman: Blood Money",
+      "coverAlt": "Cover art for Hitman 2: Silent Assassin",
       "facts": {
-        "year": 2006,
+        "year": 2002,
         "genres": [
           "Action",
-          "TPP",
+          "Simulation",
           "Stealth"
         ],
         "tags": [
           "Action",
-          "Atmospheric",
-          "Puzzle",
+          "Simulation",
           "Classic",
-          "Dark",
-          "Great Soundtrack",
           "Third Person",
-          "Sandbox",
-          "Difficult",
+          "Gore",
           "Stealth",
-          "Crime"
+          "Modern",
+          "Thriller"
         ]
       },
       "marketplace": false,
@@ -52,15 +49,15 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 8,
+        "days": 9,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-23",
+      "link": "https://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-24",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 1 of 2"
+        "deepest-discount rank 1 of 3"
       ]
     },
     {
@@ -72,8 +69,8 @@
       "was": 9.99,
       "discount": 85,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 254,
-      "priceCheckedAt": "2026-12-23T16:49:21.119Z",
+      "endsInHours": 230,
+      "priceCheckedAt": "2026-12-24T16:44:55.321Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/245450/header.jpg?t=1774276664",
       "drminfo": null,
       "coverAlt": "Cover art for Wizardry 8",
@@ -104,15 +101,69 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 8,
+        "days": 9,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/wizardry-8/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-23",
+      "link": "https://saveandplay.com/deals/gog/wizardry-8/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-24",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 2 of 2"
+        "deepest-discount rank 2 of 3"
+      ]
+    },
+    {
+      "id": "gog-simcity-4-deluxe-edition",
+      "kind": "deal",
+      "title": "SimCity 4 Deluxe Edition",
+      "store": "GOG",
+      "price": 4.99,
+      "was": 19.99,
+      "discount": 75,
+      "endsAt": "2027-01-03T09:59:00+02:00",
+      "endsInHours": 230,
+      "priceCheckedAt": "2026-12-24T16:44:55.321Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24780/header.jpg?t=1777484586",
+      "drminfo": null,
+      "coverAlt": "Cover art for SimCity 4 Deluxe Edition",
+      "facts": {
+        "year": 2003,
+        "genres": [
+          "Simulation",
+          "Building",
+          "Managerial"
+        ],
+        "tags": [
+          "Atmospheric",
+          "Simulation",
+          "Classic",
+          "Great Soundtrack",
+          "Management",
+          "Sandbox",
+          "Real-Time",
+          "Isometric",
+          "Building",
+          "Managerial",
+          "City builder"
+        ]
+      },
+      "marketplace": false,
+      "compareTo": null,
+      "score": 9.5,
+      "discountRank": 3,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 74,
+        "lowest": true,
+        "since": "2026-10-07"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-24",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "lowest price we've tracked (74 days of data)",
+        "deepest-discount rank 3 of 3"
       ]
     }
   ],
@@ -124,8 +175,8 @@
     "hidden": 1,
     "notNiche": 17,
     "noFacts": 0,
-    "taken": 3,
-    "repeat": 4,
+    "taken": 1,
+    "repeat": 5,
     "smallDiscount": 0,
     "ended": 0,
     "endsTooSoon": 0,
@@ -133,22 +184,27 @@
   },
   "sources": {
     "total": 11,
-    "failed": []
+    "failed": [
+      {
+        "name": "Indie Game Bundles",
+        "why": "HTTP 415"
+      }
+    ]
   },
   "posts": {
     "x": {
-      "text": "Hitman: Blood Money: -90% at GOG\n$0.99 (was $9.99)\nPrice checked Dec 23. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=x-retro&utm_medium=social&utm_campaign=deals-2026-12-23\n\n#RetroGaming #Hitman\nAd",
-      "length": 139,
+      "text": "Hitman 2: Silent Assassin: -90% at GOG\n$0.89 (was $8.99)\nPrice checked Dec 24. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=x-retro&utm_medium=social&utm_campaign=deals-2026-12-24\n\n#RetroGaming #GOG\nAd",
+      "length": 142,
       "max": 270,
-      "link": "https://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=x-retro&utm_medium=social&utm_campaign=deals-2026-12-23",
-      "deal": "gog-hitman-blood-money"
+      "link": "https://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=x-retro&utm_medium=social&utm_campaign=deals-2026-12-24",
+      "deal": "gog-hitman-2-silent-assassin"
     },
     "bluesky": {
-      "text": "Hitman: Blood Money: -90% at GOG\n$0.99 (was $9.99)\nPrice checked Dec 23. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-23\n\n#RetroGaming #GameDeals #Hitman\nAd",
-      "length": 152,
+      "text": "Hitman 2: Silent Assassin: -90% at GOG\n$0.89 (was $8.99)\nPrice checked Dec 24. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-24\n\n#RetroGaming #GameDeals #GOG\nAd",
+      "length": 155,
       "max": 300,
-      "link": "https://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-23",
-      "deal": "gog-hitman-blood-money"
+      "link": "https://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-24",
+      "deal": "gog-hitman-2-silent-assassin"
     }
   }
 }
