@@ -1,0 +1,39 @@
+{
+  "account": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "platform": "bluesky",
+  "stamp": "20261225-214757",
+  "madeAt": "2026-12-25T21:52:19.080Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:wfwcijexu5hs4qrjlkgc4i7v/app.bsky.feed.post/3n5j7zrji5c2d",
+      "url": "https://bsky.app/profile/kapyshon.bsky.social/post/3n5j7zrji5c2d",
+      "author": "kapyshon.bsky.social",
+      "context": "While waiting for an upload of next part of The Legend of Zelda let's play by @welonz.bsky.social I recalled something from my childhood. It was mid 90s and some families had a bootleg clone of SNES game console in my country. Some of the sets had 2 small r-shaped antennas which could be connected\nimage: Two antennas for coaxial input and output for a clone of SNES game console.",
+      "text": "Those clone consoles are such a specific slice of the 90s. Funny how two little antennas can bring the whole living room back.",
+      "group": "childhood",
+      "heated": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:mik42qravi3qw4zajroi2352/app.bsky.feed.post/3n5hstjo5nr2u",
+      "url": "https://bsky.app/profile/lanceroygames.bsky.social/post/3n5hstjo5nr2u",
+      "author": "lanceroygames.bsky.social",
+      "context": "Remember how different Mega Man X felt the second you got the dash boots? #MegaManX #SNES Music: Spark Mandrill × Memory Reboot, Retro Reloaded instrumental remix.\nvideo, no description",
+      "text": "It really did change the feel. Dash-jumping opened everything up, and playing without it suddenly seemed so slow.",
+      "group": "retroFeed",
+      "heated": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:vxrbznubkioyq3vi6a5mu7bm/app.bsky.feed.post/3n5hi5c34ac2b",
+      "url": "https://bsky.app/profile/adubyab.bsky.social/post/3n5hi5c34ac2b",
+      "author": "adubyab.bsky.social",
+      "context": "When I was young, building my first PCs to play games in DOS, my parents being so resistant to tech drove me nuts. They had the tv with knobs even when I went off to college, refused to get on social media. I am so thankful for that today.",
+      "text": "Those DOS days taught real patience. Freeing up enough memory for one game could feel like a puzzle level of its own.",
+      "group": "classicPC",
+      "heated": false
+    }
+  ]
+}
