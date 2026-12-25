@@ -1,8 +1,248 @@
 {
   "account": "Honest prices (Kinguin keys)",
-  "generatedAt": "2026-12-24T17:34:14.196Z",
-  "offDay": true,
-  "nextPostDay": "2026-12-25",
-  "candidates": [],
-  "posts": {}
+  "generatedAt": "2026-12-25T17:29:57.062Z",
+  "builtBy": "commit 97eb00b, schedule, run #86 attempt 1",
+  "pricesCheckedAt": "2026-12-25T17:02:39.251Z",
+  "warnings": [],
+  "candidates": [
+    {
+      "id": "kinguin-europa-universalis-iv",
+      "kind": "deal",
+      "title": "Europa Universalis IV",
+      "store": "Kinguin",
+      "price": 4.89,
+      "was": 11.99,
+      "discount": 59,
+      "endsAt": null,
+      "endsInHours": null,
+      "priceCheckedAt": "2026-12-25T15:59:19.362Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236850/header.jpg?t=1797529943",
+      "drminfo": null,
+      "coverAlt": "Cover art for Europa Universalis IV",
+      "facts": {
+        "year": 2013,
+        "genres": [
+          "Simulation",
+          "Strategy"
+        ],
+        "tags": []
+      },
+      "marketplace": true,
+      "compareTo": "Steam",
+      "score": 5.9,
+      "discountRank": 4,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 7,
+        "lowest": false,
+        "since": "2026-12-19"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/kinguin/europa-universalis-iv/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-25",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 4 of 15"
+      ]
+    },
+    {
+      "id": "kinguin-dead-cells",
+      "kind": "deal",
+      "title": "Dead Cells",
+      "store": "Kinguin",
+      "price": 5.35,
+      "was": 12.49,
+      "discount": 57,
+      "endsAt": null,
+      "endsInHours": null,
+      "priceCheckedAt": "2026-12-25T15:59:19.361Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/588650/header.jpg?t=1779086887",
+      "drminfo": null,
+      "coverAlt": "Cover art for Dead Cells",
+      "facts": {
+        "year": 2018,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Indie"
+        ],
+        "tags": []
+      },
+      "marketplace": true,
+      "compareTo": "Steam",
+      "score": 5.7,
+      "discountRank": 5,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 8,
+        "lowest": false,
+        "since": "2026-12-18"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/kinguin/dead-cells/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-25",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 5 of 15"
+      ]
+    },
+    {
+      "id": "kinguin-farming-simulator-19",
+      "kind": "deal",
+      "title": "Farming Simulator 19",
+      "store": "Kinguin",
+      "price": 6.66,
+      "was": 14.99,
+      "discount": 56,
+      "endsAt": null,
+      "endsInHours": null,
+      "priceCheckedAt": "2026-12-25T15:59:16.379Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787860/header.jpg?t=1786447399",
+      "drminfo": null,
+      "coverAlt": "Cover art for Farming Simulator 19",
+      "facts": {
+        "year": 2018,
+        "genres": [
+          "Simulation"
+        ],
+        "tags": []
+      },
+      "marketplace": true,
+      "compareTo": "Steam",
+      "score": 5.6,
+      "discountRank": 6,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 7,
+        "lowest": false,
+        "since": "2026-12-19"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/kinguin/farming-simulator-19/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-25",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 6 of 15"
+      ]
+    },
+    {
+      "id": "kinguin-skul-the-hero-slayer",
+      "kind": "deal",
+      "title": "Skul: The Hero Slayer",
+      "store": "Kinguin",
+      "price": 4.54,
+      "was": 9.99,
+      "discount": 55,
+      "endsAt": null,
+      "endsInHours": null,
+      "priceCheckedAt": "2026-12-25T15:59:19.363Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1147560/header.jpg?t=1774420210",
+      "drminfo": null,
+      "coverAlt": "Cover art for Skul: The Hero Slayer",
+      "facts": {
+        "year": 2021,
+        "genres": [
+          "Action",
+          "Indie"
+        ],
+        "tags": []
+      },
+      "marketplace": true,
+      "compareTo": "Steam",
+      "score": 5.5,
+      "discountRank": 7,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 6,
+        "lowest": false,
+        "since": "2026-12-20"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/kinguin/skul-the-hero-slayer/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-25",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 7 of 15"
+      ]
+    },
+    {
+      "id": "kinguin-doom-eternal",
+      "kind": "deal",
+      "title": "DOOM Eternal",
+      "store": "Kinguin",
+      "price": 5.84,
+      "was": 9.89,
+      "discount": 41,
+      "endsAt": null,
+      "endsInHours": null,
+      "priceCheckedAt": "2026-12-25T15:59:19.364Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/782330/feaf8293bcd2d078422faa547bc0d707c08f606e/header.jpg?t=1783432602",
+      "drminfo": null,
+      "coverAlt": "Cover art for DOOM Eternal",
+      "facts": {
+        "year": 2020,
+        "genres": [
+          "Action"
+        ],
+        "tags": []
+      },
+      "marketplace": true,
+      "compareTo": "Steam",
+      "score": 4.1,
+      "discountRank": 8,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 10,
+        "lowest": false,
+        "since": "2026-10-23"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/kinguin/doom-eternal/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-25",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 8 of 15"
+      ]
+    }
+  ],
+  "gogNews": [],
+  "topical": [],
+  "topics": [],
+  "left": {
+    "otherStore": 69,
+    "hidden": 0,
+    "notNiche": 0,
+    "noFacts": 0,
+    "taken": 0,
+    "repeat": 0,
+    "smallDiscount": 0,
+    "ended": 0,
+    "endsTooSoon": 0,
+    "oldPrice": 0
+  },
+  "sources": {
+    "total": 11,
+    "failed": [
+      {
+        "name": "Indie Game Bundles",
+        "why": "HTTP 415"
+      }
+    ]
+  },
+  "posts": {
+    "bluesky": {
+      "text": "Europa Universalis IV: $4.89 at Kinguin, 59% below the current Steam price ($11.99).\nMarketplace key from an independent seller, so check the seller and region. Price checked Dec 25.\n\nhttps://saveandplay.com/deals/kinguin/europa-universalis-iv/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-25\n\n#PCGaming #GameDeals #Games #PCGames\nAd",
+      "length": 250,
+      "max": 300,
+      "link": "https://saveandplay.com/deals/kinguin/europa-universalis-iv/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-25",
+      "deal": "kinguin-europa-universalis-iv"
+    },
+    "mastodon": {
+      "text": "Europa Universalis IV: $4.89 at Kinguin\n59% below the current Steam price ($11.99).\nMarketplace key from an independent seller: check the seller's rating and the region before you buy.\nPrice checked Dec 25.\n\nhttps://saveandplay.com/deals/kinguin/europa-universalis-iv/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-25\n\n#GameDeals #PCGaming #Kinguin #VideoGames\nAd",
+      "length": 277,
+      "max": 500,
+      "link": "https://saveandplay.com/deals/kinguin/europa-universalis-iv/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-25",
+      "deal": "kinguin-europa-universalis-iv"
+    }
+  }
 }

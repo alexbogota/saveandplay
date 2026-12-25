@@ -1,64 +1,65 @@
 {
   "account": "Honest prices",
-  "generatedAt": "2026-12-24T17:34:14.196Z",
-  "builtBy": "commit b08062a, schedule, run #85 attempt 1",
-  "pricesCheckedAt": "2026-12-24T16:46:24.424Z",
+  "generatedAt": "2026-12-25T17:29:57.062Z",
+  "builtBy": "commit 97eb00b, schedule, run #86 attempt 1",
+  "pricesCheckedAt": "2026-12-25T17:02:39.251Z",
   "warnings": [],
   "candidates": [
     {
-      "id": "gog-divinity-2-developer-s-cut",
+      "id": "gog-the-saboteur",
       "kind": "deal",
-      "title": "Divinity 2: Developer's Cut",
+      "title": "The Saboteur",
       "store": "GOG",
       "price": 1.99,
       "was": 19.99,
       "discount": 90,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 230,
-      "priceCheckedAt": "2026-12-24T16:44:55.321Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219780/header.jpg?t=1765504781",
+      "endsInHours": 206,
+      "priceCheckedAt": "2026-12-25T16:46:15.333Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24880/header.jpg?t=1777484749",
       "drminfo": null,
-      "coverAlt": "Cover art for Divinity 2: Developer's Cut",
+      "coverAlt": "Cover art for The Saboteur",
       "facts": {
-        "year": 2012,
+        "year": 2009,
         "genres": [
-          "Role-playing",
+          "Action",
           "TPP",
-          "Fantasy"
+          "Stealth"
         ],
         "tags": [
-          "Fantasy",
-          "Story Rich",
-          "Atmospheric",
-          "Role-playing",
+          "Action",
           "Classic",
-          "Female Protagonist",
-          "Great Soundtrack",
-          "Funny",
           "Third Person",
-          "Open World",
-          "Difficult",
-          "Magic",
-          "Medieval",
-          "CRPG"
+          "Stealth"
         ]
       },
       "marketplace": false,
       "compareTo": null,
-      "score": 10,
-      "discountRank": 6,
-      "sites": 0,
-      "mentions": [],
+      "score": 14,
+      "discountRank": 4,
+      "sites": 1,
+      "mentions": [
+        {
+          "source": "gg.deals News",
+          "domain": "gg.deals",
+          "title": "Steam's Winter Sale sneaks The Saboteur in at an historical low price for Christmas!",
+          "link": "https://gg.deals/deal/steams-winter-sale-sneaks-the-saboteur-in-at-an-historical-low-price-for-christmas/",
+          "t": 1798050120000,
+          "how": "title"
+        }
+      ],
       "history": {
-        "days": 10,
-        "lowest": false,
+        "days": 22,
+        "lowest": true,
         "since": "2026-10-05"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/divinity-2-developer-s-cut/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-24",
+      "link": "https://saveandplay.com/deals/gog/the-saboteur/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-25",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 6 of 53"
+        "1 news site wrote about the game in the last 48 h",
+        "lowest price we've tracked (22 days of data)",
+        "deepest-discount rank 4 of 53"
       ]
     },
     {
@@ -70,8 +71,8 @@
       "was": 12.99,
       "discount": 80,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 230,
-      "priceCheckedAt": "2026-12-24T16:44:55.321Z",
+      "endsInHours": 206,
+      "priceCheckedAt": "2026-12-25T16:46:15.333Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/46510/header.jpg?t=1743167581",
       "drminfo": null,
       "coverAlt": "Cover art for Syberia II",
@@ -105,20 +106,20 @@
       "marketplace": false,
       "compareTo": null,
       "score": 10,
-      "discountRank": 26,
+      "discountRank": 27,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 19,
+        "days": 20,
         "lowest": true,
         "since": "2026-10-08"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/syberia-ii/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-24",
+      "link": "https://saveandplay.com/deals/gog/syberia-ii/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-25",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (19 days of data)",
-        "deepest-discount rank 26 of 53"
+        "lowest price we've tracked (20 days of data)",
+        "deepest-discount rank 27 of 53"
       ]
     },
     {
@@ -130,8 +131,8 @@
       "was": 19.99,
       "discount": 80,
       "endsAt": "2027-01-03T10:00:00+02:00",
-      "endsInHours": 230,
-      "priceCheckedAt": "2026-12-24T16:44:55.321Z",
+      "endsInHours": 207,
+      "priceCheckedAt": "2026-12-25T16:46:15.333Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/973760/f748e07df077bb0cf4c49d4bc0f6437f510c5251/header.jpg?t=1761829221",
       "drminfo": null,
       "coverAlt": "Cover art for Thronebreaker: The Witcher Tales",
@@ -166,136 +167,128 @@
       "marketplace": false,
       "compareTo": null,
       "score": 10,
-      "discountRank": 21,
+      "discountRank": 22,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 33,
+        "days": 34,
         "lowest": true,
         "since": "2026-10-07"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-24",
+      "link": "https://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-25",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (33 days of data)",
-        "deepest-discount rank 21 of 53"
+        "lowest price we've tracked (34 days of data)",
+        "deepest-discount rank 22 of 53"
       ]
     },
     {
-      "id": "gog-tomb-raider-anniversary",
+      "id": "gog-anachronox",
       "kind": "deal",
-      "title": "Tomb Raider: Anniversary",
-      "store": "GOG",
-      "price": 0.99,
-      "was": 8.99,
-      "discount": 89,
-      "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 230,
-      "priceCheckedAt": "2026-12-24T16:44:55.321Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8000/header.jpg?t=1729009457",
-      "drminfo": null,
-      "coverAlt": "Cover art for Tomb Raider: Anniversary",
-      "facts": {
-        "year": 2007,
-        "genres": [
-          "Action",
-          "Adventure",
-          "Platformer"
-        ],
-        "tags": [
-          "Adventure",
-          "Action",
-          "2D",
-          "Classic",
-          "Platformer",
-          "Good Old Game"
-        ]
-      },
-      "marketplace": false,
-      "compareTo": null,
-      "score": 9.9,
-      "discountRank": 9,
-      "sites": 0,
-      "mentions": [],
-      "history": {
-        "days": 9,
-        "lowest": false,
-        "since": "2026-12-16"
-      },
-      "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-24",
-      "linkKind": "link to our site",
-      "whyToday": [
-        "deepest-discount rank 9 of 53"
-      ]
-    },
-    {
-      "id": "gog-tomb-raider-legend",
-      "kind": "deal",
-      "title": "Tomb Raider: Legend",
+      "title": "Anachronox",
       "store": "GOG",
       "price": 0.99,
       "was": 6.99,
       "discount": 86,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 230,
-      "priceCheckedAt": "2026-12-24T16:44:55.321Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7000/header.jpg?t=1729009388",
+      "endsInHours": 206,
+      "priceCheckedAt": "2026-12-25T16:46:15.333Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242940/header.jpg?t=1783003650",
       "drminfo": null,
-      "coverAlt": "Cover art for Tomb Raider: Legend",
+      "coverAlt": "Cover art for Anachronox",
       "facts": {
-        "year": 2006,
+        "year": 2001,
         "genres": [
+          "Role-playing",
           "Action",
-          "Adventure",
-          "Platformer"
+          "Sci-fi"
         ],
         "tags": [
-          "Adventure",
           "Action",
+          "Story Rich",
+          "Role-playing",
+          "Sci-fi",
           "Classic",
-          "Platformer",
-          "Good Old Game"
+          "Science",
+          "Funny",
+          "Third Person",
+          "Tactical RPG"
         ]
       },
       "marketplace": false,
       "compareTo": null,
       "score": 9.6,
-      "discountRank": 11,
+      "discountRank": 12,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 9,
+        "days": 10,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-24",
+      "link": "https://saveandplay.com/deals/gog/anachronox/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-25",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 11 of 53"
+        "deepest-discount rank 12 of 53"
+      ]
+    },
+    {
+      "id": "gog-wizardry-8",
+      "kind": "deal",
+      "title": "Wizardry 8",
+      "store": "GOG",
+      "price": 1.49,
+      "was": 9.99,
+      "discount": 85,
+      "endsAt": "2027-01-03T09:59:00+02:00",
+      "endsInHours": 206,
+      "priceCheckedAt": "2026-12-25T16:46:15.333Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/245450/header.jpg?t=1774276664",
+      "drminfo": null,
+      "coverAlt": "Cover art for Wizardry 8",
+      "facts": {
+        "year": 2001,
+        "genres": [
+          "Role-playing",
+          "Turn-based",
+          "Fantasy"
+        ],
+        "tags": [
+          "Fantasy",
+          "Atmospheric",
+          "Role-playing",
+          "Exploration",
+          "Turn-Based",
+          "Classic",
+          "First-Person",
+          "Science",
+          "Dungeon Crawler",
+          "CRPG"
+        ]
+      },
+      "marketplace": false,
+      "compareTo": null,
+      "score": 9.5,
+      "discountRank": 16,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 10,
+        "lowest": false,
+        "since": "2026-12-16"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/gog/wizardry-8/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-25",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 16 of 53"
       ]
     }
   ],
   "gogNews": [],
   "topical": [
-    {
-      "title": "Steam Winter Sale 2026: 50 games at 90% off or more that are hard to resist",
-      "source": "gg.deals News",
-      "link": "https://gg.deals/wallet-friendly/steam-winter-sale-2026-50-games-at-90-off-or-more-that-are-hard-to-resist/",
-      "t": 1798124400000,
-      "keyword": "sale",
-      "summary": "After all, who can resist a 90% discount?"
-    },
-    {
-      "title": "Soulslike shooter Remnant 2 is 90% off on Steam during Winter Sale",
-      "source": "gg.deals News",
-      "link": "https://gg.deals/deal/soulslike-shooter-remnant-2-is-90-off-on-steam-during-winter-sale/",
-      "t": 1798110000000,
-      "keyword": "sale",
-      "summary": "Select official stores and keyshops offer it for even less."
-    },
     {
       "title": "Lego Incredibles game delisted from Steam in the middle of a 95% off sale",
       "source": "PC Gamer",
@@ -307,34 +300,29 @@
   ],
   "topics": [
     {
-      "headline": "FREE Hollow Knight: Silksong Steelslayer DLC has been announced!",
-      "score": 8,
+      "headline": "Steam Winter Sale 2026: the 50 Best Short Games Under $5 to play (& finish) this Christmas",
+      "score": 7,
       "sites": [
-        "gg.deals",
-        "eurogamer.net"
+        "gg.deals"
       ],
       "keywords": [
+        "sale",
+        "deals",
         "free"
       ],
       "games": [],
       "items": [
         {
-          "source": "gg.deals Freebies",
-          "title": "FREE Hollow Knight: Silksong Steelslayer DLC has been announced!",
-          "link": "https://gg.deals/freebie/free-hollow-knight-silksong-steelslayer-dlc-has-been-announced/",
-          "published": "2026-12-23T13:57:35.000Z"
+          "source": "gg.deals News",
+          "title": "Steam Winter Sale 2026: the 50 Best Short Games Under $5 to play (& finish) this Christmas",
+          "link": "https://gg.deals/wallet-friendly/steam-winter-sale-2026-the-50-best-short-games-under-5-to-play-finish-this-christmas/",
+          "published": "2026-12-25T10:00:00.000Z"
         },
         {
           "source": "gg.deals News",
-          "title": "FREE Hollow Knight: Silksong Steelslayer DLC has been announced!",
-          "link": "https://gg.deals/freebie/free-hollow-knight-silksong-steelslayer-dlc-has-been-announced/",
-          "published": "2026-12-23T13:57:35.000Z"
-        },
-        {
-          "source": "Eurogamer",
-          "title": "Hollow Knight: Silksong's second free expansion, Steelslayer, is coming next year with \"new lethal boss fights, new tools,\" and much more",
-          "link": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer",
-          "published": "2026-12-23T18:53:00.000Z"
+          "title": "GOG Winter Sale 2026: the 50 Best DRM-Free Deals Under $5",
+          "link": "https://gg.deals/deal/gog-winter-sale-2026-the-50-best-drm-free-deals-under-5/",
+          "published": "2026-12-23T19:19:00.000Z"
         }
       ]
     },
@@ -359,63 +347,59 @@
       ]
     },
     {
-      "headline": "GOG Winter Sale 2026: the 50 Best DRM-Free Deals Under $5",
-      "score": 7,
-      "sites": [
-        "gg.deals"
-      ],
-      "keywords": [
-        "sale",
-        "deals",
-        "free"
-      ],
-      "games": [],
-      "items": [
-        {
-          "source": "gg.deals News",
-          "title": "GOG Winter Sale 2026: the 50 Best DRM-Free Deals Under $5",
-          "link": "https://gg.deals/deal/gog-winter-sale-2026-the-50-best-drm-free-deals-under-5/",
-          "published": "2026-12-23T19:19:00.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "Steam's Winter Sale bundles both Ghostrunner games together at their best-ever price from official stores!",
-      "score": 7,
-      "sites": [
-        "gg.deals"
-      ],
-      "keywords": [
-        "sale",
-        "price"
-      ],
-      "games": [],
-      "items": [
-        {
-          "source": "gg.deals News",
-          "title": "Steam's Winter Sale bundles both Ghostrunner games together at their best-ever price from official stores!",
-          "link": "https://gg.deals/deal/steams-winter-sale-bundles-both-ghostrunner-games-together-at-their-best-ever-price-from-official-stores/",
-          "published": "2026-12-23T15:27:00.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "The best gaming headset deals today - the biggest discounts at Amazon, Newegg, Best Buy and beyond",
-      "score": 7,
+      "headline": "Court bans sale of Meta smart glasses in the Netherlands over 'large-scale and structural' privacy concerns",
+      "score": 5,
       "sites": [
         "pcgamer.com"
       ],
       "keywords": [
-        "discounts",
-        "deals"
+        "sale"
       ],
       "games": [],
       "items": [
         {
           "source": "PC Gamer",
-          "title": "The best gaming headset deals today - the biggest discounts at Amazon, Newegg, Best Buy and beyond",
-          "link": "https://www.pcgamer.com/hardware/gaming-headsets/the-best-gaming-headset-deals-today-the-biggest-discounts-at-amazon-newegg-best-buy-and-beyond/",
-          "published": "2026-12-23T11:00:59.000Z"
+          "title": "Court bans sale of Meta smart glasses in the Netherlands over 'large-scale and structural' privacy concerns",
+          "link": "https://www.pcgamer.com/hardware/court-bans-sale-of-meta-smart-glasses-in-the-netherlands-over-large-scale-and-structural-privacy-concerns/",
+          "published": "2026-12-24T17:36:37.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "Steam Winter Sale 2026: 50 games at 90% off or more that are hard to resist",
+      "score": 5,
+      "sites": [
+        "gg.deals"
+      ],
+      "keywords": [
+        "sale"
+      ],
+      "games": [],
+      "items": [
+        {
+          "source": "gg.deals News",
+          "title": "Steam Winter Sale 2026: 50 games at 90% off or more that are hard to resist",
+          "link": "https://gg.deals/wallet-friendly/steam-winter-sale-2026-50-games-at-90-off-or-more-that-are-hard-to-resist/",
+          "published": "2026-12-24T15:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "Soulslike shooter Remnant 2 is 90% off on Steam during Winter Sale",
+      "score": 5,
+      "sites": [
+        "gg.deals"
+      ],
+      "keywords": [
+        "sale"
+      ],
+      "games": [],
+      "items": [
+        {
+          "source": "gg.deals News",
+          "title": "Soulslike shooter Remnant 2 is 90% off on Steam during Winter Sale",
+          "link": "https://gg.deals/deal/soulslike-shooter-remnant-2-is-90-off-on-steam-during-winter-sale/",
+          "published": "2026-12-24T11:00:00.000Z"
         }
       ]
     }

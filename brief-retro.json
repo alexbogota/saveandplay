@@ -1,8 +1,8 @@
 {
   "account": "Retro game deals",
-  "generatedAt": "2026-12-24T17:34:14.196Z",
-  "builtBy": "commit b08062a, schedule, run #85 attempt 1",
-  "pricesCheckedAt": "2026-12-24T16:46:24.424Z",
+  "generatedAt": "2026-12-25T17:29:57.062Z",
+  "builtBy": "commit 97eb00b, schedule, run #86 attempt 1",
+  "pricesCheckedAt": "2026-12-25T17:02:39.251Z",
   "warnings": [],
   "niche": {
     "label": "Retro",
@@ -11,50 +11,48 @@
   },
   "candidates": [
     {
-      "id": "gog-hitman-2-silent-assassin",
+      "id": "gog-tomb-raider-anniversary",
       "kind": "deal",
-      "title": "Hitman 2: Silent Assassin",
+      "title": "Tomb Raider: Anniversary",
       "store": "GOG",
-      "price": 0.89,
+      "price": 0.99,
       "was": 8.99,
-      "discount": 90,
+      "discount": 89,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 230,
-      "priceCheckedAt": "2026-12-24T16:44:55.321Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6850/header.jpg?t=1732293077",
+      "endsInHours": 206,
+      "priceCheckedAt": "2026-12-25T16:46:15.333Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8000/header.jpg?t=1729009457",
       "drminfo": null,
-      "coverAlt": "Cover art for Hitman 2: Silent Assassin",
+      "coverAlt": "Cover art for Tomb Raider: Anniversary",
       "facts": {
-        "year": 2002,
+        "year": 2007,
         "genres": [
           "Action",
-          "Simulation",
-          "Stealth"
+          "Adventure",
+          "Platformer"
         ],
         "tags": [
+          "Adventure",
           "Action",
-          "Simulation",
+          "2D",
           "Classic",
-          "Third Person",
-          "Gore",
-          "Stealth",
-          "Modern",
-          "Thriller"
+          "Platformer",
+          "Good Old Game"
         ]
       },
       "marketplace": false,
       "compareTo": null,
-      "score": 10,
+      "score": 9.9,
       "discountRank": 1,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 9,
+        "days": 10,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-24",
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-25",
       "linkKind": "link to our site",
       "whyToday": [
         "deepest-discount rank 1 of 3"
@@ -69,8 +67,8 @@
       "was": 9.99,
       "discount": 85,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 230,
-      "priceCheckedAt": "2026-12-24T16:44:55.321Z",
+      "endsInHours": 206,
+      "priceCheckedAt": "2026-12-25T16:46:15.333Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/245450/header.jpg?t=1774276664",
       "drminfo": null,
       "coverAlt": "Cover art for Wizardry 8",
@@ -101,12 +99,12 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 9,
+        "days": 10,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/wizardry-8/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-24",
+      "link": "https://saveandplay.com/deals/gog/wizardry-8/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-25",
       "linkKind": "link to our site",
       "whyToday": [
         "deepest-discount rank 2 of 3"
@@ -121,8 +119,8 @@
       "was": 19.99,
       "discount": 75,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 230,
-      "priceCheckedAt": "2026-12-24T16:44:55.321Z",
+      "endsInHours": 206,
+      "priceCheckedAt": "2026-12-25T16:46:15.333Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24780/header.jpg?t=1777484586",
       "drminfo": null,
       "coverAlt": "Cover art for SimCity 4 Deluxe Edition",
@@ -154,15 +152,15 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 74,
+        "days": 75,
         "lowest": true,
         "since": "2026-10-07"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-24",
+      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-25",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (74 days of data)",
+        "lowest price we've tracked (75 days of data)",
         "deepest-discount rank 3 of 3"
       ]
     }
@@ -193,18 +191,18 @@
   },
   "posts": {
     "x": {
-      "text": "Hitman 2: Silent Assassin: -90% at GOG\n$0.89 (was $8.99)\nPrice checked Dec 24. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=x-retro&utm_medium=social&utm_campaign=deals-2026-12-24\n\n#RetroGaming #GOG\nAd",
-      "length": 142,
+      "text": "Tomb Raider: Anniversary: -89% at GOG\n$0.99 (was $8.99)\nPrice checked Dec 25. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=x-retro&utm_medium=social&utm_campaign=deals-2026-12-25\n\n#RetroGaming #PCGaming\nAd",
+      "length": 146,
       "max": 270,
-      "link": "https://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=x-retro&utm_medium=social&utm_campaign=deals-2026-12-24",
-      "deal": "gog-hitman-2-silent-assassin"
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=x-retro&utm_medium=social&utm_campaign=deals-2026-12-25",
+      "deal": "gog-tomb-raider-anniversary"
     },
     "bluesky": {
-      "text": "Hitman 2: Silent Assassin: -90% at GOG\n$0.89 (was $8.99)\nPrice checked Dec 24. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-24\n\n#RetroGaming #GameDeals #GOG\nAd",
-      "length": 155,
+      "text": "Tomb Raider: Anniversary: -89% at GOG\n$0.99 (was $8.99)\nPrice checked Dec 25. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-25\n\n#RetroGaming #GameDeals #PCGaming\nAd",
+      "length": 159,
       "max": 300,
-      "link": "https://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-24",
-      "deal": "gog-hitman-2-silent-assassin"
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-25",
+      "deal": "gog-tomb-raider-anniversary"
     }
   }
 }
