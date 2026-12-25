@@ -4605,6 +4605,58 @@
             "id": "03faf1860f2ff0aa40f10bdd20507723ca7c15b4b4a33353063b2837df7f5e43",
             "sig": "769b65831fda0cca844d12010fa2fd5e23d9603180396b34034bc93548da45c577bf8ffac010c5a5d39a91968787e75afcc69042309fece781af4510887efa77"
           }
+        },
+        "article": {
+          "status": "done",
+          "kind": "article",
+          "id": "281d3e1f355320de049fdbf1ae26aa9c77c2d2b7386e03d7cb1fc378ee78602f",
+          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
+          "article": "pc-game-pass-what-you-keep",
+          "postedAt": "2026-12-25T21:47:50.000Z",
+          "accepted": [
+            "wss://nos.lol",
+            "wss://relay.primal.net",
+            "wss://offchain.pub",
+            "wss://nostr.mom"
+          ],
+          "failed": [
+            {
+              "url": "wss://relay.damus.io",
+              "reason": "connection failed"
+            }
+          ],
+          "event": {
+            "kind": 1,
+            "created_at": 1798235270,
+            "tags": [
+              [
+                "t",
+                "saveandplay"
+              ],
+              [
+                "t",
+                "saveandplay-article"
+              ],
+              [
+                "t",
+                "pcgaming"
+              ],
+              [
+                "t",
+                "gamedeals"
+              ],
+              [
+                "imeta",
+                "url https://saveandplay.com/og/pc-game-pass-what-you-keep.png",
+                "m image/png",
+                "alt Diagram of two cases for items bought while using Game Pass: if the subscription ends, you must reactivate it; if a game leaves the library, you must buy the game separately. The member discount is up to 20% on select games."
+              ]
+            ],
+            "content": "PC Game Pass ends or a game leaves: what happens to your games and DLC\n\nA subscription is not a purchase. See what Microsoft's pages say about DLC, games that leave the library, the member discount, cancelling and refunds.\n\n#pcgaming #gamedeals\n\nhttps://saveandplay.com/og/pc-game-pass-what-you-keep.png\n\nhttps://saveandplay.com/guides/pc-game-pass-what-you-keep/?utm_source=nostr-prices&utm_medium=social&utm_campaign=pc-game-pass-what-you-keep",
+            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
+            "id": "281d3e1f355320de049fdbf1ae26aa9c77c2d2b7386e03d7cb1fc378ee78602f",
+            "sig": "91beedc43c06bdc2f516706668fb917bbcc1042f89b6b76a2d6aa162f3a0a775f896dbc39dfcf087271b3c2fc88f4e36c2b1498b6ce17206cfb06fb48358a40a"
+          }
         }
       }
     }
@@ -4762,6 +4814,10 @@
       "twitch-drops-what-to-check": {
         "day": "2026-12-23",
         "id": "d1f2f2aa1ffd71b724b2d0178930e5408f78277378b27ee8359adf81deec4eef"
+      },
+      "pc-game-pass-what-you-keep": {
+        "day": "2026-12-25",
+        "id": "281d3e1f355320de049fdbf1ae26aa9c77c2d2b7386e03d7cb1fc378ee78602f"
       }
     }
   },
