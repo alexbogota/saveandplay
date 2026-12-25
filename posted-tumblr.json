@@ -1,16 +1,6 @@
 {
   "accounts": {
     "tumblr": {
-      "2026-10-26": {
-        "deal": {
-          "id": "gog-xcom-2",
-          "title": "XCOM 2",
-          "status": "done",
-          "postId": "831549379693395968",
-          "url": "https://saveandplay.tumblr.com/post/831549379693395968",
-          "postedAt": "2026-10-26T15:08:05.573Z"
-        }
-      },
       "2026-10-27": {
         "deal": {
           "id": "gog-darkest-dungeon",
@@ -581,6 +571,16 @@
           "postId": "836910595088449536",
           "url": "https://saveandplay.tumblr.com/post/836910595088449536",
           "postedAt": "2026-12-24T19:22:18.676Z"
+        }
+      },
+      "2026-12-25": {
+        "deal": {
+          "id": "gog-the-saboteur",
+          "title": "The Saboteur",
+          "status": "done",
+          "postId": "837000469268316160",
+          "url": "https://saveandplay.tumblr.com/post/837000469268316160",
+          "postedAt": "2026-12-25T19:10:49.803Z"
         }
       }
     }
