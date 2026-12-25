@@ -1,55 +1,56 @@
 # Comment candidates: retro (@retrogamedeals.bsky.social)
-Made 2026-12-25T13:40Z. Searched: childhood: first video game | childhood: played this as a kid game | childhood: first pc game | childhood: childhood game | classicPC: old pc game | classicPC: retro pc gaming | classicPC: dos game | classicPC: classic pc game | holdUp: old games hold up | holdUp: aged well game | holdUp: still worth playing old game | gogOld: good old games | gogOld: gog old games | gogOld: old games modern pc | nostalgia: nostalgia video game | nostalgia: nostalgic game | nostalgia: favorite retro game | askRetro: retro game recommendations | askRetro: old games recommend | askRetro: retro games recommend | askRetro: best retro games | retroFeed: feed.
-Posts below: 12 + 2 heated. Dropped in this run: replies are limited 9, not about games 69, promo (link and hashtags) 5, bot, shop or studio 14, skip word 61, too short 3, low score 8, already answered 2, own post 1, many links 1, too old 99, already shown 1.
+Made 2026-12-25T21:51Z. Searched: childhood: game from my childhood | childhood: childhood favorite game | childhood: games from my childhood | childhood: first video game | classicPC: old pc games | classicPC: dos games | classicPC: classic pc games | classicPC: old pc game | holdUp: old games hold up | holdUp: aged well game | holdUp: still worth playing old game | gogOld: good old games | gogOld: gog old games | gogOld: old games modern pc | nostalgia: nostalgia video game | nostalgia: nostalgic game | nostalgia: favorite retro game | askRetro: best old games | askRetro: old game recommend | askRetro: retro game recommendations | askRetro: old games recommend | retroFeed: feed.
+Posts below: 12 + 2 heated. Dropped in this run: skip word 58, not about games 55, too short 3, replies are limited 6, bot, shop or studio 17, promo (link and hashtags) 3, low score 2, own post 1, already shown 3, already answered 1, empty 1, too old 99.
 
 ## Posts
-1. @pixoshiru.bsky.social (Matthieu) · 22h · likes 0 · replies 2 · question · classicPC
-   https://bsky.app/profile/pixoshiru.bsky.social/post/3n5gej35hwk2t
-   oh what configuration is it, btw? I found a Pentium 2 600E ThinkPad on a recycle bin, still on DOS 6.2, and full of games! I'm wondering whether I should push it to win 95, with its 128 Mb of RAM it could handle that easily I think..?
-2. @fusegames.com (Fuse Games) · 26h · likes 7 · replies 0 · question · retroFeed
-   https://bsky.app/profile/fusegames.com/post/3n5g27dxshm2p
-   At Fuse Games, we have an initiative called ‘Off-the-Grid’ where our devs get the opportunity work on their passions. Last week, the prompt was ‘Nostalgic Gamer Christmas’. For our Animation Director, this was playing the NES nonstop on Christmas Day with his Dad. Whats your favo
-   [image, no description]
-3. @taclab-ben.bsky.social (Ben @ The Amazing Content Lab) · 27h · likes 3 · replies 1 · question · retroFeed
-   https://bsky.app/profile/taclab-ben.bsky.social/post/3n5fvpbenq224
-   🎄 Did you know? Sega's Christmas NiGHTS (1996) wasn't sold like a normal Saturn game — it was given away with bundles, select games and magazines, and its world changed with the console's clock. Merry Christmas Eve! #RetroGaming #SegaSaturn
-4. @scribblebee.bsky.social (Scribblebee) · 29h · likes 0 · replies 1 · question · nostalgia
-   https://bsky.app/profile/scribblebee.bsky.social/post/3n5fpcuv2uy2r
-   That's an interesting retro computer! Did you have a favorite game or experience using it? I've been meaning to check out some of the old games for the A1200. 😊
-5. @thefabulousslayer.bsky.social (The Fabulous Slayer) · 4h · likes 1 · replies 1 · gogOld
-   https://bsky.app/profile/thefabulousslayer.bsky.social/post/3n5ibgl5vgc2r
-   I'd argue that LOTR should go, just cause it really, despite me being a huge lotr fan and wanting to replay this one for so long, is not good... I want to like it, but I'm tired of Aspyr not even trying to make bare minimum to adapt old games with remasters.
-6. @lost-engines.bsky.social (Lost Engines) · 6h · likes 0 · replies 0 · classicPC
-   https://bsky.app/profile/lost-engines.bsky.social/post/3n5i5cfmshc23
-   If you’ve just put a Christmas present together and realised you’ve got a bit on backwards, take heart. We managed it with an entire city when we rebuilt Delphi from the DOS game Darker. Here it is with east and west the right way round. lost-engines.github.io/darker-disco...
-   [link card: The investigation · Darker Discovered]
-7. @lanceroygames.bsky.social · 9h · likes 0 · replies 0 · question · retroFeed
+1. @neuralstunner.bsky.social (NᴇᴜʀᴀʟSᴛᴜɴɴᴇʀ) · 10h · likes 1 · replies 1 · question · classicPC
+   https://bsky.app/profile/neuralstunner.bsky.social/post/3n5ij5exxq22b
+   Cuuuuuuuuuuuute!!! Does she develop DOS games? 🥺
+2. @rathael.bsky.social (Rathael) · 1h · likes 19 · replies 0 · question · childhood
+   https://bsky.app/profile/rathael.bsky.social/post/3n5jhewrjks25
+   ...Oh, it's not even the first Act boss, it's just... the end of the intro/tutorial... The only thing impressive about Elon anymore is his capacity to be pathetic. He can't even remember how to enjoy a video game, instead jumping to attention-seeking for finishing the forced tuto
+3. @gigdrain.bsky.social (Gig Drain) · 3h · likes 1 · replies 2 · question · gogOld
+   https://bsky.app/profile/gigdrain.bsky.social/post/3n5jadgobi22o
+   Son: Wait. The games were…free? And you could watch any game you wanted? Dad: Well..no. Some of us had to watch…..the Saints. And not the good Saints. The bad ones. The…’Aints. I don’t disagree, K, but the good old days weren’t great. To add to the above, a lot of the second game
+4. @kiko.hamoodgames.com (happy boy "funny") · 3h · likes 14 · replies 0 · nostalgia
+   https://bsky.app/profile/kiko.hamoodgames.com/post/3n5javndmts24
+   Merry Christmas to the guy who gifted me this steam game. This game makes me so nostalgic
+   [image: Child Abuse Heroes]
+5. @kapyshon.bsky.social (kapyshon) · 3h · likes 0 · replies 1 · childhood
+   https://bsky.app/profile/kapyshon.bsky.social/post/3n5j7zrji5c2d
+   While waiting for an upload of next part of The Legend of Zelda let's play by @welonz.bsky.social I recalled something from my childhood. It was mid 90s and some families had a bootleg clone of SNES game console in my country. Some of the sets had 2 small r-shaped antennas which 
+   [image: Two antennas for coaxial input and output for a clone of SNES game console.]
+6. @onryo.bsky.social (buggo baby’s journey) · 13h · likes 2 · replies 0 · childhood
+   https://bsky.app/profile/onryo.bsky.social/post/3n5i6idbdyc2k
+   i do think it's kinda funny that kirby games are so cheap. idk why i just kinda assume that >old nintendo thing from my childhood is like always gonna be $80+
+7. @lanceroygames.bsky.social · 17h · likes 0 · replies 0 · question · retroFeed
    https://bsky.app/profile/lanceroygames.bsky.social/post/3n5hstjo5nr2u
    Remember how different Mega Man X felt the second you got the dash boots? #MegaManX #SNES Music: Spark Mandrill × Memory Reboot, Retro Reloaded instrumental remix.
    [video, no description]
-8. @adubyab.bsky.social (Adam) · 12h · likes 2 · replies 0 · classicPC
+8. @adubyab.bsky.social (Adam) · 20h · likes 3 · replies 0 · classicPC
    https://bsky.app/profile/adubyab.bsky.social/post/3n5hi5c34ac2b
    When I was young, building my first PCs to play games in DOS, my parents being so resistant to tech drove me nuts. They had the tv with knobs even when I went off to college, refused to get on social media. I am so thankful for that today.
-9. @handackett.bsky.social (Danta Claus) · 13h · likes 2 · replies 1 · classicPC
+9. @handackett.bsky.social (Danta Claus) · 21h · likes 3 · replies 1 · classicPC
    https://bsky.app/profile/handackett.bsky.social/post/3n5herz4ogs2n
    You know I learned how to operate a dos prompt before I could read specifically to play biplane games
-10. @knuxfan24.com (Knux) · 14h · likes 1 · replies 0 · childhood
+10. @knuxfan24.com (Knux) · 22h · likes 1 · replies 0 · childhood
    https://bsky.app/profile/knuxfan24.com/post/3n5hcdpzql224
    God Flipnic is a massive childhood game for me, one of the few things in my PS2 collection that I have FROM back then.
    [image: A photo of my childhood copy of Flipnic for the PS2.]
-11. @inspecter797.bsky.social (Taylor) · 15h · likes 1 · replies 1 · childhood
+11. @inspecter797.bsky.social (Taylor) · 24h · likes 1 · replies 1 · childhood
    https://bsky.app/profile/inspecter797.bsky.social/post/3n5h4h7yhy22w
    The From Russia With Love video game is the piece of Bond media o have the most nostalgia for. It was one of, if not the, first piece of Bond media I ever interacted with.
    [image, no description]
-12. @andrespedrazza.bsky.social · 15h · likes 0 · replies 0 · question · childhood
+12. @andrespedrazza.bsky.social · 24h · likes 0 · replies 0 · question · childhood
    https://bsky.app/profile/andrespedrazza.bsky.social/post/3n5h4arpmsk2h
    Nintendo started in Kyoto in 1889, making playing cards. Its first home video game machines came in 1977. 88 years apart, and arguably the same product: an excuse to sit down and play. What other company changed everything except the point?
 
 ## Heated topics (AI debates etc.): reply only neutrally, with facts
-1. @madfoxtimmy.bsky.social (Timmy the Madfox (on Christmas art break) · 20h · likes 0 · replies 1 · classicPC
+1. @ghostly-outlaw-86.bsky.social (Ghostly Outlaw 86) · 7h · likes 0 · replies 1 · question · childhood
+   https://bsky.app/profile/ghostly-outlaw-86.bsky.social/post/3n5itxezmy225
+   AI video made by Muse. Game trivia! NES first sold in America Oct 18, 1985, NYC. Which game did you play first? Voice: my AI Helper. AI information: This post was written for Travis Decker by his AI Helper, a program made by AI in Muse, at his direction and with his full permissi
+   [video, no description]
+2. @madfoxtimmy.bsky.social (Timmy the Madfox (on Christmas art break) · 28h · likes 0 · replies 1 · classicPC
    https://bsky.app/profile/madfoxtimmy.bsky.social/post/3n5gndqqxzs2d
    #MSDOSThursday Jazz Jackrabbit: Holiday Hare. The year is 1995. Before the CEO's of what was then Epic MegaGames got so invested in AI, they produced a number of cool games for MS-DOS. One of which, Jazz Jackrabbit, has a special episode called Holiday Hare, a four level episode 
    [4 images, no description]
-2. @rampancy.bsky.social (Cat-thode Ray Tube 💜) · 28h · likes 3 · replies 0 · gogOld
-   https://bsky.app/profile/rampancy.bsky.social/post/3n5fskkzdcc23
-   It really sucks that so many projects trying to get old PC games running on modern hardware use ai these days :/
