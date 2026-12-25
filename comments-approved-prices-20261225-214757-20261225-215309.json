@@ -1,0 +1,63 @@
+{
+  "account": "prices",
+  "handle": "saveandplay.com",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-prices-20261225-214757.json",
+  "approvedAt": "2026-12-25T21:53:09.999Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:v5yjfvcdys7hfh24dvnnzddx/app.bsky.feed.post/3n5jl5oakwc24",
+      "url": "https://bsky.app/profile/fallah.bsky.social/post/3n5jl5oakwc24",
+      "author": "fallah.bsky.social",
+      "context": "Should I buy myself the dressmaker game for Christmas? It's on sale 🤔",
+      "text": "Christmas is a fair excuse. If you're on the fence, check how low it has been before, and remember Steam refunds within 14 days of purchase with under 2 hours played.",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:fonan3l3iozbiybrheyqxsf6/app.bsky.feed.post/3n5iivdbpts27",
+      "url": "https://bsky.app/profile/ratberryart.bsky.social/post/3n5iivdbpts27",
+      "author": "ratberryart.bsky.social",
+      "context": "steam haul has been good this year still got a few bucks left in the allocated \"steam christmas sale\" fund, any game recommendations before they end?\nimage, no description",
+      "text": "Nice haul. If there's a bit left, A Short Hike and Portal 2 are safe picks: both fairly short, so they won't just join the backlog.",
+      "edited": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:yoq3khuhg4z75gy3nygv63oz/app.bsky.feed.post/3n5hdls6w622f",
+      "url": "https://bsky.app/profile/depressed-goblin.bsky.social/post/3n5hdls6w622f",
+      "author": "depressed-goblin.bsky.social",
+      "context": "Got like 900 Steam games, about 500 of them are in my backlog category, and like 85 switch 1/2 games. Why is it so hard to find motivation to have fun and play them!?!?",
+      "text": "With 500 in there, choosing is the hard part. Try a shortlist of just three short games and ignore the rest for a while, it feels a lot less like homework.",
+      "edited": false
+    },
+    {
+      "n": 4,
+      "uri": "at://did:plc:pg243gejlowepfbdtf36lzkf/app.bsky.feed.post/3n5h7rgnqfk2j",
+      "url": "https://bsky.app/profile/cawsmiczeek.bsky.social/post/3n5h7rgnqfk2j",
+      "author": "cawsmiczeek.bsky.social",
+      "context": "Ooh since I didn't do one yet; here's my recommendation for anyone looking for something to get in the Steam Sale! Prince of Persia: The Lost Crown is an excellent little 2.5D Metroidvania game with tight controls and great accessibility options! store.steampowered.com/app/2751000/...\nlink card: Save 80% on Prince of Persia The Lost Crown on Steam",
+      "text": "Good shout. Pinning a screenshot to the map is such a smart idea too, you actually remember why you wanted to come back to that spot.",
+      "edited": false
+    },
+    {
+      "n": 5,
+      "uri": "at://did:plc:y5mlqprtgk4kxedsubhvbeib/app.bsky.feed.post/3n5h353azgs27",
+      "url": "https://bsky.app/profile/kafkagaming.bsky.social/post/3n5h353azgs27",
+      "author": "kafkagaming.bsky.social",
+      "context": "Oh, no, what did I do??? I blame Celeste for that 😭✌️ GAMES: - Pepper Grinder (it has a difficult tag); - Omno\n2 images: Games in Steam Activity: Pepper Grinder and Omno. / Pepper Grinder Steam library screenshot. A red arror is point to a \"difficult\" tag.",
+      "text": "Celeste has a lot to answer for. Pepper Grinder's drilling feels better once you go with the momentum instead of fighting it, and Omno makes a calm breather in between.",
+      "edited": false
+    },
+    {
+      "n": 6,
+      "uri": "at://did:plc:ngnv5wlud45ktctum3q4hluj/app.bsky.feed.post/3n5h34qso7s2i",
+      "url": "https://bsky.app/profile/kiryusmalewife.gay/post/3n5h34qso7s2i",
+      "author": "kiryusmalewife.gay",
+      "context": "Like yeah I can jump through hoops to get it to launch but is this game really worth all that? It would be less work dig out my Xbox 360. And yeah of course they’re continuing to make money on steam off a game they know doesn’t launch. So that’s cool. I love the state of things now.",
+      "text": "That's frustrating. If it was a recent purchase, a game that won't launch is worth a refund request: Steam's usual window is 14 days and under 2 hours played.",
+      "edited": false
+    }
+  ]
+}

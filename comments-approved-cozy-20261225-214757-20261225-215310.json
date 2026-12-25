@@ -1,0 +1,27 @@
+{
+  "account": "cozy",
+  "handle": "cozygame.bsky.social",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-cozy-20261225-214757.json",
+  "approvedAt": "2026-12-25T21:53:10.284Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:gfkrekjltrkxq2hk7cz3gq3y/app.bsky.feed.post/3ijb7uykymfyq",
+      "url": "https://bsky.app/profile/heartofaliongames.bsky.social/post/3ijb7uykymfyq",
+      "author": "heartofaliongames.bsky.social",
+      "context": "Christmas Eve question: what are you playing over the holidays? Something cozy with the family, or the scary ones once everyone's asleep? We'll start: we're the second kind.\nimage: A dark card with a misty treeline asking: Cozy games, or the scary ones?",
+      "text": "Cozy over the holidays sounds right. Dorfromantik is lovely for that, a few tiles at a time between snacks.",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:64xdlnt4ychsjwooqolxqfdr/app.bsky.feed.post/3n5iwcexuwc2y",
+      "url": "https://bsky.app/profile/krismadigan.bsky.social/post/3n5iwcexuwc2y",
+      "author": "krismadigan.bsky.social",
+      "context": "i was looking forward to breakfast and then being cozy and gaming but NO one of our fire alarms had to die last night and i have to get batteries for it and all the others bc last time they all died in quick succession.",
+      "text": "Oh, the surprise chirp in the middle of the night. Hope the battery run is quick and the rest of the day is all breakfast and gaming.",
+      "edited": false
+    }
+  ]
+}

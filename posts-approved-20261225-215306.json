@@ -1,0 +1,113 @@
+{
+  "approvedAt": "2026-12-25T21:53:06.709Z",
+  "items": [
+    {
+      "n": 1,
+      "kind": "deal",
+      "platform": "bluesky",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "text": "The Saboteur: -90% at GOG\n$1.99 (was $19.99)\nPrice checked Dec 25. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/the-saboteur/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-25\n\n#PCGaming #GameDeals #VideoGames #DRMFree #Games\nAd",
+      "link": "https://saveandplay.com/deals/gog/the-saboteur/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-25",
+      "day": "2026-12-25",
+      "key": "prices|2026-12-25|/deals/gog/the-saboteur/",
+      "notBefore": "2026-12-25T21:53:06.709Z"
+    },
+    {
+      "n": 2,
+      "kind": "deal",
+      "platform": "bluesky",
+      "account": "prices-2",
+      "handle": "saveandplay.com",
+      "text": "Tomb Raider: Legend: -86% at GOG\n$0.99 (was $6.99)\nPrice checked Dec 25. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-25\n\n#PCGaming #GameDeals #GOG #VideoGames #Gaming\nAd",
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-25",
+      "day": "2026-12-25",
+      "key": "prices-2|2026-12-25|/deals/gog/tomb-raider-legend/",
+      "notBefore": "2026-12-25T21:53:06.709Z"
+    },
+    {
+      "n": 3,
+      "kind": "deal",
+      "platform": "bluesky",
+      "account": "prices-kinguin",
+      "handle": "saveandplay.com",
+      "text": "Europa Universalis IV: $4.89 at Kinguin, 59% below the current Steam price ($11.99).\nMarketplace key from an independent seller, so check the seller and region. Price checked Dec 25.\n\nhttps://saveandplay.com/deals/kinguin/europa-universalis-iv/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-25\n\n#PCGaming #GameDeals #Games #PCGames\nAd",
+      "link": "https://saveandplay.com/deals/kinguin/europa-universalis-iv/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-25",
+      "day": "2026-12-25",
+      "key": "prices-kinguin|2026-12-25|/deals/kinguin/europa-universalis-iv/",
+      "notBefore": "2026-12-25T21:53:06.709Z"
+    },
+    {
+      "n": 4,
+      "kind": "deal",
+      "platform": "bluesky",
+      "account": "cozy",
+      "handle": "cozygame.bsky.social",
+      "text": "My Time at Sandrock: -76% at IndieGala\n$9.78 (was $39.99)\nPrice checked Dec 25. Sale ends Jan 4. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/indiegala/my-time-at-sandrock/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-25\n\n#GameDeals #PCGaming #IndieGala\nAd",
+      "link": "https://saveandplay.com/deals/indiegala/my-time-at-sandrock/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-25",
+      "day": "2026-12-25",
+      "key": "cozy|2026-12-25|/deals/indiegala/my-time-at-sandrock/",
+      "notBefore": "2026-12-25T21:53:06.709Z"
+    },
+    {
+      "n": 5,
+      "kind": "deal",
+      "platform": "bluesky",
+      "account": "retro",
+      "handle": "retrogamedeals.bsky.social",
+      "text": "Tomb Raider: Anniversary: -89% at GOG\n$0.99 (was $8.99)\nPrice checked Dec 25. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-25\n\n#RetroGaming #GameDeals #PCGaming\nAd",
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-25",
+      "day": "2026-12-25",
+      "key": "retro|2026-12-25|/deals/gog/tomb-raider-anniversary/",
+      "notBefore": "2026-12-25T21:53:06.709Z"
+    },
+    {
+      "n": 10,
+      "kind": "free",
+      "platform": "bluesky",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "text": "Free on Epic Games Store until Dec 26: DEATHLOOP.\n\nhttps://saveandplay.com/free/deathloop/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=free-2026-12-25\n\n#PCGaming #FreeGames #EpicGames",
+      "link": "https://saveandplay.com/free/deathloop/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=free-2026-12-25",
+      "day": "2026-12-25",
+      "key": "prices|free-2026-12-25|/free/deathloop/",
+      "notBefore": "2026-12-25T21:53:06.709Z"
+    },
+    {
+      "n": 11,
+      "kind": "free",
+      "platform": "bluesky",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "text": "GOG is giving away Memoria until Dec 28.\n\nhttps://saveandplay.com/free/memoria/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=free-2026-12-25\n\n#PCGaming #FreeGames #GOG",
+      "link": "https://saveandplay.com/free/memoria/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=free-2026-12-25",
+      "day": "2026-12-25",
+      "key": "prices|free-2026-12-25|/free/memoria/",
+      "notBefore": "2026-12-25T21:53:06.709Z"
+    },
+    {
+      "n": 12,
+      "kind": "deal",
+      "platform": "mastodon",
+      "account": "prices",
+      "handle": "saveandplay@mastodon.social",
+      "text": "The Saboteur: -90% at GOG\n$1.99 (was $19.99)\nYou save $18.00\nDRM-free\nPrice checked Dec 25. Sale ends Jan 3. Lowest price we've tracked.\nWhy today: 1 news site wrote about the game in the last 48 h.\n\nhttps://saveandplay.com/deals/gog/the-saboteur/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-25\n\n#GameDeals #PCGaming #GOG #DRMFree #Gaming\nAd",
+      "link": "https://saveandplay.com/deals/gog/the-saboteur/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-25",
+      "day": "2026-12-25",
+      "key": "mastodon:prices|2026-12-25|/deals/gog/the-saboteur/",
+      "notBefore": "2026-12-25T21:53:06.709Z"
+    },
+    {
+      "n": 13,
+      "kind": "deal",
+      "platform": "mastodon",
+      "account": "prices-kinguin",
+      "handle": "saveandplay@mastodon.social",
+      "text": "Europa Universalis IV: $4.89 at Kinguin\n59% below the current Steam price ($11.99).\nMarketplace key from an independent seller: check the seller's rating and the region before you buy.\nPrice checked Dec 25.\n\nhttps://saveandplay.com/deals/kinguin/europa-universalis-iv/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-25\n\n#GameDeals #PCGaming #Kinguin #VideoGames\nAd",
+      "link": "https://saveandplay.com/deals/kinguin/europa-universalis-iv/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-25",
+      "day": "2026-12-25",
+      "key": "mastodon:prices-kinguin|2026-12-25|/deals/kinguin/europa-universalis-iv/",
+      "notBefore": "2026-12-25T21:53:06.709Z"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "account": "mastodon-boosts",
+  "handle": "saveandplay@mastodon.social",
+  "platform": "mastodon",
+  "kind": "boost",
+  "drafts": "comments-drafts-mastodon-boosts-20261225-214757.json",
+  "approvedAt": "2026-12-25T21:53:10.230Z",
+  "items": [
+    {
+      "n": 1,
+      "kind": "boost",
+      "uri": "https://mastodon.social/@samerion@mastodon.gamedev.place/117847758251193154",
+      "url": "https://mastodon.social/@samerion@mastodon.gamedev.place/117847758251193154",
+      "author": "samerion@mastodon.gamedev.place",
+      "context": "Hey, Flamebox is free to download until the 5th of January! Claim now! https://samerion.itch.io/flamebox #gamedev #indiedev\nlink card: Flamebox by Artha"
+    },
+    {
+      "n": 2,
+      "kind": "boost",
+      "uri": "https://mastodon.social/@arn_c0de/117847573492100057",
+      "url": "https://mastodon.social/@arn_c0de/117847573492100057",
+      "author": "arn_c0de@mastodon.social",
+      "context": "Watchtowers in QLink now get used: NPC sentries climb up rung by rung with the rifle on their back, aim over the breast-high wall and climb down again. Early work. Sneak past or deal with the sentry first? https://arn-c0de.de/projects/qlink/ #gamedev #indiedev #rustlang #rustgamedev\n4 images: - / - / - / -"
+    }
+  ]
+}
