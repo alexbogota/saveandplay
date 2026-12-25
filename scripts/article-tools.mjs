@@ -521,7 +521,7 @@ const git = (args, opts = {}) => execFileSync('git', args, { cwd: ROOT, maxBuffe
 async function branchDrafts() {
   const { branch } = await loadSettings();
   try {
-    git(['fetch', '--quiet', 'origin', branch]);
+    git(['fetch', '--quiet', 'origin', `+refs/heads/${branch}:refs/remotes/origin/${branch}`]);
   } catch {
     fail(`Cannot fetch the "${branch}" branch from GitHub. No drafts yet, or no network.`);
   }
