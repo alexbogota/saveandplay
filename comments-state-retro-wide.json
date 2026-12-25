@@ -1,12 +1,12 @@
 {
   "cursor": 0,
   "next": {
-    "childhood": 3,
-    "classicPC": 3,
+    "childhood": 1,
+    "classicPC": 1,
     "holdUp": 3,
     "gogOld": 3,
     "nostalgia": 3,
-    "askRetro": 2,
+    "askRetro": 1,
     "retroBuying": 5,
     "retroPlaying": 5,
     "retroAsk": 5,
@@ -14,113 +14,113 @@
   },
   "sources": {
     "childhood": {
-      "runs": 920,
-      "posts": 26587,
-      "fit": 7723,
+      "runs": 925,
+      "posts": 26649,
+      "fit": 7728,
       "last": {
-        "posts": 100,
-        "fit": 36,
-        "at": "2026-12-25T21:51:21.998Z"
+        "posts": 3,
+        "fit": 0,
+        "at": "2026-12-25T22:51:51.123Z"
       }
     },
     "classicPC": {
-      "runs": 920,
-      "posts": 10207,
-      "fit": 3982,
+      "runs": 925,
+      "posts": 10244,
+      "fit": 3990,
       "last": {
-        "posts": 4,
-        "fit": 3,
-        "at": "2026-12-25T21:51:21.998Z"
+        "posts": 7,
+        "fit": 4,
+        "at": "2026-12-25T22:51:51.123Z"
       }
     },
     "holdUp": {
-      "runs": 552,
-      "posts": 743,
+      "runs": 555,
+      "posts": 744,
       "fit": 144,
       "last": {
         "posts": 0,
         "fit": 0,
-        "at": "2026-12-25T21:51:21.998Z"
+        "at": "2026-12-25T22:51:51.123Z"
       }
     },
     "gogOld": {
-      "runs": 552,
-      "posts": 5472,
-      "fit": 1591,
+      "runs": 555,
+      "posts": 5494,
+      "fit": 1597,
       "last": {
         "posts": 0,
         "fit": 0,
-        "at": "2026-12-25T21:51:21.998Z"
+        "at": "2026-12-25T22:51:51.123Z"
       }
     },
     "nostalgia": {
-      "runs": 552,
-      "posts": 6223,
-      "fit": 1350,
+      "runs": 555,
+      "posts": 6252,
+      "fit": 1353,
       "last": {
-        "posts": 4,
+        "posts": 3,
         "fit": 0,
-        "at": "2026-12-25T21:51:21.998Z"
+        "at": "2026-12-25T22:51:51.123Z"
       }
     },
     "askRetro": {
-      "runs": 920,
-      "posts": 3082,
-      "fit": 774,
-      "last": {
-        "posts": 5,
-        "fit": 1,
-        "at": "2026-12-25T21:51:21.998Z"
-      }
-    },
-    "retroBuying": {
-      "runs": 920,
-      "posts": 3599,
-      "fit": 1318,
+      "runs": 925,
+      "posts": 3091,
+      "fit": 775,
       "last": {
         "posts": 0,
         "fit": 0,
-        "at": "2026-12-25T21:51:21.998Z"
+        "at": "2026-12-25T22:51:51.123Z"
+      }
+    },
+    "retroBuying": {
+      "runs": 925,
+      "posts": 3608,
+      "fit": 1323,
+      "last": {
+        "posts": 0,
+        "fit": 0,
+        "at": "2026-12-25T22:51:51.123Z"
       }
     },
     "retroPlaying": {
-      "runs": 920,
-      "posts": 8154,
-      "fit": 1545,
+      "runs": 925,
+      "posts": 8188,
+      "fit": 1548,
       "last": {
         "posts": 1,
         "fit": 0,
-        "at": "2026-12-25T21:51:21.998Z"
+        "at": "2026-12-25T22:51:51.123Z"
       }
     },
     "retroAsk": {
-      "runs": 920,
-      "posts": 676,
+      "runs": 925,
+      "posts": 677,
       "fit": 182,
       "last": {
         "posts": 0,
         "fit": 0,
-        "at": "2026-12-25T21:51:21.998Z"
+        "at": "2026-12-25T22:51:51.123Z"
       }
     },
     "retroTalk": {
-      "runs": 920,
-      "posts": 5953,
-      "fit": 1563,
+      "runs": 925,
+      "posts": 5975,
+      "fit": 1566,
       "last": {
-        "posts": 14,
+        "posts": 16,
         "fit": 1,
-        "at": "2026-12-25T21:51:21.998Z"
+        "at": "2026-12-25T22:51:51.123Z"
       }
     },
     "retroFeed": {
-      "runs": 184,
-      "posts": 18147,
-      "fit": 740,
+      "runs": 185,
+      "posts": 18247,
+      "fit": 745,
       "last": {
         "posts": 100,
-        "fit": 0,
-        "at": "2026-12-25T21:51:21.998Z"
+        "fit": 5,
+        "at": "2026-12-25T22:51:51.123Z"
       }
     }
   },
@@ -134,9 +134,9 @@
       "createdAt": "2026-12-24T21:01:33.000Z",
       "likes": 0,
       "replies": 0,
-      "group": "retroTalk",
+      "group": "childhood",
       "query": "first pc game",
-      "score": 4,
+      "score": 6,
       "question": false,
       "heated": false,
       "isReply": true,
@@ -215,24 +215,6 @@
       "media": null,
       "firstSeen": "2026-12-24T22:51:49.305Z"
     },
-    "at://did:plc:grxr3rjmfmnh5mf7ufshn6bl/app.bsky.feed.post/3n5gndqqxzs2d": {
-      "uri": "at://did:plc:grxr3rjmfmnh5mf7ufshn6bl/app.bsky.feed.post/3n5gndqqxzs2d",
-      "url": "https://bsky.app/profile/madfoxtimmy.bsky.social/post/3n5gndqqxzs2d",
-      "handle": "madfoxtimmy.bsky.social",
-      "name": "Timmy the Madfox (on Christmas art break 🎅🎄)",
-      "text": "#MSDOSThursday Jazz Jackrabbit: Holiday Hare. The year is 1995. Before the CEO's of what was then Epic MegaGames got so invested in AI, they produced a number of cool games for MS-DOS. One of which, Jazz Jackrabbit, has a special episode called Holiday Hare, a four level episode across 2...",
-      "createdAt": "2026-12-24T17:49:15.171Z",
-      "likes": 0,
-      "replies": 1,
-      "group": "classicPC",
-      "query": "dos games",
-      "score": 6,
-      "question": false,
-      "heated": true,
-      "isReply": false,
-      "media": "4 images, no description",
-      "firstSeen": "2026-12-24T22:51:49.305Z"
-    },
     "at://did:plc:kws6g6hjeolh6iaeo4d44gs7/app.bsky.feed.post/3n5h2jqrffs2h": {
       "uri": "at://did:plc:kws6g6hjeolh6iaeo4d44gs7/app.bsky.feed.post/3n5h2jqrffs2h",
       "url": "https://bsky.app/profile/littlewrenbirds.bsky.social/post/3n5h2jqrffs2h",
@@ -296,9 +278,9 @@
       "createdAt": "2026-12-24T22:19:37.938Z",
       "likes": 1,
       "replies": 1,
-      "group": "childhood",
-      "query": "first video game",
-      "score": 7,
+      "group": "nostalgia",
+      "query": "nostalgia video game",
+      "score": 6,
       "question": false,
       "heated": false,
       "isReply": false,
@@ -773,42 +755,6 @@
       "media": null,
       "firstSeen": "2026-12-25T05:56:03.450Z"
     },
-    "at://did:plc:3pcnghkif2l2bf3g3hx5spsu/app.bsky.feed.post/3n5gjjzwaj22f": {
-      "uri": "at://did:plc:3pcnghkif2l2bf3g3hx5spsu/app.bsky.feed.post/3n5gjjzwaj22f",
-      "url": "https://bsky.app/profile/babyshoes4cash.com/post/3n5gjjzwaj22f",
-      "handle": "babyshoes4cash.com",
-      "name": "lydelle buster",
-      "text": "kind of thought the rental market would flip back and forth between \"uh-oh\" and \"they're giving away video game consoles as incentive to sign a lease\", but so far the latter condition was only a thing at my first apartment in 2004",
-      "createdAt": "2026-12-24T16:41:11.148Z",
-      "likes": 14,
-      "replies": 1,
-      "group": "childhood",
-      "query": "first video game",
-      "score": 5,
-      "question": false,
-      "heated": false,
-      "isReply": false,
-      "media": null,
-      "firstSeen": "2026-12-25T05:56:03.450Z"
-    },
-    "at://did:plc:kxojr7pw5afqibihqmgugj57/app.bsky.feed.post/3n5ggryehqs2q": {
-      "uri": "at://did:plc:kxojr7pw5afqibihqmgugj57/app.bsky.feed.post/3n5ggryehqs2q",
-      "url": "https://bsky.app/profile/aubryjoi.bsky.social/post/3n5ggryehqs2q",
-      "handle": "aubryjoi.bsky.social",
-      "name": "Aubo 🏳️‍⚧️",
-      "text": "While the first Spyro was my first ever “big” video game, Spyro 2 is by far the one I spent the most time playing! It just has immaculate vibes 😭🫶",
-      "createdAt": "2026-12-24T15:51:56.725Z",
-      "likes": 0,
-      "replies": 0,
-      "group": "childhood",
-      "query": "first video game",
-      "score": 4,
-      "question": false,
-      "heated": false,
-      "isReply": true,
-      "media": null,
-      "firstSeen": "2026-12-25T05:56:03.450Z"
-    },
     "at://did:plc:2xuf4mjvjrkyp32kxsf2jfrc/app.bsky.feed.post/3n5hcdpzql224": {
       "uri": "at://did:plc:2xuf4mjvjrkyp32kxsf2jfrc/app.bsky.feed.post/3n5hcdpzql224",
       "url": "https://bsky.app/profile/knuxfan24.com/post/3n5hcdpzql224",
@@ -863,24 +809,6 @@
       "media": "link card: Save 25% on Tenebris Somnia on Steam",
       "firstSeen": "2026-12-25T05:56:03.450Z"
     },
-    "at://did:plc:mik42qravi3qw4zajroi2352/app.bsky.feed.post/3n5hstjo5nr2u": {
-      "uri": "at://did:plc:mik42qravi3qw4zajroi2352/app.bsky.feed.post/3n5hstjo5nr2u",
-      "url": "https://bsky.app/profile/lanceroygames.bsky.social/post/3n5hstjo5nr2u",
-      "handle": "lanceroygames.bsky.social",
-      "name": "",
-      "text": "Remember how different Mega Man X felt the second you got the dash boots? #MegaManX #SNES Music: Spark Mandrill × Memory Reboot, Retro Reloaded instrumental remix.",
-      "createdAt": "2026-12-25T05:00:12.000Z",
-      "likes": 0,
-      "replies": 0,
-      "group": "retroFeed",
-      "query": "feed",
-      "score": 7,
-      "question": true,
-      "heated": false,
-      "isReply": false,
-      "media": "video, no description",
-      "firstSeen": "2026-12-25T05:56:03.450Z"
-    },
     "at://did:plc:wuo2kmev5ljvmamcwejqxba7/app.bsky.feed.post/3n5hl5bsyyc2g": {
       "uri": "at://did:plc:wuo2kmev5ljvmamcwejqxba7/app.bsky.feed.post/3n5hl5bsyyc2g",
       "url": "https://bsky.app/profile/sappysappster.bsky.social/post/3n5hl5bsyyc2g",
@@ -898,24 +826,6 @@
       "isReply": false,
       "media": "4 images: Hotel dusk / Solotarobo / Ace attorney / Izuna the unemployed ninja",
       "firstSeen": "2026-12-25T05:56:03.450Z"
-    },
-    "at://did:plc:td5yjiq3x3h663u52ep2r743/app.bsky.feed.post/3n5i6idbdyc2k": {
-      "uri": "at://did:plc:td5yjiq3x3h663u52ep2r743/app.bsky.feed.post/3n5i6idbdyc2k",
-      "url": "https://bsky.app/profile/onryo.bsky.social/post/3n5i6idbdyc2k",
-      "handle": "onryo.bsky.social",
-      "name": "buggo baby’s journey",
-      "text": "i do think it's kinda funny that kirby games are so cheap. idk why i just kinda assume that >old nintendo thing from my childhood is like always gonna be $80+",
-      "createdAt": "2026-12-25T08:28:42.158Z",
-      "likes": 2,
-      "replies": 0,
-      "group": "childhood",
-      "query": "games from my childhood",
-      "score": 7,
-      "question": false,
-      "heated": false,
-      "isReply": false,
-      "media": null,
-      "firstSeen": "2026-12-25T13:40:18.639Z"
     },
     "at://did:plc:2vh3ywdwjdwxkekb5iq5n26l/app.bsky.feed.post/3n5ijd6w6xc2n": {
       "uri": "at://did:plc:2vh3ywdwjdwxkekb5iq5n26l/app.bsky.feed.post/3n5ijd6w6xc2n",
@@ -1025,24 +935,6 @@
       "media": "link card: Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its origi…",
       "firstSeen": "2026-12-25T13:40:18.639Z"
     },
-    "at://did:plc:xdf3zxranjrhnfanprp3pmxx/app.bsky.feed.post/3n5ij5exxq22b": {
-      "uri": "at://did:plc:xdf3zxranjrhnfanprp3pmxx/app.bsky.feed.post/3n5ij5exxq22b",
-      "url": "https://bsky.app/profile/neuralstunner.bsky.social/post/3n5ij5exxq22b",
-      "handle": "neuralstunner.bsky.social",
-      "name": "NᴇᴜʀᴀʟSᴛᴜɴɴᴇʀ",
-      "text": "Cuuuuuuuuuuuute!!! Does she develop DOS games? 🥺",
-      "createdAt": "2026-12-25T11:39:26.009Z",
-      "likes": 1,
-      "replies": 1,
-      "group": "classicPC",
-      "query": "dos games",
-      "score": 10,
-      "question": true,
-      "heated": false,
-      "isReply": true,
-      "media": null,
-      "firstSeen": "2026-12-25T13:40:18.639Z"
-    },
     "at://did:plc:dsy4rvg4ewyz3vikvsbl524m/app.bsky.feed.post/3n5i4jehltc2z": {
       "uri": "at://did:plc:dsy4rvg4ewyz3vikvsbl524m/app.bsky.feed.post/3n5i4jehltc2z",
       "url": "https://bsky.app/profile/foxcouncil.com/post/3n5i4jehltc2z",
@@ -1058,24 +950,6 @@
       "question": false,
       "heated": false,
       "isReply": false,
-      "media": null,
-      "firstSeen": "2026-12-25T13:40:18.639Z"
-    },
-    "at://did:plc:vxrbznubkioyq3vi6a5mu7bm/app.bsky.feed.post/3n5hi5c34ac2b": {
-      "uri": "at://did:plc:vxrbznubkioyq3vi6a5mu7bm/app.bsky.feed.post/3n5hi5c34ac2b",
-      "url": "https://bsky.app/profile/adubyab.bsky.social/post/3n5hi5c34ac2b",
-      "handle": "adubyab.bsky.social",
-      "name": "Adam",
-      "text": "When I was young, building my first PCs to play games in DOS, my parents being so resistant to tech drove me nuts. They had the tv with knobs even when I went off to college, refused to get on social media. I am so thankful for that today.",
-      "createdAt": "2026-12-25T01:48:49.478Z",
-      "likes": 3,
-      "replies": 0,
-      "group": "classicPC",
-      "query": "dos games",
-      "score": 7,
-      "question": false,
-      "heated": false,
-      "isReply": true,
       "media": null,
       "firstSeen": "2026-12-25T13:40:18.639Z"
     },
@@ -1169,24 +1043,6 @@
       "media": null,
       "firstSeen": "2026-12-25T21:51:21.998Z"
     },
-    "at://did:plc:wfwcijexu5hs4qrjlkgc4i7v/app.bsky.feed.post/3n5j7zrji5c2d": {
-      "uri": "at://did:plc:wfwcijexu5hs4qrjlkgc4i7v/app.bsky.feed.post/3n5j7zrji5c2d",
-      "url": "https://bsky.app/profile/kapyshon.bsky.social/post/3n5j7zrji5c2d",
-      "handle": "kapyshon.bsky.social",
-      "name": "kapyshon",
-      "text": "While waiting for an upload of next part of The Legend of Zelda let's play by @welonz.bsky.social I recalled something from my childhood. It was mid 90s and some families had a bootleg clone of SNES game console in my country. Some of the sets had 2 small r-shaped antennas which could be connected",
-      "createdAt": "2026-12-25T18:29:01.007Z",
-      "likes": 0,
-      "replies": 1,
-      "group": "childhood",
-      "query": "childhood game",
-      "score": 7,
-      "question": false,
-      "heated": false,
-      "isReply": false,
-      "media": "image: Two antennas for coaxial input and output for a clone of SNES game console.",
-      "firstSeen": "2026-12-25T21:51:21.998Z"
-    },
     "at://did:plc:5dfeudprjeucl73i3ikynkxq/app.bsky.feed.post/3n5jjzzrg722c": {
       "uri": "at://did:plc:5dfeudprjeucl73i3ikynkxq/app.bsky.feed.post/3n5jjzzrg722c",
       "url": "https://bsky.app/profile/timpopkid.ibuywaytoomanyrecords.com/post/3n5jjzzrg722c",
@@ -1256,24 +1112,6 @@
       "question": false,
       "heated": false,
       "isReply": false,
-      "media": null,
-      "firstSeen": "2026-12-25T21:51:21.998Z"
-    },
-    "at://did:plc:oznf2yp2g7cqezusx5inukk4/app.bsky.feed.post/3n5jhewrjks25": {
-      "uri": "at://did:plc:oznf2yp2g7cqezusx5inukk4/app.bsky.feed.post/3n5jhewrjks25",
-      "url": "https://bsky.app/profile/rathael.bsky.social/post/3n5jhewrjks25",
-      "handle": "rathael.bsky.social",
-      "name": "Rathael",
-      "text": "...Oh, it's not even the first Act boss, it's just... the end of the intro/tutorial... The only thing impressive about Elon anymore is his capacity to be pathetic. He can't even remember how to enjoy a video game, instead jumping to attention-seeking for finishing the forced tutorial.",
-      "createdAt": "2026-12-25T20:40:31.805Z",
-      "likes": 19,
-      "replies": 0,
-      "group": "childhood",
-      "query": "first video game",
-      "score": 9,
-      "question": true,
-      "heated": false,
-      "isReply": true,
       "media": null,
       "firstSeen": "2026-12-25T21:51:21.998Z"
     },
@@ -1360,7 +1198,7 @@
       "replies": 0,
       "group": "childhood",
       "query": "first video game",
-      "score": 6,
+      "score": 5,
       "question": false,
       "heated": false,
       "isReply": false,
@@ -1383,24 +1221,6 @@
       "heated": false,
       "isReply": true,
       "media": null,
-      "firstSeen": "2026-12-25T21:51:21.998Z"
-    },
-    "at://did:plc:xavheq2itjl6cst5bkzegnaw/app.bsky.feed.post/3n5itxezmy225": {
-      "uri": "at://did:plc:xavheq2itjl6cst5bkzegnaw/app.bsky.feed.post/3n5itxezmy225",
-      "url": "https://bsky.app/profile/ghostly-outlaw-86.bsky.social/post/3n5itxezmy225",
-      "handle": "ghostly-outlaw-86.bsky.social",
-      "name": "Ghostly Outlaw 86",
-      "text": "AI video made by Muse. Game trivia! NES first sold in America Oct 18, 1985, NYC. Which game did you play first? Voice: my AI Helper. AI information: This post was written for Travis Decker by his AI Helper, a program made by AI in Muse, at his direction and with his full permission.",
-      "createdAt": "2026-12-25T14:52:55.897Z",
-      "likes": 0,
-      "replies": 1,
-      "group": "childhood",
-      "query": "first video game",
-      "score": 7,
-      "question": true,
-      "heated": true,
-      "isReply": false,
-      "media": "video, no description",
       "firstSeen": "2026-12-25T21:51:21.998Z"
     },
     "at://did:plc:ce3gt7iapbnbjdcpoqbz6roh/app.bsky.feed.post/3n5je5wm66c2a": {
@@ -1432,7 +1252,7 @@
       "replies": 1,
       "group": "classicPC",
       "query": "dos game",
-      "score": 8,
+      "score": 7,
       "question": false,
       "heated": false,
       "isReply": false,
@@ -1457,24 +1277,6 @@
       "media": "link card: The investigation · Darker Discovered",
       "firstSeen": "2026-12-25T21:51:21.998Z"
     },
-    "at://did:plc:b5eu6dz7gcx7zurc65yy7ps2/app.bsky.feed.post/3n5jadgobi22o": {
-      "uri": "at://did:plc:b5eu6dz7gcx7zurc65yy7ps2/app.bsky.feed.post/3n5jadgobi22o",
-      "url": "https://bsky.app/profile/gigdrain.bsky.social/post/3n5jadgobi22o",
-      "handle": "gigdrain.bsky.social",
-      "name": "Gig Drain",
-      "text": "Son: Wait. The games were…free? And you could watch any game you wanted? Dad: Well..no. Some of us had to watch…..the Saints. And not the good Saints. The bad ones. The…’Aints. I don’t disagree, K, but the good old days weren’t great. To add to the above, a lot of the second games I “got” to watch",
-      "createdAt": "2026-12-25T18:34:25.177Z",
-      "likes": 1,
-      "replies": 2,
-      "group": "gogOld",
-      "query": "good old games",
-      "score": 8,
-      "question": true,
-      "heated": false,
-      "isReply": true,
-      "media": null,
-      "firstSeen": "2026-12-25T21:51:21.998Z"
-    },
     "at://did:plc:f2slikcsbkfco5ljsumm4too/app.bsky.feed.post/3n5j7r6yvp22a": {
       "uri": "at://did:plc:f2slikcsbkfco5ljsumm4too/app.bsky.feed.post/3n5j7r6yvp22a",
       "url": "https://bsky.app/profile/cattlecrafts.bsky.social/post/3n5j7r6yvp22a",
@@ -1482,7 +1284,7 @@
       "name": "Craftle",
       "text": "Don't really celebrate any holidays, but a member of the local Heresy group was selling 2 NIB javelins after the announcement of the plastic ones so naturally snagged those for a good price They also look better purely because the gunner exists and is dope as hell. They will be TSons",
       "createdAt": "2026-12-25T18:24:13.153Z",
-      "likes": 7,
+      "likes": 8,
       "replies": 2,
       "group": "gogOld",
       "query": "good old games",
@@ -1509,24 +1311,6 @@
       "heated": false,
       "isReply": true,
       "media": null,
-      "firstSeen": "2026-12-25T21:51:21.998Z"
-    },
-    "at://did:plc:z2k4tasniiolrp6rq2wnjyh5/app.bsky.feed.post/3n5javndmts24": {
-      "uri": "at://did:plc:z2k4tasniiolrp6rq2wnjyh5/app.bsky.feed.post/3n5javndmts24",
-      "url": "https://bsky.app/profile/kiko.hamoodgames.com/post/3n5javndmts24",
-      "handle": "kiko.hamoodgames.com",
-      "name": "happy boy \"funny\"",
-      "text": "Merry Christmas to the guy who gifted me this steam game. This game makes me so nostalgic",
-      "createdAt": "2026-12-25T18:44:36.147Z",
-      "likes": 14,
-      "replies": 0,
-      "group": "nostalgia",
-      "query": "nostalgic game",
-      "score": 7,
-      "question": false,
-      "heated": false,
-      "isReply": false,
-      "media": "image: Child Abuse Heroes",
       "firstSeen": "2026-12-25T21:51:21.998Z"
     },
     "at://did:plc:ffakbpvnaxrqvnatr6wn4ful/app.bsky.feed.post/3n5hnfizbzk23": {
@@ -1582,6 +1366,186 @@
       "isReply": false,
       "media": "image: Image for: The creators of Doom, Duke Nukem, Esoteric Ebb and more share their fondest PC gaming Christmas memories: 'I think that's when I realized games coul…",
       "firstSeen": "2026-12-25T21:51:21.998Z"
+    },
+    "at://did:plc:z5giyr2n6n4b2b5z72fnuctl/app.bsky.feed.post/3n5jmnn3pik2d": {
+      "uri": "at://did:plc:z5giyr2n6n4b2b5z72fnuctl/app.bsky.feed.post/3n5jmnn3pik2d",
+      "url": "https://bsky.app/profile/whispersongvoid.bsky.social/post/3n5jmnn3pik2d",
+      "handle": "whispersongvoid.bsky.social",
+      "name": "MxNobody 🏳️‍⚧️",
+      "text": "Maybe one day I'll be able to explain to people how childhood abuse and neglect straight up prevent you from forming an identity. Until then, play Am I Nima? store.steampowered.com/app/3224600/...",
+      "createdAt": "2026-12-25T22:14:52.354Z",
+      "likes": 1,
+      "replies": 0,
+      "group": "childhood",
+      "query": "childhood game",
+      "score": 11,
+      "question": true,
+      "heated": false,
+      "isReply": false,
+      "media": "link card: Am I Nima on Steam",
+      "firstSeen": "2026-12-25T22:51:51.123Z"
+    },
+    "at://did:plc:j3afis6u5rpoyvxwllbzmj5w/app.bsky.feed.post/3n5j6vnbj4k2f": {
+      "uri": "at://did:plc:j3afis6u5rpoyvxwllbzmj5w/app.bsky.feed.post/3n5j6vnbj4k2f",
+      "url": "https://bsky.app/profile/sugar-shane.bsky.social/post/3n5j6vnbj4k2f",
+      "handle": "sugar-shane.bsky.social",
+      "name": "Sugar-Shane",
+      "text": "Oh she is, she’s honestly the best sidekick. We need more weird ass looking characters. That’s what I miss in old Zelda games",
+      "createdAt": "2026-12-25T18:08:48.594Z",
+      "likes": 2,
+      "replies": 0,
+      "group": "askRetro",
+      "query": "best old games",
+      "score": 6,
+      "question": false,
+      "heated": false,
+      "isReply": true,
+      "media": null,
+      "firstSeen": "2026-12-25T22:51:51.123Z"
+    },
+    "at://did:plc:6lbsyxdvsbwoe5564y7nyp6u/app.bsky.feed.post/3n5jlztpsas2r": {
+      "uri": "at://did:plc:6lbsyxdvsbwoe5564y7nyp6u/app.bsky.feed.post/3n5jlztpsas2r",
+      "url": "https://bsky.app/profile/pheloniusfriar.bsky.social/post/3n5jlztpsas2r",
+      "handle": "pheloniusfriar.bsky.social",
+      "name": "Phelonius Friar",
+      "text": "Free on GOG for the next 2.5 days. \"Memoria combines classic point and click adventure gameplay with the features of The Dark Eye, one of the most successful RPG universes in the fantasy world. Point and click game puzzles get a unique twist by adding magical features\". www.gog.com/en/game/memo...",
+      "createdAt": "2026-12-25T22:03:48.215Z",
+      "likes": 1,
+      "replies": 0,
+      "group": "retroBuying",
+      "query": "gog classic",
+      "score": 7,
+      "question": false,
+      "heated": false,
+      "isReply": false,
+      "media": "link card: Memoria 90% off | GOG.COM",
+      "firstSeen": "2026-12-25T22:51:51.123Z"
+    },
+    "at://did:plc:e6bgpkdom5zlzs5sxy5piaqy/app.bsky.feed.post/3n5jofcljik27": {
+      "uri": "at://did:plc:e6bgpkdom5zlzs5sxy5piaqy/app.bsky.feed.post/3n5jofcljik27",
+      "url": "https://bsky.app/profile/ooccouchgags.bsky.social/post/3n5jofcljik27",
+      "handle": "ooccouchgags.bsky.social",
+      "name": "Out of Context Simpsons Couch Gags",
+      "text": "Oh also got those Rugrats games since eh, beyond that the newer game was on sale, the classic collection was worth giving a shot as i only played Tottaly Angelica back on the original PS1 console",
+      "createdAt": "2026-12-25T22:46:00.359Z",
+      "likes": 1,
+      "replies": 0,
+      "group": "retroBuying",
+      "query": "classic game sale",
+      "score": 7,
+      "question": false,
+      "heated": false,
+      "isReply": false,
+      "media": "image, no description; quotes @ooccouchgags.bsky.social: Mouse PI and Nickelodeon Extreme Tennis Next are cheaper physically so will be getting those later Meanwhile, 3 of the 5 got",
+      "firstSeen": "2026-12-25T22:51:51.123Z"
+    },
+    "at://did:plc:tpqb6zrzn7k4zevcfwui3fl2/app.bsky.feed.post/3n5jlhq3mb22m": {
+      "uri": "at://did:plc:tpqb6zrzn7k4zevcfwui3fl2/app.bsky.feed.post/3n5jlhq3mb22m",
+      "url": "https://bsky.app/profile/joanmcguire.bsky.social/post/3n5jlhq3mb22m",
+      "handle": "joanmcguire.bsky.social",
+      "name": "Joan McGuire",
+      "text": "No, guy with dementia, your long lost 76 year old brother, who has not been heard from since 2010, is not playing for the Broncos or on the sidelines or announcing the game just because he was last known to be in Denver.",
+      "createdAt": "2026-12-25T21:53:40.428Z",
+      "likes": 6,
+      "replies": 1,
+      "group": "retroPlaying",
+      "query": "playing old game",
+      "score": 4,
+      "question": false,
+      "heated": false,
+      "isReply": false,
+      "media": null,
+      "firstSeen": "2026-12-25T22:51:51.123Z"
+    },
+    "at://did:plc:cumixg4pvz5feato6qdk4tai/app.bsky.feed.post/3n5jku53dmk2b": {
+      "uri": "at://did:plc:cumixg4pvz5feato6qdk4tai/app.bsky.feed.post/3n5jku53dmk2b",
+      "url": "https://bsky.app/profile/christinarose.bsky.social/post/3n5jku53dmk2b",
+      "handle": "christinarose.bsky.social",
+      "name": "Christina Rose",
+      "text": "Merry Christmas!! ❤️🎄 Wherever you are, I hope your day is filled with holiday magic! ✨ I wanted to share a few of my favorite retro themed ornaments like my NES, SNES, PlayStation, and Link that all play music, as well as my silly Final Fantasy Ugly Chocobo dress 😆",
+      "createdAt": "2026-12-25T21:42:42.958Z",
+      "likes": 86,
+      "replies": 3,
+      "group": "retroFeed",
+      "query": "feed",
+      "score": 7,
+      "question": true,
+      "heated": false,
+      "isReply": false,
+      "media": "3 images, no description",
+      "firstSeen": "2026-12-25T22:51:51.123Z"
+    },
+    "at://did:plc:j5jxqtl6yaqct35lzteftbxf/app.bsky.feed.post/3n5jjecxazs2q": {
+      "uri": "at://did:plc:j5jxqtl6yaqct35lzteftbxf/app.bsky.feed.post/3n5jjecxazs2q",
+      "url": "https://bsky.app/profile/joeyarnoldvn.bsky.social/post/3n5jjecxazs2q",
+      "handle": "joeyarnoldvn.bsky.social",
+      "name": "Oatmeal Joey Arnold",
+      "text": "AI and NINTENDO (NES) video games are both RUBIK'S CUBES? NES & AI both uses reusable TOKEN & TILE blocks, stripping DATA to its smallest common denominator via quantized WEIGHTS.....",
+      "createdAt": "2026-12-25T21:15:58.499Z",
+      "likes": 3,
+      "replies": 1,
+      "group": "retroFeed",
+      "query": "feed",
+      "score": 7,
+      "question": true,
+      "heated": true,
+      "isReply": false,
+      "media": "image, no description",
+      "firstSeen": "2026-12-25T22:51:51.123Z"
+    },
+    "at://did:plc:txa43kmo4rlvfbfcixuckyz6/app.bsky.feed.post/3n5jhfhfhzk25": {
+      "uri": "at://did:plc:txa43kmo4rlvfbfcixuckyz6/app.bsky.feed.post/3n5jhfhfhzk25",
+      "url": "https://bsky.app/profile/chronolynxx.bsky.social/post/3n5jhfhfhzk25",
+      "handle": "chronolynxx.bsky.social",
+      "name": "",
+      "text": "I love Metroidvanias. Tons of favs. LOVE the Metroid series. Never got into Castlevania. Played one of the NES ones and didn't click with me. Now playing Belmont's Curse and I'm in love. This art <3 Gonna try Symphony soon after to make up for lost time with the series. Other recommends? #blutoid",
+      "createdAt": "2026-12-25T20:40:49.205Z",
+      "likes": 14,
+      "replies": 5,
+      "group": "retroFeed",
+      "query": "feed",
+      "score": 6,
+      "question": true,
+      "heated": false,
+      "isReply": false,
+      "media": "4 images, no description",
+      "firstSeen": "2026-12-25T22:51:51.123Z"
+    },
+    "at://did:plc:vfydkcvpccfsm6y3zkuw5jjr/app.bsky.feed.post/3n5jf3rzvkc2y": {
+      "uri": "at://did:plc:vfydkcvpccfsm6y3zkuw5jjr/app.bsky.feed.post/3n5jf3rzvkc2y",
+      "url": "https://bsky.app/profile/aegistheinvincible.bsky.social/post/3n5jf3rzvkc2y",
+      "handle": "aegistheinvincible.bsky.social",
+      "name": "Aegis 🐦‍⬛🗡️☄️🪽",
+      "text": "the only one I remember was cool boarders 2 I played a lot of that at a friend's house (I grew up poor and only had a couple NES and Sega Genesis games - friends had the cool stuff. I had to get my own psx, used, right around the time the PS2 came out)",
+      "createdAt": "2026-12-25T19:59:37.361Z",
+      "likes": 2,
+      "replies": 1,
+      "group": "retroFeed",
+      "query": "feed",
+      "score": 7,
+      "question": true,
+      "heated": false,
+      "isReply": false,
+      "media": "quotes @playstationpark.bsky.social: The first two 'Coolboarders' games were developed by UEP Systems Inc, while the last two were developed by Idol Minds. How would you rate e…",
+      "firstSeen": "2026-12-25T22:51:51.123Z"
+    },
+    "at://did:plc:wvbrbuothpsfyincfc7kwsmz/app.bsky.feed.post/3n5jdrwtvgc2c": {
+      "uri": "at://did:plc:wvbrbuothpsfyincfc7kwsmz/app.bsky.feed.post/3n5jdrwtvgc2c",
+      "url": "https://bsky.app/profile/omnigamer.bsky.social/post/3n5jdrwtvgc2c",
+      "handle": "omnigamer.bsky.social",
+      "name": "Omnigamer",
+      "text": "Merry Christmas! It's been a minute, but I'd like to share a project I've been working on: Glass Cart! With the ambitious goal to understand the systems and data in every SNES game, what could go wrong? glasscart.org",
+      "createdAt": "2026-12-25T19:36:13.126Z",
+      "likes": 5,
+      "replies": 0,
+      "group": "retroFeed",
+      "query": "feed",
+      "score": 7,
+      "question": true,
+      "heated": false,
+      "isReply": false,
+      "media": "link card: Glass Cart",
+      "firstSeen": "2026-12-25T22:51:51.123Z"
     }
   }
 }

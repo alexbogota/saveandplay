@@ -24,23 +24,23 @@
       }
     },
     "backlog": {
-      "runs": 1133,
-      "posts": 28944,
+      "runs": 1139,
+      "posts": 29098,
       "fit": 23,
       "last": {
         "posts": 24,
         "fit": 0,
-        "at": "2026-12-25T21:49:05.230Z"
+        "at": "2026-12-25T22:49:32.341Z"
       }
     },
     "deck": {
-      "runs": 948,
-      "posts": 43945,
-      "fit": 485,
+      "runs": 953,
+      "posts": 44146,
+      "fit": 489,
       "last": {
         "posts": 40,
         "fit": 2,
-        "at": "2026-12-25T21:49:05.230Z"
+        "at": "2026-12-25T22:49:32.341Z"
       }
     },
     "bundles": {
@@ -54,63 +54,63 @@
       }
     },
     "practical": {
-      "runs": 763,
-      "posts": 36520,
-      "fit": 1121,
+      "runs": 767,
+      "posts": 36720,
+      "fit": 1125,
       "last": {
         "posts": 40,
         "fit": 0,
-        "at": "2026-12-25T21:49:05.230Z"
+        "at": "2026-12-25T22:49:32.341Z"
       }
     },
     "genres": {
-      "runs": 1872,
-      "posts": 74880,
-      "fit": 149,
+      "runs": 1882,
+      "posts": 75280,
+      "fit": 150,
       "last": {
         "posts": 40,
         "fit": 0,
-        "at": "2026-12-25T21:49:05.230Z"
+        "at": "2026-12-25T22:49:32.341Z"
       }
     },
     "seasonal": {
-      "runs": 578,
-      "posts": 23935,
+      "runs": 581,
+      "posts": 24055,
       "fit": 19,
       "last": {
         "posts": 40,
         "fit": 0,
-        "at": "2026-12-25T21:49:05.230Z"
+        "at": "2026-12-25T22:49:32.341Z"
       }
     },
     "broadPlaying": {
-      "runs": 2428,
-      "posts": 309680,
-      "fit": 6464,
+      "runs": 2441,
+      "posts": 311280,
+      "fit": 6486,
       "last": {
         "posts": 240,
-        "fit": 2,
-        "at": "2026-12-25T21:49:05.230Z"
+        "fit": 1,
+        "at": "2026-12-25T22:49:32.341Z"
       }
     },
     "broadAsk": {
-      "runs": 1503,
-      "posts": 25402,
+      "runs": 1511,
+      "posts": 25554,
       "fit": 0,
       "last": {
         "posts": 16,
         "fit": 0,
-        "at": "2026-12-25T21:49:05.230Z"
+        "at": "2026-12-25T22:49:32.341Z"
       }
     },
     "gta": {
-      "runs": 189,
-      "posts": 9160,
-      "fit": 52,
+      "runs": 196,
+      "posts": 9520,
+      "fit": 56,
       "last": {
         "posts": 40,
         "fit": 0,
-        "at": "2026-12-25T21:49:05.230Z"
+        "at": "2026-12-25T22:49:32.341Z"
       }
     }
   },
@@ -170,25 +170,6 @@
       "media": "image, no description",
       "firstSeen": "2026-12-24T22:49:18.006Z"
     },
-    "https://mastodon.social/@TabletopScot@mastodon.scot/117842230656360775": {
-      "uri": "https://mastodon.social/@TabletopScot@mastodon.scot/117842230656360775",
-      "url": "https://mastodon.social/@TabletopScot@mastodon.scot/117842230656360775",
-      "handle": "TabletopScot@mastodon.scot",
-      "name": "Tabletop Scotland",
-      "text": "Wishing our epic community a fantastic festive season! May your dice rolls be as good as Santa's loot! Thank you to everyone that's been a part of our 2026 event, you all made it the best yet! Lots of love, Your Yellow Team #TTS2027 #BoardGames #RPG #TTRPG",
-      "createdAt": "2026-12-24T16:28:59.000Z",
-      "likes": 4,
-      "replies": 0,
-      "group": "broadPlaying",
-      "query": "rpg",
-      "score": 5,
-      "question": false,
-      "heated": false,
-      "isReply": false,
-      "origin": "https://mastodon.scot/@TabletopScot/117842230577969682",
-      "media": "image: Image shows a red meeple in the style of Santa.",
-      "firstSeen": "2026-12-24T22:49:18.006Z"
-    },
     "https://mastodon.social/@EmpressEevee/117843171259318238": {
       "uri": "https://mastodon.social/@EmpressEevee/117843171259318238",
       "url": "https://mastodon.social/@EmpressEevee/117843171259318238",
@@ -204,25 +185,6 @@
       "question": false,
       "heated": false,
       "isReply": false,
-      "media": "video, no description",
-      "firstSeen": "2026-12-24T22:49:18.006Z"
-    },
-    "https://mastodon.social/@CalliopeXCaminades@loops.video/117843122371190317": {
-      "uri": "https://mastodon.social/@CalliopeXCaminades@loops.video/117843122371190317",
-      "url": "https://mastodon.social/@CalliopeXCaminades@loops.video/117843122371190317",
-      "handle": "CalliopeXCaminades@loops.video",
-      "name": "CalliopeXCaminades",
-      "text": "so this whole stream I guess was actually karaoke in disguise???? 🫨 #karaoke #gamergirl #smallstreamer #musicedits #twitchmoments #loops #gaming #funny #fyp",
-      "createdAt": "2026-12-24T20:15:31.000Z",
-      "likes": 1,
-      "replies": 0,
-      "group": "broadPlaying",
-      "query": "gaming",
-      "score": 8,
-      "question": true,
-      "heated": false,
-      "isReply": false,
-      "origin": "https://loops.video/v/k9epdADWoD",
       "media": "video, no description",
       "firstSeen": "2026-12-24T22:49:18.006Z"
     },
@@ -375,25 +337,6 @@
       "media": "image: a playdate playing a golf game with an out of focus sock in the background of the shot",
       "firstSeen": "2026-12-25T05:53:53.203Z"
     },
-    "https://mastodon.social/@boilingsteam@mstdn.jp/117845749462055686": {
-      "uri": "https://mastodon.social/@boilingsteam@mstdn.jp/117845749462055686",
-      "url": "https://mastodon.social/@boilingsteam@mstdn.jp/117845749462055686",
-      "handle": "boilingsteam@mstdn.jp",
-      "name": "Boiling Steam",
-      "text": "🗾 Missed the Tokyo Death Stranding exhibition? Our Dec 18 visit still has the good bits: mocap came late, DS2's '4D scan' vs DS1 on Fragile crying, plus early teases for OD and Physint. Both games are Verified on Deck / work via Proton — worth a read even if you're not a fan: https://boilingsteam.com/beyond-the-strand-my-take-on-the-exhibition-in-japan #SteamDeck #LinuxGaming",
-      "createdAt": "2026-12-25T07:23:43.000Z",
-      "likes": 1,
-      "replies": 0,
-      "group": "deck",
-      "query": "steamdeck",
-      "score": 9,
-      "question": true,
-      "heated": false,
-      "isReply": false,
-      "origin": "https://mstdn.jp/@boilingsteam/117845748829086079",
-      "media": "link card: Beyond the Strand, My Take on the Exhibition of Death Stranding in Japan",
-      "firstSeen": "2026-12-25T13:38:14.211Z"
-    },
     "https://mastodon.social/@yvg@indieweb.social/117846873480653121": {
       "uri": "https://mastodon.social/@yvg@indieweb.social/117846873480653121",
       "url": "https://mastodon.social/@yvg@indieweb.social/117846873480653121",
@@ -451,43 +394,6 @@
       "media": "image, no description",
       "firstSeen": "2026-12-25T13:38:14.211Z"
     },
-    "https://mastodon.social/@jitsumi/117846844178643588": {
-      "uri": "https://mastodon.social/@jitsumi/117846844178643588",
-      "url": "https://mastodon.social/@jitsumi/117846844178643588",
-      "handle": "jitsumi@mastodon.social",
-      "name": "Jitsumi",
-      "text": "The most common gaming PC on Steam right now, from Valve's November survey: Windows 11 (73%) 1080p (half of PCs) 16GB of memory (41%) RTX 5070 Intel (52%) One in five PCs still runs Windows 10, and Linux is back above 4%, pushed by SteamOS. If you play at 1080p with 16GB, you're not behind. You're the average. How close is your PC to this one? #Steam #PCGaming #GamingPC #Linux",
-      "createdAt": "2026-12-25T12:02:17.009Z",
-      "likes": 1,
-      "replies": 0,
-      "group": "broadPlaying",
-      "query": "pcgaming",
-      "score": 8,
-      "question": true,
-      "heated": false,
-      "isReply": false,
-      "media": "video: Narrated vertical video. \"The most common gaming PC on Steam\", built part by part from Valve's November 2026 hardware survey. A grid of 100 squares fills to sh…",
-      "firstSeen": "2026-12-25T13:38:14.211Z"
-    },
-    "https://mastodon.social/@kerfuffle@mastodon.online/117846899936153721": {
-      "uri": "https://mastodon.social/@kerfuffle@mastodon.online/117846899936153721",
-      "url": "https://mastodon.social/@kerfuffle@mastodon.online/117846899936153721",
-      "handle": "kerfuffle@mastodon.online",
-      "name": "Kerfuffle",
-      "text": "Let me summarize the majority of #game reviews on #Steam for you for the coming year. \"This used to be a great game but now every update comes in the form of overpriced AI-generated DLC and it's turned the game to shit.\" Safe to say: if you let #AI generate game content without putting in the work to guarantee quality and expect gamers to pay for your tokencost, you are likely going to get left behind by your audience.",
-      "createdAt": "2026-12-25T12:16:26.000Z",
-      "likes": 1,
-      "replies": 0,
-      "group": "broadPlaying",
-      "query": "steam",
-      "score": 5,
-      "question": false,
-      "heated": true,
-      "isReply": false,
-      "origin": "https://mastodon.online/@kerfuffle/117846899867126547",
-      "media": null,
-      "firstSeen": "2026-12-25T13:38:14.211Z"
-    },
     "https://mastodon.social/@Amandagary/117846569034779031": {
       "uri": "https://mastodon.social/@Amandagary/117846569034779031",
       "url": "https://mastodon.social/@Amandagary/117846569034779031",
@@ -506,24 +412,6 @@
       "media": "image, no description",
       "firstSeen": "2026-12-25T13:38:14.211Z"
     },
-    "https://mastodon.social/@pitcrewgg/117848031743589853": {
-      "uri": "https://mastodon.social/@pitcrewgg/117848031743589853",
-      "url": "https://mastodon.social/@pitcrewgg/117848031743589853",
-      "handle": "pitcrewgg@mastodon.social",
-      "name": "PitCrew",
-      "text": "🔄 American Truck Simulator - Happy Holidays 2026! Euro Truck Simulator 2 and American Truck Simulator recap a year of DLCs and updates, with new expansions ahead and holiday wishes for players. 1/2 #AmericanTruckSimulator #ATS #BestCommunityEver #Linux #LinuxGaming #PCGaming #FreeTrack #HeadTracking #TruckSim #MetaQuest #OpenXR #PICO #Pimax #SteamFrame #SteamVR #VirtualReality #VR",
-      "createdAt": "2026-12-25T17:04:17.813Z",
-      "likes": 1,
-      "replies": 1,
-      "group": "practical",
-      "query": "linuxgaming",
-      "score": 7,
-      "question": false,
-      "heated": false,
-      "isReply": false,
-      "media": "image, no description",
-      "firstSeen": "2026-12-25T21:49:05.230Z"
-    },
     "https://mastodon.social/@pitcrewgg/117847842097733740": {
       "uri": "https://mastodon.social/@pitcrewgg/117847842097733740",
       "url": "https://mastodon.social/@pitcrewgg/117847842097733740",
@@ -535,7 +423,7 @@
       "replies": 1,
       "group": "practical",
       "query": "linuxgaming",
-      "score": 6,
+      "score": 5,
       "question": false,
       "heated": false,
       "isReply": false,
@@ -580,25 +468,6 @@
       "media": null,
       "firstSeen": "2026-12-25T21:49:05.230Z"
     },
-    "https://mastodon.social/@brian@briankoopman.com/117849084730214857": {
-      "uri": "https://mastodon.social/@brian@briankoopman.com/117849084730214857",
-      "url": "https://mastodon.social/@brian@briankoopman.com/117849084730214857",
-      "handle": "brian@briankoopman.com",
-      "name": "Brian Koopman",
-      "text": "Picked this up as a gift to myself today. Really looking forward to it after thoroughly enjoying The Witness #gaming #videogames",
-      "createdAt": "2026-12-25T21:31:59.000Z",
-      "likes": 0,
-      "replies": 0,
-      "group": "broadPlaying",
-      "query": "videogames",
-      "score": 8,
-      "question": true,
-      "heated": false,
-      "isReply": false,
-      "origin": "https://social.briankoopman.com/@brian/117849084355423512",
-      "media": "image: A screenshot from the opening of the game \"Order of the Sinking Star\". The view is a top down view of a mostly empty red room with the game title in yellow let…",
-      "firstSeen": "2026-12-25T21:49:05.230Z"
-    },
     "https://mastodon.social/@coa100/117848797471219661": {
       "uri": "https://mastodon.social/@coa100/117848797471219661",
       "url": "https://mastodon.social/@coa100/117848797471219661",
@@ -615,24 +484,6 @@
       "heated": false,
       "isReply": false,
       "media": "video, no description",
-      "firstSeen": "2026-12-25T21:49:05.230Z"
-    },
-    "https://mastodon.social/@repeatro/117847904086103481": {
-      "uri": "https://mastodon.social/@repeatro/117847904086103481",
-      "url": "https://mastodon.social/@repeatro/117847904086103481",
-      "handle": "repeatro@mastodon.social",
-      "name": "repeatro",
-      "text": "#RetroGuessr No. 179 📺️️️ What game's gameplay is this❓️️️️️️️️️️️️️️️️️️️ If you can name the game shown in the video, post it in the comments. 🤔 #retrogaming #gaming #quiz #videogames #videogaming #videogame #game #games #riddle",
-      "createdAt": "2026-12-25T16:31:49.915Z",
-      "likes": 6,
-      "replies": 6,
-      "group": "broadPlaying",
-      "query": "videogames",
-      "score": 5,
-      "question": false,
-      "heated": false,
-      "isReply": false,
-      "media": "video: Pixelated gameplay on a CRT.",
       "firstSeen": "2026-12-25T21:49:05.230Z"
     },
     "https://mastodon.social/@stevie014@loops.video/117848580017324358": {
@@ -661,11 +512,11 @@
       "name": "oh my spood 🕸",
       "text": "buddy goes to sleep 😍 #sleeping #games #lumostars #wolf",
       "createdAt": "2026-12-25T19:22:00.000Z",
-      "likes": 0,
+      "likes": 1,
       "replies": 1,
       "group": "broadPlaying",
       "query": "games",
-      "score": 5,
+      "score": 6,
       "question": false,
       "heated": false,
       "isReply": false,
@@ -703,7 +554,7 @@
       "replies": 0,
       "group": "broadPlaying",
       "query": "games",
-      "score": 6,
+      "score": 5,
       "question": false,
       "heated": false,
       "isReply": false,
@@ -766,24 +617,6 @@
       "media": "image: Inside of a Sega Dreamcast. You can see the battery holder with a CR2032 battery soldered to the controller port board. In front of the Dreamcast there is the …",
       "firstSeen": "2026-12-25T21:49:05.230Z"
     },
-    "https://mastodon.social/@EmpressEevee/117848825925644001": {
-      "uri": "https://mastodon.social/@EmpressEevee/117848825925644001",
-      "url": "https://mastodon.social/@EmpressEevee/117848825925644001",
-      "handle": "EmpressEevee@mastodon.social",
-      "name": "Empress Hedley",
-      "text": "GuyNameBigfoot is REAL?! #vtuber #envtuber #streamtrain #horrorgame #gaming",
-      "createdAt": "2026-12-25T20:26:16.063Z",
-      "likes": 0,
-      "replies": 0,
-      "group": "broadPlaying",
-      "query": "gaming",
-      "score": 8,
-      "question": true,
-      "heated": false,
-      "isReply": false,
-      "media": "video, no description",
-      "firstSeen": "2026-12-25T21:49:05.230Z"
-    },
     "https://mastodon.social/@DodoTheDev@front-end.social/117848363728164672": {
       "uri": "https://mastodon.social/@DodoTheDev@front-end.social/117848363728164672",
       "url": "https://mastodon.social/@DodoTheDev@front-end.social/117848363728164672",
@@ -801,24 +634,6 @@
       "isReply": false,
       "origin": "https://front-end.social/@DodoTheDev/117848363669664437",
       "media": null,
-      "firstSeen": "2026-12-25T21:49:05.230Z"
-    },
-    "https://mastodon.social/@playlootlore/117847999229686011": {
-      "uri": "https://mastodon.social/@playlootlore/117847999229686011",
-      "url": "https://mastodon.social/@playlootlore/117847999229686011",
-      "handle": "playlootlore@mastodon.social",
-      "name": "Loot Lore",
-      "text": "Minecraft snowball game starts TOMORROW?! ❄️ Snowball Showdown opens Dec 26 on Bedrock — pick Allays, Foxes or Frostbites (locked in!), daily Icebreakers unlock capes you can wear in Java too, until Jan 2. Which team would YOU join: Allays, Foxes, or Frostbites? Tell us below! #lootlore #minecraft #snowballshowdown #gaming",
-      "createdAt": "2026-12-25T16:56:01.689Z",
-      "likes": 0,
-      "replies": 1,
-      "group": "broadPlaying",
-      "query": "gaming",
-      "score": 8,
-      "question": true,
-      "heated": false,
-      "isReply": false,
-      "media": "video, no description",
       "firstSeen": "2026-12-25T21:49:05.230Z"
     },
     "https://mastodon.social/@DubulIbhunu@lemmygrad.ml/117847707786069246": {
@@ -858,23 +673,80 @@
       "media": "image: LEONIDA MAN ? GTA6",
       "firstSeen": "2026-12-25T21:49:05.230Z"
     },
-    "https://mastodon.social/@DaveMasonDotMe/117848985019262426": {
-      "uri": "https://mastodon.social/@DaveMasonDotMe/117848985019262426",
-      "url": "https://mastodon.social/@DaveMasonDotMe/117848985019262426",
-      "handle": "DaveMasonDotMe@mastodon.social",
-      "name": "Dave Mason",
-      "text": "Kiddo got Grand Theft Auto as a gift. I'm not a gamer, but I had a little bit of an idea of what GTA was. After he'd been playing for an hour or so, I walk into his bedroom to check it out. Me: So what's the goal of this game? Kiddo: <pauses for a moment> Well...I'm broke and my girlfriend is in jail. Me: <Laughs out loud> Say no more! #GTA",
-      "createdAt": "2026-12-25T21:06:43.640Z",
-      "likes": 3,
+    "https://mastodon.social/@researchbuzz_firehose@rbfirehose.com/117849342075626261": {
+      "uri": "https://mastodon.social/@researchbuzz_firehose@rbfirehose.com/117849342075626261",
+      "url": "https://mastodon.social/@researchbuzz_firehose@rbfirehose.com/117849342075626261",
+      "handle": "researchbuzz_firehose@rbfirehose.com",
+      "name": "ResearchBuzz: Firehose",
+      "text": "TechSpot: Unknown studio is putting PS1 games on Steam, but players suspect they’re unlicensed AI ports. “WTF?! Old PlayStation exclusives don’t make it to PC very often, so fans usually celebrate whenever one does. But two of them have now turned up on Steam under a studio almost nobody has heard of. Weirdly, neither store page mentions the companies that made the originals. One of the […] https://rbfirehose.com/2026/12/25/techspot-unknown-studio-is-putting-ps1-games-on-steam-but-players-suspect-theyre-unlicensed-ai-ports/",
+      "createdAt": "2026-12-25T22:36:13.000Z",
+      "likes": 0,
+      "replies": 0,
+      "group": "broadPlaying",
+      "query": "videogames",
+      "score": 8,
+      "question": true,
+      "heated": true,
+      "isReply": false,
+      "origin": "https://rbfirehose.com/2026/12/25/techspot-unknown-studio-is-putting-ps1-games-on-steam-but-players-suspect-theyre-unlicensed-ai-ports/",
+      "media": "link card: TechSpot: Unknown studio is putting PS1 games on Steam, but players suspect they’re unlicensed AI p…",
+      "firstSeen": "2026-12-25T22:49:32.341Z"
+    },
+    "https://mastodon.social/@bajones@mstdn.social/117849211725850589": {
+      "uri": "https://mastodon.social/@bajones@mstdn.social/117849211725850589",
+      "url": "https://mastodon.social/@bajones@mstdn.social/117849211725850589",
+      "handle": "bajones@mstdn.social",
+      "name": "\"BJ\" Jones",
+      "text": "I have been tinkering with this wee game for a while. It's a gentle but serious bushfire defence game aimed mostly at school age children. It's at firies.au. Would love to hear feedback #Games #Gaming #Australia",
+      "createdAt": "2026-12-25T22:04:21.000Z",
+      "likes": 0,
+      "replies": 0,
+      "group": "broadPlaying",
+      "query": "games",
+      "score": 5,
+      "question": false,
+      "heated": false,
+      "isReply": false,
+      "origin": "https://mstdn.social/@bajones/117849211640817679",
+      "media": "image: Firies: Bushfire Defence · daily call-out 2026-12-26 Granite Belt · Extreme ★★★★★ 12,913 points Can you beat it? Everyone gets the same map today. https://firi…",
+      "firstSeen": "2026-12-25T22:49:32.341Z"
+    },
+    "https://mastodon.social/@kaiserkiwi@corteximplant.com/117849265342186500": {
+      "uri": "https://mastodon.social/@kaiserkiwi@corteximplant.com/117849265342186500",
+      "url": "https://mastodon.social/@kaiserkiwi@corteximplant.com/117849265342186500",
+      "handle": "kaiserkiwi@corteximplant.com",
+      "name": "kaiserkiwi",
+      "text": "Oh how convenient for them. I cancelled the subscription again after that. As I do every time immediately when I book a month. Well even the site showed a success message back then, they just charged another month. These fuckers. #HumbleBundle #Gaming",
+      "createdAt": "2026-12-25T22:17:59.000Z",
+      "likes": 0,
+      "replies": 0,
+      "group": "broadPlaying",
+      "query": "gaming",
+      "score": 5,
+      "question": false,
+      "heated": false,
+      "isReply": true,
+      "origin": "https://corteximplant.com/@kaiserkiwi/117849265233927778",
+      "media": null,
+      "firstSeen": "2026-12-25T22:49:32.341Z"
+    },
+    "https://mastodon.social/@westbridgela/117849383823724048": {
+      "uri": "https://mastodon.social/@westbridgela/117849383823724048",
+      "url": "https://mastodon.social/@westbridgela/117849383823724048",
+      "handle": "westbridgela@mastodon.social",
+      "name": "",
+      "text": "🏴 **WHO RUNS YOUR BLOCK?** 💜 Westbridge LA factions are building their names in the streets. Bring your people, claim your identity, and build something that lasts. 👥 8 members minimum to apply 🏠 Gang Stashes & Garages ⚔️ Turf Wars 🏆 Leaderboards Open a faction ticket in our Discord. discord.gg/wbla #FiveM #Gangs #WestbridgeLA",
+      "createdAt": "2026-12-25T22:48:08.916Z",
+      "likes": 0,
       "replies": 0,
       "group": "gta",
-      "query": "gta",
-      "score": 10,
+      "query": "fivem",
+      "score": 7,
       "question": true,
       "heated": false,
       "isReply": false,
       "media": null,
-      "firstSeen": "2026-12-25T21:49:05.230Z"
+      "firstSeen": "2026-12-25T22:49:32.341Z"
     }
   }
 }

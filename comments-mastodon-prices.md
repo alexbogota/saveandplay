@@ -1,61 +1,61 @@
 # Comment candidates: mastodon-prices (@saveandplay@mastodon.social)
-Made 2026-12-25T21:49Z. Searched: deck: handheldgaming | deck: steamdecklife | deck: steamdeckoled | deck: steamdeck | deck: steamos | practical: linuxgaming | practical: drmfree | practical: gog | practical: protondb | genres: coopgames | genres: citybuilder | genres: strategygames | genres: survivalgames | genres: horrorgaming | genres: cozygaming | genres: puzzlegames | genres: roguelike | genres: cozygames | genres: metroidvania | seasonal: halloweengames | seasonal: horrorgames | seasonal: spooktober | broadPlaying: videogames | broadPlaying: currentlyplaying | broadPlaying: indiegames | broadPlaying: indiegame | broadPlaying: pcgames | broadPlaying: steamgames | broadPlaying: gamer | broadPlaying: games | broadPlaying: rpg | broadPlaying: jrpg | broadPlaying: pcgaming | broadPlaying: gaming | broadPlaying: steam | broadAsk: recommendmeagame | broadAsk: gamerecommendation | broadAsk: recommendagame | broadAsk: whattoplay | broadAsk: gamesuggestion | broadAsk: hiddengem | broadAsk: underratedgames | broadAsk: gamesuggestions | gta: gta6 | gta: gtavi | gta: gta | gta: fivem | gta: gtarp | gta: redm | gta: rdr2 | backlog: gamingbacklog | backlog: backlog | backlog: pileofshame | backlog: whatshouldiplay | backlog: gamerecommendations | backlog: gamerecs.
-Posts below: 12 + 1 heated. Dropped in this run: console only 15, bot, shop or studio 735, too old 1543, other language 218, too long 10, link post, not a question 23, many links 14, promo (link and hashtags) 117, already shown 17, own post 20, not about games 27, skip word 183, already answered 3, other language (text) 162, hidden from search 2, low score 15, content warning 11, profile says no bots or promo 9, not a question 13, too short 2, earlier finds: low score 2.
+Made 2026-12-25T22:49Z. Searched: deck: handheldgaming | deck: steamdecklife | deck: steamdeckoled | deck: steamdeck | deck: steamos | practical: linuxgaming | practical: drmfree | practical: gog | practical: protondb | genres: coopgames | genres: citybuilder | genres: strategygames | genres: survivalgames | genres: horrorgaming | genres: cozygaming | genres: puzzlegames | genres: roguelike | genres: cozygames | genres: metroidvania | seasonal: halloweengames | seasonal: horrorgames | seasonal: spooktober | broadPlaying: videogames | broadPlaying: currentlyplaying | broadPlaying: indiegames | broadPlaying: indiegame | broadPlaying: pcgames | broadPlaying: steamgames | broadPlaying: gamer | broadPlaying: games | broadPlaying: rpg | broadPlaying: jrpg | broadPlaying: pcgaming | broadPlaying: gaming | broadPlaying: steam | broadAsk: recommendmeagame | broadAsk: gamerecommendation | broadAsk: recommendagame | broadAsk: whattoplay | broadAsk: gamesuggestion | broadAsk: hiddengem | broadAsk: underratedgames | broadAsk: gamesuggestions | gta: gta6 | gta: gtavi | gta: gta | gta: fivem | gta: gtarp | gta: redm | gta: rdr2 | backlog: gamingbacklog | backlog: backlog | backlog: pileofshame | backlog: whatshouldiplay | backlog: gamerecommendations | backlog: gamerecs.
+Posts below: 12 + 1 heated. Dropped in this run: console only 15, bot, shop or studio 723, too old 1532, other language 227, too long 10, already answered 8, link post, not a question 23, many links 15, promo (link and hashtags) 112, already shown 24, own post 25, not about games 26, skip word 191, content warning 12, other language (text) 162, low score 19, hidden from search 2, profile says no bots or promo 9, not a question 15, too short 2, earlier finds: low score 1.
 
 ## Posts
-1. @DaveMasonDotMe@mastodon.social (Dave Mason) · 42m · likes 3 · replies 0 · question · gta
-   https://mastodon.social/@DaveMasonDotMe/117848985019262426
-   Kiddo got Grand Theft Auto as a gift. I'm not a gamer, but I had a little bit of an idea of what GTA was. After he'd been playing for an hour or so, I walk into his bedroom to check it out. Me: So what's the goal of this game? Kiddo: <pauses for a moment> Well...I'm broke and my 
-2. @boilingsteam@mstdn.jp (Boiling Steam) · 14h · likes 1 · replies 0 · question · deck
-   https://mastodon.social/@boilingsteam@mstdn.jp/117845749462055686
-   original: https://mstdn.jp/@boilingsteam/117845748829086079
-   🗾 Missed the Tokyo Death Stranding exhibition? Our Dec 18 visit still has the good bits: mocap came late, DS2's '4D scan' vs DS1 on Fragile crying, plus early teases for OD and Physint. Both games are Verified on Deck / work via Proton — worth a read even if you're not a fan: ht
-   [link card: Beyond the Strand, My Take on the Exhibition of Death Stranding in Japan]
-3. @brian@briankoopman.com (Brian Koopman) · 17m · likes 0 · replies 0 · question · broadPlaying
-   https://mastodon.social/@brian@briankoopman.com/117849084730214857
-   original: https://social.briankoopman.com/@brian/117849084355423512
-   Picked this up as a gift to myself today. Really looking forward to it after thoroughly enjoying The Witness #gaming #videogames
-   [image: A screenshot from the opening of the game "Order of the Sinking Star". The view is a top down view of a mostly empty red room with the game title in yellow let…]
-4. @EmpressEevee@mastodon.social (Empress Hedley) · 1h · likes 0 · replies 0 · question · broadPlaying
-   https://mastodon.social/@EmpressEevee/117848825925644001
-   GuyNameBigfoot is REAL?! #vtuber #envtuber #streamtrain #horrorgame #gaming
-   [video, no description]
-5. @playlootlore@mastodon.social (Loot Lore) · 5h · likes 0 · replies 1 · question · broadPlaying
-   https://mastodon.social/@playlootlore/117847999229686011
-   Minecraft snowball game starts TOMORROW?! ❄️ Snowball Showdown opens Dec 26 on Bedrock — pick Allays, Foxes or Frostbites (locked in!), daily Icebreakers unlock capes you can wear in Java too, until Jan 2. Which team would YOU join: Allays, Foxes, or Frostbites? Tell us below! #l
-   [video, no description]
-6. @jitsumi@mastodon.social (Jitsumi) · 10h · likes 1 · replies 0 · question · broadPlaying
-   https://mastodon.social/@jitsumi/117846844178643588
-   The most common gaming PC on Steam right now, from Valve's November survey: Windows 11 (73%) 1080p (half of PCs) 16GB of memory (41%) RTX 5070 Intel (52%) One in five PCs still runs Windows 10, and Linux is back above 4%, pushed by SteamOS. If you play at 1080p with 16GB, you're 
-   [video: Narrated vertical video. "The most common gaming PC on Steam", built part by part from Valve's November 2026 hardware survey. A grid of 100 squares fills to sh…]
-7. @CalliopeXCaminades@loops.video (CalliopeXCaminades) · 26h · likes 1 · replies 0 · question · broadPlaying
-   https://mastodon.social/@CalliopeXCaminades@loops.video/117843122371190317
-   original: https://loops.video/v/k9epdADWoD
-   so this whole stream I guess was actually karaoke in disguise???? 🫨 #karaoke #gamergirl #smallstreamer #musicedits #twitchmoments #loops #gaming #funny #fyp
-   [video, no description]
-8. @pitcrewgg@mastodon.social (PitCrew) · 5h · likes 1 · replies 1 · practical
-   https://mastodon.social/@pitcrewgg/117848031743589853
-   🔄 American Truck Simulator - Happy Holidays 2026! Euro Truck Simulator 2 and American Truck Simulator recap a year of DLCs and updates, with new expansions ahead and holiday wishes for players. 1/2 #AmericanTruckSimulator #ATS #BestCommunityEver #Linux #LinuxGaming #PCGaming #Fr
-   [image, no description]
-9. @disu1950@mastodon.social (𝐃𝐈𝐒𝐔1950) · 6h · likes 1 · replies 0 · question · gta
+1. @westbridgela@mastodon.social · 1m · likes 0 · replies 0 · question · gta
+   https://mastodon.social/@westbridgela/117849383823724048
+   🏴 **WHO RUNS YOUR BLOCK?** 💜 Westbridge LA factions are building their names in the streets. Bring your people, claim your identity, and build something that lasts. 👥 8 members minimum to apply 🏠 Gang Stashes & Garages ⚔️ Turf Wars 🏆 Leaderboards Open a faction ticket in our
+2. @disu1950@mastodon.social (𝐃𝐈𝐒𝐔1950) · 7h · likes 1 · replies 0 · question · gta
    https://mastodon.social/@disu1950/117847708729671255
    @Aarok @Aarok AHOJ AMIGO ? I SEE U PLAY GTA6... WHO IS LEONIDA MAN? IS THIS LEONIDA MAN? #leonidaman #leonida #le #gta6 #gtavi
    [image: LEONIDA MAN ? GTA6]
-10. @steter@mastodon.stevesworld.co (Steve's Place) · 22h · likes 0 · replies 0 · question · broadPlaying
+3. @steter@mastodon.stevesworld.co (Steve's Place) · 23h · likes 0 · replies 0 · question · broadPlaying
    https://mastodon.social/@steter@mastodon.stevesworld.co/117843884331761052
    original: https://mastodon.stevesworld.co/@steter/117843884205365404
    I have crashed Unreal Engine with Wayland for the first time today. What was my sin? Pressing Esc while the game was running, to stop it. What other difficulties did I experience? It does not know how to properly manage a window. Why is this bug-infested trash foisted upon us? #U
-11. @planedotgame@mastodon.social (Plane Game) · 27h · likes 0 · replies 0 · question · broadPlaying
+4. @planedotgame@mastodon.social (Plane Game) · 28h · likes 0 · replies 0 · question · broadPlaying
    https://mastodon.social/@planedotgame/117842829262932022
    One small turboprop on one short hop, then 13 real routes out of Paris. This is how an airline grows in Plane Game Tycoon. Start your own airline. Play free: plane.game/tycoon?s=ms-fmt #IdleGames #AvGeek #Gaming
    [video: Video: a Plane Game Tycoon airline grows from one route to 13 routes out of Paris.]
-12. @erika@sorceress.town (Erika) · 27h · likes 1 · replies 14 · question · broadPlaying
+5. @erika@sorceress.town (Erika) · 29h · likes 1 · replies 14 · question · broadPlaying
    https://mastodon.social/@erika@sorceress.town/117842665265031899
    original: https://sorceress.town/@erika/statuses/01MAMMF6CQJFAZMFA8MYNP13QF
    What are your top three favorite fighting games? I think mine go something like... 1) Street Fighter Alpha 3 2) Capcom vs. SNK 2 3) Super Street Fighter II Turbo: New Legacy #Gaming #FGC
+6. @coa100@mastodon.social (Coa) · 29h · likes 0 · replies 0 · question · broadPlaying
+   https://mastodon.social/@coa100/117842591041207618
+   check out #game posts on WorldRTC if you like! https://worldrtc.wtnet9.site/?s=game #gaming
+   [link card: game - World Real Time Chat]
+7. @japipes@pipes.family (J.A. Pipes) · 1h · likes 1 · replies 0 · broadPlaying
+   https://mastodon.social/@japipes@pipes.family/117849096651814293
+   original: https://social.pipes.family/@japipes/statuses/01MAQJ1ZNSPVN3FZSJBYZC6TPD
+   Celebrating this Christmas spending some quality time with my kids, playing #Valheim. Watch out for those #trolls! #christmas2026 #videogames #family #happyholidays
+8. @flaps015@pixelfed.social (oh my spood 🕸) · 3h · likes 1 · replies 1 · broadPlaying
+   https://mastodon.social/@flaps015@pixelfed.social/117848573454463555
+   original: https://pixelfed.social/p/flaps015/1042157541148098522
+   buddy goes to sleep 😍 #sleeping #games #lumostars #wolf
+   [video, no description]
+9. @Amandagary@mastodon.social (Amanda Jeffrey) · 12h · likes 0 · replies 0 · question · gta
+   https://mastodon.social/@Amandagary/117846569034779031
+   Single mother looking for a serious relationship #usa #nba #gta6 #relationships
+   [image, no description]
+10. @pitcrewgg@mastodon.social (PitCrew) · 28h · likes 1 · replies 1 · deck
+   https://mastodon.social/@pitcrewgg/117842667858751316
+   🔄 MangoHud - Version 0.8.5 Release Candidate 2 MangoHud v0.8.5-rc2 adds custom fonts, runtime controls and expanded metrics, while fixing GPU selection, rendering, logging and stability issues. 1/2 #MangoHud #FlightlessMango #Linux #LinuxGaming #PCGaming #AMD #Intel #Mesa #Radeo
+   [video, no description]
+11. @kaiserkiwi@corteximplant.com (kaiserkiwi) · 32m · likes 0 · replies 0 · broadPlaying
+   https://mastodon.social/@kaiserkiwi@corteximplant.com/117849265342186500
+   original: https://corteximplant.com/@kaiserkiwi/117849265233927778
+   Oh how convenient for them. I cancelled the subscription again after that. As I do every time immediately when I book a month. Well even the site showed a success message back then, they just charged another month. These fuckers. #HumbleBundle #Gaming
+12. @bajones@mstdn.social ("BJ" Jones) · 45m · likes 0 · replies 0 · broadPlaying
+   https://mastodon.social/@bajones@mstdn.social/117849211725850589
+   original: https://mstdn.social/@bajones/117849211640817679
+   I have been tinkering with this wee game for a while. It's a gentle but serious bushfire defence game aimed mostly at school age children. It's at firies.au. Would love to hear feedback #Games #Gaming #Australia
+   [image: Firies: Bushfire Defence · daily call-out 2026-12-26 Granite Belt · Extreme ★★★★★ 12,913 points Can you beat it? Everyone gets the same map today. https://firi…]
 
 ## Heated topics (AI debates etc.): reply only neutrally, with facts
-1. @kerfuffle@mastodon.online (Kerfuffle) · 10h · likes 1 · replies 0 · broadPlaying
-   https://mastodon.social/@kerfuffle@mastodon.online/117846899936153721
-   original: https://mastodon.online/@kerfuffle/117846899867126547
-   Let me summarize the majority of #game reviews on #Steam for you for the coming year. "This used to be a great game but now every update comes in the form of overpriced AI-generated DLC and it's turned the game to shit." Safe to say: if you let #AI generate game content without p
+1. @researchbuzz_firehose@rbfirehose.com (ResearchBuzz: Firehose) · 13m · likes 0 · replies 0 · question · broadPlaying
+   https://mastodon.social/@researchbuzz_firehose@rbfirehose.com/117849342075626261
+   original: https://rbfirehose.com/2026/12/25/techspot-unknown-studio-is-putting-ps1-games-on-steam-but-players-suspect-theyre-unlicensed-ai-ports/
+   TechSpot: Unknown studio is putting PS1 games on Steam, but players suspect they’re unlicensed AI ports. “WTF?! Old PlayStation exclusives don’t make it to PC very often, so fans usually celebrate whenever one does. But two of them have now turned up on Steam under a studio almos
+   [link card: TechSpot: Unknown studio is putting PS1 games on Steam, but players suspect they’re unlicensed AI p…]

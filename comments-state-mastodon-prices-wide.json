@@ -8,43 +8,43 @@
   },
   "sources": {
     "moreGaming": {
-      "runs": 1480,
-      "posts": 62080,
-      "fit": 899,
+      "runs": 1488,
+      "posts": 62440,
+      "fit": 902,
       "last": {
         "posts": 80,
         "fit": 1,
-        "at": "2026-12-25T21:50:35.136Z"
+        "at": "2026-12-25T22:51:01.042Z"
       }
     },
     "moreAsk": {
-      "runs": 925,
-      "posts": 8365,
+      "runs": 930,
+      "posts": 8412,
       "fit": 0,
       "last": {
         "posts": 0,
         "fit": 0,
-        "at": "2026-12-25T21:50:35.136Z"
+        "at": "2026-12-25T22:51:01.042Z"
       }
     },
     "moreRetro": {
-      "runs": 925,
-      "posts": 58400,
-      "fit": 2396,
+      "runs": 930,
+      "posts": 58720,
+      "fit": 2415,
       "last": {
         "posts": 40,
         "fit": 0,
-        "at": "2026-12-25T21:50:35.136Z"
+        "at": "2026-12-25T22:51:01.042Z"
       }
     },
     "morePlaying": {
-      "runs": 925,
-      "posts": 3885,
+      "runs": 930,
+      "posts": 3906,
       "fit": 0,
       "last": {
         "posts": 17,
         "fit": 0,
-        "at": "2026-12-25T21:50:35.136Z"
+        "at": "2026-12-25T22:51:01.042Z"
       }
     }
   },
@@ -178,42 +178,6 @@
       "media": "image: Doom as seen through the left lens of the virtual boy",
       "firstSeen": "2026-12-24T22:50:56.943Z"
     },
-    "https://mastodon.social/@malura/117842277854614914": {
-      "uri": "https://mastodon.social/@malura/117842277854614914",
-      "url": "https://mastodon.social/@malura/117842277854614914",
-      "handle": "malura@mastodon.social",
-      "name": "Michael Malura",
-      "text": "Zu viert Bomberman 64, Chaos pur. Welches Party-Spiel lief bei euch am Abend immer? #RetroGaming",
-      "createdAt": "2026-12-24T16:41:00.431Z",
-      "likes": 1,
-      "replies": 0,
-      "group": "moreRetro",
-      "query": "retrogaming",
-      "score": 6,
-      "question": true,
-      "heated": false,
-      "isReply": false,
-      "media": null,
-      "firstSeen": "2026-12-24T22:50:56.943Z"
-    },
-    "https://mastodon.social/@BobTop/117842090012231958": {
-      "uri": "https://mastodon.social/@BobTop/117842090012231958",
-      "url": "https://mastodon.social/@BobTop/117842090012231958",
-      "handle": "BobTop@mastodon.social",
-      "name": "",
-      "text": "Newton PDA fans can now purchase new games and applications here: NewtonSales.com #Newton #Apple #PDA #retrogaming #retrocomputing",
-      "createdAt": "2026-12-24T15:53:14.188Z",
-      "likes": 1,
-      "replies": 0,
-      "group": "moreRetro",
-      "query": "retrogaming",
-      "score": 5,
-      "question": false,
-      "heated": false,
-      "isReply": false,
-      "media": null,
-      "firstSeen": "2026-12-24T22:50:56.943Z"
-    },
     "https://mastodon.social/@Kroc@oldbytes.space/117844653853996734": {
       "uri": "https://mastodon.social/@Kroc@oldbytes.space/117844653853996734",
       "url": "https://mastodon.social/@Kroc@oldbytes.space/117844653853996734",
@@ -333,7 +297,7 @@
       "name": "oh my spood 🕸",
       "text": "shimashimatchi! #tamagotchi #retrogaming",
       "createdAt": "2026-12-25T13:04:20.000Z",
-      "likes": 3,
+      "likes": 4,
       "replies": 0,
       "group": "moreRetro",
       "query": "retrogaming",
@@ -446,7 +410,7 @@
       "replies": 6,
       "group": "moreGaming",
       "query": "videogame",
-      "score": 5,
+      "score": 4,
       "question": false,
       "heated": false,
       "isReply": false,
@@ -478,7 +442,7 @@
       "name": "Chris Pirillo",
       "text": "1981, Mattel Electronics packed the whole arcade right into your hands. Hit the lanes with a 1981 Bowling Electronic Game. Sensors actually reacted to your hand movement for tilt-action ball control. Hook the ball, pick up tough splits, and watch the automatic pin setter light up all 10 frames. #MattelElectronics #RetroGaming #HandheldGames #VintageTech",
       "createdAt": "2026-12-25T19:15:02.979Z",
-      "likes": 1,
+      "likes": 2,
       "replies": 0,
       "group": "moreRetro",
       "query": "retrogaming",
@@ -519,7 +483,7 @@
       "replies": 0,
       "group": "moreRetro",
       "query": "retrogaming",
-      "score": 6,
+      "score": 5,
       "question": false,
       "heated": false,
       "isReply": false,
@@ -634,6 +598,24 @@
       "isReply": false,
       "media": "image, no description",
       "firstSeen": "2026-12-25T21:50:35.136Z"
+    },
+    "https://mastodon.social/@sethmlarson/117849304938135666": {
+      "uri": "https://mastodon.social/@sethmlarson/117849304938135666",
+      "url": "https://mastodon.social/@sethmlarson/117849304938135666",
+      "handle": "sethmlarson@mastodon.social",
+      "name": "Seth Larson",
+      "text": "Love seeing people getting Pocket Tacos for Christmas in my blog analytics 😂 #retrogaming",
+      "createdAt": "2026-12-25T22:28:05.219Z",
+      "likes": 2,
+      "replies": 0,
+      "group": "moreRetro",
+      "query": "retrogaming",
+      "score": 4,
+      "question": false,
+      "heated": false,
+      "isReply": false,
+      "media": "image: Analytics showing blog post about picket taco getting more traffic today",
+      "firstSeen": "2026-12-25T22:51:01.042Z"
     }
   }
 }
