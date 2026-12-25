@@ -1,0 +1,54 @@
+{
+  "account": "prices",
+  "handle": "saveandplay.com",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-prices-20261225-064812.json",
+  "approvedAt": "2026-12-25T06:56:36.983Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:eai4mxde7v3n6fe44t2ujdef/app.bsky.feed.post/3n5hu5gucos2t",
+      "url": "https://bsky.app/profile/lizandry.bsky.social/post/3n5hu5gucos2t",
+      "author": "lizandry.bsky.social",
+      "context": "i have now spent… i think slightly under $20 on steam. and almost $10 in the nintendo eshop so we need to stop giving brokey recs, this holiday season. i’ll hopefully be back in my big money era in time for the spring sale",
+      "text": "Under $20 on Steam during the winter sale is pretty restrained. Wishlist whatever you skipped and Steam will email you when it's discounted again, so spring needs no memory work.",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:3cdd4tsbyr3n3bhb2wzi6fgz/app.bsky.feed.post/3n5ho233ffk2q",
+      "url": "https://bsky.app/profile/bdecopp.bsky.social/post/3n5ho233ffk2q",
+      "author": "bdecopp.bsky.social",
+      "context": "It's Christmas Eve and I am wondering if anyone has any recommendations for Steam games (either on sale or not). Just curious about anything I may have missed this year.",
+      "text": "Merry Christmas! From this year, Mewgenics and Slay the Spire 2 (early access) are great for long holiday sessions if you like turn-based runs. What do you usually play? That makes it easier to narrow down.",
+      "edited": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:vkvgbcvyshvxk5gxuoyxwmic/app.bsky.feed.post/3n5hgrpwyds2k",
+      "url": "https://bsky.app/profile/ak0.bsky.social/post/3n5hgrpwyds2k",
+      "author": "ak0.bsky.social",
+      "context": "Is there a good way in 2026 to show developers that I am buying games SOLEY based on your recommendation? Cuz this happens every big steam sale. Casey Explosion makes a list of games. I then end up buying every tactics/rpg I don't already own.",
+      "text": "That's a nice way to shop. A short Steam review saying who pointed you to the game is a simple signal, since many developers read their reviews. Saying so in the game's community hub works too.",
+      "edited": false
+    },
+    {
+      "n": 4,
+      "uri": "at://did:plc:dt7ixtzh77a7ko5gugynzrhp/app.bsky.feed.post/3n5habwb6vs2i",
+      "url": "https://bsky.app/profile/pyrodrgn.bsky.social/post/3n5habwb6vs2i",
+      "author": "pyrodrgn.bsky.social",
+      "context": "It's SO conflicting, it's a beautiful game, it's so good to look at, the music used is engaging and appropriate, but all in all it's just a fancy dinner table with all the cutlery for what amounts to eating a Subway sandwich. It'll fill you up but not for long and was it really worth the wait?",
+      "text": "\"Fancy dinner table, Subway sandwich\" is a great way to put it. A game can look and sound lovely and still leave you hungry for something with more to chew on.",
+      "edited": false
+    },
+    {
+      "n": 5,
+      "uri": "at://did:plc:73nshchnknmkfio2s2e2ic5h/app.bsky.feed.post/3n5gz6qlv7k2f",
+      "url": "https://bsky.app/profile/yatlleli.bsky.social/post/3n5gz6qlv7k2f",
+      "author": "yatlleli.bsky.social",
+      "context": "So, Divinity: Original Sin 2 was on sale on Steam, so I grabbed it. Not gonna lie, I didn't really enjoy it, but I'll probably keep playing anyway, all because of the elves! I know nothing about the lore, but they remind me so much of the Na'vi. How could I resist? Look, here's mine\nimage, no description",
+      "text": "Playing on for the elves is a completely valid reason. They can eat flesh to read memories in that world, which takes them a long way from the Na'vi. If the fights are what drag, the Definitive Edition's Story mode takes the edge off.",
+      "edited": false
+    }
+  ]
+}
