@@ -1,0 +1,71 @@
+{
+  "madeAt": "2026-12-25T06:56:56.855Z",
+  "run": "51743347403",
+  "private": false,
+  "entries": [
+    {
+      "key": "prices|2026-12-24|/deals/gog/divinity-2-developer-s-cut/",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "n": 1,
+      "link": "https://saveandplay.com/deals/gog/divinity-2-developer-s-cut/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-24",
+      "text": "Divinity 2: Developer's Cut: -90% at GOG\n$1.99 (was $19.99)\nPrice checked Dec 24. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/divinity-2-developer-s-cut/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-24\n\n#PCGaming #GameDeals #GOG #Gaming #Divinity2\nAd",
+      "approvedFile": "posts-approved-20261225-065626.json",
+      "approvedAt": "2026-12-25T06:56:26.319Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-25T06:56:58.428Z",
+      "postUri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n5hzecicxh2a",
+      "postUrl": "https://bsky.app/profile/saveandplay.com/post/3n5hzecicxh2a",
+      "picture": true
+    },
+    {
+      "key": "cozy|2026-12-24|/deals/gog/deponia/",
+      "account": "cozy",
+      "handle": "cozygame.bsky.social",
+      "n": 4,
+      "link": "https://saveandplay.com/deals/gog/deponia/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-24",
+      "text": "Deponia: -90% at GOG\n$0.99 (was $9.99)\nPrice checked Dec 24. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/deponia/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-24\n\n#GameDeals #PCGaming #PointAndClick #Deponia\nAd",
+      "approvedFile": "posts-approved-20261225-065626.json",
+      "approvedAt": "2026-12-25T06:56:26.319Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-25T06:56:59.700Z",
+      "postUri": "at://did:plc:hetuk3i3qgtst7ck7zzjszq5/app.bsky.feed.post/3n5hzedotze2y",
+      "postUrl": "https://bsky.app/profile/cozygame.bsky.social/post/3n5hzedotze2y",
+      "picture": true
+    },
+    {
+      "key": "retro|2026-12-24|/deals/gog/hitman-2-silent-assassin/",
+      "account": "retro",
+      "handle": "retrogamedeals.bsky.social",
+      "n": 5,
+      "link": "https://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-24",
+      "text": "Hitman 2: Silent Assassin: -90% at GOG\n$0.89 (was $8.99)\nPrice checked Dec 24. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-24\n\n#RetroGaming #GameDeals #GOG\nAd",
+      "approvedFile": "posts-approved-20261225-065626.json",
+      "approvedAt": "2026-12-25T06:56:26.319Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-25T06:57:00.650Z",
+      "postUri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n5hzeelux72h",
+      "postUrl": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n5hzeelux72h",
+      "picture": true
+    },
+    {
+      "key": "mastodon:prices|free-2026-12-25|/free/courier-of-the-dead/",
+      "account": "prices",
+      "platform": "mastodon",
+      "handle": "saveandplay@mastodon.social",
+      "n": 15,
+      "link": "https://saveandplay.com/free/courier-of-the-dead/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=free-2026-12-25",
+      "text": "Epic Games Store is giving away Courier of the Dead until Jan 3.\n\nhttps://saveandplay.com/free/courier-of-the-dead/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=free-2026-12-25\n\n#PCGaming #FreeGames #EpicGames",
+      "approvedFile": "posts-approved-20261225-065626.json",
+      "approvedAt": "2026-12-25T06:56:26.319Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-25T06:57:02.682Z",
+      "postUri": "117845643917285603",
+      "postUrl": "https://mastodon.social/@saveandplay/117845643917285603"
+    }
+  ]
+}
