@@ -1,0 +1,39 @@
+{
+  "madeAt": "2026-12-25T10:58:53.495Z",
+  "run": "51774186115",
+  "private": false,
+  "entries": [
+    {
+      "key": "prices|article|/guides/pc-game-pass-what-you-keep/",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "n": 7,
+      "link": "https://saveandplay.com/guides/pc-game-pass-what-you-keep/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=guide-game-pass-keep",
+      "text": "Bought DLC for a Game Pass game? Microsoft's terms: if the game leaves the library, you must buy the game to keep using it.\n\nOur 5 checks:\nhttps://saveandplay.com/guides/pc-game-pass-what-you-keep/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=guide-game-pass-keep\n#PCGaming #GameDeals #GamePass",
+      "approvedFile": "posts-approved-20261225-065626.json",
+      "approvedAt": "2026-12-25T06:56:26.319Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-25T10:58:55.930Z",
+      "postUri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n5igux3dr226",
+      "postUrl": "https://bsky.app/profile/saveandplay.com/post/3n5igux3dr226",
+      "picture": true
+    },
+    {
+      "key": "mastodon:prices|2026-12-24|/deals/gog/divinity-2-developer-s-cut/",
+      "account": "prices",
+      "platform": "mastodon",
+      "handle": "saveandplay@mastodon.social",
+      "n": 11,
+      "link": "https://saveandplay.com/deals/gog/divinity-2-developer-s-cut/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-24",
+      "text": "Divinity 2: Developer's Cut: -90% at GOG\n$1.99 (was $19.99)\nYou save $18.00\nDRM-free\nPrice checked Dec 24. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/divinity-2-developer-s-cut/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-24\n\n#GameDeals #PCGaming #GOG #DRMFree #Divinity2\nAd",
+      "approvedFile": "posts-approved-20261225-065626.json",
+      "approvedAt": "2026-12-25T06:56:26.319Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-25T10:58:59.576Z",
+      "postUri": "117846595207470618",
+      "postUrl": "https://mastodon.social/@saveandplay/117846595207470618"
+    }
+  ]
+}
