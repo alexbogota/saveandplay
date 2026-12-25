@@ -1,0 +1,55 @@
+{
+  "madeAt": "2026-12-25T08:58:54.749Z",
+  "run": "51759168116",
+  "private": false,
+  "entries": [
+    {
+      "key": "prices-2|2026-12-24|/deals/gog/anachronox/",
+      "account": "prices-2",
+      "handle": "saveandplay.com",
+      "n": 2,
+      "link": "https://saveandplay.com/deals/gog/anachronox/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-24",
+      "text": "Anachronox: -86% at GOG\n$0.99 (was $6.99)\nPrice checked Dec 24. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/anachronox/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-24\n\n#PCGaming #GameDeals #Games #DRMFree #PCGames\nAd",
+      "approvedFile": "posts-approved-20261225-065626.json",
+      "approvedAt": "2026-12-25T06:56:26.319Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-25T08:58:57.949Z",
+      "postUri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n5ia6gj2pw2r",
+      "postUrl": "https://bsky.app/profile/saveandplay.com/post/3n5ia6gj2pw2r",
+      "picture": true
+    },
+    {
+      "key": "cozy|coop-2026-12-25|/servers/core-keeper/",
+      "account": "cozy",
+      "handle": "cozygame.bsky.social",
+      "n": 9,
+      "link": "https://saveandplay.com/servers/core-keeper/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=coop-2026-12-25",
+      "text": "Want a shared Core Keeper world that is always there? The game supports dedicated servers.\nHere is what a Core Keeper server gives you, in plain words.\n\nhttps://saveandplay.com/servers/core-keeper/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=coop-2026-12-25\n\n#CozyGames #CoreKeeper\nAd",
+      "approvedFile": "posts-approved-20261225-065626.json",
+      "approvedAt": "2026-12-25T06:56:26.319Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-25T08:58:59.479Z",
+      "postUri": "at://did:plc:hetuk3i3qgtst7ck7zzjszq5/app.bsky.feed.post/3n5ia6iee6w2j",
+      "postUrl": "https://bsky.app/profile/cozygame.bsky.social/post/3n5ia6iee6w2j",
+      "picture": true
+    },
+    {
+      "key": "mastodon:prices|free-2026-12-25|/free/pinlody-midnight-gold/",
+      "account": "prices",
+      "platform": "mastodon",
+      "handle": "saveandplay@mastodon.social",
+      "n": 16,
+      "link": "https://saveandplay.com/free/pinlody-midnight-gold/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=free-2026-12-25",
+      "text": "PInlody Midnight Gold is free on Epic Games Store until Jan 9.\n\nhttps://saveandplay.com/free/pinlody-midnight-gold/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=free-2026-12-25\n\n#PCGaming #FreeGames #EpicGames",
+      "approvedFile": "posts-approved-20261225-065626.json",
+      "approvedAt": "2026-12-25T06:56:26.319Z",
+      "status": "sent",
+      "reason": "sent",
+      "at": "2026-12-25T08:59:02.078Z",
+      "postUri": "117846123606133119",
+      "postUrl": "https://mastodon.social/@saveandplay/117846123606133119"
+    }
+  ]
+}
