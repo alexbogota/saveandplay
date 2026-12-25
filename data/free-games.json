@@ -1,19 +1,31 @@
 {
   "_doc": "Written by scripts/free-games.mjs (workflow «Update deals»), never by hand. Giveaways of the official stores only, from GamerPower (attribution with a link on every page that shows them). docs/free-games.md",
-  "checkedAt": "2026-12-24T16:48:22.244Z",
+  "checkedAt": "2026-12-25T17:04:29.531Z",
   "source": "https://www.gamerpower.com",
   "games": [
     {
-      "id": 3908,
-      "slug": "sea-of-stars-sunset-edition",
-      "title": "Sea of Stars: Sunset Edition",
+      "id": 3183,
+      "slug": "deathloop",
+      "title": "DEATHLOOP",
       "store": "Epic Games Store",
-      "storeUrl": "https://store.epicgames.com/p/sea-of-stars-sunset-edition-c9cf97",
-      "image": "https://www.gamerpower.com/offers/1b/6b2d42b0af04d.jpg",
-      "endsOn": "2026-12-25",
-      "publishedAt": "2026-12-24T11:06:26.000Z",
-      "gamerpowerUrl": "https://www.gamerpower.com/sea-of-stars-sunset-edition-epic-games-giveaway",
-      "firstSeenAt": "2026-12-24T16:48:22.244Z"
+      "storeUrl": "https://store.epicgames.com/en-US/p/deathloop",
+      "image": "https://www.gamerpower.com/offers/1b/6841b32328955.jpg",
+      "endsOn": "2026-12-26",
+      "publishedAt": "2026-12-25T11:01:00.000Z",
+      "gamerpowerUrl": "https://www.gamerpower.com/deathloop-epic-games-giveaway",
+      "firstSeenAt": "2026-12-25T17:04:29.531Z"
+    },
+    {
+      "id": 3910,
+      "slug": "memoria",
+      "title": "Memoria",
+      "store": "GOG",
+      "storeUrl": "https://www.gog.com/en/game/memoria",
+      "image": "https://www.gamerpower.com/offers/1b/6b2e7f484d570.jpg",
+      "endsOn": "2026-12-28",
+      "publishedAt": "2026-12-25T09:38:18.000Z",
+      "gamerpowerUrl": "https://www.gamerpower.com/memoria-gog-giveaway",
+      "firstSeenAt": "2026-12-25T17:04:29.531Z"
     },
     {
       "id": 3887,
@@ -62,6 +74,19 @@
       "publishedAt": "2026-12-09T20:50:37.000Z",
       "gamerpowerUrl": "https://www.gamerpower.com/wondering-heart-epic-games-giveaway",
       "firstSeenAt": "2026-12-16T19:48:52.933Z"
+    },
+    {
+      "id": 3908,
+      "slug": "sea-of-stars-sunset-edition",
+      "title": "Sea of Stars: Sunset Edition",
+      "store": "Epic Games Store",
+      "storeUrl": "https://store.epicgames.com/p/sea-of-stars-sunset-edition-c9cf97",
+      "image": "https://www.gamerpower.com/offers/1b/6b2d42b0af04d.jpg",
+      "endsOn": "2026-12-25",
+      "publishedAt": "2026-12-24T11:06:26.000Z",
+      "gamerpowerUrl": "https://www.gamerpower.com/sea-of-stars-sunset-edition-epic-games-giveaway",
+      "firstSeenAt": "2026-12-24T16:48:22.244Z",
+      "endedAt": "2026-12-25T17:04:29.531Z"
     },
     {
       "id": 3907,
@@ -195,17 +220,32 @@
     }
   ],
   "notStore": {
+    "819": "https://freebies.indiegala.com/exit-limbo-opening?ref=gamerpower",
     "1482": "https://parttimeindie.itch.io/will-glow-the-wisp",
+    "1669": "https://shadowglass.itch.io/assassin-at-crimson-keep",
     "2204": "https://galengames.itch.io/academy-carols",
-    "3316": "https://freebies.indiegala.com/leaper",
+    "3096": "https://zv-games.itch.io/madness-inside",
     "3324": "https://freebies.indiegala.com/battle-ram?ref=gamerpower&tap_s=1069275-d1b8f4",
     "3328": "https://freebies.indiegala.com/best-plumber",
     "3331": "https://freebies.indiegala.com/last-room",
     "3334": "https://freebies.indiegala.com/mysterious-house",
     "3340": "https://freebies.indiegala.com/ancient-evil",
     "3346": "https://freebies.indiegala.com/my-darkest-witch",
+    "3386": "https://kimimaru.itch.io/maze-burrow",
+    "3432": "https://pixel-trash.itch.io/saga-of-the-moon-priestess",
     "3446": "https://store.onstove.com/en/games/3515",
+    "3553": "https://ravenhome.itch.io/sleep-demon",
+    "3595": "https://ravenhome.itch.io/the-lost-painter",
+    "3628": "https://ravenhome.itch.io/liminal-lane",
+    "3676": "https://truegamesstudio.itch.io/dire-echo",
+    "3697": "https://truegamesstudio.itch.io/nightbell",
     "3716": "https://na.alienwarearena.com/ucf/show/2175676/boards/contest-and-giveaways-global/Giveaway/dwarven-realms-steam-game-key-giveaway",
-    "3861": "https://garagemonke.itch.io/rulebound"
+    "3765": "https://rono-ok.itch.io/poubelle-city",
+    "3771": "https://ravenhome.itch.io/liminal-space-holiday",
+    "3861": "https://garagemonke.itch.io/rulebound",
+    "3911": "https://snugpig.itch.io/easy-as-pi",
+    "3912": "https://bluescarfgames.itch.io/what-happened-to-squad-7",
+    "3913": "https://imranaziz.itch.io/hotdogkiller",
+    "3914": "https://artbane.itch.io/labyrinthine-dreams"
   }
 }
