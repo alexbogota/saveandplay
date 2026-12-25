@@ -1,0 +1,49 @@
+{
+  "account": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "platform": "bluesky",
+  "stamp": "20261225-064812",
+  "madeAt": "2026-12-25T06:53:33.049Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:gw33ky2noog3hxwgjlw7vz2h/app.bsky.feed.post/3n5ewf3jn7s27",
+      "url": "https://bsky.app/profile/shadeketchum.bsky.social/post/3n5ewf3jn7s27",
+      "author": "shadeketchum.bsky.social",
+      "context": "*Watches a video about trying KH for first time* \"Something I keep forgetting is these old games require your full attention. I kept looking at my phone during cutscenes & realized I had no idea what was happening.\" What's that? You need to pay attention to play the game? How shocking! Video off.\nlink card: Man Pretends to Be Shocked",
+      "text": "Very true of Kingdom Hearts: look down during one cutscene and there are three new names to keep track of. The upside is that a second playthrough makes a lot more sense.",
+      "group": "childhood",
+      "heated": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:viuv56f7vn2bifaxok5pioky/app.bsky.feed.post/3n5eul5kbn22j",
+      "url": "https://bsky.app/profile/blisswallpaper.bsky.social/post/3n5eul5kbn22j",
+      "author": "blisswallpaper.bsky.social",
+      "context": "Ha ha, yes, thank you for your service, 15 years of DOS games with DOSBox setting suggestions. :D This project is for a VCF, a sorta 'Mini DOS Console' with a cherry picked range of reconfigured games, with gamepad mappings even, on display for people to just play with.",
+      "text": "Gamepad mappings for DOS games are real work, and they make all the difference on a show floor where nobody wants to hunt for keys. Which game was the trickiest to map?",
+      "group": "classicPC",
+      "heated": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:wrq2ddz23tcsutcovjzhaxdb/app.bsky.feed.post/3n5gxdeqk223u",
+      "url": "https://bsky.app/profile/chrispirillo.bsky.social/post/3n5gxdeqk223u",
+      "author": "chrispirillo.bsky.social",
+      "context": "For a chip recreated from the ground up in an FPGA, it is a working computer. What was the first PC game you played on a Pentium? #FPGA #Pentium #Windows95 #RetroComputing",
+      "text": "Quake has to be a common answer: it was one of the first big games that really needed a Pentium. Still very easy to enjoy today.",
+      "group": "childhood",
+      "heated": false
+    },
+    {
+      "n": 4,
+      "uri": "at://did:plc:2wmnpogbitf4afro6huzwj37/app.bsky.feed.post/3n5gue3g5as27",
+      "url": "https://bsky.app/profile/adamgumby.bsky.social/post/3n5gue3g5as27",
+      "author": "adamgumby.bsky.social",
+      "context": "I recall that a couple of \"fix up and repair old electronics\" games dropped this year on steam. Which one do I pick up? Aka which one is the good one?\nlink card: Kenny from South Park holding a PSP",
+      "text": "ReStory: Chill Electronics Repairs is the one to look at first. It came out in August with very strong Steam reviews, and you fix old phones, handhelds and consoles in mid-2000s Tokyo.",
+      "group": "gogOld",
+      "heated": false
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "account": "mastodon-prices",
+  "handle": "saveandplay@mastodon.social",
+  "platform": "mastodon",
+  "stamp": "20261225-064812",
+  "madeAt": "2026-12-25T06:53:32.794Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "https://mastodon.social/@jitsumi/117841175555177600",
+      "url": "https://mastodon.social/@jitsumi/117841175555177600",
+      "author": "jitsumi@mastodon.social",
+      "context": "me with 214 unplayed games when the winter sale starts honest number: how many games in your library have you never opened? #GamingMemes #PCGaming #Gaming #Backlog\nvideo: Meme. Text: Me, with 214 unplayed games, when the winter sale starts. A man in an elf costume, labelled me, screams with joy at \"Santa's coming\", while a store…",
+      "text": "The honest number is usually higher than anyone expects. One rule that helps: start one game from the backlog before buying another in the sale.",
+      "group": "backlog",
+      "heated": false
+    },
+    {
+      "n": 2,
+      "uri": "https://mastodon.social/@kekoakiki@vt.social/117843308327669234",
+      "url": "https://mastodon.social/@kekoakiki@vt.social/117843308327669234",
+      "author": "kekoakiki@vt.social",
+      "context": "What're you playing this week, nerds? Bonus if it's #retrogaming or #fishing related. #nerds #gaming #KekoaKiki #Vtuber #EnVtuber #Vsky #videogames",
+      "text": "For the fishing bonus, Dredge is a great pick: a small boat, odd catches and a sea that gets creepier after dark. Stardew's fishing minigame counts too, if you don't mind a bit of shouting.",
+      "group": "broadPlaying",
+      "heated": false
+    }
+  ]
+}
