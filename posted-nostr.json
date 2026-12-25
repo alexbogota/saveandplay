@@ -1,109 +1,6 @@
 {
   "accounts": {
     "nostr": {
-      "2026-10-26": {
-        "deal": {
-          "status": "done",
-          "kind": "deal",
-          "id": "9f0a9018cb46872d2d05e6045d5c750a40a5a53fd7980ad3091f6078c028c150",
-          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
-          "deal": "gog-xcom-2",
-          "title": "XCOM 2",
-          "postedAt": "2026-10-26T13:48:49.000Z",
-          "accepted": [
-            "wss://relay.damus.io",
-            "wss://nos.lol",
-            "wss://relay.primal.net",
-            "wss://offchain.pub",
-            "wss://nostr.mom"
-          ],
-          "failed": [],
-          "event": {
-            "kind": 1,
-            "created_at": 1793022529,
-            "tags": [
-              [
-                "t",
-                "saveandplay"
-              ],
-              [
-                "t",
-                "saveandplay-deal"
-              ],
-              [
-                "t",
-                "pcgaming"
-              ],
-              [
-                "t",
-                "gamedeals"
-              ],
-              [
-                "imeta",
-                "url https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268500/header.jpg?t=1772813016",
-                "m image/jpeg",
-                "alt Cover art for XCOM 2"
-              ]
-            ],
-            "content": "XCOM 2: -85% at GOG\n$2.99 (was $19.99)\nPrice checked 2026-10-26 10:15 UTC. Sale ends 2026-10-27 07:59 UTC.\nWhy today: sale ends in 20 h; lowest price we've tracked (14 days of data).\nAd: we may earn a commission if you buy.\n\n#pcgaming #gamedeals\n\nhttps://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268500/header.jpg?t=1772813016\n\nhttps://saveandplay.com/deals/gog/xcom-2/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-10-26",
-            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
-            "id": "9f0a9018cb46872d2d05e6045d5c750a40a5a53fd7980ad3091f6078c028c150",
-            "sig": "b831e8414006b4ce9c078c3db1dafe59b92ba7c0028ebf3e76aeed8022ce4308bd2f9061a16471834f2be03e3013cb4756ff566c07442590b95393b2ee094917"
-          }
-        },
-        "article": {
-          "status": "done",
-          "kind": "article",
-          "id": "4c80e6416f16b36d494d730b9d540947badfbcf1e29a060a987609c72d2ce528",
-          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
-          "article": "early-access-vs-pre-order",
-          "postedAt": "2026-10-26T17:30:19.000Z",
-          "accepted": [
-            "wss://nos.lol",
-            "wss://relay.primal.net",
-            "wss://offchain.pub",
-            "wss://nostr.mom"
-          ],
-          "failed": [
-            {
-              "url": "wss://relay.damus.io",
-              "reason": "connection failed"
-            }
-          ],
-          "event": {
-            "kind": 1,
-            "created_at": 1793035819,
-            "tags": [
-              [
-                "t",
-                "saveandplay"
-              ],
-              [
-                "t",
-                "saveandplay-article"
-              ],
-              [
-                "t",
-                "pcgaming"
-              ],
-              [
-                "t",
-                "gamedeals"
-              ],
-              [
-                "imeta",
-                "url https://saveandplay.com/og/early-access-vs-pre-order.png",
-                "m image/png",
-                "alt Diagram: on Steam an Early Access game is a full purchase and the 14-day, 2-hour refund clock starts at purchase; a pre-purchase clock starts on the release date."
-              ]
-            ],
-            "content": "Early Access or pre-order: what you are buying and how refunds work\n\nSteam treats Early Access and pre-purchases differently: one is a playable game today, the other a promise. Here is what Valve's pages say and five checks.\n\n#pcgaming #gamedeals\n\nhttps://saveandplay.com/og/early-access-vs-pre-order.png\n\nhttps://saveandplay.com/guides/early-access-vs-pre-order/?utm_source=nostr-prices&utm_medium=social&utm_campaign=early-access-vs-pre-order",
-            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
-            "id": "4c80e6416f16b36d494d730b9d540947badfbcf1e29a060a987609c72d2ce528",
-            "sig": "6be9389817596cc5f731709e054f6c34751a1f1a08a06c74a4ebfdea93399073d54e1d7e9a6c166810ad11d4e82be5a8b58fb0a6094d8a25241dd1853df6d7cb"
-          }
-        }
-      },
       "2026-10-27": {
         "deal": {
           "status": "done",
@@ -4652,6 +4549,61 @@
             "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
             "id": "6b5d83bf7fc9749fa64c09c6c2180075307d11fef9bda924ed973245e6fbd1bf",
             "sig": "4b857e732f456d94f7d2526bdd677f0fb3917c4adc4eb91c3332bf32c42de272e102bd3094a8ca3958062420c652042710fe38a699d1b795393637ba710e3b39"
+          }
+        }
+      },
+      "2026-12-25": {
+        "deal": {
+          "status": "done",
+          "kind": "deal",
+          "id": "03faf1860f2ff0aa40f10bdd20507723ca7c15b4b4a33353063b2837df7f5e43",
+          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
+          "deal": "gog-the-saboteur",
+          "title": "The Saboteur",
+          "postedAt": "2026-12-25T17:53:27.000Z",
+          "accepted": [
+            "wss://nos.lol",
+            "wss://relay.primal.net",
+            "wss://offchain.pub",
+            "wss://nostr.mom"
+          ],
+          "failed": [
+            {
+              "url": "wss://relay.damus.io",
+              "reason": "connection failed"
+            }
+          ],
+          "event": {
+            "kind": 1,
+            "created_at": 1798221207,
+            "tags": [
+              [
+                "t",
+                "saveandplay"
+              ],
+              [
+                "t",
+                "saveandplay-deal"
+              ],
+              [
+                "t",
+                "pcgaming"
+              ],
+              [
+                "t",
+                "gamedeals"
+              ],
+              [
+                "imeta",
+                "url https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24880/header.jpg?t=1777484749",
+                "m image/jpeg",
+                "alt Cover art for The Saboteur"
+              ]
+            ],
+            "content": "The Saboteur: -90% at GOG\n$1.99 (was $19.99)\nPrice checked 2026-12-25 16:46 UTC. Sale ends 2027-01-03 07:59 UTC.\nWhy today: 1 news site wrote about the game in the last 48 h; lowest price we've tracked (22 days of data).\nAd: we may earn a commission if you buy.\n\n#pcgaming #gamedeals\n\nhttps://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24880/header.jpg?t=1777484749\n\nhttps://saveandplay.com/deals/gog/the-saboteur/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-25",
+            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
+            "id": "03faf1860f2ff0aa40f10bdd20507723ca7c15b4b4a33353063b2837df7f5e43",
+            "sig": "769b65831fda0cca844d12010fa2fd5e23d9603180396b34034bc93548da45c577bf8ffac010c5a5d39a91968787e75afcc69042309fece781af4510887efa77"
           }
         }
       }
