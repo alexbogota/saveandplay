@@ -1,61 +1,6 @@
 {
   "accounts": {
     "nostr": {
-      "2026-10-27": {
-        "deal": {
-          "status": "done",
-          "kind": "deal",
-          "id": "1409f9d7ce8b86955432364a4543d3bdb861c01d98ecabf78a3cce86d76b264c",
-          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
-          "deal": "gog-darkest-dungeon",
-          "title": "Darkest Dungeon",
-          "postedAt": "2026-10-27T12:01:20.000Z",
-          "accepted": [
-            "wss://nos.lol",
-            "wss://relay.primal.net",
-            "wss://offchain.pub",
-            "wss://nostr.mom"
-          ],
-          "failed": [
-            {
-              "url": "wss://relay.damus.io",
-              "reason": "connection failed"
-            }
-          ],
-          "event": {
-            "kind": 1,
-            "created_at": 1793102480,
-            "tags": [
-              [
-                "t",
-                "saveandplay"
-              ],
-              [
-                "t",
-                "saveandplay-deal"
-              ],
-              [
-                "t",
-                "pcgaming"
-              ],
-              [
-                "t",
-                "gamedeals"
-              ],
-              [
-                "imeta",
-                "url https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/262060/58cc9af814f8767242167a3f8ad013c1ac471074/header.jpg?t=1789168187",
-                "m image/jpeg",
-                "alt Cover art for Darkest Dungeon"
-              ]
-            ],
-            "content": "Darkest Dungeon: -85% at GOG\n$3.75 (was $24.99)\nPrice checked 2026-10-27 10:11 UTC. Sale ends 2026-10-28 13:59 UTC.\nWhy today: sale ends in 26 h; lowest price we've tracked (18 days of data).\nAd: we may earn a commission if you buy.\n\n#pcgaming #gamedeals\n\nhttps://shared.akamai.steamstatic.com/store_item_assets/steam/apps/262060/58cc9af814f8767242167a3f8ad013c1ac471074/header.jpg?t=1789168187\n\nhttps://saveandplay.com/deals/gog/darkest-dungeon/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-10-27",
-            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
-            "id": "1409f9d7ce8b86955432364a4543d3bdb861c01d98ecabf78a3cce86d76b264c",
-            "sig": "f9c4f6caf184650731a8fe665fc082fef0bff0abc51cb650ffbf4a3379be7d5eba13dba4f31ae79ecaf4c19aee64b7d0910f79a5c55ec538976d4ff3f158a804"
-          }
-        }
-      },
       "2026-10-28": {
         "deal": {
           "status": "done",
@@ -4656,6 +4601,64 @@
             "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
             "id": "281d3e1f355320de049fdbf1ae26aa9c77c2d2b7386e03d7cb1fc378ee78602f",
             "sig": "91beedc43c06bdc2f516706668fb917bbcc1042f89b6b76a2d6aa162f3a0a775f896dbc39dfcf087271b3c2fc88f4e36c2b1498b6ce17206cfb06fb48358a40a"
+          }
+        }
+      },
+      "2026-12-26": {
+        "deal": {
+          "status": "done",
+          "kind": "deal",
+          "id": "eb40379ec6658084e5861dc96fc6e71c4caf97eee2ad8f7cd0fe192322135354",
+          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
+          "deal": "gog-deponia",
+          "title": "Deponia",
+          "postedAt": "2026-12-26T16:56:03.000Z",
+          "accepted": [
+            "wss://nos.lol",
+            "wss://relay.primal.net",
+            "wss://nostr.mom"
+          ],
+          "failed": [
+            {
+              "url": "wss://relay.damus.io",
+              "reason": "connection failed"
+            },
+            {
+              "url": "wss://offchain.pub",
+              "reason": "no answer (timeout)"
+            }
+          ],
+          "event": {
+            "kind": 1,
+            "created_at": 1798304163,
+            "tags": [
+              [
+                "t",
+                "saveandplay"
+              ],
+              [
+                "t",
+                "saveandplay-deal"
+              ],
+              [
+                "t",
+                "pcgaming"
+              ],
+              [
+                "t",
+                "gamedeals"
+              ],
+              [
+                "imeta",
+                "url https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214340/header.jpg?t=1793896446",
+                "m image/jpeg",
+                "alt Cover art for Deponia"
+              ]
+            ],
+            "content": "Deponia: -90% at GOG\n$0.99 (was $9.99)\nPrice checked 2026-12-26 15:49 UTC. Sale ends 2027-01-03 07:59 UTC.\nWhy today: lowest price we've tracked (21 days of data).\nAd: we may earn a commission if you buy.\n\n#pcgaming #gamedeals\n\nhttps://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214340/header.jpg?t=1793896446\n\nhttps://saveandplay.com/deals/gog/deponia/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-26",
+            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
+            "id": "eb40379ec6658084e5861dc96fc6e71c4caf97eee2ad8f7cd0fe192322135354",
+            "sig": "12192e9c8d1ea5987c76f2cb3ed47f41d5eb1912fcb3fc4997c3249804b8f7c3565ae9e65e7605e532fcd115ccacde90b73a2c0d6532c6a07dec5453fe862a85"
           }
         }
       }
