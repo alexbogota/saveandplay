@@ -1,8 +1,32 @@
 {
   "_doc": "Written by scripts/free-games.mjs (workflow «Update deals»), never by hand. Giveaways of the official stores only, from GamerPower (attribution with a link on every page that shows them). docs/free-games.md",
-  "checkedAt": "2026-12-25T17:04:29.531Z",
+  "checkedAt": "2026-12-26T15:51:35.130Z",
   "source": "https://www.gamerpower.com",
   "games": [
+    {
+      "id": 3555,
+      "slug": "together-after-dark",
+      "title": "Together After Dark",
+      "store": "Epic Games Store",
+      "storeUrl": "https://store.epicgames.com/en-US/p/together-after-dark-fa0ce0",
+      "image": "https://www.gamerpower.com/offers/1b/69cafab460c8e.jpg",
+      "endsOn": "2027-01-02",
+      "publishedAt": "2026-12-25T21:16:39.000Z",
+      "gamerpowerUrl": "https://www.gamerpower.com/together-after-dark-epic-games-giveaway",
+      "firstSeenAt": "2026-12-26T15:51:35.130Z"
+    },
+    {
+      "id": 3915,
+      "slug": "the-seven-enchantments",
+      "title": "The Seven Enchantments",
+      "store": "Epic Games Store",
+      "storeUrl": "https://store.epicgames.com/p/the-seven-enchantments-374db8",
+      "image": "https://www.gamerpower.com/offers/1b/6b2ee6f83ade8.jpg",
+      "endsOn": "2026-12-29",
+      "publishedAt": "2026-12-25T17:02:30.000Z",
+      "gamerpowerUrl": "https://www.gamerpower.com/the-seven-enchantments-epic-games-giveaway",
+      "firstSeenAt": "2026-12-26T15:51:35.130Z"
+    },
     {
       "id": 3183,
       "slug": "deathloop",
@@ -240,7 +264,6 @@
     "3676": "https://truegamesstudio.itch.io/dire-echo",
     "3697": "https://truegamesstudio.itch.io/nightbell",
     "3716": "https://na.alienwarearena.com/ucf/show/2175676/boards/contest-and-giveaways-global/Giveaway/dwarven-realms-steam-game-key-giveaway",
-    "3765": "https://rono-ok.itch.io/poubelle-city",
     "3771": "https://ravenhome.itch.io/liminal-space-holiday",
     "3861": "https://garagemonke.itch.io/rulebound",
     "3911": "https://snugpig.itch.io/easy-as-pi",

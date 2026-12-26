@@ -1,19 +1,20 @@
 {
-  "ranAt": "2026-12-25T16:46:15.333Z",
-  "deals": 84,
+  "ranAt": "2026-12-26T15:49:43.710Z",
+  "deals": 72,
   "byStore": {
     "GOG": 27,
     "IndieGala": 30,
-    "Gamesporium": 12,
     "Kinguin": 15
   },
-  "errors": [],
+  "errors": [
+    "Gamesporium: файлу Gamesporium 48 ч, а можно не больше 36 ч: цены в нём устарели, ничего не добавляю. Записи оставлены как были"
+  ],
   "steam": {
     "checked": 20,
     "noAnswer": 0
   },
   "kinguin": {
-    "generatedAt": "2026-12-25T15:59:19.391Z",
+    "generatedAt": "2026-12-26T15:08:01.660Z",
     "inFile": 40
   }
 }
