@@ -1,16 +1,6 @@
 {
   "accounts": {
     "tumblr": {
-      "2026-10-27": {
-        "deal": {
-          "id": "gog-darkest-dungeon",
-          "title": "Darkest Dungeon",
-          "status": "done",
-          "postId": "831634612371537920",
-          "url": "https://saveandplay.tumblr.com/post/831634612371537920",
-          "postedAt": "2026-10-27T13:42:49.745Z"
-        }
-      },
       "2026-10-28": {
         "deal": {
           "id": "gog-metro-exodus",
@@ -581,6 +571,16 @@
           "postId": "837000469268316160",
           "url": "https://saveandplay.tumblr.com/post/837000469268316160",
           "postedAt": "2026-12-25T19:10:49.803Z"
+        }
+      },
+      "2026-12-26": {
+        "deal": {
+          "id": "gog-deponia",
+          "title": "Deponia",
+          "status": "done",
+          "postId": "837086303177883648",
+          "url": "https://saveandplay.tumblr.com/post/837086303177883648",
+          "postedAt": "2026-12-26T17:55:07.200Z"
         }
       }
     }
