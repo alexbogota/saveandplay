@@ -1,8 +1,8 @@
-Tomb Raider: Legend: -86% at GOG
-$0.99 (was $6.99)
-Price checked Dec 25. Sale ends Jan 3.
+Wizardry 8: -85% at GOG
+$1.49 (was $9.99)
+Price checked Dec 26. Sale ends Jan 3.
 
-https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-25
+https://saveandplay.com/deals/gog/wizardry-8/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-26
 
-#PCGaming #TombRaider
+#PCGaming #GameDeals
 Ad

@@ -1,65 +1,65 @@
 {
   "account": "Honest prices",
-  "generatedAt": "2026-12-25T17:29:57.062Z",
-  "builtBy": "commit 97eb00b, schedule, run #86 attempt 1",
-  "pricesCheckedAt": "2026-12-25T17:02:39.251Z",
+  "generatedAt": "2026-12-26T16:46:23.315Z",
+  "builtBy": "commit e7236bc, schedule, run #87 attempt 1",
+  "pricesCheckedAt": "2026-12-26T15:50:03.647Z",
   "warnings": [],
   "candidates": [
     {
-      "id": "gog-the-saboteur",
+      "id": "gog-deponia",
       "kind": "deal",
-      "title": "The Saboteur",
+      "title": "Deponia",
       "store": "GOG",
-      "price": 1.99,
-      "was": 19.99,
+      "price": 0.99,
+      "was": 9.99,
       "discount": 90,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 206,
-      "priceCheckedAt": "2026-12-25T16:46:15.333Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24880/header.jpg?t=1777484749",
+      "endsInHours": 183,
+      "priceCheckedAt": "2026-12-26T15:49:43.710Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214340/header.jpg?t=1793896446",
       "drminfo": null,
-      "coverAlt": "Cover art for The Saboteur",
+      "coverAlt": "Cover art for Deponia",
       "facts": {
-        "year": 2009,
+        "year": 2012,
         "genres": [
-          "Action",
-          "TPP",
-          "Stealth"
+          "Modern",
+          "Adventure",
+          "Point-and-click"
         ],
         "tags": [
-          "Action",
+          "Adventure",
+          "Indie",
+          "Story Rich",
+          "2D",
+          "Puzzle",
           "Classic",
-          "Third Person",
-          "Stealth"
+          "Science",
+          "Great Soundtrack",
+          "Funny",
+          "Point&Click",
+          "Modern",
+          "Dystopian",
+          "Hidden Object",
+          "Steampunk"
         ]
       },
       "marketplace": false,
       "compareTo": null,
-      "score": 14,
-      "discountRank": 4,
-      "sites": 1,
-      "mentions": [
-        {
-          "source": "gg.deals News",
-          "domain": "gg.deals",
-          "title": "Steam's Winter Sale sneaks The Saboteur in at an historical low price for Christmas!",
-          "link": "https://gg.deals/deal/steams-winter-sale-sneaks-the-saboteur-in-at-an-historical-low-price-for-christmas/",
-          "t": 1798050120000,
-          "how": "title"
-        }
-      ],
+      "score": 11,
+      "discountRank": 5,
+      "sites": 0,
+      "mentions": [],
       "history": {
-        "days": 22,
+        "days": 21,
         "lowest": true,
-        "since": "2026-10-05"
+        "since": "2026-10-08"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/the-saboteur/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-25",
+      "link": "https://saveandplay.com/deals/gog/deponia/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-26",
       "linkKind": "link to our site",
       "whyToday": [
-        "1 news site wrote about the game in the last 48 h",
-        "lowest price we've tracked (22 days of data)",
-        "deepest-discount rank 4 of 56"
+        "lowest price we've tracked (21 days of data)",
+        "deepest-discount rank 5 of 56"
       ]
     },
     {
@@ -71,8 +71,8 @@
       "was": 12.99,
       "discount": 80,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 206,
-      "priceCheckedAt": "2026-12-25T16:46:15.333Z",
+      "endsInHours": 183,
+      "priceCheckedAt": "2026-12-26T15:49:43.710Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/46510/header.jpg?t=1743167581",
       "drminfo": null,
       "coverAlt": "Cover art for Syberia II",
@@ -110,15 +110,15 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 20,
+        "days": 21,
         "lowest": true,
         "since": "2026-10-08"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/syberia-ii/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-25",
+      "link": "https://saveandplay.com/deals/gog/syberia-ii/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-26",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (20 days of data)",
+        "lowest price we've tracked (21 days of data)",
         "deepest-discount rank 29 of 56"
       ]
     },
@@ -131,8 +131,8 @@
       "was": 19.99,
       "discount": 80,
       "endsAt": "2027-01-03T10:00:00+02:00",
-      "endsInHours": 207,
-      "priceCheckedAt": "2026-12-25T16:46:15.333Z",
+      "endsInHours": 183,
+      "priceCheckedAt": "2026-12-26T15:49:43.710Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/973760/f748e07df077bb0cf4c49d4bc0f6437f510c5251/header.jpg?t=1761829221",
       "drminfo": null,
       "coverAlt": "Cover art for Thronebreaker: The Witcher Tales",
@@ -171,15 +171,15 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 34,
+        "days": 35,
         "lowest": true,
         "since": "2026-10-07"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-25",
+      "link": "https://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-26",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (34 days of data)",
+        "lowest price we've tracked (35 days of data)",
         "deepest-discount rank 24 of 56"
       ]
     },
@@ -192,8 +192,8 @@
       "was": 8.99,
       "discount": 89,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 206,
-      "priceCheckedAt": "2026-12-25T16:46:15.333Z",
+      "endsInHours": 183,
+      "priceCheckedAt": "2026-12-26T15:49:43.710Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8000/header.jpg?t=1729009457",
       "drminfo": null,
       "coverAlt": "Cover art for Tomb Raider: Anniversary",
@@ -220,12 +220,12 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 10,
+        "days": 11,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-25",
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-26",
       "linkKind": "link to our site",
       "whyToday": [
         "deepest-discount rank 11 of 56"
@@ -240,8 +240,8 @@
       "was": 6.99,
       "discount": 86,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 206,
-      "priceCheckedAt": "2026-12-25T16:46:15.333Z",
+      "endsInHours": 183,
+      "priceCheckedAt": "2026-12-26T15:49:43.710Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242940/header.jpg?t=1783003650",
       "drminfo": null,
       "coverAlt": "Cover art for Anachronox",
@@ -271,12 +271,12 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 10,
+        "days": 11,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/anachronox/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-25",
+      "link": "https://saveandplay.com/deals/gog/anachronox/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-26",
       "linkKind": "link to our site",
       "whyToday": [
         "deepest-discount rank 13 of 56"
@@ -286,44 +286,17 @@
   "gogNews": [],
   "topical": [
     {
-      "title": "Lego Incredibles game delisted from Steam in the middle of a 95% off sale",
-      "source": "PC Gamer",
-      "link": "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/",
-      "t": 1798070370000,
-      "keyword": "sale",
-      "summary": "It's annoying enough that licensed games get delisted when the licence runs out, but even more so when it happens without warning. Lego: The Incredibles, a 201…"
+      "title": "DEATHLOOP is FREE on Epic Games Store for Christmas",
+      "source": "Indie Game Bundles",
+      "link": "https://www.indiegamebundles.com/deathloop-is-free-on-epic-games-store-for-christmas/",
+      "t": 1798221279000,
+      "keyword": "free",
+      "summary": "Epic's Christmas Day mystery game is DEATHLOOP, the critically acclaimed first-person action game from Arkane Lyon, the studio behind Dishonored. The post DEAT…"
     }
   ],
   "topics": [
     {
-      "headline": "Steam Winter Sale 2026: the 50 Best Short Games Under $5 to play (& finish) this Christmas",
-      "score": 7,
-      "sites": [
-        "gg.deals"
-      ],
-      "keywords": [
-        "sale",
-        "deals",
-        "free"
-      ],
-      "games": [],
-      "items": [
-        {
-          "source": "gg.deals News",
-          "title": "Steam Winter Sale 2026: the 50 Best Short Games Under $5 to play (& finish) this Christmas",
-          "link": "https://gg.deals/wallet-friendly/steam-winter-sale-2026-the-50-best-short-games-under-5-to-play-finish-this-christmas/",
-          "published": "2026-12-25T10:00:00.000Z"
-        },
-        {
-          "source": "gg.deals News",
-          "title": "GOG Winter Sale 2026: the 50 Best DRM-Free Deals Under $5",
-          "link": "https://gg.deals/deal/gog-winter-sale-2026-the-50-best-drm-free-deals-under-5/",
-          "published": "2026-12-23T19:19:00.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "Humble’s Tidy Up Clean Up Bundle unleashes your inner neat freak with seven games for $11.99",
+      "headline": "A new Humble Bundle is here, featuring 6 indie horror games to play",
       "score": 7,
       "sites": [
         "gg.deals"
@@ -336,72 +309,104 @@
       "items": [
         {
           "source": "gg.deals News",
-          "title": "Humble’s Tidy Up Clean Up Bundle unleashes your inner neat freak with seven games for $11.99",
-          "link": "https://gg.deals/bundle/humbles-tidy-up-clean-up-bundle-unleashes-your-inner-neat-freak-with-seven-games-for-1199/",
-          "published": "2026-12-23T19:39:45.000Z"
+          "title": "A new Humble Bundle is here, featuring 6 indie horror games to play",
+          "link": "https://gg.deals/bundle/a-new-humble-bundle-is-here-featuring-6-indie-horror-games-to-play/",
+          "published": "2026-12-26T12:00:00.000Z"
         }
       ]
     },
     {
-      "headline": "Court bans sale of Meta smart glasses in the Netherlands over 'large-scale and structural' privacy concerns",
+      "headline": "The latest GOG Winter Sale 2026 free game is now available to claim!",
+      "score": 7,
+      "sites": [
+        "gg.deals"
+      ],
+      "keywords": [
+        "sale",
+        "free"
+      ],
+      "games": [],
+      "items": [
+        {
+          "source": "gg.deals Freebies",
+          "title": "The latest GOG Winter Sale 2026 free game is now available to claim!",
+          "link": "https://gg.deals/freebie/the-latest-gog-winter-sale-2026-free-game-is-now-available-to-claim/",
+          "published": "2026-12-25T17:00:00.000Z"
+        },
+        {
+          "source": "gg.deals News",
+          "title": "The latest GOG Winter Sale 2026 free game is now available to claim!",
+          "link": "https://gg.deals/freebie/the-latest-gog-winter-sale-2026-free-game-is-now-available-to-claim/",
+          "published": "2026-12-25T17:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "Best deals on gaming laptops",
       "score": 5,
       "sites": [
         "pcgamer.com"
       ],
       "keywords": [
-        "sale"
+        "deals"
       ],
       "games": [],
       "items": [
         {
           "source": "PC Gamer",
-          "title": "Court bans sale of Meta smart glasses in the Netherlands over 'large-scale and structural' privacy concerns",
-          "link": "https://www.pcgamer.com/hardware/court-bans-sale-of-meta-smart-glasses-in-the-netherlands-over-large-scale-and-structural-privacy-concerns/",
-          "published": "2026-12-24T17:36:37.000Z"
+          "title": "Best deals on gaming laptops",
+          "link": "https://www.pcgamer.com/gaming-laptop-deals/",
+          "published": "2026-12-26T12:15:06.000Z"
         }
       ]
     },
     {
-      "headline": "Steam Winter Sale 2026: 50 games at 90% off or more that are hard to resist",
+      "headline": "New FREE games this weekend (December 26-27, 2026): your comprehensive roundup",
       "score": 5,
       "sites": [
         "gg.deals"
       ],
       "keywords": [
-        "sale"
+        "free"
       ],
       "games": [],
       "items": [
         {
+          "source": "gg.deals Freebies",
+          "title": "New FREE games this weekend (December 26-27, 2026): your comprehensive roundup",
+          "link": "https://gg.deals/freebie/new-free-games-this-weekend-december-26-27-2026-your-comprehensive-roundup/",
+          "published": "2026-12-26T09:45:00.000Z"
+        },
+        {
           "source": "gg.deals News",
-          "title": "Steam Winter Sale 2026: 50 games at 90% off or more that are hard to resist",
-          "link": "https://gg.deals/wallet-friendly/steam-winter-sale-2026-50-games-at-90-off-or-more-that-are-hard-to-resist/",
-          "published": "2026-12-24T15:00:00.000Z"
+          "title": "New FREE games this weekend (December 26-27, 2026): your comprehensive roundup",
+          "link": "https://gg.deals/freebie/new-free-games-this-weekend-december-26-27-2026-your-comprehensive-roundup/",
+          "published": "2026-12-26T09:45:00.000Z"
         }
       ]
     },
     {
-      "headline": "Soulslike shooter Remnant 2 is 90% off on Steam during Winter Sale",
+      "headline": "The Dark Eye: Memoria is FREE to keep on GOG",
       "score": 5,
       "sites": [
-        "gg.deals"
+        "indiegamebundles.com"
       ],
       "keywords": [
-        "sale"
+        "free"
       ],
       "games": [],
       "items": [
         {
-          "source": "gg.deals News",
-          "title": "Soulslike shooter Remnant 2 is 90% off on Steam during Winter Sale",
-          "link": "https://gg.deals/deal/soulslike-shooter-remnant-2-is-90-off-on-steam-during-winter-sale/",
-          "published": "2026-12-24T11:00:00.000Z"
+          "source": "Indie Game Bundles",
+          "title": "The Dark Eye: Memoria is FREE to keep on GOG",
+          "link": "https://www.indiegamebundles.com/the-dark-eye-memoria-is-free-to-keep-on-gog/",
+          "published": "2026-12-25T18:02:13.000Z"
         }
       ]
     }
   ],
   "left": {
-    "otherStore": 27,
+    "otherStore": 15,
     "hidden": 1,
     "notNiche": 0,
     "noFacts": 0,
@@ -414,34 +419,29 @@
   },
   "sources": {
     "total": 11,
-    "failed": [
-      {
-        "name": "Indie Game Bundles",
-        "why": "HTTP 415"
-      }
-    ]
+    "failed": []
   },
   "posts": {
     "x": {
-      "text": "The Saboteur: -90% at GOG\n$1.99 (was $19.99)\nPrice checked Dec 25. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/the-saboteur/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-25\n\n#PCGaming #TheSaboteur\nAd",
-      "length": 163,
+      "text": "Deponia: -90% at GOG\n$0.99 (was $9.99)\nPrice checked Dec 26. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/deponia/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-26\n\n#PCGaming #GameDeals\nAd",
+      "length": 155,
       "max": 270,
-      "link": "https://saveandplay.com/deals/gog/the-saboteur/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-25",
-      "deal": "gog-the-saboteur"
+      "link": "https://saveandplay.com/deals/gog/deponia/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-26",
+      "deal": "gog-deponia"
     },
     "bluesky": {
-      "text": "The Saboteur: -90% at GOG\n$1.99 (was $19.99)\nPrice checked Dec 25. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/the-saboteur/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-25\n\n#PCGaming #GameDeals #VideoGames #DRMFree #Games\nAd",
-      "length": 191,
+      "text": "Deponia: -90% at GOG\n$0.99 (was $9.99)\nPrice checked Dec 26. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/deponia/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-26\n\n#PCGaming #GameDeals #PCGames #GOG #Gaming\nAd",
+      "length": 179,
       "max": 300,
-      "link": "https://saveandplay.com/deals/gog/the-saboteur/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-25",
-      "deal": "gog-the-saboteur"
+      "link": "https://saveandplay.com/deals/gog/deponia/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-26",
+      "deal": "gog-deponia"
     },
     "mastodon": {
-      "text": "The Saboteur: -90% at GOG\n$1.99 (was $19.99)\nYou save $18.00\nDRM-free\nPrice checked Dec 25. Sale ends Jan 3. Lowest price we've tracked.\nWhy today: 1 news site wrote about the game in the last 48 h.\n\nhttps://saveandplay.com/deals/gog/the-saboteur/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-25\n\n#GameDeals #PCGaming #GOG #DRMFree #Gaming\nAd",
-      "length": 270,
+      "text": "Deponia: -90% at GOG\n$0.99 (was $9.99)\nYou save $9.00\nDRM-free\nPrice checked Dec 26. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/deponia/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-26\n\n#GameDeals #PCGaming #GOG #DRMFree #VideoGames\nAd",
+      "length": 205,
       "max": 500,
-      "link": "https://saveandplay.com/deals/gog/the-saboteur/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-25",
-      "deal": "gog-the-saboteur"
+      "link": "https://saveandplay.com/deals/gog/deponia/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-26",
+      "deal": "gog-deponia"
     }
   }
 }
