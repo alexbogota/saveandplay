@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<rect width="1200" height="630" fill="#0D1117"/>
+<rect x="56" y="22" width="1088" height="586" rx="28" fill="#161B22" stroke="#262D38"/>
+<text x="600" y="100" font-size="50" font-weight="800" text-anchor="middle" fill="#FFFFFF">Cheaper right after you bought it?</text>
+<text x="600" y="152" font-size="30" text-anchor="middle" fill="#E8ECF1">Steam: refund, then buy again at the sale price</text>
+<line x1="200" y1="300" x2="1000" y2="300" stroke="#3DDC97" stroke-width="6"/>
+<circle cx="200" cy="300" r="16" fill="#3DDC97"/>
+<circle cx="600" cy="300" r="20" fill="#FFB454"/>
+<circle cx="1000" cy="300" r="16" fill="#3DDC97"/>
+<g text-anchor="middle" font-size="34" font-weight="700" fill="#FFFFFF">
+<text x="200" y="256">Dec 10</text><text x="600" y="256">Dec 17</text><text x="1000" y="256">Dec 24</text>
+</g>
+<g text-anchor="middle" font-size="28" fill="#9AA5B4">
+<text x="200" y="360">You buy</text><text x="600" y="360">Sale starts</text><text x="1000" y="360">Day 14</text>
+</g>
+<rect x="310" y="410" width="580" height="70" rx="14" fill="#FFB454"/>
+<text x="600" y="456" font-size="32" font-weight="700" text-anchor="middle" fill="#1B1203">Under 2 hours played</text>
+<text x="600" y="560" font-size="26" text-anchor="middle" fill="#9AA5B4">Example purchase date, for illustration</text>
+</svg>
