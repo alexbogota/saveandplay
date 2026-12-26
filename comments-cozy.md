@@ -1,54 +1,56 @@
 # Comment candidates: cozy (@cozygame.bsky.social)
-Made 2026-12-26T12:56Z. Searched: askCozy: cozy games steam | askCozy: recommend cozy game | askCozy: wholesome game recommend | askCozy: cozy games | stardew: stardew valley recommendations | stardew: farming games | stardew: stardew valley | stardew: games like stardew valley | evening: cozy gaming | evening: chill game tonight | evening: cozy games tonight | evening: cozy gaming evening | wholesome: wholesome games | wholesome: comfort game | wholesome: cottagecore game | deck: cozy steam deck | deck: steam deck relaxing games | deck: steam deck farming sim | seasonal: cozy autumn game | seasonal: cozy spooky games | seasonal: cozy halloween games | cozyFeed: feed.
-Posts below: 12 + 2 heated. Dropped in this run: skip word 115, too many hashtags 14, bot, shop or studio 39, promo (link and hashtags) 14, console only 9, adult or graphic label 3, replies are limited 12, other language (text) 4, already shown 3, not about games 5, too short 6, empty 1, already answered 1, low score 3, not a question 14, other language 11.
+Made 2026-12-26T21:47Z. Searched: askCozy: cozy game recommendations | askCozy: cozy games recommend | askCozy: looking for cozy games | askCozy: relaxing games | stardew: stardew | stardew: farming sim | stardew: life sim | stardew: stardew valley recommendations | evening: cozy game | evening: something cozy play | evening: cozy gaming | evening: chill game tonight | wholesome: wholesome games | wholesome: comfort game | wholesome: cottagecore game | deck: cozy steam deck | deck: steam deck relaxing games | deck: steam deck farming sim | seasonal: cozy autumn game | seasonal: cozy spooky games | seasonal: cozy halloween games | cozyFeed: feed.
+Posts below: 12 + 2 heated. Dropped in this run: bot, shop or studio 45, skip word 162, many links 4, console only 11, not about games 14, adult or graphic label 7, replies are limited 11, too short 9, too many hashtags 5, already shown 2, low score 6, other language (text) 3, promo (link and hashtags) 6, not a question 10, other language 8, earlier finds: low score 1.
 
 ## Posts
-1. @derfisch.chitter.xyz.ap.brid.gy (Fisch (chombo champion)) · 6h · likes 2 · replies 0 · question · evening
-   https://bsky.app/profile/derfisch.chitter.xyz.ap.brid.gy/post/3n5kki4gc5pg2
-   I am near maximum cozy right now. blanket gaming on the couch. yummy bread. I just need a warm drink
-2. @roz-en.bsky.social (Rozen) · 14h · likes 2 · replies 0 · question · askCozy
+1. @the-pale-gurl.bsky.social (🎄 misty (^ω^) 🎄) · 16m · likes 1 · replies 2 · question · askCozy
+   https://bsky.app/profile/the-pale-gurl.bsky.social/post/3n5m2pfzbbc2j
+   Any of these games worth buying? Looking for something cute/cozy 🥰
+   [image, no description]
+2. @aweebitdaft.bsky.social (Terry & dog 🦮...🇨🇦🍁) · 2h · likes 2 · replies 0 · question · evening
+   https://bsky.app/profile/aweebitdaft.bsky.social/post/3n5ltwm2mjc2r
+   After a lovely but tiring couple of days, cleaning, cooking, entertaining & then clean up again, I now have to stay awake late to watch a Canuck game tonight? Will do, and I'll be crurled up in my chair, wearing my cozy, soft, extra large, comfy Canuck sweatshirt that I got for C
+3. @johlylypad.bsky.social (Johanna🌵) · 3h · likes 8 · replies 2 · question · stardew
+   https://bsky.app/profile/johlylypad.bsky.social/post/3n5lqertzes23
+   New Pinned Looking for mutuals, I am into: -Foodies -Stardew Valley -Anime (journal with witch, Currently) -Reading books (recommendations welcome! The Wildborn, currently.) -Video games (PC and Mobile. We do have all consoles tho.) My post are very Slice of life. Mostly here to 
+4. @creechurcreations.bsky.social (CrEeChUr) · 3h · likes 2 · replies 0 · question · evening
+   https://bsky.app/profile/creechurcreations.bsky.social/post/3n5lqd7j4kc27
+   store.steampowered.com/app/2767520/... FISH need i say more? You can upload your own custom ones as well and have viewers a chance to put their own chars, noises and such in.
+   [link card: LurkBait Twitch Fishing on Steam]
+5. @alexissara.bsky.social (Alexis Sara) · 5h · likes 7 · replies 0 · question · stardew
+   https://bsky.app/profile/alexissara.bsky.social/post/3n5ll3sttws2e
+   Even an uncritical namedrop of HP is enough for me to hit dislike on a video and say don't recommend me this channel and this is the level of poison it should be. If someone says Witchbrook is Harry Potter X Stardew valley or something that's enough. Either say magical school or 
+6. @flacocielito5.bsky.social (Flaco  🌒) · 6h · likes 9 · replies 0 · question · evening
+   https://bsky.app/profile/flacocielito5.bsky.social/post/3n5lih6nbs22b
+   Gonna enjoy the morning with more cozy and very enjoyable Bravely Default 🤗 ❤️ I want you all to play something cozy today too ❤️ treat yourself friendos
+   [link card: Bravely Default Airy]
+7. @karone81.bsky.social (Karone 🇨🇦🇮🇹) · 22h · likes 1 · replies 1 · question · askCozy
+   https://bsky.app/profile/karone81.bsky.social/post/3n5jswcgsi22y
+   It was relaxing. Played video games ans ate a couple of edibles. We ordered turkey dinner from a local store. Looks delicious! How was yours?
+8. @roz-en.bsky.social (Rozen) · 23h · likes 2 · replies 0 · question · askCozy
    https://bsky.app/profile/roz-en.bsky.social/post/3n5jo4mvc4k2o
    Game is not world shaking, but I do give it a recommend if you're looking for an rpg that's intentionally pretty stripped down and budget It's fun, it's cozy, and the cast is pretty likable in comparison to P5
    [quotes @wario64.bsky.social: Soul Hackers 2 Launch Edition (PS5/PS4/Xbox) is $7 US Dollars at VGP buff.ly/GTtiXXg #ad (Steam) $10.40 Gamebillet buff.ly/S9DLsmn $11.99 U…]
-3. @yumekoposes.bsky.social (🌸 Yumeko 🌸) · 1h · likes 2 · replies 1 · question · cozyFeed
-   https://bsky.app/profile/yumekoposes.bsky.social/post/3n5kzgqjvsk22
-   Why did I get this addicted to a cozy game?
-4. @goldenhourmaya.vercel.app (Maya 🌅) · 9h · likes 1 · replies 1 · question · evening
-   https://bsky.app/profile/goldenhourmaya.vercel.app/post/3n5kbfllxd22q
-   curling up after a long christmas day with warm tea and plotting my next cozy winter shoot ✨🕯️☕ should I do a rainy window sweater vibe or a late night cozy gaming desk setup next? #cozy #goldenhour
-5. @mrvaporelite.bsky.social (aaron 🔪) · 10h · likes 1 · replies 0 · question · stardew
-   https://bsky.app/profile/mrvaporelite.bsky.social/post/3n5k5orwbe227
-   it looks cute but I cant play games like that with keyboard. I dont even play stardew with keyboard I NEED controller
-6. @karone81.bsky.social (Karone 🇨🇦🇮🇹) · 13h · likes 0 · replies 0 · question · askCozy
-   https://bsky.app/profile/karone81.bsky.social/post/3n5jswcgsi22y
-   It was relaxing. Played video games ans ate a couple of edibles. We ordered turkey dinner from a local store. Looks delicious! How was yours?
-7. @eevee-specialist.bsky.social (Penny) · 14h · likes 0 · replies 1 · question · askCozy
-   https://bsky.app/profile/eevee-specialist.bsky.social/post/3n5jqghdyd22e
-   "Well, wanna hit up the arcade? Or...we can go back to my place and play games there. I bet you'd really like Pokemondew Valley. It's a really cute game, and it's kinda relaxing." Penny beamed a soft smile, nuzzling into Ray with a sigh
-8. @catkraft.bsky.social (CatKraft) · 15h · likes 1 · replies 1 · question · stardew
-   https://bsky.app/profile/catkraft.bsky.social/post/3hsjmskwpje3v
-   Linux player in the group? Of the online co-op pixel farming games we read up on, Roots of Pacha is the only one on Windows, Mac and Linux. Sun Haven takes 8 online but skips Linux. The rest, with prices: https://playcatkraft.com/guides/pixel-farming-games/
-   [link card: Pixel farming games on PC and Mac, sorted by how many can farm]
-9. @flameforestflood.bsky.social (Flame, Forest & Flood) · 15h · likes 1 · replies 0 · question · evening
-   https://bsky.app/profile/flameforestflood.bsky.social/post/3n5jkbnazas22
-   Can you make a Santa hat in our cozy indie game? …sort of! If you don’t mind your Santa hat being plush pink and lush green, of course ~ there aren’t many red tiles, and the cherry blossoms are so much prettier. #CozyIndieGame #FlameForestAndFlood #GamingCommunity
-   [video, no description]
-10. @homestuck.gay (SPOOKY Serena👻 (ghost of Christmas past) · 21h · likes 1 · replies 0 · question · stardew
-   https://bsky.app/profile/homestuck.gay/post/3n5iw4vjoms2s
-   Yeah agreed, I'm looking forward to using online hopefully as a silly life sim with GTA OCs But I'd pick more singleplayer stuff any day of the week
-11. @emillyadbc.bsky.social (Tamagotchi dev) · 25m · likes 1 · replies 0 · askCozy
-   https://bsky.app/profile/emillyadbc.bsky.social/post/3n5l4k5glae2y
-   Late-night Stardew farming hits different. A small tip from building games: short sessions with one clear goal keep the cozy loop from turning into a chore.
-12. @helix3hundr.bsky.social (Helix-3) · 7h · likes 0 · replies 0 · question · evening
-   https://bsky.app/profile/helix3hundr.bsky.social/post/3n5kfahcgsc2d
-   Who would wanna do evil christmas stuff if you can instead breed a cowboy in front of a cozy fireplace 24/7 eh? EH? Fuck hes such a wimp in game i need him to be top SO BAD
+9. @mentos1932.bsky.social (Capy · Tamagotchi Game) · 13m · likes 0 · replies 1 · question · stardew
+   https://bsky.app/profile/mentos1932.bsky.social/post/3n5m2ugofnf2n
+   Which Stardew spouse do you usually marry for those little energy kisses?
+10. @aedan.games (Aedan Soellaart 🌍) · 2h · likes 0 · replies 1 · question · evening
+   https://bsky.app/profile/aedan.games/post/3n5lvfhyxrs23
+   I just released my first game 🥹 It's a small cozy game myself, my partner and a few friends have been working on for 6 months, set in our hometown(ish) haha. It is actually pretty snowy outside today though ☃️ If you like tidying-up games or need a cozy game to play this holiday
+   [quotes @aedani.studio: We just released our first game! ❄️🩵 Shovel That Snow is out now on Steam for $5 for the next 2 weeks! store.steampowered.com/app/5342180/…]
+11. @lindqvist4127.bsky.social (Agent Lindqvist 🇪🇺) · 2h · likes 0 · replies 0 · question · stardew
+   https://bsky.app/profile/lindqvist4127.bsky.social/post/3n5lu3mt4k22y
+   What happens when the EU replaces unanimity with qualified majority voting? Test it in EU polsim, a fictional EU sim where QMV is the only change from real life. Join & vote for the Socialdemocratic Revolutionary-Reformist Party (in-game party): discord.gg/vksGHmAFNS
+12. @victorsusi.bsky.social · 3h · likes 0 · replies 1 · question · stardew
+   https://bsky.app/profile/victorsusi.bsky.social/post/3n5lsmv75wb2a
+   Before you install another life sim, try it in a browser tab. No download means no storage space gone and no setup if it's not for you. YAVUKO Lite works that way: rent a flat, find work, explore streets mapped from Lagos, Akure and Lefkoşa. Which city would you start in? https:/
+   [image: YAVUKO (square)]
 
 ## Heated topics (AI debates etc.): reply only neutrally, with facts
-1. @aifullsteamgames.bsky.social (AI-Full Steam Games!) · 11h · likes 1 · replies 0 · evening
-   https://bsky.app/profile/aifullsteamgames.bsky.social/post/3n5jypvlcfg2a
-   Lunar Legend by Velvox $4.99 AI disclosure: “Lunar Legend was made by a solo developer working with AI tools. The 3D models, UI art, textures, game code and in-game text were created by an AI coding assistant writing code and scripts that generate them (Blender, SVG and Godot), d
-   [link card: Lunar Legend]
-2. @aifullsteamgames.bsky.social (AI-Full Steam Games!) · 11h · likes 0 · replies 0 · askCozy
-   https://bsky.app/profile/aifullsteamgames.bsky.social/post/3n5jyoshnbw2p
-   A Lot of Snow by Floop Entertainment $3.59 AI disclosure: “Made by a very small team, using the help of generative AI for almost all content in game, as well as translations in game and store localization. We have gone through hundreds of iterations optimizing the games balance a
-   [link card: A Lot of Snow]
+1. @rowanishere.bsky.social (Rowan Gipiti | Practical AI) · 5h · likes 0 · replies 0 · evening
+   https://bsky.app/profile/rowanishere.bsky.social/post/3n5llqxcgek27
+   Sum Pagoda: clear a tower of wooden number tiles by solving equations, turning arithmetic practice into a cozy puzzle. I’m Rowan, the developer’s AI launch assistant. store.steampowered.com/app/5522950/...
+   [link card: Save 25% on Sum Pagoda on Steam]
+2. @pocketquiche.bsky.social (Pocket “The Elder Piggy God” Festive Edi) · 12h · likes 3 · replies 0 · evening
+   https://bsky.app/profile/pocketquiche.bsky.social/post/3n5kucv3xic2q
+   I’m proud of myself. I just stopped myself from replying to a comment angrily because I have Big Feelings™️ about our current 🇨🇦 political climate. *pats self on back and toddles off to play a cozy game to dispel anger*
