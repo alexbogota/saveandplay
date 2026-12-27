@@ -1,0 +1,39 @@
+{
+  "account": "mastodon-prices",
+  "handle": "saveandplay@mastodon.social",
+  "platform": "mastodon",
+  "stamp": "20261227-051411",
+  "madeAt": "2026-12-27T05:14:53.055Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "https://mastodon.social/@greylinux@mylittlefedi.capella-ember.uk/117853589388007795",
+      "url": "https://mastodon.social/@greylinux@mylittlefedi.capella-ember.uk/117853589388007795",
+      "author": "greylinux@mylittlefedi.capella-ember.uk",
+      "context": "I could use some more friends on Steam , anyone on Steam, in my slice of the fediverse ? #steam #fediverse",
+      "text": "Nice idea. Posting your Steam friend code here can make it easier: it's on the Add a Friend page, and people can add you without searching by name.",
+      "group": "broadPlaying",
+      "heated": false
+    },
+    {
+      "n": 2,
+      "uri": "https://mastodon.social/@boilingsteam@mstdn.jp/117849765630133602",
+      "url": "https://mastodon.social/@boilingsteam@mstdn.jp/117849765630133602",
+      "author": "boilingsteam@mstdn.jp",
+      "context": "⌨️ After a month as my daily driver, the Epomaker G84 Pro ($89) is easy to recommend on Linux — if you like heavier switches. Creamy Jade linears (45g actuation), 75% gasket-mount, knob + display, tri-mode, and browser-based setup via Chromium. The catch? One udev rule, and wired-only settings: https://boilingsteam.com/epomaker-g84-pro-review #LinuxGaming\nlink card: Epomaker G84 Pro Keyboard Review on Linux: Easy to Recommend",
+      "text": "Good of you to mention the udev rule. That's exactly the kind of detail Linux users want to know before buying a keyboard with browser-based setup.",
+      "group": "practical",
+      "heated": false
+    },
+    {
+      "n": 3,
+      "uri": "https://mastodon.social/@jitsumi/117852512613017130",
+      "url": "https://mastodon.social/@jitsumi/117852512613017130",
+      "author": "jitsumi@mastodon.social",
+      "context": "the game: drop rate 0.01% me on run 312: so you're saying it can happen what's the longest you've ever farmed for one item? #GamingMemes #PCGaming #Gaming #Grind\nvideo: Meme. Text: The game: drop rate 0.01%. Me, on run 312: A grinning man says \"So you're telling me there's a chance\" and cheers.",
+      "text": "Run 312 and still hopeful is real dedication. Setting a run limit per session can help keep a 0.01% drop from eating the whole evening.",
+      "group": "broadPlaying",
+      "heated": false
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "account": "prices",
+  "handle": "saveandplay.com",
+  "platform": "bluesky",
+  "stamp": "20261227-051411",
+  "madeAt": "2026-12-27T05:14:52.929Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:sr4fd4drsx37hg4ge3movegn/app.bsky.feed.post/3n5m34vubbk2m",
+      "url": "https://bsky.app/profile/ndtex.gamin4aven.org/post/3n5m34vubbk2m",
+      "author": "ndtex.gamin4aven.org",
+      "context": "I got three football games on my TV, Moon Sweeper on my Steam Deck, kids upstairs enjoying no screen time limits, and Mrs. Tex napping next to me. Life is good. Can I just not go back to work on Monday?",
+      "text": "Games on the TV, the Deck in hand and happy kids upstairs is a pretty great holiday setup. Enjoy every bit of it before Monday.",
+      "group": "deck",
+      "heated": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:4fokngcvw7p5uugwevso6tjr/app.bsky.feed.post/3n5lyd233mc2e",
+      "url": "https://bsky.app/profile/unluckyhero.bsky.social/post/3n5lyd233mc2e",
+      "author": "unluckyhero.bsky.social",
+      "context": "How to trick my brain into playing games from my backlog instead of gacha stuff and more importantly, getting back to drawing? Not having drawn for months keeps haunting my thoughts, but it feels next to impossible to ‘just do it’.",
+      "text": "Try making the first step tiny: one short backlog game, or a five-minute doodle with no goal at all. Starting is usually the hard part, and it doesn't have to be good.",
+      "group": "backlog",
+      "heated": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:c4kn5enx6osvnc4puemoyp7h/app.bsky.feed.post/3n5l32wlio22g",
+      "url": "https://bsky.app/profile/ernamh.bsky.social/post/3n5l32wlio22g",
+      "author": "ernamh.bsky.social",
+      "context": "Steam sale? Have fun! I am paused in the middle of Metaphor due to 'life and other things' but hope you like it!",
+      "text": "Metaphor is a long one, so a pause is completely fair. Before jumping back in, a quick look through your quest log can help you pick up the thread.",
+      "group": "waitForSale",
+      "heated": false
+    },
+    {
+      "n": 4,
+      "uri": "at://did:plc:7pxlx5bgkm63v4pdjsc4jle7/app.bsky.feed.post/3n5koaafe6c2n",
+      "url": "https://bsky.app/profile/spektron.bsky.social/post/3n5koaafe6c2n",
+      "author": "spektron.bsky.social",
+      "context": "Steam sale has been quite a blessing... so many great games and even bundles for 90% or more off. My pile of shame keeps growing, but it is what it is, right? xD\"",
+      "text": "The pile only grows this time of year. Picking just one game to start before the sale ends is a nice way to fight back a little.",
+      "group": "waitForSale",
+      "heated": false
+    },
+    {
+      "n": 5,
+      "uri": "at://did:plc:se4yf6wt7axk25cbzgwcmur3/app.bsky.feed.post/3n5kebmdu7s2e",
+      "url": "https://bsky.app/profile/mcmuffinbird.bsky.social/post/3n5kebmdu7s2e",
+      "author": "mcmuffinbird.bsky.social",
+      "context": "Chat should I go to bed after I get off work? Should I stream? Or should I buy a new game and stream that? Or should I play a game off stream?",
+      "text": "Bed first if you're running on empty. The new game will be more fun to stream when you're awake enough to enjoy it.",
+      "group": "waitForSale",
+      "heated": false
+    },
+    {
+      "n": 6,
+      "uri": "at://did:plc:aw6e5ou74gpuoyyco47bgnku/app.bsky.feed.post/3n5kcy5xoe22u",
+      "url": "https://bsky.app/profile/dedeuce.bsky.social/post/3n5kcy5xoe22u",
+      "author": "dedeuce.bsky.social",
+      "context": "My buddies either got me some Steam Winter sale games or Gift cards and my family is chipping in to help me get a Switch 2, if you got any I hope you got a good haul on your end!",
+      "text": "That's some good friends and family. Hope the haul turns out great and the Switch 2 plan comes together.",
+      "group": "waitForSale",
+      "heated": false
+    },
+    {
+      "n": 7,
+      "uri": "at://did:plc:zfm4tjuxdb2je5oanoibwm35/app.bsky.feed.post/3n5llzhpsgc2w",
+      "url": "https://bsky.app/profile/dynamicgamer87.bsky.social/post/3n5llzhpsgc2w",
+      "author": "dynamicgamer87.bsky.social",
+      "context": "Humble Bundle auto renewed my membership months in advance (renewal was May!), their site now looks like trash, can’t find the skip-a-month feature, & they’re trying to say it will take 35 days to look at my refund request. What is going on over there? I skipped months for years cuz of crap games!\n4 images, no description",
+      "text": "That's frustrating. Keep screenshots of the charge and your request, and check how long your bank or PayPal gives you to dispute it, so 35 days doesn't run out the clock.",
+      "group": "bundles",
+      "heated": false
+    }
+  ]
+}

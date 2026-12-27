@@ -1,0 +1,59 @@
+{
+  "account": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "platform": "bluesky",
+  "stamp": "20261227-051411",
+  "madeAt": "2026-12-27T05:14:53.292Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:ut7rvmgv4xqvy7frpg4mh25d/app.bsky.feed.post/3n5ljxhvgmc2h",
+      "url": "https://bsky.app/profile/mattp3000.bsky.social/post/3n5ljxhvgmc2h",
+      "author": "mattp3000.bsky.social",
+      "context": "I got into Discworld via the traditional way, by which I mean playing the demo for the first game that came with PC gamer, going to the library and for some reason thinking it was Ringworld instead of Discworld, thinking that wasn't funny, remembering \"Oh, DISC!\" and getting Guards! Guards!.",
+      "text": "Mistaking it for Ringworld is a great way to meet Discworld. That first game is famously tough, so anyone going back to it can keep a walkthrough nearby without shame.",
+      "group": "childhood",
+      "heated": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:r7m6in5o7kwipxodlr5wfluc/app.bsky.feed.post/3n5km3wcw6k2c",
+      "url": "https://bsky.app/profile/goodmanspellane.bsky.social/post/3n5km3wcw6k2c",
+      "author": "goodmanspellane.bsky.social",
+      "context": "Ending my Xmas by drinking ponche de crema and watching an early-2000s video game tie-in anime that probably no one remembers or cares about\nimage: The first DVD volume of the Wild Arms anime",
+      "text": "A Wild Arms anime is a proper deep cut. Ponche de crema and an old tie-in series sounds like a great way to close out Christmas.",
+      "group": "childhood",
+      "heated": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:nz6lft7ce3fipgxmcs46rpp7/app.bsky.feed.post/3n5m323buas2t",
+      "url": "https://bsky.app/profile/pragma-once.bsky.social/post/3n5m323buas2t",
+      "author": "pragma-once.bsky.social",
+      "context": "Repost with the first video game you remember playing\nlink card: Classic Pong Game Play; quotes @duncandixoncoffee.bsky.social: Repost with the first video game you remember playing",
+      "text": "Pong is about as far back as it goes. Two paddles, one ball, and it still works.",
+      "group": "childhood",
+      "heated": false
+    },
+    {
+      "n": 4,
+      "uri": "at://did:plc:j6tseeasqjm7g542hibtkgfg/app.bsky.feed.post/3n5m2tp2s6k25",
+      "url": "https://bsky.app/profile/listeningtofilm.net/post/3n5m2tp2s6k25",
+      "author": "listeningtofilm.net",
+      "context": "Repost with the first video game you remember playing\nvideo: Star Wars arcade game with those glorious 80s vector graphics; quotes @zoidberg1977.bsky.social: Repost with the first video game you remember playing I’m sure I played something before, but, my first real memory was Christmas 1987 and …",
+      "text": "The Star Wars arcade game is a great first memory. Those glowing vector lines still have a look all of their own.",
+      "group": "childhood",
+      "heated": false
+    },
+    {
+      "n": 5,
+      "uri": "at://did:plc:pep5nsqunw6tbe5aq5tccefg/app.bsky.feed.post/3n5m2od6yzc2w",
+      "url": "https://bsky.app/profile/zoidberg1977.bsky.social/post/3n5m2od6yzc2w",
+      "author": "zoidberg1977.bsky.social",
+      "context": "Repost with the first video game you remember playing I’m sure I played something before, but, my first real memory was Christmas 1987 and getting the Nintendo and playing SUPER MARIO BROS.\nlink card: Goomba consents; quotes @benliteral.bsky.social: Repost with the first video game you remember playing",
+      "text": "A new Nintendo and Super Mario Bros. on Christmas 1987 is hard to top as a first gaming memory.",
+      "group": "childhood",
+      "heated": false
+    }
+  ]
+}

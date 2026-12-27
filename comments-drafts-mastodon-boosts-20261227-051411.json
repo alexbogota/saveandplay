@@ -1,0 +1,30 @@
+{
+  "account": "mastodon-boosts",
+  "handle": "saveandplay@mastodon.social",
+  "platform": "mastodon",
+  "kind": "boost",
+  "stamp": "20261227-051411",
+  "madeAt": "2026-12-27T05:14:53.144Z",
+  "items": [
+    {
+      "n": 1,
+      "kind": "boost",
+      "uri": "https://mastodon.social/@PaseoBaggage@mstdn.games/117853885416392528",
+      "url": "https://mastodon.social/@PaseoBaggage@mstdn.games/117853885416392528",
+      "author": "PaseoBaggage@mstdn.games",
+      "context": "Okay, I finally made my pick ups from the steam sale. -Banishers: Ghosts of New Eden -Antonblast -Mr. Sleepy Man -Phogs! -Nurikabe World -Bomb Rush Cyberfunk #SteamSale #Steam #VideoGames",
+      "group": "sales",
+      "deal": true
+    },
+    {
+      "n": 2,
+      "kind": "boost",
+      "uri": "https://mastodon.social/@HeavyShieldGames/117854782764874693",
+      "url": "https://mastodon.social/@HeavyShieldGames/117854782764874693",
+      "author": "HeavyShieldGames@mastodon.social",
+      "context": "YOU can expect some BIG BRAIN plays in my 'Diablo with Mechs' game! 🔥 - It's an ARPG - You can pilot a Mech suit - Loot changes how you look Frame of Suffering - wishlists on Steam! #indiegame #ARPG #ScreenshotSaturday\nvideo, no description",
+      "group": "indie",
+      "deal": false
+    }
+  ]
+}
