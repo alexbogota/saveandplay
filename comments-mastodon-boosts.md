@@ -1,56 +1,58 @@
 # Boost candidates: mastodon-boosts (@saveandplay@mastodon.social)
-Made 2026-12-27T13:07Z. Searched: sales: steamsale | sales: gamedeals | sales: steamwintersale | indie: indiedev | indie: indiegamedev | indie: wishlistwednesday.
-Posts below: 12. Dropped in this run: other language (text) 4, already boosted 5, too old 123, already shown 18, a reply, not a post 13, shop, news or feed 19, bot account 18, own post 2, other language 11, skip word 7, not about games 16, content warning 1, heated topic 2, low score 3, profile says no bots or promo 2, console only 1.
+Made 2026-12-27T22:12Z. Searched: sales: gamesale | sales: steamdeals | sales: freegames | indie: screenshotsaturday | indie: indiedev | indie: indiegamedev.
+Posts below: 12. Dropped in this run: too old 94, a reply, not a post 38, other language 19, bot account 23, other language (text) 3, shop, news or feed 7, heated topic 4, not about games 21, too many hashtags 3, own post 2, skip word 6, already shown 2, bridge or other network 2, already boosted 2, console only 1, earlier finds: low score 1.
 
 ## Posts to boost (shared as they are, no text of ours)
-1. @addforcegaming@mastodon.social (AddForce Gaming) · 3h · likes 1 · replies 0 · boosts 0 · deal · indie
-   https://mastodon.social/@addforcegaming/117857812110800614
-   One shot, a whole lot of bounces. Would you trust Bestie with your aim? (Flashing effects.) #BigLeague #IndieDev Play Big League free on Steam (PC, Early Access) https://store.steampowered.com/app/5612300/?utm_source=mastodon&utm_medium=organic_social&utm_campaign=accuracy03 http
+1. @fixgamingchannel@mastodon.social (Fix Gaming Channel) · 4h · likes 1 · replies 0 · boosts 0 · deal · sales
+   https://mastodon.social/@fixgamingchannel/117859590044526295
+   Monument Valley 3 is free to keep on the Epic Games Store until December 28 at 4 p.m. UTC. The PC version includes four extra chapters in The Garden of Life. #MonumentValley3 #EpicGamesStore #FreeGames #PCGaming https://www.fixgamingchannel.com/monument-valley-3-free-epic-games-s
+   [link card: Monument Valley 3 Free on Epic Games Store Until Dec. 28]
+2. @holdtheministry@mastodon.social (Hold the Ministry) · 13m · likes 1 · replies 0 · boosts 0 · indie
+   https://mastodon.social/@holdtheministry/117860519981302942
+   They broke through the wall. Close the gap or make it a trap? Hold the Ministry: 5000 clones, one ministry. Tower defense, out February 25 on Steam. Wishlist: https://store.steampowered.com/app/5876850 #towerdefense #indiegame #gamedev #godot #screenshotsaturday
    [video, no description]
-2. @hurt138@mastodon.social (hurt138) · 15h · likes 1 · replies 0 · boosts 0 · deal · sales
-   https://mastodon.social/@hurt138/117854906158282103
-   I ended up picking up the Spyro Reignited Trilogy on the Steam Winter Sale. I never got into the Spyro games back in the Playstation days. I guess I was too cool and moved on to things other than platformers at the time. I am not sure I will have the interest to see the game to c
-   [image: Spyro Reignited Trilogy Cover Art]
-3. @GhostCreativeStudio@mastodon.gamedev.place (Ghost Creative Studio) · 14h · likes 2 · replies 0 · boosts 1 · deal · indie
-   https://mastodon.social/@GhostCreativeStudio@mastodon.gamedev.place/117855175792361687
-   original: https://mastodon.gamedev.place/@GhostCreativeStudio/117855175651786284
-   Did you know? Beacon of Neyda will be on sale on Steam, the Microsoft Store, and GOG for another full week! #indiegame #ScreenshotSaturday #steam #pixelart
+3. @sekamelica@mastodon.gamedev.place (Sekamelica) · 31m · likes 1 · replies 0 · boosts 0 · indie
+   https://mastodon.social/@sekamelica@mastodon.gamedev.place/117860447929987650
+   original: https://mastodon.gamedev.place/@sekamelica/117860447808140872
+   Trying to dev a new way of rendering lights in #vindica by creating shadow masks meshes rendered in a big texture (screens 2, 3: wip) rather than creating light visibility meshes (screen 1). In the end, I'm walking the same path as Noel Berry did with Celeste: https://noelberry.c
+   [3 images, no description]
+4. @oleh_husiev@mastodon.social (Oleh Husiev) · 38m · likes 3 · replies 0 · boosts 0 · indie
+   https://mastodon.social/@oleh_husiev/117860420961252229
+   I'm so sorry to this wolf for my rigging skills 😢 He's from my survival game. I just wanted to open his mouth, and his whole nose went down with it. For now he'll have to bite with his mouth closed 😅 #buildinpublic #gamedev #indiedev #godotengine
+   [image: Two views of a 3D wolf's head on a plain grey background, one from the front and one from the side. His whole nose bends straight down, much too far, so he loo…]
+5. @scavrise@mastodon.gamedev.place (scavrise) · 1h · likes 1 · replies 0 · boosts 0 · indie
+   https://mastodon.social/@scavrise@mastodon.gamedev.place/117860311172078531
+   original: https://mastodon.gamedev.place/@scavrise/117860311064576961
+   #IndieGameDev #GameDev #Scavrise
+   [video: A scene from the game showing the player robot with gold eyes clinging to a dark beam in a foggy, grey industrial scrapyard with a pictogram HUD.]
+6. @Nead@vivaldi.net (The Duke Of Mascarpone) · 1h · likes 0 · replies 0 · boosts 0 · sales
+   https://mastodon.social/@Nead@vivaldi.net/117860267550416093
+   original: https://social.vivaldi.net/@Nead/117860267472772906
+   #Perceptle #163 - A (87) 🔢 99 🎯 98 📐 91 🥁 60 ✂️ 89 https://perceptle.com #freegames
+   [link card: Perceptle]
+7. @Elanis@mastodon.gamedev.place (Elanis) · 1h · likes 3 · replies 1 · boosts 0 · indie
+   https://mastodon.social/@Elanis@mastodon.gamedev.place/117860236667089988
+   original: https://mastodon.gamedev.place/@Elanis/117860236371284352
+   So happy with today's work! I added a way to edit shapes (forests, rivers, mountains, lakes, ...) in the map editor in Logistik! No engine, no rendering library (except the one I'm writing, and the browser itself of course), ... and I made this, I'm so happy! The map editor start
+   [video: A gif showing a cursor used to change the shape of a forest (green polygon) one point at once, and the icon representing this forest can be moved as well.]
+8. @playtesterhq@mastodon.social (Playtester) · 2h · likes 2 · replies 0 · boosts 0 · indie
+   https://mastodon.social/@playtesterhq/117859994069946282
+   In this sandbox sim beta, shape a floating island by digging channels from a spring, guiding water to grow green banks and inspire families to build a river village. Sign up for the playtest: https://playtester.io/where-water-goes #IndieGaming #GameDev #Gaming #IndieDev #IndieGam
    [video, no description]
-4. @doktorhobo@app.wafrn.net (doktorhobo) · 18h · likes 2 · replies 0 · boosts 0 · deal · sales
-   https://mastodon.social/@doktorhobo@app.wafrn.net/117854111689013723
-   original: https://app.wafrn.net/fediverse/post/01a2b3b0-ac3e-75fd-a76e-63be080234da
-   Unbeatable is free today on the Epic Store, and is a rhythm game with great animation, music, and a good story. Worth sending Epic's money to the devs even if you don't ever intend to play it on their platform. https://store.epicgames.com/p/unbeatable-e0ea49 #videogames #indie-ga
-5. @brimlight@mastodon.social (Brimlight) · 46m · likes 1 · replies 0 · boosts 0 · indie
-   https://mastodon.social/@brimlight/117858244627677502
-   Dice Roll Glow by Brimlight: 12 stylized 2D tabletop VFX that wrap your own die or coin sprite instead of drawing the die itself. Roll trail, settle, crit burst, fumble fizzle, reroll swirl, lock ring, plus blessed and cursed auras — so a roll reads as good or bad before the numb
-   [video: Stylized 2D dice VFX comparing a bright critical burst with a muted fumble fizzle on a dark background.]
-6. @studiopond@mastodon.gamedev.place (Studio Pond) · 1h · likes 2 · replies 0 · boosts 1 · indie
-   https://mastodon.social/@studiopond@mastodon.gamedev.place/117858164229118575
-   original: https://mastodon.gamedev.place/@studiopond/117858164011356734
-   Mable digs where she probably shouldn't. Beneath a Night Sky, soon. #indiedev #indiegamedev #adventuregame #puzzlegame #pixelart #screenshotsunday
+9. @holdtheministry@mastodon.social (Hold the Ministry) · 3h · likes 1 · replies 0 · boosts 0 · indie
+   https://mastodon.social/@holdtheministry/117859930468844007
+   The clones flood the streets. Where would you build your first wall? Hold the Ministry: 5000 clones, one ministry. Tower defense, out February 25 on Steam. Wishlist: https://store.steampowered.com/app/5876850 #towerdefense #indiegame #gamedev #godot #screenshotsaturday
    [video, no description]
-7. @dre_erd@mastodon.social (Andrii Zhukovskyi) · 2h · likes 1 · replies 0 · boosts 0 · indie
-   https://mastodon.social/@dre_erd/117858042226297885
-   A water sort solver in plain JavaScript that finds the shortest solution. Which tricks matter, measured one by one: skipping useless pours, sorting the tubes in the key, and a lower bound for A* that counts blocks and buried colours. https://zhukovskyi.space/blog/how-to-write-a-w
-   [link card: How to write a water sort puzzle solver (A*, JavaScript)]
-8. @cidwel@mastodon.gamedev.place (Cidwel) · 2h · likes 3 · replies 0 · boosts 1 · indie
-   https://mastodon.social/@cidwel@mastodon.gamedev.place/117857883747038986
-   original: https://mastodon.gamedev.place/@cidwel/117857883546676457
-   Sky Temple in the snow, DX Legends Eight bots, one princess, two teams. Blue keeps it close, but Red team wins 5-3. #indiedev #gamedev
+10. @arn_c0de@mastodon.social (arn-c0de) · 3h · likes 1 · replies 0 · boosts 0 · indie
+   https://mastodon.social/@arn_c0de/117859769295938697
+   Three anomalies in QLink: an arc field, floating rocks and burning ground. Which one would you keep the most distance from? https://arn-c0de.de/projects/qlink/zone/ #gamedev #indiedev #rustlang #rustgamedev
+   [image: Three QLink renders of anomalies on open grassland: blue electric arcs striking the ground, rocks hovering in the air, and glowing cracks with small flames.]
+11. @playtesterhq@mastodon.social (Playtester) · 3h · likes 2 · replies 1 · boosts 0 · indie
+   https://mastodon.social/@playtesterhq/117859763482375235
+   Try the North Tale: Kyndykan demo, a story-driven action adventure where a girl and her magical reindeer explore, fight, and bond through northern indigenous mythology. Play the demo: https://playtester.io/north-tale-kyndykan #IndieGaming #GameDev #Gaming #IndieDev #IndieGame
    [video, no description]
-9. @SezerINC@mastodon.social (sezerinteractive) · 3h · likes 1 · replies 0 · boosts 0 · indie
-   https://mastodon.social/@SezerINC/117857799264346851
-   Han Devlog Day 17 part 4 🏰 Today I added a second layer of workers to the scene. I also scaled up the buildings and worked on the visitor figures. Han: Idle Caravanserai, a cozy idle game that lives on your Windows taskbar. ⭐ Add Han to your Steam wishlist! Store page coming soo
-   [video, no description]
-10. @straydreamarts@mastodon.social (StrayDreamArts) · 4h · likes 2 · replies 0 · boosts 0 · indie
-   https://mastodon.social/@straydreamarts/117857581249992540
-   been cooking over christmas break. final push of the year, making it count not saying what yet, but something keeps running off with my scrap, so i built a thing about it there's more hiding in the clip if you look closely (not in the public build yet. soon) #gamedev #indiedev #r
-   [video: A Scrapfit clip. A small rusty goblin with a sack runs into a fight. On the build screen three blocks go onto a board until every cell is full. The same board …]
-11. @arn_c0de@mastodon.social (arn-c0de) · 1m · likes 0 · replies 0 · boosts 0 · indie
-   https://mastodon.social/@arn_c0de/117858421773128618
-   QLink now has a working in-game smartphone with apps. Players can send each other photos and chat. Still early development, with no public server yet. https://arn-c0de.de/projects/qlink/ #gamedev #indiedev #rustlang #rustgamedev
-   [image: ..]
-12. @Xanatos@mastodon.gamedev.place (Xanatos) · 1h · likes 2 · replies 0 · boosts 0 · indie
-   https://mastodon.social/@Xanatos@mastodon.gamedev.place/117858184596083704
-   original: https://mastodon.gamedev.place/@Xanatos/117858184512971801
-   Yesterday I implemented a trigger to prevent a soft lock in Tiny Gardener. Also more backend work was done to make use of strong typed types. Before other systems referenced each other by a string name, now this works on type base. On top of that I rebalanced the game once more, 
+12. @therealahall@gamerstavern.online (Aaron) · 3h · likes 2 · replies 0 · boosts 0 · indie
+   https://mastodon.social/@therealahall@gamerstavern.online/117859756128259099
+   original: https://gamerstavern.online/@therealahall/117859755808198118
+   Continuing my blog series on #Avrathia I start talking about what kind of game it actually is. https://aaronhall.tech/blog/2026/12/so-what-kind-of-game-is-avrathia/ #GameDev #IndieGameDev #JRPG
+   [link card: So What Kind of Game is Avrathia? | Aaron Hall]
