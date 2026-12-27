@@ -1,0 +1,30 @@
+{
+  "account": "mastodon-boosts",
+  "handle": "saveandplay@mastodon.social",
+  "platform": "mastodon",
+  "kind": "boost",
+  "stamp": "20261227-173439",
+  "madeAt": "2026-12-27T17:35:38.373Z",
+  "items": [
+    {
+      "n": 1,
+      "kind": "boost",
+      "uri": "https://mastodon.social/@GhostCreativeStudio@mastodon.gamedev.place/117855175792361687",
+      "url": "https://mastodon.social/@GhostCreativeStudio@mastodon.gamedev.place/117855175792361687",
+      "author": "GhostCreativeStudio@mastodon.gamedev.place",
+      "context": "Did you know? Beacon of Neyda will be on sale on Steam, the Microsoft Store, and GOG for another full week! #indiegame #ScreenshotSaturday #steam #pixelart\nvideo, no description",
+      "group": "indie",
+      "deal": true
+    },
+    {
+      "n": 2,
+      "kind": "boost",
+      "uri": "https://mastodon.social/@hurt138/117854906158282103",
+      "url": "https://mastodon.social/@hurt138/117854906158282103",
+      "author": "hurt138@mastodon.social",
+      "context": "I ended up picking up the Spyro Reignited Trilogy on the Steam Winter Sale. I never got into the Spyro games back in the Playstation days. I guess I was too cool and moved on to things other than platformers at the time. I am not sure I will have the interest to see the game to completion, but at 90% off sale (Less than $5) its worth a try. #Spyro #SpyroReignitedTrilogy #Steam #SteamWinterSale\nimage: Spyro Reignited Trilogy Cover Art",
+      "group": "sales",
+      "deal": true
+    }
+  ]
+}
