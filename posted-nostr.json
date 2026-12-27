@@ -1,113 +1,6 @@
 {
   "accounts": {
     "nostr": {
-      "2026-10-28": {
-        "deal": {
-          "status": "done",
-          "kind": "deal",
-          "id": "c4bfc5e9feedba655a48d61be9f954aab31b919fb6af083fc4fa853c9aec5f0d",
-          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
-          "deal": "gog-metro-exodus",
-          "title": "Metro Exodus",
-          "postedAt": "2026-10-28T12:09:03.000Z",
-          "accepted": [
-            "wss://nos.lol",
-            "wss://relay.primal.net",
-            "wss://offchain.pub",
-            "wss://nostr.mom"
-          ],
-          "failed": [
-            {
-              "url": "wss://relay.damus.io",
-              "reason": "connection failed"
-            }
-          ],
-          "event": {
-            "kind": 1,
-            "created_at": 1793189343,
-            "tags": [
-              [
-                "t",
-                "saveandplay"
-              ],
-              [
-                "t",
-                "saveandplay-deal"
-              ],
-              [
-                "t",
-                "pcgaming"
-              ],
-              [
-                "t",
-                "gamedeals"
-              ],
-              [
-                "imeta",
-                "url https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/header.jpg?t=1750772804",
-                "m image/jpeg",
-                "alt Cover art for Metro Exodus"
-              ]
-            ],
-            "content": "Metro Exodus: -85% at GOG\n$4.49 (was $29.99)\nPrice checked 2026-10-28 10:18 UTC. Sale ends 2026-11-05 18:00 UTC.\nWhy today: deepest-discount rank 1 of 1.\nAd: we may earn a commission if you buy.\n\n#pcgaming #gamedeals\n\nhttps://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/header.jpg?t=1750772804\n\nhttps://saveandplay.com/deals/gog/metro-exodus/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-10-28",
-            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
-            "id": "c4bfc5e9feedba655a48d61be9f954aab31b919fb6af083fc4fa853c9aec5f0d",
-            "sig": "d8fdcde0dcc14ffd5228a33d5b768ab6d434fe4ce6fa2fd8644f69cf4ef77b44b4edc5d016f9ff1314605696ec1dd988669167b569a464351913b8b469d8b111"
-          }
-        },
-        "article": {
-          "status": "done",
-          "kind": "article",
-          "id": "936b52bd44bb2238d5dbbf96eeb78b4ab1842ec6247b8387bdf5a539336b315e",
-          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
-          "article": "how-to-read-game-price-history",
-          "postedAt": "2026-10-28T17:35:00.000Z",
-          "accepted": [
-            "wss://nos.lol",
-            "wss://relay.primal.net",
-            "wss://offchain.pub",
-            "wss://nostr.mom"
-          ],
-          "failed": [
-            {
-              "url": "wss://relay.damus.io",
-              "reason": "connection failed"
-            }
-          ],
-          "event": {
-            "kind": 1,
-            "created_at": 1793208900,
-            "tags": [
-              [
-                "t",
-                "saveandplay"
-              ],
-              [
-                "t",
-                "saveandplay-article"
-              ],
-              [
-                "t",
-                "pcgaming"
-              ],
-              [
-                "t",
-                "gamedeals"
-              ],
-              [
-                "imeta",
-                "url https://saveandplay.com/og/how-to-read-game-price-history.png",
-                "m image/png",
-                "alt Chart of one real game's price on GOG from October 5 to October 25, 2026: the crossed-out price stays at $39.99 and the sale price stays at $5.99 in all 15 readings, with a gap between October 7 and October 13."
-              ]
-            ],
-            "content": "How to read a game's price history before you buy\n\nA price chart shows what a game really cost, not what the badge says. Here is what to look at, what trackers cannot tell you, and a real example from our data.\n\n#pcgaming #gamedeals\n\nhttps://saveandplay.com/og/how-to-read-game-price-history.png\n\nhttps://saveandplay.com/guides/how-to-read-game-price-history/?utm_source=nostr-prices&utm_medium=social&utm_campaign=how-to-read-game-price-history",
-            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
-            "id": "936b52bd44bb2238d5dbbf96eeb78b4ab1842ec6247b8387bdf5a539336b315e",
-            "sig": "1b973c226066069bba467e6597348ad3e37dfc728a2b4f2cc33a72b87abf5eadd9cfb1fc4666374376183de892ff9a778507c4dad2571b4c3320de07bc98ad07"
-          }
-        }
-      },
       "2026-10-29": {
         "deal": {
           "status": "done",
@@ -4659,6 +4552,61 @@
             "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
             "id": "eb40379ec6658084e5861dc96fc6e71c4caf97eee2ad8f7cd0fe192322135354",
             "sig": "12192e9c8d1ea5987c76f2cb3ed47f41d5eb1912fcb3fc4997c3249804b8f7c3565ae9e65e7605e532fcd115ccacde90b73a2c0d6532c6a07dec5453fe862a85"
+          }
+        }
+      },
+      "2026-12-27": {
+        "deal": {
+          "status": "done",
+          "kind": "deal",
+          "id": "01aa3c5fec30e3cb46fded7f01d798bf6ad07913591c8befd5ad5c0c52b6747a",
+          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
+          "deal": "gog-system-shock-enhanced-edition",
+          "title": "System Shock: Enhanced Edition",
+          "postedAt": "2026-12-27T17:27:59.000Z",
+          "accepted": [
+            "wss://nos.lol",
+            "wss://relay.primal.net",
+            "wss://offchain.pub",
+            "wss://nostr.mom"
+          ],
+          "failed": [
+            {
+              "url": "wss://relay.damus.io",
+              "reason": "connection failed"
+            }
+          ],
+          "event": {
+            "kind": 1,
+            "created_at": 1798392479,
+            "tags": [
+              [
+                "t",
+                "saveandplay"
+              ],
+              [
+                "t",
+                "saveandplay-deal"
+              ],
+              [
+                "t",
+                "pcgaming"
+              ],
+              [
+                "t",
+                "gamedeals"
+              ],
+              [
+                "imeta",
+                "url https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/410710/header.jpg?t=1774275834",
+                "m image/jpeg",
+                "alt Cover art for System Shock: Enhanced Edition"
+              ]
+            ],
+            "content": "System Shock: Enhanced Edition: -85% at GOG\n$1.49 (was $9.99)\nPrice checked 2026-12-27 16:29 UTC. Sale ends 2027-01-03 07:59 UTC.\nWhy today: lowest price we've tracked (22 days of data).\nAd: we may earn a commission if you buy.\n\n#pcgaming #gamedeals\n\nhttps://shared.akamai.steamstatic.com/store_item_assets/steam/apps/410710/header.jpg?t=1774275834\n\nhttps://saveandplay.com/deals/gog/system-shock-enhanced-edition/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-27",
+            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
+            "id": "01aa3c5fec30e3cb46fded7f01d798bf6ad07913591c8befd5ad5c0c52b6747a",
+            "sig": "7d7b09a5e803a388c6b306edd337db355ed9e0c9dc077e731555d374dd343b61c025f17f9ab7267a56d1cde3907d61f48886f33616f767f29a34ba3a178b24da"
           }
         }
       }
