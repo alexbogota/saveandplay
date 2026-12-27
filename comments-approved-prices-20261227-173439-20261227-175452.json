@@ -1,0 +1,72 @@
+{
+  "account": "prices",
+  "handle": "saveandplay.com",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-prices-20261227-173439.json",
+  "approvedAt": "2026-12-27T17:54:52.570Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:bpjuhmqvohtnauhgqpckfjba/app.bsky.feed.post/3n5nla6mbju2q",
+      "url": "https://bsky.app/profile/favedia.bsky.social/post/3n5nla6mbju2q",
+      "author": "favedia.bsky.social",
+      "context": "Bought a game in the Steam sale and don't like it? You can ask for a refund for any reason, if you bought it less than 14 days ago and played it for less than two hours. Ask through Steam Support. So try the game early, and watch the hours.",
+      "text": "Good reminder. Idle time in menus counts toward those two hours too, so close the game if you step away.",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:vcojzcxiimml4tixgxkq6cev/app.bsky.feed.post/3n5nepq5wd22c",
+      "url": "https://bsky.app/profile/developerdamien.bsky.social/post/3n5nepq5wd22c",
+      "author": "developerdamien.bsky.social",
+      "context": "I've been playing a lot of idle and casual games, and I've noticed a loss of... tolerance for resistance is what I guess I'd call it? Like I need to play more games with real failure states and actually demanding execution",
+      "text": "I get that. Roguelites like Hades or Dead Cells can be a nice way back: you fail properly, learn something, and you're straight into another run.",
+      "edited": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:saszihd6vwcpm2f3d4npjw6j/app.bsky.feed.post/3n5mq7m7sl22b",
+      "url": "https://bsky.app/profile/queernoctis.bsky.social/post/3n5mq7m7sl22b",
+      "author": "queernoctis.bsky.social",
+      "context": "ok everyone listen to me very carefully final fantasy xv and the episode ardyn dlc are on sale for $11.98 on steam i need all of you to go on there and buy it and play it right now right this second\nimage, no description",
+      "text": "Love the urgency. Episode Ardyn gives the villain a whole new side, so it pairs really well with the main game.",
+      "edited": false
+    },
+    {
+      "n": 4,
+      "uri": "at://did:plc:lb5dnroqbk4ikw4zmgdd77dd/app.bsky.feed.post/3n5mhld76hs2m",
+      "url": "https://bsky.app/profile/caseyexplosion.bsky.social/post/3n5mhld76hs2m",
+      "author": "caseyexplosion.bsky.social",
+      "context": "Anyway, that is a whopping 80 entries of steam sale recommendations, which is hopefully something for everyone. And, if you like what I do, and wanted to throw me a tip? It'll go towards more indie games and video production costs for my YouTube channel.\nlink card: Buy Casey Explosion a Coffee",
+      "text": "80 picks is serious work. Lists like this are a great way to find indies that never make it to the store front page.",
+      "edited": false
+    },
+    {
+      "n": 5,
+      "uri": "at://did:plc:t5mkd7hwvnabplnyni7mg2vj/app.bsky.feed.post/3n5m4eptssc2v",
+      "url": "https://bsky.app/profile/maxramsay.bsky.social/post/3n5m4eptssc2v",
+      "author": "maxramsay.bsky.social",
+      "context": "Hearts of Iron 4 is on sale again on Steam. As a white cis (mostly) straight man with an interest in WW2 and most importantly of all, on the autism spectrum, this *should* be my crack cocaine. I tried it once, I just couldn’t get it. Should I have to give my autism membership card back?\nimage, no description",
+      "text": "HoI4 is known for a rough first few hours, so you're in good company. If you ever retry, one country and one system at a time makes it much less overwhelming.",
+      "edited": false
+    },
+    {
+      "n": 6,
+      "uri": "at://did:plc:mwdadhkund752j3lngyx7pdv/app.bsky.feed.post/3n5lnauzcrs2k",
+      "url": "https://bsky.app/profile/hbrackets.bsky.social/post/3n5lnauzcrs2k",
+      "author": "hbrackets.bsky.social",
+      "context": "I tried to go back to Everquest a few years ago, its free to play now, but it kept hitting me with ads trying to get me to pay $40 to skip ahead to lvl 80. Is the game so bad and unfun now that its worth it to pay money to skip most of it? If thats the case, maybe i'll just not play it.",
+      "text": "I'd hold off on paying. Play the free part a bit first, and if it isn't fun for you yet, skipping ahead may not fix that.",
+      "edited": false
+    },
+    {
+      "n": 7,
+      "uri": "at://did:plc:32c4yt2575otmsqa4efdb7sm/app.bsky.feed.post/3n5nochiyf22z",
+      "url": "https://bsky.app/profile/anchipp.bsky.social/post/3n5nochiyf22z",
+      "author": "anchipp.bsky.social",
+      "context": "also idk if you really like a game won't you just keep playing it because it's fun? i know modern games are feeding everyone constant dopamine hits that makes it harder to enjoy stuff without the extra incentives but it's also fine to just like take a break from something if you're not feeling it",
+      "text": "Agreed. A game you love will still be there after a break, and coming back fresh can make it even better.",
+      "edited": false
+    }
+  ]
+}

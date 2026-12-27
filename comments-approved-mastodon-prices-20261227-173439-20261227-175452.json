@@ -1,0 +1,27 @@
+{
+  "account": "mastodon-prices",
+  "handle": "saveandplay@mastodon.social",
+  "platform": "mastodon",
+  "drafts": "comments-drafts-mastodon-prices-20261227-173439.json",
+  "approvedAt": "2026-12-27T17:54:52.797Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "https://mastodon.social/@ArgoThirteen@bark.lgbt/117855395908778331",
+      "url": "https://mastodon.social/@ArgoThirteen@bark.lgbt/117855395908778331",
+      "author": "ArgoThirteen@bark.lgbt",
+      "context": "Im looking for some game suggestions to play with others on stream, anyone have any suggestions for games that would fit that? #GameSuggestion #SmallContentCreator #StreamTogether",
+      "text": "If you want viewers to join in, the Jackbox Party Packs work nicely since people play from their phones with a room code. For a small group of friends, Lethal Company makes for very funny moments.",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "https://mastodon.social/@yvg@indieweb.social/117857527458694360",
+      "url": "https://mastodon.social/@yvg@indieweb.social/117857527458694360",
+      "author": "yvg@indieweb.social",
+      "context": "My kid asked for a farming game. Weeeell… now he can control the weather too 😆 #pixelart #retro #gaming #indie\nimage, no description",
+      "text": "Lucky kid. A farming game where you control the weather sounds like every farmer's dream.",
+      "edited": false
+    }
+  ]
+}
