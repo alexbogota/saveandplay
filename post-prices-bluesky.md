@@ -1,8 +1,8 @@
-Deponia: -90% at GOG
-$0.99 (was $9.99)
-Price checked Dec 26. Sale ends Jan 3. Lowest price we've tracked.
+System Shock: Enhanced Edition: -85% at GOG
+$1.49 (was $9.99)
+Price checked Dec 27. Sale ends Jan 3. Lowest price we've tracked.
 
-https://saveandplay.com/deals/gog/deponia/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-26
+https://saveandplay.com/deals/gog/system-shock-enhanced-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-27
 
-#PCGaming #GameDeals #PCGames #GOG #Gaming
+#PCGaming #GameDeals #SystemShock #VideoGames #DRMFree
 Ad

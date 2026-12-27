@@ -1,8 +1,8 @@
-Syberia II: -80% at GOG
-$2.59 (was $12.99)
-Price checked Dec 26. Sale ends Jan 3. Lowest price we've tracked.
+Day of the Tentacle Remastered: -75% at GOG
+$3.75 (was $14.99)
+Price checked Dec 27. Sale ends Jan 3.
 
-https://saveandplay.com/deals/gog/syberia-ii/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-26
+https://saveandplay.com/deals/gog/day-of-the-tentacle-remastered/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-27
 
-#GameDeals #PCGaming #PointAndClick #SyberiaII
+#GameDeals #PCGaming #PointAndClick #GOG
 Ad

@@ -1,8 +1,245 @@
 {
   "account": "Honest prices (Kinguin keys)",
-  "generatedAt": "2026-12-26T16:46:23.315Z",
-  "offDay": true,
-  "nextPostDay": "2026-12-27",
-  "candidates": [],
-  "posts": {}
+  "generatedAt": "2026-12-27T17:16:39.326Z",
+  "builtBy": "commit 34838bd, schedule, run #88 attempt 1",
+  "pricesCheckedAt": "2026-12-27T16:45:28.205Z",
+  "warnings": [],
+  "candidates": [
+    {
+      "id": "kinguin-dead-cells",
+      "kind": "deal",
+      "title": "Dead Cells",
+      "store": "Kinguin",
+      "price": 5.41,
+      "was": 12.49,
+      "discount": 57,
+      "endsAt": null,
+      "endsInHours": null,
+      "priceCheckedAt": "2026-12-27T15:36:19.894Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/588650/header.jpg?t=1779086887",
+      "drminfo": null,
+      "coverAlt": "Cover art for Dead Cells",
+      "facts": {
+        "year": 2018,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Indie"
+        ],
+        "tags": []
+      },
+      "marketplace": true,
+      "compareTo": "Steam",
+      "score": 5.7,
+      "discountRank": 5,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 10,
+        "lowest": false,
+        "since": "2026-12-18"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/kinguin/dead-cells/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-27",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 5 of 15"
+      ]
+    },
+    {
+      "id": "kinguin-farming-simulator-19",
+      "kind": "deal",
+      "title": "Farming Simulator 19",
+      "store": "Kinguin",
+      "price": 6.67,
+      "was": 14.99,
+      "discount": 56,
+      "endsAt": null,
+      "endsInHours": null,
+      "priceCheckedAt": "2026-12-27T15:36:19.892Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787860/header.jpg?t=1786447399",
+      "drminfo": null,
+      "coverAlt": "Cover art for Farming Simulator 19",
+      "facts": {
+        "year": 2018,
+        "genres": [
+          "Simulation"
+        ],
+        "tags": []
+      },
+      "marketplace": true,
+      "compareTo": "Steam",
+      "score": 5.6,
+      "discountRank": 6,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 9,
+        "lowest": false,
+        "since": "2026-12-19"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/kinguin/farming-simulator-19/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-27",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 6 of 15"
+      ]
+    },
+    {
+      "id": "kinguin-skul-the-hero-slayer",
+      "kind": "deal",
+      "title": "Skul: The Hero Slayer",
+      "store": "Kinguin",
+      "price": 4.55,
+      "was": 9.99,
+      "discount": 54,
+      "endsAt": null,
+      "endsInHours": null,
+      "priceCheckedAt": "2026-12-27T15:36:19.896Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1147560/header.jpg?t=1774420210",
+      "drminfo": null,
+      "coverAlt": "Cover art for Skul: The Hero Slayer",
+      "facts": {
+        "year": 2021,
+        "genres": [
+          "Action",
+          "Indie"
+        ],
+        "tags": []
+      },
+      "marketplace": true,
+      "compareTo": "Steam",
+      "score": 5.4,
+      "discountRank": 7,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 8,
+        "lowest": false,
+        "since": "2026-12-20"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/kinguin/skul-the-hero-slayer/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-27",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 7 of 15"
+      ]
+    },
+    {
+      "id": "kinguin-barotrauma",
+      "kind": "deal",
+      "title": "Barotrauma",
+      "store": "Kinguin",
+      "price": 9.78,
+      "was": 17.49,
+      "discount": 44,
+      "endsAt": null,
+      "endsInHours": null,
+      "priceCheckedAt": "2026-12-27T15:36:19.892Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/602960/c0d46191eb25aea4e146feb6d6b509f36a7de1cd/header.jpg?t=1796221614",
+      "drminfo": null,
+      "coverAlt": "Cover art for Barotrauma",
+      "facts": {
+        "year": 2023,
+        "genres": [
+          "Action",
+          "Indie",
+          "Simulation",
+          "Strategy"
+        ],
+        "tags": []
+      },
+      "marketplace": true,
+      "compareTo": "Steam",
+      "score": 4.4,
+      "discountRank": 8,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 6,
+        "lowest": false,
+        "since": "2026-12-22"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/kinguin/barotrauma/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-27",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 8 of 15"
+      ]
+    },
+    {
+      "id": "kinguin-doom-eternal",
+      "kind": "deal",
+      "title": "DOOM Eternal",
+      "store": "Kinguin",
+      "price": 5.81,
+      "was": 9.89,
+      "discount": 41,
+      "endsAt": null,
+      "endsInHours": null,
+      "priceCheckedAt": "2026-12-27T15:36:19.897Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/782330/feaf8293bcd2d078422faa547bc0d707c08f606e/header.jpg?t=1783432602",
+      "drminfo": null,
+      "coverAlt": "Cover art for DOOM Eternal",
+      "facts": {
+        "year": 2020,
+        "genres": [
+          "Action"
+        ],
+        "tags": []
+      },
+      "marketplace": true,
+      "compareTo": "Steam",
+      "score": 4.1,
+      "discountRank": 9,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 12,
+        "lowest": false,
+        "since": "2026-10-23"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/kinguin/doom-eternal/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-27",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 9 of 15"
+      ]
+    }
+  ],
+  "gogNews": [],
+  "topical": [],
+  "topics": [],
+  "left": {
+    "otherStore": 58,
+    "hidden": 0,
+    "notNiche": 0,
+    "noFacts": 0,
+    "taken": 0,
+    "repeat": 0,
+    "smallDiscount": 0,
+    "ended": 0,
+    "endsTooSoon": 0,
+    "oldPrice": 0
+  },
+  "sources": {
+    "total": 11,
+    "failed": []
+  },
+  "posts": {
+    "bluesky": {
+      "text": "Dead Cells: $5.41 at Kinguin, 57% below the current Steam price ($12.49).\nMarketplace key from an independent seller, so check the seller and region. Price checked Dec 27.\n\nhttps://saveandplay.com/deals/kinguin/dead-cells/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-27\n\n#PCGaming #GameDeals #Kinguin #Gaming\nAd",
+      "length": 240,
+      "max": 300,
+      "link": "https://saveandplay.com/deals/kinguin/dead-cells/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-27",
+      "deal": "kinguin-dead-cells"
+    },
+    "mastodon": {
+      "text": "Dead Cells: $5.41 at Kinguin\n57% below the current Steam price ($12.49).\nMarketplace key from an independent seller: check the seller's rating and the region before you buy.\nPrice checked Dec 27.\n\nhttps://saveandplay.com/deals/kinguin/dead-cells/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-27\n\n#GameDeals #PCGaming #Kinguin #DeadCells\nAd",
+      "length": 265,
+      "max": 500,
+      "link": "https://saveandplay.com/deals/kinguin/dead-cells/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-27",
+      "deal": "kinguin-dead-cells"
+    }
+  }
 }

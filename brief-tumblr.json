@@ -1,65 +1,57 @@
 {
   "account": "Honest prices",
-  "generatedAt": "2026-12-26T16:46:23.315Z",
-  "builtBy": "commit e7236bc, schedule, run #87 attempt 1",
-  "pricesCheckedAt": "2026-12-26T15:50:03.647Z",
+  "generatedAt": "2026-12-27T17:16:39.326Z",
+  "builtBy": "commit 34838bd, schedule, run #88 attempt 1",
+  "pricesCheckedAt": "2026-12-27T16:45:28.205Z",
   "warnings": [],
   "candidates": [
     {
-      "id": "gog-deponia",
+      "id": "gog-system-shock-enhanced-edition",
       "kind": "deal",
-      "title": "Deponia",
+      "title": "System Shock: Enhanced Edition",
       "store": "GOG",
-      "price": 0.99,
+      "price": 1.49,
       "was": 9.99,
-      "discount": 90,
+      "discount": 85,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 183,
-      "priceCheckedAt": "2026-12-26T15:49:43.710Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214340/header.jpg?t=1793896446",
+      "endsInHours": 159,
+      "priceCheckedAt": "2026-12-27T16:29:24.612Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/410710/header.jpg?t=1774275834",
       "drminfo": null,
-      "coverAlt": "Cover art for Deponia",
+      "coverAlt": "Cover art for System Shock: Enhanced Edition",
       "facts": {
-        "year": 2012,
+        "year": 1994,
         "genres": [
-          "Modern",
-          "Adventure",
-          "Point-and-click"
+          "Shooter",
+          "FPP",
+          "Sci-fi"
         ],
         "tags": [
-          "Adventure",
-          "Indie",
-          "Story Rich",
-          "2D",
-          "Puzzle",
+          "Sci-fi",
           "Classic",
+          "First-Person",
           "Science",
-          "Great Soundtrack",
-          "Funny",
-          "Point&Click",
-          "Modern",
-          "Dystopian",
-          "Hidden Object",
-          "Steampunk"
+          "FPS",
+          "Shooter"
         ]
       },
       "marketplace": false,
       "compareTo": null,
-      "score": 11,
-      "discountRank": 5,
+      "score": 10.5,
+      "discountRank": 18,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 21,
+        "days": 22,
         "lowest": true,
-        "since": "2026-10-08"
+        "since": "2026-10-10"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/deponia/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-26",
+      "link": "https://saveandplay.com/deals/gog/system-shock-enhanced-edition/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-27",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (21 days of data)",
-        "deepest-discount rank 5 of 53"
+        "lowest price we've tracked (22 days of data)",
+        "deepest-discount rank 18 of 54"
       ]
     },
     {
@@ -71,8 +63,8 @@
       "was": 19.99,
       "discount": 80,
       "endsAt": "2027-01-03T10:00:00+02:00",
-      "endsInHours": 183,
-      "priceCheckedAt": "2026-12-26T15:49:43.710Z",
+      "endsInHours": 159,
+      "priceCheckedAt": "2026-12-27T16:29:24.612Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/973760/f748e07df077bb0cf4c49d4bc0f6437f510c5251/header.jpg?t=1761829221",
       "drminfo": null,
       "coverAlt": "Cover art for Thronebreaker: The Witcher Tales",
@@ -107,20 +99,20 @@
       "marketplace": false,
       "compareTo": null,
       "score": 10,
-      "discountRank": 22,
+      "discountRank": 23,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 35,
+        "days": 36,
         "lowest": true,
         "since": "2026-10-07"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-26",
+      "link": "https://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-27",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (35 days of data)",
-        "deepest-discount rank 22 of 53"
+        "lowest price we've tracked (36 days of data)",
+        "deepest-discount rank 23 of 54"
       ]
     },
     {
@@ -132,8 +124,8 @@
       "was": 8.99,
       "discount": 89,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 183,
-      "priceCheckedAt": "2026-12-26T15:49:43.710Z",
+      "endsInHours": 159,
+      "priceCheckedAt": "2026-12-27T16:29:24.612Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8000/header.jpg?t=1729009457",
       "drminfo": null,
       "coverAlt": "Cover art for Tomb Raider: Anniversary",
@@ -160,15 +152,66 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 11,
+        "days": 12,
         "lowest": false,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-26",
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-27",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 11 of 53"
+        "deepest-discount rank 11 of 54"
+      ]
+    },
+    {
+      "id": "gog-anachronox",
+      "kind": "deal",
+      "title": "Anachronox",
+      "store": "GOG",
+      "price": 0.99,
+      "was": 6.99,
+      "discount": 86,
+      "endsAt": "2027-01-03T09:59:00+02:00",
+      "endsInHours": 159,
+      "priceCheckedAt": "2026-12-27T16:29:24.612Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242940/header.jpg?t=1783003650",
+      "drminfo": null,
+      "coverAlt": "Cover art for Anachronox",
+      "facts": {
+        "year": 2001,
+        "genres": [
+          "Role-playing",
+          "Action",
+          "Sci-fi"
+        ],
+        "tags": [
+          "Action",
+          "Story Rich",
+          "Role-playing",
+          "Sci-fi",
+          "Classic",
+          "Science",
+          "Funny",
+          "Third Person",
+          "Tactical RPG"
+        ]
+      },
+      "marketplace": false,
+      "compareTo": null,
+      "score": 9.6,
+      "discountRank": 13,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 12,
+        "lowest": false,
+        "since": "2026-12-16"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/gog/anachronox/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-27",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 13 of 54"
       ]
     },
     {
@@ -180,8 +223,8 @@
       "was": 6.99,
       "discount": 86,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 183,
-      "priceCheckedAt": "2026-12-26T15:49:43.710Z",
+      "endsInHours": 159,
+      "priceCheckedAt": "2026-12-27T16:29:24.612Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7000/header.jpg?t=1729009388",
       "drminfo": null,
       "coverAlt": "Cover art for Tomb Raider: Legend",
@@ -203,93 +246,45 @@
       "marketplace": false,
       "compareTo": null,
       "score": 9.6,
-      "discountRank": 13,
-      "sites": 0,
-      "mentions": [],
-      "history": {
-        "days": 11,
-        "lowest": false,
-        "since": "2026-12-16"
-      },
-      "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-26",
-      "linkKind": "link to our site",
-      "whyToday": [
-        "deepest-discount rank 13 of 53"
-      ]
-    },
-    {
-      "id": "gog-this-war-of-mine",
-      "kind": "deal",
-      "title": "This War of Mine",
-      "store": "GOG",
-      "price": 2.99,
-      "was": 19.99,
-      "discount": 85,
-      "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 183,
-      "priceCheckedAt": "2026-12-26T15:49:43.710Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/26fb8c9bb7b9e3a17469d8026ee3fa510ee7f8f5/header.jpg?t=1792057984",
-      "drminfo": null,
-      "coverAlt": "Cover art for This War of Mine",
-      "facts": {
-        "year": 2014,
-        "genres": [
-          "Action",
-          "Adventure",
-          "Survival"
-        ],
-        "tags": [
-          "Adventure",
-          "Action",
-          "Indie",
-          "Story Rich",
-          "Atmospheric",
-          "Choices Matter",
-          "Management",
-          "Survival",
-          "Resource Management",
-          "Real-Time",
-          "War",
-          "Crafting",
-          "Base Building",
-          "Emotional",
-          "Post-apocalyptic",
-          "Stealth",
-          "Psychological"
-        ]
-      },
-      "marketplace": false,
-      "compareTo": null,
-      "score": 9.5,
       "discountRank": 14,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 67,
+        "days": 12,
         "lowest": false,
-        "since": "2026-10-19"
+        "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-26",
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-27",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 14 of 53"
+        "deepest-discount rank 14 of 54"
       ]
     }
   ],
   "gogNews": [],
-  "topical": [
-    {
-      "title": "DEATHLOOP is FREE on Epic Games Store for Christmas",
-      "source": "Indie Game Bundles",
-      "link": "https://www.indiegamebundles.com/deathloop-is-free-on-epic-games-store-for-christmas/",
-      "t": 1798221279000,
-      "keyword": "free",
-      "summary": "Epic's Christmas Day mystery game is DEATHLOOP, the critically acclaimed first-person action game from Arkane Lyon, the studio behind Dishonored. The post DEAT…"
-    }
-  ],
+  "topical": [],
   "topics": [
+    {
+      "headline": "Battle.net’s 30th Anniversary Sale is still underway, offering discounts of up to 75% on popular games",
+      "score": 7,
+      "sites": [
+        "gg.deals"
+      ],
+      "keywords": [
+        "sale",
+        "discounts"
+      ],
+      "games": [],
+      "items": [
+        {
+          "source": "gg.deals News",
+          "title": "Battle.net’s 30th Anniversary Sale is still underway, offering discounts of up to 75% on popular games",
+          "link": "https://gg.deals/deal/battlenets-30th-anniversary-sale-is-still-underway-offering-discounts-of-up-to-75-on-popular-games/",
+          "published": "2026-12-26T20:00:00.000Z"
+        }
+      ]
+    },
     {
       "headline": "A new Humble Bundle is here, featuring 6 indie horror games to play",
       "score": 7,
@@ -311,28 +306,27 @@
       ]
     },
     {
-      "headline": "The latest GOG Winter Sale 2026 free game is now available to claim!",
-      "score": 7,
+      "headline": "UNBEATABLE is FREE on Epic Games Store for 24 hours",
+      "score": 5,
       "sites": [
-        "gg.deals"
+        "indiegamebundles.com"
       ],
       "keywords": [
-        "sale",
         "free"
       ],
       "games": [],
       "items": [
         {
-          "source": "gg.deals Freebies",
-          "title": "The latest GOG Winter Sale 2026 free game is now available to claim!",
-          "link": "https://gg.deals/freebie/the-latest-gog-winter-sale-2026-free-game-is-now-available-to-claim/",
-          "published": "2026-12-25T17:00:00.000Z"
+          "source": "Indie Game Bundles",
+          "title": "UNBEATABLE is FREE on Epic Games Store for 24 hours",
+          "link": "https://www.indiegamebundles.com/unbeatable-is-free-on-epic-games-store-for-24-hours/",
+          "published": "2026-12-26T20:04:20.000Z"
         },
         {
-          "source": "gg.deals News",
-          "title": "The latest GOG Winter Sale 2026 free game is now available to claim!",
-          "link": "https://gg.deals/freebie/the-latest-gog-winter-sale-2026-free-game-is-now-available-to-claim/",
-          "published": "2026-12-25T17:00:00.000Z"
+          "source": "Indie Game Bundles",
+          "title": "DEATHLOOP is FREE on Epic Games Store for Christmas",
+          "link": "https://www.indiegamebundles.com/deathloop-is-free-on-epic-games-store-for-christmas/",
+          "published": "2026-12-25T17:54:39.000Z"
         }
       ]
     },
@@ -377,25 +371,6 @@
           "title": "New FREE games this weekend (December 26-27, 2026): your comprehensive roundup",
           "link": "https://gg.deals/freebie/new-free-games-this-weekend-december-26-27-2026-your-comprehensive-roundup/",
           "published": "2026-12-26T09:45:00.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "The Dark Eye: Memoria is FREE to keep on GOG",
-      "score": 5,
-      "sites": [
-        "indiegamebundles.com"
-      ],
-      "keywords": [
-        "free"
-      ],
-      "games": [],
-      "items": [
-        {
-          "source": "Indie Game Bundles",
-          "title": "The Dark Eye: Memoria is FREE to keep on GOG",
-          "link": "https://www.indiegamebundles.com/the-dark-eye-memoria-is-free-to-keep-on-gog/",
-          "published": "2026-12-25T18:02:13.000Z"
         }
       ]
     }

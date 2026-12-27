@@ -1,9 +1,248 @@
 {
  "account": "Honest prices",
- "generatedAt": "2026-12-26T16:46:23.315Z",
+ "generatedAt": "2026-12-27T17:16:39.326Z",
  "windowHours": 48,
- "count": 46,
+ "count": 48,
  "items": [
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "PC Gamer crafting menace Andrea Shearon's top 10 games of 2026",
+   "link": "https://www.pcgamer.com/games/pc-gamer-crafting-menace-andrea-shearons-top-10-games-of-2026/",
+   "published": "2026-12-27T17:00:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Rock Paper Shotgun",
+   "domain": "rockpapershotgun.com",
+   "title": "Julian's most anticipated PC games for 2027",
+   "link": "https://www.rockpapershotgun.com/julians-most-anticipated-pc-games-for-2027",
+   "published": "2026-12-27T17:00:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "GamerPower (PC)",
+   "domain": "gamerpower.com",
+   "title": "Monument Valley 3 (Epic Games) Giveaway",
+   "link": "https://www.gamerpower.com/monument-valley-3-epic-games-giveaway",
+   "published": "2026-12-27T16:03:35.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals Freebies",
+   "domain": "gg.deals",
+   "title": "Epic's twelfth mystery freebie (December 27) is the latest game in an award-winning series!",
+   "link": "https://gg.deals/freebie/epics-twelfth-mystery-freebie-december-27-is-the-latest-game-in-an-award-winning-series/",
+   "published": "2026-12-27T16:00:00.000Z",
+   "status": "dropped",
+   "storyHeadline": "Epic's twelfth mystery freebie (December 27) is the latest game in an award-winning series!",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "Epic's twelfth mystery freebie (December 27) is the latest game in an award-winning series!",
+   "link": "https://gg.deals/freebie/epics-twelfth-mystery-freebie-december-27-is-the-latest-game-in-an-award-winning-series/",
+   "published": "2026-12-27T16:00:00.000Z",
+   "status": "dropped",
+   "storyHeadline": "Epic's twelfth mystery freebie (December 27) is the latest game in an award-winning series!",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "Games are better when they don't worry whether you'll see everything",
+   "link": "https://www.pcgamer.com/games/games-are-better-when-they-dont-worry-whether-youll-see-everything/",
+   "published": "2026-12-27T16:00:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "It may not be the most powerful gaming handheld I used this year, but the Asus ROG Ally X20 is the prettiest and the best feeling",
+   "link": "https://www.pcgamer.com/hardware/handheld-gaming-pcs/it-may-not-be-the-most-powerful-gaming-handheld-i-used-this-year-but-the-asus-rog-ally-x20-is-the-prettiest-and-the-best-feeling/",
+   "published": "2026-12-27T16:00:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Rock Paper Shotgun",
+   "domain": "rockpapershotgun.com",
+   "title": "The RPS Selection Box: Mark's bonus games of the year 2026",
+   "link": "https://www.rockpapershotgun.com/the-rps-selection-box-marks-bonus-games-of-the-year-2026",
+   "published": "2026-12-27T16:00:00.000Z",
+   "status": "dropped",
+   "storyHeadline": "The RPS Selection Box: Mark's bonus games of the year 2026",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "Silent Hill: Townfall was robbed of its rightful place in the limelight this awards season—I blame myself",
+   "link": "https://www.pcgamer.com/games/horror/silent-hill-townfall-was-robbed-of-its-rightful-place-in-the-limelight-this-awards-season-i-blame-myself/",
+   "published": "2026-12-27T15:00:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "PC Gamer Hardware Awards: The best gaming headset of 2026 is... the PowerA LucidSound LS500",
+   "link": "https://www.pcgamer.com/hardware/gaming-headsets/pc-gamer-hardware-awards-the-best-gaming-headset-of-2026-is-the-powera-lucidsound-ls500/",
+   "published": "2026-12-27T14:00:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "There were some positives about PC hardware in 2026",
+   "link": "https://www.pcgamer.com/hardware/there-were-some-positives-about-pc-hardware-in-2026/",
+   "published": "2026-12-27T14:00:00.000Z",
+   "status": "dropped",
+   "storyHeadline": "There were some positives about PC hardware in 2026",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "PC Gamer Hardware Awards: The best gaming keyboard of 2026 is... the Wooting 60HE v2",
+   "link": "https://www.pcgamer.com/hardware/gaming-keyboards/pc-gamer-hardware-awards-the-best-gaming-keyboard-of-2026-is-the-wooting-60he-v2/",
+   "published": "2026-12-27T12:00:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Rock Paper Shotgun",
+   "domain": "rockpapershotgun.com",
+   "title": "The third RPS Christmas Cracker 2026",
+   "link": "https://www.rockpapershotgun.com/the-third-rps-christmas-cracker-2026",
+   "published": "2026-12-27T10:00:00.000Z",
+   "status": "dropped",
+   "storyHeadline": "The third RPS Christmas Cracker 2026",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Eurogamer",
+   "domain": "eurogamer.net",
+   "title": "I always thought Sekiro would keep the crown, but Onimusha: Way of the Sword's perfect final boss fight will stay with me forever",
+   "link": "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026",
+   "published": "2026-12-27T10:00:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Indie Game Bundles",
+   "domain": "indiegamebundles.com",
+   "title": "UNBEATABLE is FREE on Epic Games Store for 24 hours",
+   "link": "https://www.indiegamebundles.com/unbeatable-is-free-on-epic-games-store-for-24-hours/",
+   "published": "2026-12-26T20:04:20.000Z",
+   "status": "topic",
+   "topic": 3,
+   "storyHeadline": "UNBEATABLE is FREE on Epic Games Store for 24 hours",
+   "score": 5
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "Battle.net’s 30th Anniversary Sale is still underway, offering discounts of up to 75% on popular games",
+   "link": "https://gg.deals/deal/battlenets-30th-anniversary-sale-is-still-underway-offering-discounts-of-up-to-75-on-popular-games/",
+   "published": "2026-12-26T20:00:00.000Z",
+   "status": "topic",
+   "topic": 1,
+   "score": 7
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "The criminally overlooked Jak & Daxter racing game has joined the original trio on PC with an unofficial port",
+   "link": "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/",
+   "published": "2026-12-26T19:44:26.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "Spike Chunsoft says it will take 'firm action' against leaked Danganronpa 2x2 footage and 'pursue further legal action' in the most serious cases",
+   "link": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
+   "published": "2026-12-26T18:29:55.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals Freebies",
+   "domain": "gg.deals",
+   "title": "Surprise! Epic Games Store has two more FREEBIES to claim",
+   "link": "https://gg.deals/freebie/surprise-epic-games-store-has-two-more-freebies-to-claim/",
+   "published": "2026-12-26T18:00:00.000Z",
+   "status": "dropped",
+   "storyHeadline": "Surprise! Epic Games Store has two more FREEBIES to claim",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "Surprise! Epic Games Store has two more FREEBIES to claim",
+   "link": "https://gg.deals/freebie/surprise-epic-games-store-has-two-more-freebies-to-claim/",
+   "published": "2026-12-26T18:00:00.000Z",
+   "status": "dropped",
+   "storyHeadline": "Surprise! Epic Games Store has two more FREEBIES to claim",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "Insect brains playing Doom, binocular overlap and dancing Amazon speakers were just some of our hardware highlights of 2026",
+   "link": "https://www.pcgamer.com/hardware/insect-brains-playing-doom-binocular-overlap-and-dancing-amazon-speakers-were-just-some-of-our-hardware-highlights-of-2026/",
+   "published": "2026-12-26T18:00:00.000Z",
+   "status": "dropped",
+   "storyHeadline": "There were some positives about PC hardware in 2026",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions",
+   "link": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions/",
+   "published": "2026-12-26T18:00:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "PC Gamer FPS expert Morgan Park's top 10 games of the year",
+   "link": "https://www.pcgamer.com/games/pc-gamer-fps-expert-morgan-parks-top-10-games-of-the-year/",
+   "published": "2026-12-26T17:00:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
   {
    "source": "GamerPower (PC)",
    "domain": "gamerpower.com",
@@ -11,7 +250,6 @@
    "link": "https://www.gamerpower.com/unbeatable-epic-games-giveaway",
    "published": "2026-12-26T16:06:33.000Z",
    "status": "dropped",
-   "storyHeadline": "UNBEATABLE (Epic Games) Giveaway",
    "score": 3,
    "note": "one site, no keyword of the account, not about a game we list"
   },
@@ -64,7 +302,7 @@
    "link": "https://www.rockpapershotgun.com/the-rps-selection-box-callum-bonus-games-of-the-year-2026",
    "published": "2026-12-26T16:00:00.000Z",
    "status": "dropped",
-   "storyHeadline": "The RPS Selection Box: Callum's bonus games of the year 2026",
+   "storyHeadline": "The RPS Selection Box: Mark's bonus games of the year 2026",
    "score": 3,
    "note": "one site, no keyword of the account, not about a game we list"
   },
@@ -91,16 +329,6 @@
   {
    "source": "PC Gamer",
    "domain": "pcgamer.com",
-   "title": "I bloody love my Steam Machine no matter what the internet says, and I hope Valve sticks to its guns",
-   "link": "https://www.pcgamer.com/hardware/steam-machines/i-bloody-love-my-steam-machine-no-matter-what-the-internet-says-and-i-hope-valve-sticks-to-its-guns/",
-   "published": "2026-12-26T14:00:00.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "PC Gamer",
-   "domain": "pcgamer.com",
    "title": "PC Gamer Hardware Awards: The best gaming CPU of 2026 is… the Intel Core Ultra 7 270K Plus",
    "link": "https://www.pcgamer.com/hardware/processors/pc-gamer-hardware-awards-the-best-gaming-cpu-of-2026-is-the-intel-core-ultra-7-270k-plus/",
    "published": "2026-12-26T14:00:00.000Z",
@@ -109,9 +337,19 @@
    "note": "one site, no keyword of the account, not about a game we list"
   },
   {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "I bloody love my Steam Machine no matter what the internet says, and I hope Valve sticks to its guns",
+   "link": "https://www.pcgamer.com/hardware/steam-machines/i-bloody-love-my-steam-machine-no-matter-what-the-internet-says-and-i-hope-valve-sticks-to-its-guns/",
+   "published": "2026-12-26T14:00:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
    "source": "Eurogamer",
    "domain": "eurogamer.net",
-   "title": "The 50 best games of 2026, ranked: 50-41",
+   "title": "The 50 best games of 2026, ranked: 40-31",
    "link": "https://www.eurogamer.net/the-50-best-games-of-2026-ranked",
    "published": "2026-12-26T13:00:00.000Z",
    "status": "dropped",
@@ -125,7 +363,7 @@
    "link": "https://www.pcgamer.com/gaming-laptop-deals/",
    "published": "2026-12-26T12:15:06.000Z",
    "status": "topic",
-   "topic": 3,
+   "topic": 4,
    "score": 5
   },
   {
@@ -135,7 +373,7 @@
    "link": "https://gg.deals/bundle/a-new-humble-bundle-is-here-featuring-6-indie-horror-games-to-play/",
    "published": "2026-12-26T12:00:00.000Z",
    "status": "topic",
-   "topic": 1,
+   "topic": 2,
    "score": 7
   },
   {
@@ -165,7 +403,7 @@
    "link": "https://www.rockpapershotgun.com/the-second-rps-christmas-cracker-2026",
    "published": "2026-12-26T10:00:00.000Z",
    "status": "dropped",
-   "storyHeadline": "The second RPS Christmas Cracker 2026",
+   "storyHeadline": "The third RPS Christmas Cracker 2026",
    "score": 3,
    "note": "one site, no keyword of the account, not about a game we list"
   },
@@ -186,7 +424,7 @@
    "link": "https://gg.deals/freebie/new-free-games-this-weekend-december-26-27-2026-your-comprehensive-roundup/",
    "published": "2026-12-26T09:45:00.000Z",
    "status": "topic",
-   "topic": 4,
+   "topic": 5,
    "storyHeadline": "New FREE games this weekend (December 26-27, 2026): your comprehensive roundup",
    "score": 5
   },
@@ -197,7 +435,7 @@
    "link": "https://gg.deals/freebie/new-free-games-this-weekend-december-26-27-2026-your-comprehensive-roundup/",
    "published": "2026-12-26T09:45:00.000Z",
    "status": "topic",
-   "topic": 4,
+   "topic": 5,
    "storyHeadline": "New FREE games this weekend (December 26-27, 2026): your comprehensive roundup",
    "score": 5
   },
@@ -247,8 +485,7 @@
    "title": "The Dark Eye: Memoria is FREE to keep on GOG",
    "link": "https://www.indiegamebundles.com/the-dark-eye-memoria-is-free-to-keep-on-gog/",
    "published": "2026-12-25T18:02:13.000Z",
-   "status": "topic",
-   "topic": 5,
+   "status": "topic-below-cut",
    "score": 5
   },
   {
@@ -257,231 +494,10 @@
    "title": "DEATHLOOP is FREE on Epic Games Store for Christmas",
    "link": "https://www.indiegamebundles.com/deathloop-is-free-on-epic-games-store-for-christmas/",
    "published": "2026-12-25T17:54:39.000Z",
-   "status": "topic-below-cut",
-   "storyHeadline": "DEATHLOOP is FREE on Epic Games Store for Christmas",
-   "score": 5
-  },
-  {
-   "source": "gg.deals Freebies",
-   "domain": "gg.deals",
-   "title": "The latest GOG Winter Sale 2026 free game is now available to claim!",
-   "link": "https://gg.deals/freebie/the-latest-gog-winter-sale-2026-free-game-is-now-available-to-claim/",
-   "published": "2026-12-25T17:00:00.000Z",
    "status": "topic",
-   "topic": 2,
-   "storyHeadline": "The latest GOG Winter Sale 2026 free game is now available to claim!",
-   "score": 7
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "The latest GOG Winter Sale 2026 free game is now available to claim!",
-   "link": "https://gg.deals/freebie/the-latest-gog-winter-sale-2026-free-game-is-now-available-to-claim/",
-   "published": "2026-12-25T17:00:00.000Z",
-   "status": "topic",
-   "topic": 2,
-   "storyHeadline": "The latest GOG Winter Sale 2026 free game is now available to claim!",
-   "score": 7
-  },
-  {
-   "source": "Rock Paper Shotgun",
-   "domain": "rockpapershotgun.com",
-   "title": "James' most anticipated PC games for 2027",
-   "link": "https://www.rockpapershotgun.com/james-most-anticipated-pc-games-for-2027",
-   "published": "2026-12-25T17:00:00.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "GamerPower (PC)",
-   "domain": "gamerpower.com",
-   "title": "DEATHLOOP (Epic Games) Giveaway",
-   "link": "https://www.gamerpower.com/deathloop-epic-games-giveaway",
-   "published": "2026-12-25T16:01:00.000Z",
-   "status": "dropped",
-   "storyHeadline": "UNBEATABLE (Epic Games) Giveaway",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "gg.deals Freebies",
-   "domain": "gg.deals",
-   "title": "Epic's tenth mystery freebie (December 25) is finally a game from a major publisher!",
-   "link": "https://gg.deals/freebie/epics-tenth-mystery-freebie-december-25-is-finally-a-game-from-a-major-publisher/",
-   "published": "2026-12-25T16:00:00.000Z",
-   "status": "dropped",
-   "storyHeadline": "Epic's tenth mystery freebie (December 25) is finally a game from a major publisher!",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "Epic's tenth mystery freebie (December 25) is finally a game from a major publisher!",
-   "link": "https://gg.deals/freebie/epics-tenth-mystery-freebie-december-25-is-finally-a-game-from-a-major-publisher/",
-   "published": "2026-12-25T16:00:00.000Z",
-   "status": "dropped",
-   "storyHeadline": "Epic's tenth mystery freebie (December 25) is finally a game from a major publisher!",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "Rock Paper Shotgun",
-   "domain": "rockpapershotgun.com",
-   "title": "The RPS Selection Box: Julian's bonus games of the year 2026",
-   "link": "https://www.rockpapershotgun.com/the-rps-selection-box-julians-bonus-games-of-the-year-2026",
-   "published": "2026-12-25T16:00:00.000Z",
-   "status": "dropped",
-   "storyHeadline": "The RPS Selection Box: Callum's bonus games of the year 2026",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "GamerPower (PC)",
-   "domain": "gamerpower.com",
-   "title": "Memoria (GOG) Giveaway",
-   "link": "https://www.gamerpower.com/memoria-gog-giveaway",
-   "published": "2026-12-25T14:38:18.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "GamerPower (PC)",
-   "domain": "gamerpower.com",
-   "title": "Hotdog Killer (Itch.io) Giveaway",
-   "link": "https://www.gamerpower.com/hotdog-killer-itch-io-giveaway",
-   "published": "2026-12-25T14:37:18.000Z",
-   "status": "dropped",
-   "storyHeadline": "Hotdog Killer (Itch.io) Giveaway",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "GamerPower (PC)",
-   "domain": "gamerpower.com",
-   "title": "Labyrinthine Dreams (Itch.io) Giveaway",
-   "link": "https://www.gamerpower.com/labyrinthine-dreams-itch-io-giveaway",
-   "published": "2026-12-25T14:37:18.000Z",
-   "status": "dropped",
-   "storyHeadline": "Hotdog Killer (Itch.io) Giveaway",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "GamerPower (PC)",
-   "domain": "gamerpower.com",
-   "title": "Saga of the Moon Priestess (Itch.io) Giveaway",
-   "link": "https://www.gamerpower.com/saga-of-the-moon-priestess-itch-io-giveaway",
-   "published": "2026-12-25T14:07:06.000Z",
-   "status": "dropped",
-   "storyHeadline": "Hotdog Killer (Itch.io) Giveaway",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "GamerPower (PC)",
-   "domain": "gamerpower.com",
-   "title": "What Happened to Squad 7 (Itch.io) Giveaway",
-   "link": "https://www.gamerpower.com/what-happened-to-squad-7-itch-io-giveaway",
-   "published": "2026-12-25T13:37:00.000Z",
-   "status": "dropped",
-   "storyHeadline": "Hotdog Killer (Itch.io) Giveaway",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "GamerPower (PC)",
-   "domain": "gamerpower.com",
-   "title": "Exit Limbo: Opening (IndieGala) Giveaway",
-   "link": "https://www.gamerpower.com/exit-limbo-opening-pc",
-   "published": "2026-12-25T13:36:43.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "Save an extra 10% on Fanatical bundles for a limited time!",
-   "link": "https://gg.deals/bundle/save-an-extra-10-fanatical-bundles-for-a-limited-time/",
-   "published": "2026-12-25T11:30:00.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "Steam Winter Sale 2026: the 50 Best Short Games Under $5 to play (& finish) this Christmas",
-   "link": "https://gg.deals/wallet-friendly/steam-winter-sale-2026-the-50-best-short-games-under-5-to-play-finish-this-christmas/",
-   "published": "2026-12-25T10:00:00.000Z",
-   "status": "topic-below-cut",
+   "topic": 3,
+   "storyHeadline": "UNBEATABLE is FREE on Epic Games Store for 24 hours",
    "score": 5
-  },
-  {
-   "source": "Rock Paper Shotgun",
-   "domain": "rockpapershotgun.com",
-   "title": "The first RPS Christmas Cracker 2026",
-   "link": "https://www.rockpapershotgun.com/the-first-rps-christmas-cracker-2026",
-   "published": "2026-12-25T10:00:00.000Z",
-   "status": "dropped",
-   "storyHeadline": "The second RPS Christmas Cracker 2026",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "Eurogamer",
-   "domain": "eurogamer.net",
-   "title": "What we'll be playing this festive period - \"It is simply too interesting to ignore\"",
-   "link": "https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026",
-   "published": "2026-12-25T08:00:00.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "LEGO The Incredibles suddenly delisted on all platforms, but a few Steam keys & XBOX codes remain!",
-   "link": "https://gg.deals/gaming-news/lego-the-incredibles-suddenly-delisted-on-all-platforms-but-a-few-steam-keys-xbox-codes-remain/",
-   "published": "2026-12-24T18:18:00.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "Indie Game Bundles",
-   "domain": "indiegamebundles.com",
-   "title": "Sea of Stars: Sunset Edition is FREE on Epic Games Store",
-   "link": "https://www.indiegamebundles.com/sea-of-stars-sunset-edition-is-free-on-epic-games-store/",
-   "published": "2026-12-24T18:03:31.000Z",
-   "status": "topic-below-cut",
-   "storyHeadline": "DEATHLOOP is FREE on Epic Games Store for Christmas",
-   "score": 5
-  },
-  {
-   "source": "gg.deals Freebies",
-   "domain": "gg.deals",
-   "title": "Epic's mobile freebies return with a comfy, cozy, community sim for cat lovers!",
-   "link": "https://gg.deals/freebie/epics-mobile-freebies-return-with-a-comfy-cozy-community-sim-for-cat-lovers/",
-   "published": "2026-12-24T17:19:00.000Z",
-   "status": "dropped",
-   "storyHeadline": "Epic's mobile freebies return with a comfy, cozy, community sim for cat lovers!",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "Epic's mobile freebies return with a comfy, cozy, community sim for cat lovers!",
-   "link": "https://gg.deals/freebie/epics-mobile-freebies-return-with-a-comfy-cozy-community-sim-for-cat-lovers/",
-   "published": "2026-12-24T17:19:00.000Z",
-   "status": "dropped",
-   "storyHeadline": "Epic's mobile freebies return with a comfy, cozy, community sim for cat lovers!",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
   }
  ]
 }
