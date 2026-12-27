@@ -4608,6 +4608,58 @@
             "id": "01aa3c5fec30e3cb46fded7f01d798bf6ad07913591c8befd5ad5c0c52b6747a",
             "sig": "7d7b09a5e803a388c6b306edd337db355ed9e0c9dc077e731555d374dd343b61c025f17f9ab7267a56d1cde3907d61f48886f33616f767f29a34ba3a178b24da"
           }
+        },
+        "article": {
+          "status": "done",
+          "kind": "article",
+          "id": "fc63807a3cdd6492c5dcc47c29c2294e3e7fd1c1f03191cb667c6ff0b3c131f6",
+          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
+          "article": "game-went-on-sale-after-you-bought",
+          "postedAt": "2026-12-27T21:13:54.000Z",
+          "accepted": [
+            "wss://nos.lol",
+            "wss://relay.primal.net",
+            "wss://offchain.pub",
+            "wss://nostr.mom"
+          ],
+          "failed": [
+            {
+              "url": "wss://relay.damus.io",
+              "reason": "connection failed"
+            }
+          ],
+          "event": {
+            "kind": 1,
+            "created_at": 1798406034,
+            "tags": [
+              [
+                "t",
+                "saveandplay"
+              ],
+              [
+                "t",
+                "saveandplay-article"
+              ],
+              [
+                "t",
+                "pcgaming"
+              ],
+              [
+                "t",
+                "gamedeals"
+              ],
+              [
+                "imeta",
+                "url https://saveandplay.com/og/game-went-on-sale-after-you-bought.png",
+                "m image/png",
+                "alt Timeline with example dates: bought on December 10, 2026, the sale starts on December 17 and the 14-day Steam refund window ends around December 24. Playtime must be under 2 hours."
+              ]
+            ],
+            "content": "Game went on sale right after you bought it? What Steam and GOG say\n\nA lower price a few days after you paid is not always lost money. See what Steam's refund page allows, what GOG's refund post says, and the checks to run first.\n\n#pcgaming #gamedeals\n\nhttps://saveandplay.com/og/game-went-on-sale-after-you-bought.png\n\nhttps://saveandplay.com/guides/game-went-on-sale-after-you-bought/?utm_source=nostr-prices&utm_medium=social&utm_campaign=game-went-on-sale-after-you-bought",
+            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
+            "id": "fc63807a3cdd6492c5dcc47c29c2294e3e7fd1c1f03191cb667c6ff0b3c131f6",
+            "sig": "ba84449572d467516491cb201e11444af21c2d42bcd8be9fe60cdc7195d3085257a703443ca09623faeca7aff63ac041aea94c66dedf68ea2ee5a677ae320542"
+          }
         }
       }
     }
@@ -4769,6 +4821,10 @@
       "pc-game-pass-what-you-keep": {
         "day": "2026-12-25",
         "id": "281d3e1f355320de049fdbf1ae26aa9c77c2d2b7386e03d7cb1fc378ee78602f"
+      },
+      "game-went-on-sale-after-you-bought": {
+        "day": "2026-12-27",
+        "id": "fc63807a3cdd6492c5dcc47c29c2294e3e7fd1c1f03191cb667c6ff0b3c131f6"
       }
     }
   },
