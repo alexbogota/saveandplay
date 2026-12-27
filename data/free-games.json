@@ -1,8 +1,20 @@
 {
   "_doc": "Written by scripts/free-games.mjs (workflow «Update deals»), never by hand. Giveaways of the official stores only, from GamerPower (attribution with a link on every page that shows them). docs/free-games.md",
-  "checkedAt": "2026-12-26T15:51:35.130Z",
+  "checkedAt": "2026-12-27T16:46:58.511Z",
   "source": "https://www.gamerpower.com",
   "games": [
+    {
+      "id": 3918,
+      "slug": "monument-valley-3",
+      "title": "Monument Valley 3",
+      "store": "Epic Games Store",
+      "storeUrl": "https://store.epicgames.com/p/monument-valley-3-e8f642",
+      "image": "https://www.gamerpower.com/offers/1b/6b313689dea99.jpg",
+      "endsOn": "2026-12-28",
+      "publishedAt": "2026-12-27T11:03:35.000Z",
+      "gamerpowerUrl": "https://www.gamerpower.com/monument-valley-3-epic-games-giveaway",
+      "firstSeenAt": "2026-12-27T16:46:58.511Z"
+    },
     {
       "id": 3555,
       "slug": "together-after-dark",
@@ -26,18 +38,6 @@
       "publishedAt": "2026-12-25T17:02:30.000Z",
       "gamerpowerUrl": "https://www.gamerpower.com/the-seven-enchantments-epic-games-giveaway",
       "firstSeenAt": "2026-12-26T15:51:35.130Z"
-    },
-    {
-      "id": 3183,
-      "slug": "deathloop",
-      "title": "DEATHLOOP",
-      "store": "Epic Games Store",
-      "storeUrl": "https://store.epicgames.com/en-US/p/deathloop",
-      "image": "https://www.gamerpower.com/offers/1b/6841b32328955.jpg",
-      "endsOn": "2026-12-26",
-      "publishedAt": "2026-12-25T11:01:00.000Z",
-      "gamerpowerUrl": "https://www.gamerpower.com/deathloop-epic-games-giveaway",
-      "firstSeenAt": "2026-12-25T17:04:29.531Z"
     },
     {
       "id": 3910,
@@ -98,6 +98,19 @@
       "publishedAt": "2026-12-09T20:50:37.000Z",
       "gamerpowerUrl": "https://www.gamerpower.com/wondering-heart-epic-games-giveaway",
       "firstSeenAt": "2026-12-16T19:48:52.933Z"
+    },
+    {
+      "id": 3183,
+      "slug": "deathloop",
+      "title": "DEATHLOOP",
+      "store": "Epic Games Store",
+      "storeUrl": "https://store.epicgames.com/en-US/p/deathloop",
+      "image": "https://www.gamerpower.com/offers/1b/6841b32328955.jpg",
+      "endsOn": "2026-12-26",
+      "publishedAt": "2026-12-25T11:01:00.000Z",
+      "gamerpowerUrl": "https://www.gamerpower.com/deathloop-epic-games-giveaway",
+      "firstSeenAt": "2026-12-25T17:04:29.531Z",
+      "endedAt": "2026-12-27T16:46:58.511Z"
     },
     {
       "id": 3908,
@@ -256,7 +269,6 @@
     "3340": "https://freebies.indiegala.com/ancient-evil",
     "3346": "https://freebies.indiegala.com/my-darkest-witch",
     "3386": "https://kimimaru.itch.io/maze-burrow",
-    "3432": "https://pixel-trash.itch.io/saga-of-the-moon-priestess",
     "3446": "https://store.onstove.com/en/games/3515",
     "3553": "https://ravenhome.itch.io/sleep-demon",
     "3595": "https://ravenhome.itch.io/the-lost-painter",

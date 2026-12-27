@@ -1487,5 +1487,15 @@
   "tags": [],
   "mature": true,
   "at": "2026-12-24"
+ },
+ "kinguin-brick-rigs": {
+  "source": "steam",
+  "year": 2023,
+  "genres": [
+   "Simulation"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-27"
  }
 }
