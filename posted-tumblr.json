@@ -1,16 +1,6 @@
 {
   "accounts": {
     "tumblr": {
-      "2026-10-28": {
-        "deal": {
-          "id": "gog-metro-exodus",
-          "title": "Metro Exodus",
-          "status": "done",
-          "postId": "831725507004563456",
-          "url": "https://saveandplay.tumblr.com/post/831725507004563456",
-          "postedAt": "2026-10-28T13:47:33.096Z"
-        }
-      },
       "2026-10-29": {
         "deal": {
           "id": "gog-frostpunk",
@@ -581,6 +571,16 @@
           "postId": "837086303177883648",
           "url": "https://saveandplay.tumblr.com/post/837086303177883648",
           "postedAt": "2026-12-26T17:55:07.200Z"
+        }
+      },
+      "2026-12-27": {
+        "deal": {
+          "id": "gog-system-shock-enhanced-edition",
+          "title": "System Shock: Enhanced Edition",
+          "status": "done",
+          "postId": "837178499785768960",
+          "url": "https://saveandplay.tumblr.com/post/837178499785768960",
+          "postedAt": "2026-12-27T18:20:32.566Z"
         }
       }
     }
