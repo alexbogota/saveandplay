@@ -1,53 +1,56 @@
 # Boost candidates: mastodon-boosts (@saveandplay@mastodon.social)
-Made 2026-12-26T21:47Z. Searched: sales: steamsale | sales: gamedeals | sales: steamwintersale | indie: wishlistwednesday | indie: screenshotsaturday | indie: indiedev.
-Posts below: 12. Dropped in this run: bridge or other network 1, shop, news or feed 12, already shown 17, too old 112, already boosted 5, a reply, not a post 9, other language 27, bot account 7, skip word 8, own post 3, not about games 24, heated topic 4, profile says no bots or promo 2, console only 1, too many hashtags 1, earlier finds: low score 2.
+Made 2026-12-27T05:39Z. Searched: sales: gamesale | sales: steamdeals | sales: freegames | indie: indiegamedev | indie: wishlistwednesday | indie: screenshotsaturday.
+Posts below: 12. Dropped in this run: too old 125, a reply, not a post 43, bot account 9, too many hashtags 1, skip word 2, shop, news or feed 5, other language 11, not about games 8, other language (text) 2, low score 1, already boosted 1, bridge or other network 1, already shown 2, heated topic 1, earlier finds: low score 2.
 
 ## Posts to boost (shared as they are, no text of ours)
-1. @questbladegaming@mastodon.social (QuestBlade) · 6h · likes 1 · replies 0 · boosts 0 · deal · sales
-   https://mastodon.social/@questbladegaming/117853493786451998
-   The Steam Winter Sale is packed with noise. We picked 10 of the best games actually worth buying in December 2026. https://gamesallsa.blog/10-best-steam-games-to-buy-in-the-winter-sale-december-2026/ #SteamWinterSale #Steam #PCGaming #GameDeals
-   [link card: 10 Best Steam Games to Buy in the Winter Sale – December 2026 - QuestBlade]
-2. @thegloaminghand@mastodon.social (The Gloaming Hand) · 3h · likes 1 · replies 0 · boosts 0 · deal · indie
-   https://mastodon.social/@thegloaminghand/117854083012685720
-   Played a few duels over the holidays? Come and tell us how they went. Our Discord is where we read every bug report, balance gripe and favourite card: https://discord.gg/Rg33TTy76N We are a small studio, and that is where the game gets better. Get The Gloaming Hand for free now, 
-   [link card: Join the Offworld Corp Discord Server!]
-3. @EMACEART@mastodon.social · 4h · likes 1 · replies 0 · boosts 0 · deal · indie
-   https://mastodon.social/@EMACEART/117853949497640207
-   https://emaceart.itch.io/ps1-psx-dark-americana-backwoods-bundle Backwoods: a PSX forest for Godot and Unity, in summer and in winter. 355 models, from mushrooms and ferns to cliffs and a covered bridge. 60% off. #gamedev #indiedev #PSX #GodotEngine #Unity3D #lowpoly
-   [video: A PSX style lake with a stacked rock pillar, reeds and conifers. The light changes through six times of day, from clear noon to sunset and night. The name of e…]
-4. @PaseoBaggage@mstdn.games (PaseoBaggage) · 4h · likes 1 · replies 0 · boosts 0 · deal · sales
-   https://mastodon.social/@PaseoBaggage@mstdn.games/117853885416392528
-   original: https://mstdn.games/@PaseoBaggage/117853885291983151
-   Okay, I finally made my pick ups from the steam sale. -Banishers: Ghosts of New Eden -Antonblast -Mr. Sleepy Man -Phogs! -Nurikabe World -Bomb Rush Cyberfunk #SteamSale #Steam #VideoGames
-5. @mdnexa@mastodon.social (MD Nexa) · 8h · likes 1 · replies 0 · boosts 0 · deal · indie
-   https://mastodon.social/@mdnexa/117852822833146674
-   Level Liar: 100 trap rooms, one HTML file, no engine. Free in the browser → https://mdnexa.online/play/level-liar/ Source code: $7 (20% off with code LAUNCH20). #indiedev #gamedev #html5games #screenshotsaturday
-   [image: Level Liar cover art]
-6. @megistestudio@mastodon.social (Megiste Studio) · 18h · likes 1 · replies 0 · boosts 0 · deal · indie
-   https://mastodon.social/@megistestudio/117850487057824695
-   Type a move and your character does it, right inside Blender. Kicks, boxing, hip hop, whatever you can put into words. It's my add-on Make It Alive, and it runs on your own PC, no subscription. 25% off until January 4: https://blender.megistestudio.com/make-it-alive/?ref=mastodon
-   [video: Vertical video. Typed words appear above 3D characters that do the move: an elf warrior does a jumping spin kick, then a spinning kick combo, a man in a vest b…]
-7. @pokerxofficial@mastodon.social (Poker X) · 23h · likes 1 · replies 0 · boosts 0 · deal · indie
-   https://mastodon.social/@pokerxofficial/117849443726389364
-   Boxing Day Hold'em Tip: When the table gets loose and splashy after the holidays, tighten your opening range and let position do the heavy lifting. Good fundamentals beat chasing every flop. Poker X is free Texas Hold'em on iPhone — portrait-first tables, tap to check or call, dr
-   [image, no description]
-8. @purserj@aus.social (James Purser) · 21h · likes 0 · replies 0 · boosts 0 · deal · sales
-   https://mastodon.social/@purserj@aus.social/117849924019556861
-   original: https://aus.social/@purserj/117849923970011157
-   Steam Sale is on and I'm looking at MS Flightsim 2024, the reviews on Steam are a little concerning. #flightsim #SteamSale
-9. @HeavyShieldGames@mastodon.social (Heavy Shield Games) · 6m · likes 2 · replies 0 · boosts 1 · indie
-   https://mastodon.social/@HeavyShieldGames/117854782764874693
-   YOU can expect some BIG BRAIN plays in my 'Diablo with Mechs' game! 🔥 - It's an ARPG - You can pilot a Mech suit - Loot changes how you look Frame of Suffering - wishlists on Steam! #indiegame #ARPG #ScreenshotSaturday
+1. @GhostCreativeStudio@mastodon.gamedev.place (Ghost Creative Studio) · 6h · likes 2 · replies 0 · boosts 1 · deal · indie
+   https://mastodon.social/@GhostCreativeStudio@mastodon.gamedev.place/117855175792361687
+   original: https://mastodon.gamedev.place/@GhostCreativeStudio/117855175651786284
+   Did you know? Beacon of Neyda will be on sale on Steam, the Microsoft Store, and GOG for another full week! #indiegame #ScreenshotSaturday #steam #pixelart
    [video, no description]
-10. @ChrisHolden@mastodon.social (ChrisHolden) · 42m · likes 2 · replies 0 · boosts 1 · indie
+2. @doktorhobo@app.wafrn.net (doktorhobo) · 11h · likes 2 · replies 0 · boosts 0 · deal · sales
+   https://mastodon.social/@doktorhobo@app.wafrn.net/117854111689013723
+   original: https://app.wafrn.net/fediverse/post/01a2b3b0-ac3e-75fd-a76e-63be080234da
+   Unbeatable is free today on the Epic Store, and is a rhythm game with great animation, music, and a good story. Worth sending Epic's money to the devs even if you don't ever intend to play it on their platform. https://store.epicgames.com/p/unbeatable-e0ea49 #videogames #indie-ga
+3. @dropout_dev@mastodon.social (Dropout) · 37m · likes 1 · replies 0 · boosts 1 · indie
+   https://mastodon.social/@dropout_dev/117856516450859267
+   Teasing level gen with a comic from my last run. #gamedev #godot #devlog #solodev #screenshotsaturday #indiegame #indiedev #comic
+   [image, no description]
+4. @CM30@ohai.social (CM30) · 4h · likes 4 · replies 0 · boosts 1 · indie
+   https://mastodon.social/@CM30@ohai.social/117855688432984910
+   original: https://ohai.social/@CM30/117855688260993958
+   Since I missed #screenshotsaturday for a while, here are a few screenshots of an area in my SMW hack. #modding #romhacking #gamedev
+   [2 images: Mario climbs a moving rope in a cave area / Mario dodges Smogrins on conveyor belts in a cave area]
+5. @trueheading@mastodon.social (True Heading) · 5h · likes 1 · replies 0 · boosts 0 · indie
+   https://mastodon.social/@trueheading/117855401559784235
+   a small line from Every Stone's winter road ❄️ if you're out somewhere cold today, I hope someone left a light on for you. https://apps.apple.com/us/app/every-stone/id6826965611 #ScreenshotSaturday #CozyGames #IndieDev
+   [image: A snowy stone path at dusk in Every Stone. Wren, in a red dress and yellow scarf, stands by a lit street lamp. Below, the words: Nobody was home at the dark ho…]
+6. @ratstudios@mastodon.social (Rat Studios (I Am Mouse)) · 6h · likes 6 · replies 0 · boosts 1 · indie
+   https://mastodon.social/@ratstudios/117855217955341858
+   🐭: He's right behind me, isn't he? 🐍 Wishlist I Am Mouse: https://store.steampowered.com/app/1421520?utm_source=mast #ScreenshotSaturday #ShowMeSunday #IndieDev #IndieGameDev #IndieGame #IndieGames #gamedev #ігрокачка
+   [image, no description]
+7. @moirazenovis@mastodon.social (Moira) · 7h · likes 4 · replies 2 · boosts 1 · indie
+   https://mastodon.social/@moirazenovis/117854992404931958
+   3:33 AM at the konbini. Same counter, two renders. Five things changed. How many can you find? #ScreenshotSaturday #psx #lowpoly #gamedev #indiedev
+   [2 images: PS1-style convenience store counter labelled NORMAL: a coffee machine, a register, a hot food case, a wall clock, a CCTV monitor and a staff door. / The same counter, labelled 5 ANOMALIES - SPOT THEM.]
+8. @holdtheministry@mastodon.social (Hold the Ministry) · 8h · likes 1 · replies 0 · boosts 0 · indie
+   https://mastodon.social/@holdtheministry/117854857588986473
+   Thousands of clones squeeze into one street. What do you put at the end of it? Hold the Ministry: 5000 clones, one ministry. Tower defense, out February 25 on Steam. Wishlist: https://store.steampowered.com/app/5876850 #towerdefense #indiegame #gamedev #godot #screenshotsaturday
+   [video, no description]
+9. @RealmCreationStudios@mastodon.gamedev.place (Realm Creation Studios) · 8h · likes 1 · replies 0 · boosts 2 · indie
+   https://mastodon.social/@RealmCreationStudios@mastodon.gamedev.place/117854849677574857
+   original: https://mastodon.gamedev.place/@RealmCreationStudios/117854849717555230
+   The Arena in Solus, Day 3, afternoon. Three duels a day against named rivals. The description changes with the time of day, and the line under it is the town talking about who you'll be fighting. #ScreenshotSaturday #indiegame #RPG #retrogaming #BBS #gamedev
+   [image: Legend of the Ultimate Dragon: the Arena. Through a stone arch, snowy mountains rise over an autumn treeline and an empty dirt floor. The menu offers Duel, wit…]
+10. @ChrisHolden@mastodon.social (ChrisHolden) · 9h · likes 7 · replies 0 · boosts 1 · indie
    https://mastodon.social/@ChrisHolden/117854639438638810
    Little Chapel, Big Chapel. #gamedev #leveldesign #lowpoly #UnrealEngine #ScreenshotSaturday
    [2 images, no description]
-11. @oleh_husiev@mastodon.social (Oleh Husiev) · 1h · likes 3 · replies 0 · boosts 0 · indie
+11. @oleh_husiev@mastodon.social (Oleh Husiev) · 9h · likes 3 · replies 0 · boosts 0 · indie
    https://mastodon.social/@oleh_husiev/117854503352114050
    Reworked the farm location. It used to have just one build, now there are more spots for looting. Also working on sound effects, one of the important pieces of the game. #buildinpublic #gamedev #indiedev #godotengine
    [image, no description]
-12. @jose@mastodon.gamedev.place (jose) · 2h · likes 2 · replies 3 · boosts 3 · indie
+12. @jose@mastodon.gamedev.place (jose) · 10h · likes 2 · replies 4 · boosts 3 · indie
    https://mastodon.social/@jose@mastodon.gamedev.place/117854280644701324
    original: https://mastodon.gamedev.place/@jose/117854280511159852
    How's called when you are stuck in your game design, yet to define it beyond being a toy and interesting systems, and instead of facing the design problems, you make it pretty and feel good instead? Also, I'm no artist and I'm learning, so any feedback on the pixel art is appreci
