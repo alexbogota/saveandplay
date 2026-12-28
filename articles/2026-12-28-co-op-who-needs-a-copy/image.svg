@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#0D1117"/>
+<rect x="56" y="22" width="1088" height="586" rx="28" fill="#161B22" stroke="#262D38"/>
+<g font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<text x="96" y="100" font-size="48" font-weight="800" fill="#FFFFFF">Co-op: who has to buy the game?</text>
+<rect x="96" y="140" width="1008" height="130" rx="14" fill="none" stroke="#3DDC97" stroke-width="4"/>
+<text x="128" y="196" font-size="36" font-weight="700" fill="#FFFFFF">Remote Play Together</text>
+<text x="128" y="244" font-size="30" fill="#E8ECF1">Only the host needs to own and install it</text>
+<rect x="96" y="292" width="1008" height="130" rx="14" fill="none" stroke="#3DDC97" stroke-width="4"/>
+<text x="128" y="348" font-size="36" font-weight="700" fill="#FFFFFF">Friend's Pass</text>
+<text x="128" y="396" font-size="30" fill="#E8ECF1">One full game, plus a pass for the friend</text>
+<rect x="96" y="444" width="1008" height="130" rx="14" fill="#FFB454"/>
+<text x="128" y="500" font-size="36" font-weight="700" fill="#1B1203">Only a "co-op" label?</text>
+<text x="128" y="548" font-size="30" fill="#1B1203">Read the store page before two of you pay</text>
+</g>
+</svg>
