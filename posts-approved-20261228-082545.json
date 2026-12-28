@@ -1,0 +1,29 @@
+{
+  "approvedAt": "2026-12-28T08:25:45.343Z",
+  "items": [
+    {
+      "n": 15,
+      "kind": "free",
+      "platform": "mastodon",
+      "account": "prices",
+      "handle": "saveandplay@mastodon.social",
+      "text": "Together After Dark is free on Epic Games Store until Jan 2.\n\nhttps://saveandplay.com/free/together-after-dark/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=free-2026-12-28\n\n#PCGaming #FreeGames #EpicGames",
+      "link": "https://saveandplay.com/free/together-after-dark/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=free-2026-12-28",
+      "day": "2026-12-28",
+      "key": "mastodon:prices|free-2026-12-28|/free/together-after-dark/",
+      "notBefore": "2026-12-28T08:25:45.343Z"
+    },
+    {
+      "n": 16,
+      "kind": "free",
+      "platform": "mastodon",
+      "account": "prices",
+      "handle": "saveandplay@mastodon.social",
+      "text": "Free on Epic Games Store until Jan 9: Wondering Heart.\n\nhttps://saveandplay.com/free/wondering-heart/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=free-2026-12-28\n\n#PCGaming #FreeGames #EpicGames",
+      "link": "https://saveandplay.com/free/wondering-heart/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=free-2026-12-28",
+      "day": "2026-12-28",
+      "key": "mastodon:prices|free-2026-12-28|/free/wondering-heart/",
+      "notBefore": "2026-12-28T08:25:45.343Z"
+    }
+  ]
+}

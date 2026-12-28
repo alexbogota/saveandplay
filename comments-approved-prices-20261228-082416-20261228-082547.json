@@ -1,0 +1,36 @@
+{
+  "account": "prices",
+  "handle": "saveandplay.com",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-prices-20261228-082416.json",
+  "approvedAt": "2026-12-28T08:25:47.814Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:dadnngq7hpnuglhxm556wgzi/app.bsky.feed.post/3n5n4pbrqdk2o",
+      "url": "https://bsky.app/profile/drunk.moe/post/3n5n4pbrqdk2o",
+      "author": "drunk.moe",
+      "context": "got the steam frame email should i buy it cc @neko.moe.observer",
+      "text": "If you already know which games you'd play on it, that's a good sign. If not, there's no harm in waiting to hear more from owners first.",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:wzvqqrwzwquoks755uhlpfm2/app.bsky.feed.post/3n5p7pbjcm22r",
+      "url": "https://bsky.app/profile/kraidy117.bsky.social/post/3n5p7pbjcm22r",
+      "author": "kraidy117.bsky.social",
+      "context": "Finished Rise of the Ronin earlier and yeah that was just a really average game. Didn't really excel at anything, it just exists and functions. Will Team Ninja ever reach the height they reached with Nioh 2 again?",
+      "text": "Nioh 2 set a very high bar. The depth of its combat and builds is why people still measure the newer ones against it.",
+      "edited": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:i3esdzeinee4ygzyetvty52r/app.bsky.feed.post/3n5p2l2zaas2q",
+      "url": "https://bsky.app/profile/t-rex-bex.bsky.social/post/3n5p2l2zaas2q",
+      "author": "t-rex-bex.bsky.social",
+      "context": "I've been having a lot of fun with this game testing out the animation options and custom stitches If you're looking for a chill, creative outlet for the new year, I highly recommend checking this out\nquotes @matchstick345.bsky.social: Meander is out now!! Have a relaxing time filling up your scrapbook with all sorts of doodles and animations. No goals or timers. Completel…",
+      "text": "A game with no goals or timers sounds like a nice way to start the new year. Those custom stitches are a lovely touch.",
+      "edited": false
+    }
+  ]
+}

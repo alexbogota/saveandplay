@@ -1,0 +1,36 @@
+{
+  "account": "mastodon-prices",
+  "handle": "saveandplay@mastodon.social",
+  "platform": "mastodon",
+  "drafts": "comments-drafts-mastodon-prices-20261228-082416.json",
+  "approvedAt": "2026-12-28T08:25:47.966Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "https://mastodon.social/@TresFluke@beige.party/117861165471518885",
+      "url": "https://mastodon.social/@TresFluke@beige.party/117861165471518885",
+      "author": "TresFluke@beige.party",
+      "context": "Steam is installed, can anyone recommend games on Linux? #gaming",
+      "text": "Portal 2 has a native Linux version, so it's an easy first test. Many Windows games also run through Proton, which you can turn on in Steam's compatibility settings.",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "https://mastodon.social/@bpapirob_gamer/117862429535642582",
+      "url": "https://mastodon.social/@bpapirob_gamer/117862429535642582",
+      "author": "bpapirob_gamer@mastodon.social",
+      "context": "Question of the Day: what video game world would you move into for one year, and what would you do first? #GamingQuestionOfTheDay #CozyGaming #RPG #BpapiRobGamer",
+      "text": "Stardew Valley's valley. First job: plant something small, then go and meet the neighbours before the year gets busy.",
+      "edited": false
+    },
+    {
+      "n": 3,
+      "uri": "https://mastodon.social/@Inaries@mastoart.social/117859662174019340",
+      "url": "https://mastodon.social/@Inaries@mastoart.social/117859662174019340",
+      "author": "Inaries@mastoart.social",
+      "context": "I played a bunch of really cool games. I played some project diva megamix, yunyun syndrome, sea of stars,monster crown, dead as disco, and that demon drinking game. I think she's got a crush on me what will I tell my my other gf from love love school days? Does the polycule grow? #videogames",
+      "text": "That's a great lineup. Sea of Stars is a lovely one to sink into, the pixel art and music do so much.",
+      "edited": false
+    }
+  ]
+}
