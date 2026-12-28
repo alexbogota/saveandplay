@@ -1,69 +1,54 @@
 {
   "account": "Cozy and calm games",
-  "generatedAt": "2026-12-27T17:16:39.326Z",
-  "builtBy": "commit 34838bd, schedule, run #88 attempt 1",
-  "pricesCheckedAt": "2026-12-27T16:45:28.205Z",
+  "generatedAt": "2026-12-28T21:22:39.093Z",
+  "builtBy": "commit 3e6e382, schedule, run #89 attempt 1",
+  "pricesCheckedAt": "2026-12-28T20:26:12.148Z",
   "warnings": [],
   "niche": {
     "label": "Cozy",
-    "fit": 9,
-    "postable": 3
+    "fit": 8,
+    "postable": 2
   },
   "candidates": [
     {
-      "id": "gog-day-of-the-tentacle-remastered",
+      "id": "indiegala-jurassic-world-evolution",
       "kind": "deal",
-      "title": "Day of the Tentacle Remastered",
-      "store": "GOG",
-      "price": 3.75,
-      "was": 14.99,
-      "discount": 75,
-      "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 159,
-      "priceCheckedAt": "2026-12-27T16:29:24.612Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388210/header.jpg?t=1797448265",
-      "drminfo": null,
-      "coverAlt": "Cover art for Day of the Tentacle Remastered",
+      "title": "Jurassic World Evolution",
+      "store": "IndieGala",
+      "price": 8.99,
+      "was": 44.99,
+      "discount": 80,
+      "endsAt": "2027-01-04T23:59:00Z",
+      "endsInHours": 171,
+      "priceCheckedAt": "2026-12-28T20:26:12.148Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648350/header.jpg?t=1750957705",
+      "drminfo": "Steam key",
+      "coverAlt": "Cover art for Jurassic World Evolution",
       "facts": {
-        "year": 2016,
+        "year": 2018,
         "genres": [
-          "Sci-fi",
-          "Adventure",
-          "Point-and-click"
+          "Simulation",
+          "Strategy"
         ],
-        "tags": [
-          "Adventure",
-          "Story Rich",
-          "2D",
-          "Sci-fi",
-          "Puzzle",
-          "Classic",
-          "Science",
-          "Pixel Graphics",
-          "Great Soundtrack",
-          "Funny",
-          "Point&Click",
-          "Family Friendly",
-          "Cartoony",
-          "Remake"
-        ]
+        "tags": []
       },
       "marketplace": false,
       "compareTo": null,
-      "score": 8.5,
+      "score": 9,
       "discountRank": 1,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 12,
-        "lowest": false,
-        "since": "2026-12-16"
+        "days": 17,
+        "lowest": true,
+        "since": "2026-10-05"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/day-of-the-tentacle-remastered/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-27",
+      "link": "https://saveandplay.com/deals/indiegala/jurassic-world-evolution/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-28",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 1 of 3"
+        "lowest price we've tracked (17 days of data)",
+        "deepest-discount rank 1 of 2"
       ]
     },
     {
@@ -75,8 +60,8 @@
       "was": 59.99,
       "discount": 75,
       "endsAt": "2027-01-04T23:59:00Z",
-      "endsInHours": 199,
-      "priceCheckedAt": "2026-12-27T16:45:28.205Z",
+      "endsInHours": 171,
+      "priceCheckedAt": "2026-12-28T20:26:12.148Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1244460/header.jpg?t=1750957701",
       "drminfo": "Steam key",
       "coverAlt": "Cover art for Jurassic World Evolution 2",
@@ -95,55 +80,16 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 16,
+        "days": 17,
         "lowest": true,
         "since": "2026-10-05"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/indiegala/jurassic-world-evolution-2/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-27",
+      "link": "https://saveandplay.com/deals/indiegala/jurassic-world-evolution-2/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-28",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (16 days of data)",
-        "deepest-discount rank 2 of 3"
-      ]
-    },
-    {
-      "id": "indiegala-yu-gi-oh-legacy-of-the-duelist-link-evolution",
-      "kind": "deal",
-      "title": "Yu-Gi-Oh! Legacy of the Duelist: Link Evolution",
-      "store": "IndieGala",
-      "price": 9.99,
-      "was": 39.99,
-      "discount": 75,
-      "endsAt": "2027-01-01T23:59:00Z",
-      "endsInHours": 127,
-      "priceCheckedAt": "2026-12-27T16:45:28.205Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150640/header.jpg?t=1737488349",
-      "drminfo": "Steam key",
-      "coverAlt": "Cover art for Yu-Gi-Oh! Legacy of the Duelist: Link Evolution",
-      "facts": {
-        "year": 2020,
-        "genres": [
-          "Simulation"
-        ],
-        "tags": []
-      },
-      "marketplace": false,
-      "compareTo": null,
-      "score": 7.5,
-      "discountRank": 3,
-      "sites": 0,
-      "mentions": [],
-      "history": {
-        "days": 4,
-        "lowest": false,
-        "since": "2026-12-21"
-      },
-      "offeredOn": null,
-      "link": "https://saveandplay.com/deals/indiegala/yu-gi-oh-legacy-of-the-duelist-link-evolution/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-27",
-      "linkKind": "link to our site",
-      "whyToday": [
-        "deepest-discount rank 3 of 3"
+        "lowest price we've tracked (17 days of data)",
+        "deepest-discount rank 2 of 2"
       ]
     }
   ],
@@ -168,18 +114,18 @@
   },
   "posts": {
     "x": {
-      "text": "Day of the Tentacle Remastered: -75% at GOG\n$3.75 (was $14.99)\nPrice checked Dec 27. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/day-of-the-tentacle-remastered/?utm_source=x-cozy&utm_medium=social&utm_campaign=deals-2026-12-27\n\n#PCGaming #PointAndClick\nAd",
-      "length": 155,
+      "text": "Jurassic World Evolution: -80% at IndieGala\n$8.99 (was $44.99)\nPrice checked Dec 28. Sale ends Jan 4. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/indiegala/jurassic-world-evolution/?utm_source=x-cozy&utm_medium=social&utm_campaign=deals-2026-12-28\n\n#PCGaming #JurassicWorldEvolution\nAd",
+      "length": 192,
       "max": 270,
-      "link": "https://saveandplay.com/deals/gog/day-of-the-tentacle-remastered/?utm_source=x-cozy&utm_medium=social&utm_campaign=deals-2026-12-27",
-      "deal": "gog-day-of-the-tentacle-remastered"
+      "link": "https://saveandplay.com/deals/indiegala/jurassic-world-evolution/?utm_source=x-cozy&utm_medium=social&utm_campaign=deals-2026-12-28",
+      "deal": "indiegala-jurassic-world-evolution"
     },
     "bluesky": {
-      "text": "Day of the Tentacle Remastered: -75% at GOG\n$3.75 (was $14.99)\nPrice checked Dec 27. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/day-of-the-tentacle-remastered/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-27\n\n#GameDeals #PCGaming #PointAndClick #GOG\nAd",
-      "length": 173,
+      "text": "Jurassic World Evolution: -80% at IndieGala\n$8.99 (was $44.99)\nPrice checked Dec 28. Sale ends Jan 4. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/indiegala/jurassic-world-evolution/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-28\n\n#GameDeals #PCGaming #JurassicWorldEvolution\nAd",
+      "length": 205,
       "max": 300,
-      "link": "https://saveandplay.com/deals/gog/day-of-the-tentacle-remastered/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-27",
-      "deal": "gog-day-of-the-tentacle-remastered"
+      "link": "https://saveandplay.com/deals/indiegala/jurassic-world-evolution/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-28",
+      "deal": "indiegala-jurassic-world-evolution"
     }
   }
 }

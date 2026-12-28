@@ -1,276 +1,225 @@
 {
   "account": "Honest prices (second deal of the day)",
-  "generatedAt": "2026-12-27T17:16:39.326Z",
-  "builtBy": "commit 34838bd, schedule, run #88 attempt 1",
-  "pricesCheckedAt": "2026-12-27T16:45:28.205Z",
+  "generatedAt": "2026-12-28T21:22:39.093Z",
+  "builtBy": "commit 3e6e382, schedule, run #89 attempt 1",
+  "pricesCheckedAt": "2026-12-28T20:26:12.148Z",
   "warnings": [],
   "candidates": [
     {
-      "id": "gog-this-war-of-mine",
+      "id": "indiegala-injustice-2-legendary-edition",
       "kind": "deal",
-      "title": "This War of Mine",
-      "store": "GOG",
-      "price": 2.99,
-      "was": 19.99,
-      "discount": 85,
-      "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 159,
-      "priceCheckedAt": "2026-12-27T16:29:24.612Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282070/26fb8c9bb7b9e3a17469d8026ee3fa510ee7f8f5/header.jpg?t=1792057984",
-      "drminfo": null,
-      "coverAlt": "Cover art for This War of Mine",
+      "title": "Injustice™ 2 Legendary Edition",
+      "store": "IndieGala",
+      "price": 5.08,
+      "was": 59.99,
+      "discount": 92,
+      "endsAt": "2027-01-04T23:59:00Z",
+      "endsInHours": 171,
+      "priceCheckedAt": "2026-12-28T20:26:12.148Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/627270/header.jpg?t=1793829728",
+      "drminfo": "Steam key",
+      "coverAlt": "Cover art for Injustice™ 2 Legendary Edition",
       "facts": {
-        "year": 2014,
+        "year": 2017,
         "genres": [
-          "Action",
-          "Adventure",
-          "Survival"
+          "Action"
         ],
-        "tags": [
-          "Adventure",
-          "Action",
-          "Indie",
-          "Story Rich",
-          "Atmospheric",
-          "Choices Matter",
-          "Management",
-          "Survival",
-          "Resource Management",
-          "Real-Time",
-          "War",
-          "Crafting",
-          "Base Building",
-          "Emotional",
-          "Post-apocalyptic",
-          "Stealth",
-          "Psychological"
-        ]
+        "tags": []
       },
       "marketplace": false,
       "compareTo": null,
-      "score": 9.5,
-      "discountRank": 15,
+      "score": 10.2,
+      "discountRank": 1,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 68,
-        "lowest": false,
-        "since": "2026-10-19"
+        "days": 14,
+        "lowest": true,
+        "since": "2026-10-05"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-27",
+      "link": "https://saveandplay.com/deals/indiegala/injustice-2-legendary-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-28",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 15 of 56"
+        "lowest price we've tracked (14 days of data)",
+        "deepest-discount rank 1 of 55"
       ]
     },
     {
-      "id": "gog-sleeping-dogs-definitive-edition",
+      "id": "indiegala-lego-star-wars-the-skywalker-saga-deluxe-edition",
       "kind": "deal",
-      "title": "Sleeping Dogs: Definitive Edition",
-      "store": "GOG",
-      "price": 2.99,
-      "was": 19.99,
-      "discount": 85,
-      "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 159,
-      "priceCheckedAt": "2026-12-27T16:29:24.612Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307690/header.jpg?t=1796919136",
-      "drminfo": null,
-      "coverAlt": "Cover art for Sleeping Dogs: Definitive Edition",
+      "title": "LEGO® Star Wars™:The Skywalker Saga Deluxe Edition",
+      "store": "IndieGala",
+      "price": 5.09,
+      "was": 59.99,
+      "discount": 92,
+      "endsAt": "2027-01-04T23:59:00Z",
+      "endsInHours": 171,
+      "priceCheckedAt": "2026-12-28T20:26:12.148Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/920210/header.jpg?t=1793839537",
+      "drminfo": "Steam key",
+      "coverAlt": "Cover art for LEGO® Star Wars™:The Skywalker Saga Deluxe Edition",
       "facts": {
-        "year": 2014,
+        "year": 2022,
+        "genres": [
+          "Action",
+          "Adventure"
+        ],
+        "tags": []
+      },
+      "marketplace": false,
+      "compareTo": null,
+      "score": 10.2,
+      "discountRank": 2,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 14,
+        "lowest": true,
+        "since": "2026-10-05"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/indiegala/lego-star-wars-the-skywalker-saga-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-28",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "lowest price we've tracked (14 days of data)",
+        "deepest-discount rank 2 of 55"
+      ]
+    },
+    {
+      "id": "indiegala-hogwarts-legacy",
+      "kind": "deal",
+      "title": "Hogwarts Legacy",
+      "store": "IndieGala",
+      "price": 5.29,
+      "was": 59.99,
+      "discount": 91,
+      "endsAt": "2027-01-04T23:59:00Z",
+      "endsInHours": 171,
+      "priceCheckedAt": "2026-12-28T20:26:12.148Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/be2971b1023bccb04f993887d70ef4d2060262cf/header.jpg?t=1790708992",
+      "drminfo": "Steam key",
+      "coverAlt": "Cover art for Hogwarts Legacy",
+      "facts": {
+        "year": 2023,
         "genres": [
           "Action",
           "Adventure",
-          "Open World"
+          "RPG"
+        ],
+        "tags": []
+      },
+      "marketplace": false,
+      "compareTo": null,
+      "score": 10.1,
+      "discountRank": 3,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 14,
+        "lowest": true,
+        "since": "2026-10-05"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/indiegala/hogwarts-legacy/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-28",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "lowest price we've tracked (14 days of data)",
+        "deepest-discount rank 3 of 55"
+      ]
+    },
+    {
+      "id": "gog-hitman-blood-money",
+      "kind": "deal",
+      "title": "Hitman: Blood Money",
+      "store": "GOG",
+      "price": 0.99,
+      "was": 9.99,
+      "discount": 90,
+      "endsAt": "2027-01-03T09:59:00+02:00",
+      "endsInHours": 131,
+      "priceCheckedAt": "2026-12-28T20:15:39.547Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6860/header.jpg?t=1732283123",
+      "drminfo": null,
+      "coverAlt": "Cover art for Hitman: Blood Money",
+      "facts": {
+        "year": 2006,
+        "genres": [
+          "Action",
+          "TPP",
+          "Stealth"
         ],
         "tags": [
-          "Adventure",
           "Action",
+          "Atmospheric",
+          "Puzzle",
           "Classic",
-          "Open World",
-          "Mature",
-          "Gore"
+          "Dark",
+          "Great Soundtrack",
+          "Third Person",
+          "Sandbox",
+          "Difficult",
+          "Stealth",
+          "Crime"
         ]
       },
       "marketplace": false,
       "compareTo": null,
-      "score": 9.5,
-      "discountRank": 17,
+      "score": 10,
+      "discountRank": 7,
       "sites": 0,
       "mentions": [],
       "history": {
         "days": 13,
         "lowest": false,
-        "since": "2026-10-07"
+        "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/sleeping-dogs-definitive-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-27",
+      "link": "https://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-28",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 17 of 56"
+        "deepest-discount rank 7 of 55"
       ]
     },
     {
-      "id": "gog-grim-dawn",
+      "id": "indiegala-control-ultimate-edition",
       "kind": "deal",
-      "title": "Grim Dawn",
-      "store": "GOG",
-      "price": 3.75,
-      "was": 24.99,
-      "discount": 85,
-      "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 159,
-      "priceCheckedAt": "2026-12-27T16:29:24.612Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219990/header.jpg?t=1791567021",
-      "drminfo": null,
-      "coverAlt": "Cover art for Grim Dawn",
+      "title": "Control Ultimate Edition",
+      "store": "IndieGala",
+      "price": 3.99,
+      "was": 39.99,
+      "discount": 90,
+      "endsAt": "2027-01-08T23:59:00Z",
+      "endsInHours": 267,
+      "priceCheckedAt": "2026-12-28T20:26:12.148Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/870780/ec621653454cdad232187af4eb79f23c05aceca5/header.jpg?t=1781607969",
+      "drminfo": "Steam key",
+      "coverAlt": "Cover art for Control Ultimate Edition",
       "facts": {
-        "year": 2016,
+        "year": 2020,
         "genres": [
           "Action",
-          "Fantasy",
-          "Role-playing"
+          "Adventure"
         ],
-        "tags": [
-          "Action",
-          "Fantasy",
-          "Atmospheric",
-          "Role-playing",
-          "Dark",
-          "Multiplayer",
-          "Isometric",
-          "Hack and Slash",
-          "Post-apocalyptic",
-          "Dungeon Crawler",
-          "Zombies"
-        ]
+        "tags": []
       },
       "marketplace": false,
       "compareTo": null,
-      "score": 9.5,
-      "discountRank": 19,
+      "score": 10,
+      "discountRank": 10,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 7,
-        "lowest": false,
-        "since": "2026-10-07"
-      },
-      "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/grim-dawn/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-27",
-      "linkKind": "link to our site",
-      "whyToday": [
-        "deepest-discount rank 19 of 56"
-      ]
-    },
-    {
-      "id": "gog-homeworld-remastered-collection",
-      "kind": "deal",
-      "title": "Homeworld Remastered Collection",
-      "store": "GOG",
-      "price": 5.25,
-      "was": 34.99,
-      "discount": 85,
-      "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 159,
-      "priceCheckedAt": "2026-12-27T16:29:24.612Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244160/header.jpg?t=1781819205",
-      "drminfo": null,
-      "coverAlt": "Cover art for Homeworld Remastered Collection",
-      "facts": {
-        "year": 2015,
-        "genres": [
-          "Strategy",
-          "Real-time",
-          "Sci-fi"
-        ],
-        "tags": [
-          "Story Rich",
-          "Atmospheric",
-          "Strategy",
-          "Sci-fi",
-          "Classic",
-          "Science",
-          "Great Soundtrack",
-          "Tactical",
-          "Real-Time",
-          "Space",
-          "RTS",
-          "Remake"
-        ]
-      },
-      "marketplace": false,
-      "compareTo": null,
-      "score": 9.5,
-      "discountRank": 16,
-      "sites": 0,
-      "mentions": [],
-      "history": {
-        "days": 27,
-        "lowest": false,
-        "since": "2026-10-07"
-      },
-      "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/homeworld-remastered-collection/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-27",
-      "linkKind": "link to our site",
-      "whyToday": [
-        "deepest-discount rank 16 of 56"
-      ]
-    },
-    {
-      "id": "gog-simcity-4-deluxe-edition",
-      "kind": "deal",
-      "title": "SimCity 4 Deluxe Edition",
-      "store": "GOG",
-      "price": 4.99,
-      "was": 19.99,
-      "discount": 75,
-      "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 159,
-      "priceCheckedAt": "2026-12-27T16:29:24.612Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24780/header.jpg?t=1777484586",
-      "drminfo": null,
-      "coverAlt": "Cover art for SimCity 4 Deluxe Edition",
-      "facts": {
-        "year": 2003,
-        "genres": [
-          "Simulation",
-          "Building",
-          "Managerial"
-        ],
-        "tags": [
-          "Atmospheric",
-          "Simulation",
-          "Classic",
-          "Great Soundtrack",
-          "Management",
-          "Sandbox",
-          "Real-Time",
-          "Isometric",
-          "Building",
-          "Managerial",
-          "City builder"
-        ]
-      },
-      "marketplace": false,
-      "compareTo": null,
-      "score": 9.5,
-      "discountRank": 40,
-      "sites": 0,
-      "mentions": [],
-      "history": {
-        "days": 77,
+        "days": 14,
         "lowest": true,
-        "since": "2026-10-07"
+        "since": "2026-10-05"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-27",
+      "link": "https://saveandplay.com/deals/indiegala/control-ultimate-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-28",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (77 days of data)",
-        "deepest-discount rank 40 of 56"
+        "lowest price we've tracked (14 days of data)",
+        "deepest-discount rank 10 of 55"
       ]
     }
   ],
@@ -295,18 +244,18 @@
   },
   "posts": {
     "x": {
-      "text": "This War of Mine: -85% at GOG\n$2.99 (was $19.99)\nPrice checked Dec 27. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-27\n\n#PCGaming #GOG\nAd",
-      "length": 131,
+      "text": "Injustice™ 2 Legendary Edition: -92% at IndieGala\n$5.08 (was $59.99)\nPrice checked Dec 28. Sale ends Jan 4. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/indiegala/injustice-2-legendary-edition/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-28\n\n#PCGaming #GameDeals\nAd",
+      "length": 185,
       "max": 270,
-      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-27",
-      "deal": "gog-this-war-of-mine"
+      "link": "https://saveandplay.com/deals/indiegala/injustice-2-legendary-edition/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-28",
+      "deal": "indiegala-injustice-2-legendary-edition"
     },
     "bluesky": {
-      "text": "This War of Mine: -85% at GOG\n$2.99 (was $19.99)\nPrice checked Dec 27. Sale ends Jan 3.\n\nhttps://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-27\n\n#PCGaming #GameDeals #PCGames #GOG #VideoGames\nAd",
-      "length": 165,
+      "text": "Injustice™ 2 Legendary Edition: -92% at IndieGala\n$5.08 (was $59.99)\nPrice checked Dec 28. Sale ends Jan 4. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/indiegala/injustice-2-legendary-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-28\n\n#PCGaming #GameDeals #Gaming #Games #IndieGames\nAd",
+      "length": 214,
       "max": 300,
-      "link": "https://saveandplay.com/deals/gog/this-war-of-mine/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-27",
-      "deal": "gog-this-war-of-mine"
+      "link": "https://saveandplay.com/deals/indiegala/injustice-2-legendary-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-28",
+      "deal": "indiegala-injustice-2-legendary-edition"
     }
   }
 }

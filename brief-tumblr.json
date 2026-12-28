@@ -1,295 +1,294 @@
 {
   "account": "Honest prices",
-  "generatedAt": "2026-12-27T17:16:39.326Z",
-  "builtBy": "commit 34838bd, schedule, run #88 attempt 1",
-  "pricesCheckedAt": "2026-12-27T16:45:28.205Z",
+  "generatedAt": "2026-12-28T21:22:39.093Z",
+  "builtBy": "commit 3e6e382, schedule, run #89 attempt 1",
+  "pricesCheckedAt": "2026-12-28T20:26:12.148Z",
   "warnings": [],
   "candidates": [
     {
-      "id": "gog-system-shock-enhanced-edition",
+      "id": "gog-sleeping-dogs-definitive-edition",
       "kind": "deal",
-      "title": "System Shock: Enhanced Edition",
+      "title": "Sleeping Dogs: Definitive Edition",
       "store": "GOG",
-      "price": 1.49,
-      "was": 9.99,
+      "price": 2.99,
+      "was": 19.99,
       "discount": 85,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 159,
-      "priceCheckedAt": "2026-12-27T16:29:24.612Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/410710/header.jpg?t=1774275834",
+      "endsInHours": 131,
+      "priceCheckedAt": "2026-12-28T20:15:39.547Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/307690/header.jpg?t=1796919136",
       "drminfo": null,
-      "coverAlt": "Cover art for System Shock: Enhanced Edition",
+      "coverAlt": "Cover art for Sleeping Dogs: Definitive Edition",
       "facts": {
-        "year": 1994,
+        "year": 2014,
         "genres": [
-          "Shooter",
-          "FPP",
-          "Sci-fi"
+          "Action",
+          "Adventure",
+          "Open World"
         ],
         "tags": [
-          "Sci-fi",
+          "Adventure",
+          "Action",
           "Classic",
-          "First-Person",
-          "Science",
-          "FPS",
-          "Shooter"
+          "Open World",
+          "Mature",
+          "Gore"
         ]
       },
       "marketplace": false,
       "compareTo": null,
       "score": 10.5,
-      "discountRank": 18,
+      "discountRank": 16,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 22,
+        "days": 14,
         "lowest": true,
-        "since": "2026-10-10"
+        "since": "2026-10-07"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/system-shock-enhanced-edition/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-27",
+      "link": "https://saveandplay.com/deals/gog/sleeping-dogs-definitive-edition/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-28",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (22 days of data)",
-        "deepest-discount rank 18 of 54"
+        "lowest price we've tracked (14 days of data)",
+        "deepest-discount rank 16 of 53"
       ]
     },
     {
-      "id": "gog-thronebreaker-the-witcher-tales",
+      "id": "indiegala-lego-star-wars-the-skywalker-saga-deluxe-edition",
       "kind": "deal",
-      "title": "Thronebreaker: The Witcher Tales",
-      "store": "GOG",
-      "price": 3.99,
-      "was": 19.99,
-      "discount": 80,
-      "endsAt": "2027-01-03T10:00:00+02:00",
-      "endsInHours": 159,
-      "priceCheckedAt": "2026-12-27T16:29:24.612Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/973760/f748e07df077bb0cf4c49d4bc0f6437f510c5251/header.jpg?t=1761829221",
-      "drminfo": null,
-      "coverAlt": "Cover art for Thronebreaker: The Witcher Tales",
+      "title": "LEGO® Star Wars™:The Skywalker Saga Deluxe Edition",
+      "store": "IndieGala",
+      "price": 5.09,
+      "was": 59.99,
+      "discount": 92,
+      "endsAt": "2027-01-04T23:59:00Z",
+      "endsInHours": 171,
+      "priceCheckedAt": "2026-12-28T20:26:12.148Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/920210/header.jpg?t=1793839537",
+      "drminfo": "Steam key",
+      "coverAlt": "Cover art for LEGO® Star Wars™:The Skywalker Saga Deluxe Edition",
       "facts": {
-        "year": 2018,
+        "year": 2022,
         "genres": [
-          "Role-playing",
-          "Fantasy",
-          "Strategy"
+          "Action",
+          "Adventure"
+        ],
+        "tags": []
+      },
+      "marketplace": false,
+      "compareTo": null,
+      "score": 10.2,
+      "discountRank": 1,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 14,
+        "lowest": true,
+        "since": "2026-10-05"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/indiegala/lego-star-wars-the-skywalker-saga-deluxe-edition/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-28",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "lowest price we've tracked (14 days of data)",
+        "deepest-discount rank 1 of 53"
+      ]
+    },
+    {
+      "id": "indiegala-hogwarts-legacy",
+      "kind": "deal",
+      "title": "Hogwarts Legacy",
+      "store": "IndieGala",
+      "price": 5.29,
+      "was": 59.99,
+      "discount": 91,
+      "endsAt": "2027-01-04T23:59:00Z",
+      "endsInHours": 171,
+      "priceCheckedAt": "2026-12-28T20:26:12.148Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/be2971b1023bccb04f993887d70ef4d2060262cf/header.jpg?t=1790708992",
+      "drminfo": "Steam key",
+      "coverAlt": "Cover art for Hogwarts Legacy",
+      "facts": {
+        "year": 2023,
+        "genres": [
+          "Action",
+          "Adventure",
+          "RPG"
+        ],
+        "tags": []
+      },
+      "marketplace": false,
+      "compareTo": null,
+      "score": 10.1,
+      "discountRank": 2,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 14,
+        "lowest": true,
+        "since": "2026-10-05"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/indiegala/hogwarts-legacy/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-28",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "lowest price we've tracked (14 days of data)",
+        "deepest-discount rank 2 of 53"
+      ]
+    },
+    {
+      "id": "gog-hitman-blood-money",
+      "kind": "deal",
+      "title": "Hitman: Blood Money",
+      "store": "GOG",
+      "price": 0.99,
+      "was": 9.99,
+      "discount": 90,
+      "endsAt": "2027-01-03T09:59:00+02:00",
+      "endsInHours": 131,
+      "priceCheckedAt": "2026-12-28T20:15:39.547Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6860/header.jpg?t=1732283123",
+      "drminfo": null,
+      "coverAlt": "Cover art for Hitman: Blood Money",
+      "facts": {
+        "year": 2006,
+        "genres": [
+          "Action",
+          "TPP",
+          "Stealth"
         ],
         "tags": [
-          "Fantasy",
-          "Story Rich",
+          "Action",
           "Atmospheric",
-          "Strategy",
-          "Role-playing",
-          "Turn-Based",
           "Puzzle",
-          "Female Protagonist",
-          "Choices Matter",
+          "Classic",
+          "Dark",
           "Great Soundtrack",
-          "Open World",
-          "Multiplayer",
-          "Mature",
-          "Sexual Content",
-          "Isometric",
-          "Medieval",
-          "Card Game",
-          "GeForce NOW"
+          "Third Person",
+          "Sandbox",
+          "Difficult",
+          "Stealth",
+          "Crime"
         ]
       },
       "marketplace": false,
       "compareTo": null,
       "score": 10,
-      "discountRank": 23,
+      "discountRank": 6,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 36,
+        "days": 13,
+        "lowest": false,
+        "since": "2026-12-16"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-28",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 6 of 53"
+      ]
+    },
+    {
+      "id": "indiegala-control-ultimate-edition",
+      "kind": "deal",
+      "title": "Control Ultimate Edition",
+      "store": "IndieGala",
+      "price": 3.99,
+      "was": 39.99,
+      "discount": 90,
+      "endsAt": "2027-01-08T23:59:00Z",
+      "endsInHours": 267,
+      "priceCheckedAt": "2026-12-28T20:26:12.148Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/870780/ec621653454cdad232187af4eb79f23c05aceca5/header.jpg?t=1781607969",
+      "drminfo": "Steam key",
+      "coverAlt": "Cover art for Control Ultimate Edition",
+      "facts": {
+        "year": 2020,
+        "genres": [
+          "Action",
+          "Adventure"
+        ],
+        "tags": []
+      },
+      "marketplace": false,
+      "compareTo": null,
+      "score": 10,
+      "discountRank": 9,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 14,
         "lowest": true,
-        "since": "2026-10-07"
+        "since": "2026-10-05"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-27",
+      "link": "https://saveandplay.com/deals/indiegala/control-ultimate-edition/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-28",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (36 days of data)",
-        "deepest-discount rank 23 of 54"
-      ]
-    },
-    {
-      "id": "gog-tomb-raider-anniversary",
-      "kind": "deal",
-      "title": "Tomb Raider: Anniversary",
-      "store": "GOG",
-      "price": 0.99,
-      "was": 8.99,
-      "discount": 89,
-      "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 159,
-      "priceCheckedAt": "2026-12-27T16:29:24.612Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8000/header.jpg?t=1729009457",
-      "drminfo": null,
-      "coverAlt": "Cover art for Tomb Raider: Anniversary",
-      "facts": {
-        "year": 2007,
-        "genres": [
-          "Action",
-          "Adventure",
-          "Platformer"
-        ],
-        "tags": [
-          "Adventure",
-          "Action",
-          "2D",
-          "Classic",
-          "Platformer",
-          "Good Old Game"
-        ]
-      },
-      "marketplace": false,
-      "compareTo": null,
-      "score": 9.9,
-      "discountRank": 11,
-      "sites": 0,
-      "mentions": [],
-      "history": {
-        "days": 12,
-        "lowest": false,
-        "since": "2026-12-16"
-      },
-      "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-27",
-      "linkKind": "link to our site",
-      "whyToday": [
-        "deepest-discount rank 11 of 54"
-      ]
-    },
-    {
-      "id": "gog-anachronox",
-      "kind": "deal",
-      "title": "Anachronox",
-      "store": "GOG",
-      "price": 0.99,
-      "was": 6.99,
-      "discount": 86,
-      "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 159,
-      "priceCheckedAt": "2026-12-27T16:29:24.612Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242940/header.jpg?t=1783003650",
-      "drminfo": null,
-      "coverAlt": "Cover art for Anachronox",
-      "facts": {
-        "year": 2001,
-        "genres": [
-          "Role-playing",
-          "Action",
-          "Sci-fi"
-        ],
-        "tags": [
-          "Action",
-          "Story Rich",
-          "Role-playing",
-          "Sci-fi",
-          "Classic",
-          "Science",
-          "Funny",
-          "Third Person",
-          "Tactical RPG"
-        ]
-      },
-      "marketplace": false,
-      "compareTo": null,
-      "score": 9.6,
-      "discountRank": 13,
-      "sites": 0,
-      "mentions": [],
-      "history": {
-        "days": 12,
-        "lowest": false,
-        "since": "2026-12-16"
-      },
-      "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/anachronox/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-27",
-      "linkKind": "link to our site",
-      "whyToday": [
-        "deepest-discount rank 13 of 54"
-      ]
-    },
-    {
-      "id": "gog-tomb-raider-legend",
-      "kind": "deal",
-      "title": "Tomb Raider: Legend",
-      "store": "GOG",
-      "price": 0.99,
-      "was": 6.99,
-      "discount": 86,
-      "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 159,
-      "priceCheckedAt": "2026-12-27T16:29:24.612Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7000/header.jpg?t=1729009388",
-      "drminfo": null,
-      "coverAlt": "Cover art for Tomb Raider: Legend",
-      "facts": {
-        "year": 2006,
-        "genres": [
-          "Action",
-          "Adventure",
-          "Platformer"
-        ],
-        "tags": [
-          "Adventure",
-          "Action",
-          "Classic",
-          "Platformer",
-          "Good Old Game"
-        ]
-      },
-      "marketplace": false,
-      "compareTo": null,
-      "score": 9.6,
-      "discountRank": 14,
-      "sites": 0,
-      "mentions": [],
-      "history": {
-        "days": 12,
-        "lowest": false,
-        "since": "2026-12-16"
-      },
-      "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=tumblr-prices&utm_medium=social&utm_campaign=deals-2026-12-27",
-      "linkKind": "link to our site",
-      "whyToday": [
-        "deepest-discount rank 14 of 54"
+        "lowest price we've tracked (14 days of data)",
+        "deepest-discount rank 9 of 53"
       ]
     }
   ],
   "gogNews": [],
-  "topical": [],
+  "topical": [
+    {
+      "title": "Five itch.io games are FREE to claim right now!",
+      "source": "gg.deals Freebies",
+      "link": "https://gg.deals/freebie/five-itchio-freebies-are-up-for-grabs-right-now/",
+      "t": 1798461900000,
+      "keyword": "free",
+      "summary": "Each offers a completely different experience."
+    }
+  ],
   "topics": [
     {
-      "headline": "Battle.net’s 30th Anniversary Sale is still underway, offering discounts of up to 75% on popular games",
-      "score": 7,
+      "headline": "Monument Valley 3 Is FREE on Epic Games Store for 24 Hours!",
+      "score": 11,
       "sites": [
-        "gg.deals"
+        "gamerpower.com",
+        "indiegamebundles.com"
       ],
       "keywords": [
-        "sale",
-        "discounts"
+        "free"
       ],
-      "games": [],
+      "games": [
+        "Alien: Isolation"
+      ],
       "items": [
         {
-          "source": "gg.deals News",
-          "title": "Battle.net’s 30th Anniversary Sale is still underway, offering discounts of up to 75% on popular games",
-          "link": "https://gg.deals/deal/battlenets-30th-anniversary-sale-is-still-underway-offering-discounts-of-up-to-75-on-popular-games/",
-          "published": "2026-12-26T20:00:00.000Z"
+          "source": "GamerPower (PC)",
+          "title": "Alien: Isolation (Epic Games) Giveaway",
+          "link": "https://www.gamerpower.com/free-alien-isolation-epic-store",
+          "published": "2026-12-28T16:03:09.000Z"
+        },
+        {
+          "source": "GamerPower (PC)",
+          "title": "Monument Valley 3 (Epic Games) Giveaway",
+          "link": "https://www.gamerpower.com/monument-valley-3-epic-games-giveaway",
+          "published": "2026-12-27T16:03:35.000Z"
+        },
+        {
+          "source": "Indie Game Bundles",
+          "title": "Alien: Isolation is FREE on Epic Games Store",
+          "link": "https://www.indiegamebundles.com/alien-isolation-is-free-on-epic-games-store-2/",
+          "published": "2026-12-28T16:08:17.000Z"
+        },
+        {
+          "source": "Indie Game Bundles",
+          "title": "Monument Valley 3 Is FREE on Epic Games Store for 24 Hours!",
+          "link": "https://www.indiegamebundles.com/monument-valley-3-is-free-on-epic-games-store/",
+          "published": "2026-12-27T17:55:32.000Z"
         }
       ]
     },
     {
-      "headline": "A new Humble Bundle is here, featuring 6 indie horror games to play",
+      "headline": "Humble Winter Indie Horrors Bundle – 6 Horror Games for Just $9.99",
       "score": 7,
       "sites": [
-        "gg.deals"
+        "indiegamebundles.com"
       ],
       "keywords": [
         "bundle",
@@ -298,43 +297,18 @@
       "games": [],
       "items": [
         {
-          "source": "gg.deals News",
-          "title": "A new Humble Bundle is here, featuring 6 indie horror games to play",
-          "link": "https://gg.deals/bundle/a-new-humble-bundle-is-here-featuring-6-indie-horror-games-to-play/",
-          "published": "2026-12-26T12:00:00.000Z"
+          "source": "Indie Game Bundles",
+          "title": "Humble Winter Indie Horrors Bundle – 6 Horror Games for Just $9.99",
+          "link": "https://www.indiegamebundles.com/humble-winter-indie-horrors-bundle-6-horror-games-for-just-9-99/",
+          "published": "2026-12-27T18:01:31.000Z"
         }
       ]
     },
     {
-      "headline": "UNBEATABLE is FREE on Epic Games Store for 24 hours",
+      "headline": "The Sinking City and El Shaddai headline the latest round of 1,000+ Nintendo eShop deals",
       "score": 5,
       "sites": [
-        "indiegamebundles.com"
-      ],
-      "keywords": [
-        "free"
-      ],
-      "games": [],
-      "items": [
-        {
-          "source": "Indie Game Bundles",
-          "title": "UNBEATABLE is FREE on Epic Games Store for 24 hours",
-          "link": "https://www.indiegamebundles.com/unbeatable-is-free-on-epic-games-store-for-24-hours/",
-          "published": "2026-12-26T20:04:20.000Z"
-        },
-        {
-          "source": "Indie Game Bundles",
-          "title": "DEATHLOOP is FREE on Epic Games Store for Christmas",
-          "link": "https://www.indiegamebundles.com/deathloop-is-free-on-epic-games-store-for-christmas/",
-          "published": "2026-12-25T17:54:39.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "Best deals on gaming laptops",
-      "score": 5,
-      "sites": [
-        "pcgamer.com"
+        "gg.deals"
       ],
       "keywords": [
         "deals"
@@ -342,15 +316,15 @@
       "games": [],
       "items": [
         {
-          "source": "PC Gamer",
-          "title": "Best deals on gaming laptops",
-          "link": "https://www.pcgamer.com/gaming-laptop-deals/",
-          "published": "2026-12-26T12:15:06.000Z"
+          "source": "gg.deals News",
+          "title": "The Sinking City and El Shaddai headline the latest round of 1,000+ Nintendo eShop deals",
+          "link": "https://gg.deals/deal/the-sinking-city-and-el-shaddai-headline-the-latest-round-of-1000-nintendo-eshop-deals/",
+          "published": "2026-12-28T18:39:35.000Z"
         }
       ]
     },
     {
-      "headline": "New FREE games this weekend (December 26-27, 2026): your comprehensive roundup",
+      "headline": "Escape from Tarkov’s Winter Twitch Drops campaign delivers a pile of FREE loot containers",
       "score": 5,
       "sites": [
         "gg.deals"
@@ -362,15 +336,40 @@
       "items": [
         {
           "source": "gg.deals Freebies",
-          "title": "New FREE games this weekend (December 26-27, 2026): your comprehensive roundup",
-          "link": "https://gg.deals/freebie/new-free-games-this-weekend-december-26-27-2026-your-comprehensive-roundup/",
-          "published": "2026-12-26T09:45:00.000Z"
+          "title": "Escape from Tarkov’s Winter Twitch Drops campaign delivers a pile of FREE loot containers",
+          "link": "https://gg.deals/freebie/escape-from-tarkovs-winter-twitch-drops-campaign-delivers-a-pile-of-free-loot-containers/",
+          "published": "2026-12-28T16:49:00.000Z"
         },
         {
           "source": "gg.deals News",
-          "title": "New FREE games this weekend (December 26-27, 2026): your comprehensive roundup",
-          "link": "https://gg.deals/freebie/new-free-games-this-weekend-december-26-27-2026-your-comprehensive-roundup/",
-          "published": "2026-12-26T09:45:00.000Z"
+          "title": "Escape from Tarkov’s Winter Twitch Drops campaign delivers a pile of FREE loot containers",
+          "link": "https://gg.deals/freebie/escape-from-tarkovs-winter-twitch-drops-campaign-delivers-a-pile-of-free-loot-containers/",
+          "published": "2026-12-28T16:49:00.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "Grab your FREE Path of Exile 2 Conquerors of Wraeclast Mystery Box while you can!",
+      "score": 5,
+      "sites": [
+        "gg.deals"
+      ],
+      "keywords": [
+        "free"
+      ],
+      "games": [],
+      "items": [
+        {
+          "source": "gg.deals Freebies",
+          "title": "Grab your FREE Path of Exile 2 Conquerors of Wraeclast Mystery Box while you can!",
+          "link": "https://gg.deals/freebie/grab-your-free-path-of-exile-2-conquerors-of-wraeclast-mystery-box-while-you-can/",
+          "published": "2026-12-28T13:38:52.000Z"
+        },
+        {
+          "source": "gg.deals News",
+          "title": "Grab your FREE Path of Exile 2 Conquerors of Wraeclast Mystery Box while you can!",
+          "link": "https://gg.deals/freebie/grab-your-free-path-of-exile-2-conquerors-of-wraeclast-mystery-box-while-you-can/",
+          "published": "2026-12-28T13:38:52.000Z"
         }
       ]
     }

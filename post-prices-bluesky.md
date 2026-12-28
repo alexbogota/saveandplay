@@ -1,8 +1,8 @@
-System Shock: Enhanced Edition: -85% at GOG
-$1.49 (was $9.99)
-Price checked Dec 27. Sale ends Jan 3. Lowest price we've tracked.
+Sleeping Dogs: Definitive Edition: -85% at GOG
+$2.99 (was $19.99)
+Price checked Dec 28. Sale ends Jan 3. Lowest price we've tracked.
 
-https://saveandplay.com/deals/gog/system-shock-enhanced-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-27
+https://saveandplay.com/deals/gog/sleeping-dogs-definitive-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-28
 
-#PCGaming #GameDeals #SystemShock #VideoGames #DRMFree
+#PCGaming #GameDeals #Games #PCGames #GOG
 Ad
