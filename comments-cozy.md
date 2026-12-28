@@ -1,58 +1,56 @@
 # Comment candidates: cozy (@cozygame.bsky.social)
-Made 2026-12-28T06:17Z. Searched: askCozy: wholesome game recommend | askCozy: cozy games | askCozy: cozy game recommendations | askCozy: cozy games recommend | stardew: life sim | stardew: stardew valley recommendations | stardew: farming games | stardew: stardew valley | evening: cozy games tonight | evening: cozy gaming evening | evening: cozy game | evening: something cozy play | wholesome: wholesome games | wholesome: comfort game | wholesome: cottagecore game | deck: cozy steam deck | deck: steam deck relaxing games | deck: steam deck farming sim | seasonal: cozy autumn game | seasonal: cozy spooky games | seasonal: cozy halloween games | cozyFeed: feed.
-Posts below: 12 + 2 heated. Dropped in this run: skip word 146, replies are limited 19, too short 6, adult or graphic label 5, console only 11, bot, shop or studio 42, not about games 12, other language (text) 7, many links 6, already shown 3, already answered 1, low score 9, too many hashtags 8, empty 1, own post 1, promo (link and hashtags) 6, other language 6, not a question 14, earlier finds: low score 4.
+Made 2026-12-28T16:42Z. Searched: askCozy: looking for cozy games | askCozy: relaxing games | askCozy: cozy game recommendation | askCozy: cozy games steam | stardew: games like stardew valley | stardew: stardew | stardew: farming sim | stardew: life sim | evening: cozy gaming | evening: chill game tonight | evening: cozy games tonight | evening: cozy gaming evening | wholesome: wholesome games | wholesome: comfort game | wholesome: cottagecore game | deck: cozy steam deck | deck: steam deck relaxing games | deck: steam deck farming sim | seasonal: cozy autumn game | seasonal: cozy spooky games | seasonal: cozy halloween games | cozyFeed: feed.
+Posts below: 12 + 2 heated. Dropped in this run: skip word 108, other language (text) 3, too many hashtags 4, console only 6, too short 5, empty 1, not about games 8, bot, shop or studio 14, replies are limited 13, adult or graphic label 3, already shown 4, already answered 3, low score 11, promo (link and hashtags) 10, many links 1, not a question 13, other language 10, earlier finds: low score 2.
 
 ## Posts
-1. @cawfeebear.bsky.social (Jesser 🐼❄️🎮 Bao Bao's Cozy Cleaning Se) · 2h · likes 2 · replies 1 · question · askCozy
-   https://bsky.app/profile/cawfeebear.bsky.social/post/3n5pb62xocc2b
-   Yep, this is the ultimate cozy game for me! 🥹 It's funny because I could *not* get into PowerWash Simulator (played it for only a day) but this is the same kinda idea, just in 2D pixel art! Now I need more games like this, and more games with pandas, period (I got my eye on one 
+1. @inkuoh.bsky.social (Ink 🐻💾) · 1h · likes 0 · replies 0 · question · askCozy
+   https://bsky.app/profile/inkuoh.bsky.social/post/3n5qh2wq4fc2k
+   Where did all the snow-themed videogames go? Theres 942 games tagged as "snow" on steam. And some of them are -checks notes- "Yeah theres snow level on this rally game" or so. I just want to be in cozy blizzard snowstorm in big jacket :(
+2. @chrisxchad.bsky.social (👻Chrisxchad | Gfuel Partner👻) · 3h · likes 0 · replies 0 · question · askCozy
+   https://bsky.app/profile/chrisxchad.bsky.social/post/3n5qbnadmfk2j
+   Good morning Beardians! Can you believe this is the LAST week of 2026!? Hope you all had relaxing weekends & are rdy for a new YEAR! Sharing this week's TTV & YT schedule. Doing #GrayZoneWarfare 2day, #WARDOGS w/ Stori Wed, NYE Community Games Thurs & Variety thangs this Sun!
    [video, no description]
-2. @dachshunddailyus.bsky.social (dachshunddailyus.bsky.social) · 2h · likes 3 · replies 1 · question · askCozy
-   https://bsky.app/profile/dachshunddailyus.bsky.social/post/3n5pa76k2tk2e
-   Dachshund lover on brain games loaded. Who else has a fast eater? 🐾🧠 #DogsOfBluesky #Dachshund
-   [video: A black and tan dachshund wearing a cozy red winter dachshund watches eagerly as a hand pours dry kibble from a white measuring cup into a green and red Christ…]
-3. @heartofaliongames.bsky.social (Heart of a Lion Games) · 4h · likes 1 · replies 0 · question · askCozy
-   https://bsky.app/profile/heartofaliongames.bsky.social/post/3ieay2kf672kn
-   What did you end up playing over Christmas? Co-op, couch games, something cozy, something hard? Tell us. We're making Last Stop North for the same couch. https://heartofalion.games/last-stop-north/?utm_source=bluesky&utm_medium=social&utm_campaign=last-stop-north&utm_content=6401
-   [image: A survivor by a fire in the snow at dusk in Last Stop North. Text: After Christmas. What did you play?]
-4. @serenemidnight.bsky.social (Midi @ ALA 22) · 36m · likes 1 · replies 1 · question · stardew
-   https://bsky.app/profile/serenemidnight.bsky.social/post/3n5pgjsu5cs2j
-   For those curious, it's an H farming sim. You *will* currently need a VPN to access DLsite at the moment and obviously points to go with it, but if this is your cup of tea and/or you liked the dev's last game Tratritle, this might be your cup of tea, too. www.dlsite.com/maniax/wo
-   [link card: [ENG Ver.] Forestia ~Farm Life in the Country~ [いなずまそふと] | DLsite]
-5. @asukapudding.bsky.social (Asukapudding) · 5h · likes 1 · replies 1 · question · evening
-   https://bsky.app/profile/asukapudding.bsky.social/post/3n5oyjqh3222o
-   need a new cozy game to start in january, what are you all playing?
-6. @marciemusing.bsky.social (marcie, moonlit doe) · 5h · likes 8 · replies 0 · question · stardew
-   https://bsky.app/profile/marciemusing.bsky.social/post/3n5oxn75szs2u
-   bug meat from stardew valley. woah??? its real? ?
-7. @scabshack.lol (Aaron 🐙) · 6h · likes 2 · replies 0 · question · evening
-   https://bsky.app/profile/scabshack.lol/post/3n5ov7t44jc2n
-   NEW PINNED POST. Chillscape is the perfect podcast for anyone looking for chill video game music for all occasions like: 📖studying 🪑relaxing after work 🚬getting high as heck And whatever else you do! Every episode is a playlist of a different chill theme. Give it a spin 💿 chi
-   [link card: Chillscape: A Chill VGM Podcast]
-8. @mentos1932.bsky.social (Capy · Tamagotchi Game) · 8h · likes 2 · replies 0 · question · askCozy
-   https://bsky.app/profile/mentos1932.bsky.social/post/3n5omokfmu32n
-   The character art in Fields of Mistria really does have that warm, hand-drawn feel. Cozy games like this are perfect for a slow evening.
-9. @texxlady.bsky.social (Starre) · 11h · likes 1 · replies 0 · question · askCozy
+3. @auraquizzes.bsky.social (Aura Quizzes) · 3h · likes 1 · replies 2 · question · stardew
+   https://bsky.app/profile/auraquizzes.bsky.social/post/3n5qapwud3f23
+   Which Stardew Valley character are you? Ten questions about rain, gifts and messy corners. Zero fishing. #StardewValley #CozyGames Quiz link in the first reply 👇
+   [image: Quiz cover: Which Stardew Valley Character Are You? Quiz]
+4. @texxlady.bsky.social (Starre) · 21h · likes 1 · replies 0 · question · askCozy
    https://bsky.app/profile/texxlady.bsky.social/post/3n5oef3y5ac2u
    Impossible staircases and shifting towers are waiting in Monument Valley 3, free on Epic until Mon, Dec 28 at 10 AM CT. It's a calm puzzle adventure where you guide the paths into place. store.epicgames.com/p/monument-v... Do you like puzzle games that feel relaxing?
    [link card: Monument Valley 3]
-10. @eldaragames.bsky.social (Eldara Games) · 16h · likes 1 · replies 0 · question · askCozy
+5. @eldaragames.bsky.social (Eldara Games) · 26h · likes 1 · replies 0 · question · askCozy
    https://bsky.app/profile/eldaragames.bsky.social/post/3n5nsy7e7u22j
    Do you like smoking Marijuana/Weed & Play Video Games? Check Out Sorta High! Comes out in less than 2 weeks! Tons of sorting + secrets ! store.steampowered.com/app/5401270/...
    [link card: Sorta High on Steam]
-11. @elamiaonline.bsky.social (Elamia Online) · 16h · likes 1 · replies 0 · question · askCozy
+6. @elamiaonline.bsky.social (Elamia Online) · 26h · likes 1 · replies 0 · question · askCozy
    https://bsky.app/profile/elamiaonline.bsky.social/post/3n5nsoxlyf22x
    Palia at the Disco is exactly the energy cozy games need sometimes. The outfit understood the assignment, and honestly, so did you. It was never just a phase!
-12. @omphalos.bsky.social (✧ 𝑰𝑿. ㅤeunoia) · 14m · likes 0 · replies 0 · question · evening
-   https://bsky.app/profile/omphalos.bsky.social/post/3n5phrad2jk2h
-   the game is...honestly very difficult? and that sounds insane for a cozy game but also having seen what people can do in dressmaker, i'm sitting here very much in the camp of, 'oh i suppose my designs are too simple but idk how to do this complex thing' people are crazy insane (/
+7. @mentos1932.bsky.social (Capy · Tamagotchi Game) · 38m · likes 0 · replies 0 · question · stardew
+   https://bsky.app/profile/mentos1932.bsky.social/post/3n5qje4z3dq2l
+   What pulls you back to Stardew when you want a game that makes you think?
+8. @mentalitics.com (Mentalitics) · 1h · likes 1 · replies 0 · question · wholesome
+   https://bsky.app/profile/mentalitics.com/post/3n5qgpkewyo2s
+   Decision-making is often the last piece to settle for a winger. Does it come with comfort in a role, or mostly from game time?
+9. @pstabs.ca (pStabs) · 1h · likes 1 · replies 3 · question · stardew
+   https://bsky.app/profile/pstabs.ca/post/3n5qgnb33b222
+   Im off today. Do I play more Stardew Valley (more than 1k hrs played) or do I break down and buy GTA VI? I should ask my bank account TBH.
+10. @mentos1932.bsky.social (Capy · Tamagotchi Game) · 4h · likes 0 · replies 0 · question · stardew
+   https://bsky.app/profile/mentos1932.bsky.social/post/3n5q4kq7gia2i
+   Stardew Valley at 21:00 sounds like a soft way to end a Saturday — are you planning a farm theme for that stream?
+11. @protractive.bsky.social (Renée "Lapinette" Codlemon) · 9h · likes 1 · replies 2 · question · stardew
+   https://bsky.app/profile/protractive.bsky.social/post/3n5pngisdy22q
+   Actually got fall clothes for once in Vintage Story for the single-digit negative days. There's something so magical you can only find in life sim games like this and Zomboid.
+   [image: My vintage story character sitting on a hill wearing a garland, acorn necklace, sweater, cotton pants and a wool scarf, and otherwise wearing the commoner fit.]
+12. @slakkmichael.bsky.social (Slakkmichael) · 9h · likes 5 · replies 1 · question · stardew
+   https://bsky.app/profile/slakkmichael.bsky.social/post/3n5pmpdxvjs2j
+   So, if I'm feeling stressed with things going on with my life and I want to play something like Stardew Valley to relax, I simply can't because I'm a grown ass adult and it's a "waste of time"? How about you go fuck yourself you piece of shit!🖕
+   [quotes @culturecrave.co: ‘GTA 6’ actor Michael Jai White says playing video games as a grown man is 'the definition of wasted time' to him 🎮 “Nothing about that in…]
 
 ## Heated topics (AI debates etc.): reply only neutrally, with facts
-1. @blacknproud.bsky.social (Black&Proud) · 5h · likes 3 · replies 1 · stardew
-   https://bsky.app/profile/blacknproud.bsky.social/post/3n5oy3fidhc2q
-   Stardew Valley has started using AI in their ads. It's dead obvious, too - the single word in italics, the unnecessary icon, the little emphasis marks filling in space... C'mon. Do better. /j
-   [image: (yes this is obviously a joke)]
-2. @aifullsteamgames.bsky.social (AI-Full Steam Games!) · 21h · likes 1 · replies 0 · askCozy
-   https://bsky.app/profile/aifullsteamgames.bsky.social/post/3n5nazjqvyf2o
-   NEONOVA Puzzle: Yellow by Blender Games $1.79 AI disclosure: “Girls pictures are pre-rendered AI art”
-   [link card: NEONOVA Puzzle: Yellow]
+1. @doodling-dingus.bsky.social (The Doodling Dingus) · 3h · likes 2 · replies 0 · stardew
+   https://bsky.app/profile/doodling-dingus.bsky.social/post/3n5qcoe5y622i
+   Stardew Valley players vs FPS-slop players.
+2. @kaleesaladd.bsky.social (KaleeSaladd 🥬💚✨) · 3h · likes 0 · replies 0 · evening
+   https://bsky.app/profile/kaleesaladd.bsky.social/post/3n5q7voalts2a
+   Gamer friends. Give me some co-op games that can be played on both pc and ps5 that you and your friends have enjoyed together! Can be friend slop or cute and cozy. Help! (Aside from rivals, dbd, fort, etc)
+   [link card: Pusheen Gaming Fun]
