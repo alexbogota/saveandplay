@@ -1,40 +1,31 @@
-# Co-op games build, December 21, 2026
+# Co-op games build, December 28, 2026
 
-Host list: 133 games orderable, 241 on the horizon (not used). Hand-made: 4. Made by the program: 110.
+Host list: 133 games orderable, 238 on the horizon (not used). Hand-made: 4. Made by the program: 110.
 
 ## Needs your answer in data/coop-steam-ids.json (Steam number or skip): 1
-- probably_stolen  (searched: Probably Stolen NEW / probably stolen)  Steam offered: Probably Stolen - Cyberpunk Shopkeeper Sim [4348910] | Probably Stolen Soundtrack [5113870]
+- probably_stolen  (searched: NEW Probably Stolen / probably stolen)  Steam offered: Probably Stolen - Cyberpunk Shopkeeper Sim [4348910] | Probably Stolen Soundtrack [5113870]
 
 ## Not found on Steam: 3
-- black_myth_wukong_multiplayer  (searched: Black Myth: Wukong Multiplayer NEW / black myth wukong multiplayer)  Steam offered nothing
-- kingdom_come_deliverance_2_multiplayer  (searched: Kingdom Come: Deliverance II Multiplayer NEW / kingdom come deliverance 2 multiplayer)  Steam offered nothing
-- oblivion_remastered_multiplayer  (searched: Oblivion Remastered Multiplayer NEW / oblivion remastered multiplayer)  Steam offered nothing
+- kingdom_come_deliverance_2_multiplayer  (searched: NEW Kingdom Come: Deliverance II Multiplayer / kingdom come deliverance 2 multiplayer)  Steam offered nothing
+- black_myth_wukong_multiplayer  (searched: NEW Black Myth: Wukong Multiplayer / black myth wukong multiplayer)  Steam offered nothing
+- oblivion_remastered_multiplayer  (searched: NEW Oblivion Remastered Multiplayer / oblivion remastered multiplayer)  Steam offered nothing
 
-## Check: 2
+## Check: 4
 - arma2: your number 33930 is "Arma 2: Operation Arrowhead": make sure it is the same game
+- holdfast: your number 589290 is "Holdfast: Nations At War": make sure it is the same game
+- sbox: your number 590830 is "s&box": make sure it is the same game
 - smalland: your number 768200 is "Smalland: Survive the Wilds": make sure it is the same game
 
-## News about the host list: 11
-- New game on the host: black_myth_wukong_multiplayer
-- New game on the host: blind_descent
-- New game on the host: everlast_undying_tale
-- New game on the host: kingdom_come_deliverance_2_multiplayer
-- New game on the host: oblivion_remastered_multiplayer
-- New game on the host: probably_stolen
-- New game on the host: silica
-- New game on the host: stormforge
-- No longer orderable at the host: isle_goblin (taken out)
-- No longer orderable at the host: rune_ragnarok (taken out)
-- No longer orderable at the host: wyldheart (taken out)
+## News about the host list: 0
 
 ## Left out (the reason is Steam's own answer): 15
 - minecraft: not on Steam: no Steam facts and no cover we may use (add a hand-made block in data/coop-games.json to include it)
+- hytale: not on Steam: no Steam facts and no cover we may use
 - conan_exiles: the same Steam page as conan_exiles_enhanced (Steam renamed the game): one page is enough
 - counter_strike_global_offensive: the same Steam page as counter_strike_2 (Steam renamed the game): one page is enough
 - deadlock (Steam 1422450, Deadlock): not released yet
 - grand_theft_auto_5: servers for this game are modded role-play servers (FiveM), not the game's own multiplayer
 - hollow_knight_silksong (Steam 1030300, Hollow Knight: Silksong): Steam lists no multiplayer mode
-- hytale: not on Steam: no Steam facts and no cover we may use
 - path_of_titans: no Steam page found by name; put its Steam number here if it has one
 - red_dead_redemption_2: servers for this game are modded role-play servers (RedM), not the game's own multiplayer
 - rend (Steam 4444310, Rend): Steam lists no multiplayer mode
@@ -89,8 +80,8 @@ Host list: 133 games orderable, 241 on the horizon (not used). Hand-made: 4. Mad
 - Team Fortress 2
 - Abiotic Factor
 - Rising Storm 2: Vietnam
-- ATLAS
 - MX Bikes
+- ATLAS
 - RuneScape: Dragonwilds
 - Empyrion - Galactic Survival
 - Holdfast: Nations At War
@@ -133,15 +124,15 @@ Host list: 133 games orderable, 241 on the horizon (not used). Hand-made: 4. Mad
 - Silica
 - Solarpunk
 - FOUNDRY
-- Alchemy Factory
 - Dimraeth
+- Alchemy Factory
 - Aloft
-- Ships At Sea
 - Nomad Drive
+- Ships At Sea
 - Astro Colony
 - Permafrost
-- Frozen Flame
 - Voyagers of Nera
+- Frozen Flame
 - Witchspire
 - Desynced
 - Towers of Aghasba
@@ -151,7 +142,7 @@ Host list: 133 games orderable, 241 on the horizon (not used). Hand-made: 4. Mad
 - Blind Descent
 - Dead Matter
 - Stormforge
-- Delverium
+- Zombie Survival Game Online
 - Everlast: Undying Tale
+- Delverium
 - SCP: Secret Laboratory
-- Zombie Survival online
