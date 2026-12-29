@@ -1,5 +1,33 @@
 [
  {
+  "day": "2026-12-29",
+  "account": "prices",
+  "post": "Hitman: Blood Money: -90% at GOG | $0.99 (was $9.99) | Price checked Dec 29. Sale ends Jan 3. Lowest price we've tracked. https://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-29 #PCGaming #GameDeals Ad",
+  "chars": 169,
+  "order": 1
+ },
+ {
+  "day": "2026-12-29",
+  "account": "prices-2",
+  "post": "Alan Wake: -90% at GOG | $1.49 (was $14.99) | Price checked Dec 29. Sale ends Jan 3. Lowest price we've tracked. https://saveandplay.com/deals/gog/alan-wake/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-29 #PCGaming #GameDeals Ad",
+  "chars": 160,
+  "order": 2
+ },
+ {
+  "day": "2026-12-29",
+  "account": "cozy",
+  "post": "Jurassic World Evolution 2: -75% at IndieGala | $14.99 (was $59.99) | Price checked Dec 29. Sale ends Jan 4. Lowest price we've tracked. https://saveandplay.com/deals/indiegala/jurassic-world-evolution-2/?utm_source=x-cozy&utm_medium=social&utm_campaign=deals-2026-12-29 #PCGaming #IndieGala Ad",
+  "chars": 184,
+  "order": 3
+ },
+ {
+  "day": "2026-12-29",
+  "account": "retro",
+  "post": "Tomb Raider: Legend: -86% at GOG | $0.99 (was $6.99) | Price checked Dec 29. Sale ends Jan 3. Lowest price we've tracked. https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=x-retro&utm_medium=social&utm_campaign=deals-2026-12-29 #RetroGaming #TombRaider Ad",
+  "chars": 173,
+  "order": 4
+ },
+ {
   "day": "2026-12-28",
   "account": "prices",
   "post": "Sleeping Dogs: Definitive Edition: -85% at GOG | $2.99 (was $19.99) | Price checked Dec 28. Sale ends Jan 3. Lowest price we've tracked. https://saveandplay.com/deals/gog/sleeping-dogs-definitive-edition/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-28 #PCGaming #SleepingDogs Ad",
@@ -165,34 +193,6 @@
   "account": "retro",
   "post": "Hitman: Blood Money: -90% at GOG | $0.99 (was $9.99) | Price checked Dec 23. Sale ends Jan 3. https://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=x-retro&utm_medium=social&utm_campaign=deals-2026-12-23 #RetroGaming #Hitman Ad",
   "chars": 141,
-  "order": 4
- },
- {
-  "day": "2026-12-22",
-  "account": "prices",
-  "post": "Alan Wake: -90% at GOG | $1.49 (was $14.99) | Price checked Dec 22. Sale ends Jan 3. https://saveandplay.com/deals/gog/alan-wake/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-22 #PCGaming #AlanWake Ad",
-  "chars": 131,
-  "order": 1
- },
- {
-  "day": "2026-12-22",
-  "account": "prices-2",
-  "post": "Thronebreaker: The Witcher Tales: -80% at GOG | $3.99 (was $19.99) | Price checked Dec 22. Sale ends Jan 3. Lowest price we've tracked. https://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-22 #PCGaming #Thronebreaker Ad",
-  "chars": 187,
-  "order": 2
- },
- {
-  "day": "2026-12-22",
-  "account": "cozy",
-  "post": "Kerbal Space Program: -75% at IndieGala | $9.88 (was $39.99) | Price checked Dec 22. Sale ends Jan 4. https://saveandplay.com/deals/indiegala/kerbal-space-program/?utm_source=x-cozy&utm_medium=social&utm_campaign=deals-2026-12-22 #PCGaming #KerbalSpaceProgram Ad",
-  "chars": 158,
-  "order": 3
- },
- {
-  "day": "2026-12-22",
-  "account": "retro",
-  "post": "Tomb Raider: Legend: -86% at GOG | $0.99 (was $6.99) | Price checked Dec 22. Sale ends Jan 3. https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=x-retro&utm_medium=social&utm_campaign=deals-2026-12-22 #RetroGaming #PCGaming Ad",
-  "chars": 143,
   "order": 4
  }
 ]

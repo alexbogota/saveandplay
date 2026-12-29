@@ -1,8 +1,8 @@
-Sleeping Dogs: Definitive Edition: -85% at GOG
-$2.99 (was $19.99)
-Price checked Dec 28. Sale ends Jan 3. Lowest price we've tracked.
+Hitman: Blood Money: -90% at GOG
+$0.99 (was $9.99)
+Price checked Dec 29. Sale ends Jan 3. Lowest price we've tracked.
 
-https://saveandplay.com/deals/gog/sleeping-dogs-definitive-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-28
+https://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-29
 
-#PCGaming #GameDeals #Games #PCGames #GOG
+#PCGaming #GameDeals #Gaming #Hitman #VideoGames
 Ad

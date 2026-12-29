@@ -1,8 +1,8 @@
 {
   "account": "Retro game deals",
-  "generatedAt": "2026-12-28T21:22:39.093Z",
-  "builtBy": "commit 3e6e382, schedule, run #89 attempt 1",
-  "pricesCheckedAt": "2026-12-28T20:26:12.148Z",
+  "generatedAt": "2026-12-29T18:32:50.761Z",
+  "builtBy": "commit f2302ce, schedule, run #90 attempt 1",
+  "pricesCheckedAt": "2026-12-29T17:38:44.619Z",
   "warnings": [],
   "niche": {
     "label": "Retro",
@@ -11,52 +11,51 @@
   },
   "candidates": [
     {
-      "id": "gog-system-shock-enhanced-edition",
+      "id": "gog-tomb-raider-legend",
       "kind": "deal",
-      "title": "System Shock: Enhanced Edition",
+      "title": "Tomb Raider: Legend",
       "store": "GOG",
-      "price": 1.49,
-      "was": 9.99,
-      "discount": 85,
+      "price": 0.99,
+      "was": 6.99,
+      "discount": 86,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 131,
-      "priceCheckedAt": "2026-12-28T20:15:39.547Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/410710/header.jpg?t=1774275834",
+      "endsInHours": 109,
+      "priceCheckedAt": "2026-12-29T17:28:53.232Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7000/header.jpg?t=1729009388",
       "drminfo": null,
-      "coverAlt": "Cover art for System Shock: Enhanced Edition",
+      "coverAlt": "Cover art for Tomb Raider: Legend",
       "facts": {
-        "year": 1994,
+        "year": 2006,
         "genres": [
-          "Shooter",
-          "FPP",
-          "Sci-fi"
+          "Action",
+          "Adventure",
+          "Platformer"
         ],
         "tags": [
-          "Sci-fi",
+          "Adventure",
+          "Action",
           "Classic",
-          "First-Person",
-          "Science",
-          "FPS",
-          "Shooter"
+          "Platformer",
+          "Good Old Game"
         ]
       },
       "marketplace": false,
       "compareTo": null,
-      "score": 10.5,
-      "discountRank": 2,
+      "score": 10.6,
+      "discountRank": 1,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 23,
+        "days": 14,
         "lowest": true,
-        "since": "2026-10-10"
+        "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/system-shock-enhanced-edition/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-28",
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-29",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (23 days of data)",
-        "deepest-discount rank 2 of 3"
+        "lowest price we've tracked (14 days of data)",
+        "deepest-discount rank 1 of 3"
       ]
     },
     {
@@ -68,8 +67,8 @@
       "was": 9.99,
       "discount": 85,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 131,
-      "priceCheckedAt": "2026-12-28T20:15:39.547Z",
+      "endsInHours": 109,
+      "priceCheckedAt": "2026-12-29T17:28:53.232Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/245450/header.jpg?t=1774276664",
       "drminfo": null,
       "coverAlt": "Cover art for Wizardry 8",
@@ -95,20 +94,21 @@
       },
       "marketplace": false,
       "compareTo": null,
-      "score": 9.5,
-      "discountRank": 1,
+      "score": 10.5,
+      "discountRank": 2,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 13,
-        "lowest": false,
+        "days": 14,
+        "lowest": true,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/wizardry-8/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-28",
+      "link": "https://saveandplay.com/deals/gog/wizardry-8/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-29",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 1 of 3"
+        "lowest price we've tracked (14 days of data)",
+        "deepest-discount rank 2 of 3"
       ]
     },
     {
@@ -120,8 +120,8 @@
       "was": 19.99,
       "discount": 75,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 131,
-      "priceCheckedAt": "2026-12-28T20:15:39.547Z",
+      "endsInHours": 109,
+      "priceCheckedAt": "2026-12-29T17:28:53.232Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24780/header.jpg?t=1777484586",
       "drminfo": null,
       "coverAlt": "Cover art for SimCity 4 Deluxe Edition",
@@ -153,15 +153,15 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 78,
+        "days": 79,
         "lowest": true,
         "since": "2026-10-07"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-28",
+      "link": "https://saveandplay.com/deals/gog/simcity-4-deluxe-edition/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-29",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (78 days of data)",
+        "lowest price we've tracked (79 days of data)",
         "deepest-discount rank 3 of 3"
       ]
     }
@@ -174,8 +174,8 @@
     "hidden": 1,
     "notNiche": 17,
     "noFacts": 0,
-    "taken": 0,
-    "repeat": 6,
+    "taken": 1,
+    "repeat": 5,
     "smallDiscount": 0,
     "ended": 0,
     "endsTooSoon": 0,
@@ -187,18 +187,18 @@
   },
   "posts": {
     "x": {
-      "text": "System Shock: Enhanced Edition: -85% at GOG\n$1.49 (was $9.99)\nPrice checked Dec 28. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/system-shock-enhanced-edition/?utm_source=x-retro&utm_medium=social&utm_campaign=deals-2026-12-28\n\n#RetroGaming #PCGaming\nAd",
-      "length": 180,
+      "text": "Tomb Raider: Legend: -86% at GOG\n$0.99 (was $6.99)\nPrice checked Dec 29. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=x-retro&utm_medium=social&utm_campaign=deals-2026-12-29\n\n#RetroGaming #TombRaider\nAd",
+      "length": 171,
       "max": 270,
-      "link": "https://saveandplay.com/deals/gog/system-shock-enhanced-edition/?utm_source=x-retro&utm_medium=social&utm_campaign=deals-2026-12-28",
-      "deal": "gog-system-shock-enhanced-edition"
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=x-retro&utm_medium=social&utm_campaign=deals-2026-12-29",
+      "deal": "gog-tomb-raider-legend"
     },
     "bluesky": {
-      "text": "System Shock: Enhanced Edition: -85% at GOG\n$1.49 (was $9.99)\nPrice checked Dec 28. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/system-shock-enhanced-edition/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-28\n\n#RetroGaming #GameDeals #PCGaming\nAd",
-      "length": 193,
+      "text": "Tomb Raider: Legend: -86% at GOG\n$0.99 (was $6.99)\nPrice checked Dec 29. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-29\n\n#RetroGaming #GameDeals #TombRaider\nAd",
+      "length": 184,
       "max": 300,
-      "link": "https://saveandplay.com/deals/gog/system-shock-enhanced-edition/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-28",
-      "deal": "gog-system-shock-enhanced-edition"
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-29",
+      "deal": "gog-tomb-raider-legend"
     }
   }
 }

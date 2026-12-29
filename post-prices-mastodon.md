@@ -1,10 +1,10 @@
-Sleeping Dogs: Definitive Edition: -85% at GOG
-$2.99 (was $19.99)
-You save $17.00
+Hitman: Blood Money: -90% at GOG
+$0.99 (was $9.99)
+You save $9.00
 DRM-free
-Price checked Dec 28. Sale ends Jan 3. Lowest price we've tracked.
+Price checked Dec 29. Sale ends Jan 3. Lowest price we've tracked.
 
-https://saveandplay.com/deals/gog/sleeping-dogs-definitive-edition/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-28
+https://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-29
 
-#GameDeals #PCGaming #GOG #DRMFree #Gaming
+#GameDeals #PCGaming #GOG #DRMFree #VideoGames
 Ad

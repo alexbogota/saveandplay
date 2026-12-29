@@ -1,8 +1,274 @@
 {
   "account": "Honest prices (Kinguin keys)",
-  "generatedAt": "2026-12-28T21:22:39.093Z",
-  "offDay": true,
-  "nextPostDay": "2026-12-29",
-  "candidates": [],
-  "posts": {}
+  "generatedAt": "2026-12-29T18:32:50.761Z",
+  "builtBy": "commit f2302ce, schedule, run #90 attempt 1",
+  "pricesCheckedAt": "2026-12-29T17:38:44.619Z",
+  "warnings": [],
+  "candidates": [
+    {
+      "id": "kinguin-enshrouded",
+      "kind": "deal",
+      "title": "Enshrouded",
+      "store": "Kinguin",
+      "price": 19.83,
+      "was": 31.99,
+      "discount": 38,
+      "endsAt": null,
+      "endsInHours": null,
+      "priceCheckedAt": "2026-12-29T16:46:03.421Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/731368301f231d622bd0b1e34afd2afcd86a1dcf/header.jpg?t=1797346238",
+      "drminfo": null,
+      "coverAlt": "Cover art for Enshrouded",
+      "facts": {
+        "year": 2026,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Indie",
+          "RPG"
+        ],
+        "tags": []
+      },
+      "marketplace": true,
+      "compareTo": "Steam",
+      "score": 6.8,
+      "discountRank": 11,
+      "sites": 1,
+      "mentions": [
+        {
+          "source": "PC Gamer",
+          "domain": "pcgamer.com",
+          "title": "PC Gamer survival sicko Christopher Livingston's top 10 games of the year",
+          "link": "https://www.pcgamer.com/games/pc-gamer-survival-dweeb-christopher-livingstons-top-10-games-of-the-year/",
+          "t": 1798549200000,
+          "how": "link"
+        }
+      ],
+      "history": {
+        "days": 11,
+        "lowest": false,
+        "since": "2026-12-19"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/kinguin/enshrouded/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-29",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "1 news site wrote about the game in the last 48 h",
+        "deepest-discount rank 11 of 15"
+      ]
+    },
+    {
+      "id": "kinguin-skul-the-hero-slayer",
+      "kind": "deal",
+      "title": "Skul: The Hero Slayer",
+      "store": "Kinguin",
+      "price": 4.91,
+      "was": 9.99,
+      "discount": 51,
+      "endsAt": null,
+      "endsInHours": null,
+      "priceCheckedAt": "2026-12-29T16:46:24.313Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1147560/header.jpg?t=1774420210",
+      "drminfo": null,
+      "coverAlt": "Cover art for Skul: The Hero Slayer",
+      "facts": {
+        "year": 2021,
+        "genres": [
+          "Action",
+          "Indie"
+        ],
+        "tags": []
+      },
+      "marketplace": true,
+      "compareTo": "Steam",
+      "score": 5.1,
+      "discountRank": 7,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 10,
+        "lowest": false,
+        "since": "2026-12-20"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/kinguin/skul-the-hero-slayer/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-29",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 7 of 15"
+      ]
+    },
+    {
+      "id": "kinguin-farming-simulator-19",
+      "kind": "deal",
+      "title": "Farming Simulator 19",
+      "store": "Kinguin",
+      "price": 7.35,
+      "was": 14.99,
+      "discount": 51,
+      "endsAt": null,
+      "endsInHours": null,
+      "priceCheckedAt": "2026-12-29T16:46:10.805Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787860/header.jpg?t=1786447399",
+      "drminfo": null,
+      "coverAlt": "Cover art for Farming Simulator 19",
+      "facts": {
+        "year": 2018,
+        "genres": [
+          "Simulation"
+        ],
+        "tags": []
+      },
+      "marketplace": true,
+      "compareTo": "Steam",
+      "score": 5.1,
+      "discountRank": 6,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 11,
+        "lowest": false,
+        "since": "2026-12-19"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/kinguin/farming-simulator-19/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-29",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 6 of 15"
+      ]
+    },
+    {
+      "id": "kinguin-barotrauma",
+      "kind": "deal",
+      "title": "Barotrauma",
+      "store": "Kinguin",
+      "price": 9.15,
+      "was": 17.49,
+      "discount": 48,
+      "endsAt": null,
+      "endsInHours": null,
+      "priceCheckedAt": "2026-12-29T16:46:09.318Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/602960/c0d46191eb25aea4e146feb6d6b509f36a7de1cd/header.jpg?t=1796221614",
+      "drminfo": null,
+      "coverAlt": "Cover art for Barotrauma",
+      "facts": {
+        "year": 2023,
+        "genres": [
+          "Action",
+          "Indie",
+          "Simulation",
+          "Strategy"
+        ],
+        "tags": []
+      },
+      "marketplace": true,
+      "compareTo": "Steam",
+      "score": 4.8,
+      "discountRank": 8,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 8,
+        "lowest": false,
+        "since": "2026-12-22"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/kinguin/barotrauma/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-29",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 8 of 15"
+      ]
+    },
+    {
+      "id": "kinguin-alien-isolation",
+      "kind": "deal",
+      "title": "Alien: Isolation",
+      "store": "Kinguin",
+      "price": 4.13,
+      "was": 11.99,
+      "discount": 66,
+      "endsAt": null,
+      "endsInHours": null,
+      "priceCheckedAt": "2026-12-29T16:46:21.297Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214490/header.jpg?t=1793034411",
+      "drminfo": null,
+      "coverAlt": "Cover art for Alien: Isolation",
+      "facts": {
+        "year": 2014,
+        "genres": [
+          "Action"
+        ],
+        "tags": []
+      },
+      "marketplace": true,
+      "compareTo": "Steam",
+      "score": 4.6,
+      "discountRank": 3,
+      "sites": 2,
+      "mentions": [
+        {
+          "source": "Indie Game Bundles",
+          "domain": "indiegamebundles.com",
+          "title": "Alien: Isolation is FREE on Epic Games Store",
+          "link": "https://www.indiegamebundles.com/alien-isolation-is-free-on-epic-games-store-2/",
+          "t": 1798474097000,
+          "how": "title"
+        },
+        {
+          "source": "GamerPower (PC)",
+          "domain": "gamerpower.com",
+          "title": "Alien: Isolation (Epic Games) Giveaway",
+          "link": "https://www.gamerpower.com/free-alien-isolation-epic-store",
+          "t": 1798473789000,
+          "how": "title"
+        }
+      ],
+      "history": {
+        "days": 8,
+        "lowest": false,
+        "since": "2026-12-22"
+      },
+      "offeredOn": "2026-12-23",
+      "link": "https://saveandplay.com/deals/kinguin/alien-isolation/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-29",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "2 news sites wrote about the game in the last 48 h",
+        "deepest-discount rank 3 of 15"
+      ]
+    }
+  ],
+  "gogNews": [],
+  "topical": [],
+  "topics": [],
+  "left": {
+    "otherStore": 57,
+    "hidden": 0,
+    "notNiche": 0,
+    "noFacts": 0,
+    "taken": 0,
+    "repeat": 0,
+    "smallDiscount": 0,
+    "ended": 0,
+    "endsTooSoon": 0,
+    "oldPrice": 0
+  },
+  "sources": {
+    "total": 11,
+    "failed": []
+  },
+  "posts": {
+    "bluesky": {
+      "text": "Enshrouded: $19.83 at Kinguin, 38% below the current Steam price ($31.99).\nMarketplace key from an independent seller, so check the seller and region. Price checked Dec 29.\n\nhttps://saveandplay.com/deals/kinguin/enshrouded/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-29\n\n#PCGaming #GameDeals #Enshrouded #VideoGames\nAd",
+      "length": 248,
+      "max": 300,
+      "link": "https://saveandplay.com/deals/kinguin/enshrouded/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-29",
+      "deal": "kinguin-enshrouded"
+    },
+    "mastodon": {
+      "text": "Enshrouded: $19.83 at Kinguin\n38% below the current Steam price ($31.99).\nMarketplace key from an independent seller: check the seller's rating and the region before you buy.\nPrice checked Dec 29.\n\nhttps://saveandplay.com/deals/kinguin/enshrouded/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-29\n\n#GameDeals #PCGaming #Kinguin #Gaming\nAd",
+      "length": 263,
+      "max": 500,
+      "link": "https://saveandplay.com/deals/kinguin/enshrouded/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-29",
+      "deal": "kinguin-enshrouded"
+    }
+  }
 }

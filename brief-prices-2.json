@@ -1,48 +1,66 @@
 {
   "account": "Honest prices (second deal of the day)",
-  "generatedAt": "2026-12-28T21:22:39.093Z",
-  "builtBy": "commit 3e6e382, schedule, run #89 attempt 1",
-  "pricesCheckedAt": "2026-12-28T20:26:12.148Z",
+  "generatedAt": "2026-12-29T18:32:50.761Z",
+  "builtBy": "commit f2302ce, schedule, run #90 attempt 1",
+  "pricesCheckedAt": "2026-12-29T17:38:44.619Z",
   "warnings": [],
   "candidates": [
     {
-      "id": "indiegala-injustice-2-legendary-edition",
+      "id": "gog-alan-wake",
       "kind": "deal",
-      "title": "Injustice™ 2 Legendary Edition",
-      "store": "IndieGala",
-      "price": 5.08,
-      "was": 59.99,
-      "discount": 92,
-      "endsAt": "2027-01-04T23:59:00Z",
-      "endsInHours": 171,
-      "priceCheckedAt": "2026-12-28T20:26:12.148Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/627270/header.jpg?t=1793829728",
-      "drminfo": "Steam key",
-      "coverAlt": "Cover art for Injustice™ 2 Legendary Edition",
+      "title": "Alan Wake",
+      "store": "GOG",
+      "price": 1.49,
+      "was": 14.99,
+      "discount": 90,
+      "endsAt": "2027-01-03T09:59:00+02:00",
+      "endsInHours": 109,
+      "priceCheckedAt": "2026-12-29T17:28:53.232Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/9c1728f937c2a7e632b447b02e442f6a5d88515c/header.jpg?t=1769717716",
+      "drminfo": null,
+      "coverAlt": "Cover art for Alan Wake",
       "facts": {
-        "year": 2017,
+        "year": 2012,
         "genres": [
-          "Action"
+          "Action",
+          "Adventure",
+          "Horror"
         ],
-        "tags": []
+        "tags": [
+          "Adventure",
+          "Action",
+          "Story Rich",
+          "Atmospheric",
+          "Classic",
+          "Dark",
+          "Horror",
+          "Great Soundtrack",
+          "Third Person",
+          "Mystery",
+          "Survival",
+          "Survival Horror",
+          "Psychological Horror",
+          "Supernatural",
+          "Thriller"
+        ]
       },
       "marketplace": false,
       "compareTo": null,
-      "score": 10.2,
-      "discountRank": 1,
+      "score": 11,
+      "discountRank": 8,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 14,
+        "days": 20,
         "lowest": true,
         "since": "2026-10-05"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/indiegala/injustice-2-legendary-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-28",
+      "link": "https://saveandplay.com/deals/gog/alan-wake/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-29",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (14 days of data)",
-        "deepest-discount rank 1 of 55"
+        "lowest price we've tracked (20 days of data)",
+        "deepest-discount rank 8 of 53"
       ]
     },
     {
@@ -54,8 +72,8 @@
       "was": 59.99,
       "discount": 92,
       "endsAt": "2027-01-04T23:59:00Z",
-      "endsInHours": 171,
-      "priceCheckedAt": "2026-12-28T20:26:12.148Z",
+      "endsInHours": 149,
+      "priceCheckedAt": "2026-12-29T17:38:44.619Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/920210/header.jpg?t=1793839537",
       "drminfo": "Steam key",
       "coverAlt": "Cover art for LEGO® Star Wars™:The Skywalker Saga Deluxe Edition",
@@ -74,16 +92,16 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 14,
+        "days": 15,
         "lowest": true,
         "since": "2026-10-05"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/indiegala/lego-star-wars-the-skywalker-saga-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-28",
+      "link": "https://saveandplay.com/deals/indiegala/lego-star-wars-the-skywalker-saga-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-29",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (14 days of data)",
-        "deepest-discount rank 2 of 55"
+        "lowest price we've tracked (15 days of data)",
+        "deepest-discount rank 2 of 53"
       ]
     },
     {
@@ -95,8 +113,8 @@
       "was": 59.99,
       "discount": 91,
       "endsAt": "2027-01-04T23:59:00Z",
-      "endsInHours": 171,
-      "priceCheckedAt": "2026-12-28T20:26:12.148Z",
+      "endsInHours": 149,
+      "priceCheckedAt": "2026-12-29T17:38:44.619Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/be2971b1023bccb04f993887d70ef4d2060262cf/header.jpg?t=1790708992",
       "drminfo": "Steam key",
       "coverAlt": "Cover art for Hogwarts Legacy",
@@ -116,69 +134,16 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 14,
+        "days": 15,
         "lowest": true,
         "since": "2026-10-05"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/indiegala/hogwarts-legacy/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-28",
+      "link": "https://saveandplay.com/deals/indiegala/hogwarts-legacy/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-29",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (14 days of data)",
-        "deepest-discount rank 3 of 55"
-      ]
-    },
-    {
-      "id": "gog-hitman-blood-money",
-      "kind": "deal",
-      "title": "Hitman: Blood Money",
-      "store": "GOG",
-      "price": 0.99,
-      "was": 9.99,
-      "discount": 90,
-      "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 131,
-      "priceCheckedAt": "2026-12-28T20:15:39.547Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6860/header.jpg?t=1732283123",
-      "drminfo": null,
-      "coverAlt": "Cover art for Hitman: Blood Money",
-      "facts": {
-        "year": 2006,
-        "genres": [
-          "Action",
-          "TPP",
-          "Stealth"
-        ],
-        "tags": [
-          "Action",
-          "Atmospheric",
-          "Puzzle",
-          "Classic",
-          "Dark",
-          "Great Soundtrack",
-          "Third Person",
-          "Sandbox",
-          "Difficult",
-          "Stealth",
-          "Crime"
-        ]
-      },
-      "marketplace": false,
-      "compareTo": null,
-      "score": 10,
-      "discountRank": 7,
-      "sites": 0,
-      "mentions": [],
-      "history": {
-        "days": 13,
-        "lowest": false,
-        "since": "2026-12-16"
-      },
-      "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-28",
-      "linkKind": "link to our site",
-      "whyToday": [
-        "deepest-discount rank 7 of 55"
+        "lowest price we've tracked (15 days of data)",
+        "deepest-discount rank 3 of 53"
       ]
     },
     {
@@ -190,8 +155,8 @@
       "was": 39.99,
       "discount": 90,
       "endsAt": "2027-01-08T23:59:00Z",
-      "endsInHours": 267,
-      "priceCheckedAt": "2026-12-28T20:26:12.148Z",
+      "endsInHours": 245,
+      "priceCheckedAt": "2026-12-29T17:38:44.619Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/870780/ec621653454cdad232187af4eb79f23c05aceca5/header.jpg?t=1781607969",
       "drminfo": "Steam key",
       "coverAlt": "Cover art for Control Ultimate Edition",
@@ -206,20 +171,80 @@
       "marketplace": false,
       "compareTo": null,
       "score": 10,
-      "discountRank": 10,
+      "discountRank": 9,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 14,
+        "days": 15,
         "lowest": true,
         "since": "2026-10-05"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/indiegala/control-ultimate-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-28",
+      "link": "https://saveandplay.com/deals/indiegala/control-ultimate-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-29",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (14 days of data)",
-        "deepest-discount rank 10 of 55"
+        "lowest price we've tracked (15 days of data)",
+        "deepest-discount rank 9 of 53"
+      ]
+    },
+    {
+      "id": "gog-syberia-ii",
+      "kind": "deal",
+      "title": "Syberia II",
+      "store": "GOG",
+      "price": 2.59,
+      "was": 12.99,
+      "discount": 80,
+      "endsAt": "2027-01-03T09:59:00+02:00",
+      "endsInHours": 109,
+      "priceCheckedAt": "2026-12-29T17:28:53.232Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/46510/header.jpg?t=1743167581",
+      "drminfo": null,
+      "coverAlt": "Cover art for Syberia II",
+      "facts": {
+        "year": 2004,
+        "genres": [
+          "Adventure",
+          "Point-and-click",
+          "Detective-mystery"
+        ],
+        "tags": [
+          "Adventure",
+          "Story Rich",
+          "Atmospheric",
+          "Exploration",
+          "Puzzle",
+          "Classic",
+          "Female Protagonist",
+          "Great Soundtrack",
+          "Third Person",
+          "Mystery",
+          "Point&Click",
+          "Logic",
+          "Emotional",
+          "Investigation",
+          "Detective-mystery",
+          "Hidden Object",
+          "Steampunk"
+        ]
+      },
+      "marketplace": false,
+      "compareTo": null,
+      "score": 10,
+      "discountRank": 28,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 24,
+        "lowest": true,
+        "since": "2026-10-08"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/gog/syberia-ii/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-29",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "lowest price we've tracked (24 days of data)",
+        "deepest-discount rank 28 of 53"
       ]
     }
   ],
@@ -235,7 +260,7 @@
     "repeat": 0,
     "smallDiscount": 0,
     "ended": 0,
-    "endsTooSoon": 0,
+    "endsTooSoon": 2,
     "oldPrice": 0
   },
   "sources": {
@@ -244,18 +269,18 @@
   },
   "posts": {
     "x": {
-      "text": "Injustice™ 2 Legendary Edition: -92% at IndieGala\n$5.08 (was $59.99)\nPrice checked Dec 28. Sale ends Jan 4. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/indiegala/injustice-2-legendary-edition/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-28\n\n#PCGaming #GameDeals\nAd",
-      "length": 185,
+      "text": "Alan Wake: -90% at GOG\n$1.49 (was $14.99)\nPrice checked Dec 29. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/alan-wake/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-29\n\n#PCGaming #GameDeals\nAd",
+      "length": 158,
       "max": 270,
-      "link": "https://saveandplay.com/deals/indiegala/injustice-2-legendary-edition/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-28",
-      "deal": "indiegala-injustice-2-legendary-edition"
+      "link": "https://saveandplay.com/deals/gog/alan-wake/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-29",
+      "deal": "gog-alan-wake"
     },
     "bluesky": {
-      "text": "Injustice™ 2 Legendary Edition: -92% at IndieGala\n$5.08 (was $59.99)\nPrice checked Dec 28. Sale ends Jan 4. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/indiegala/injustice-2-legendary-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-28\n\n#PCGaming #GameDeals #Gaming #Games #IndieGames\nAd",
-      "length": 214,
+      "text": "Alan Wake: -90% at GOG\n$1.49 (was $14.99)\nPrice checked Dec 29. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/alan-wake/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-29\n\n#PCGaming #GameDeals #DRMFree #PCGames #GOG\nAd",
+      "length": 183,
       "max": 300,
-      "link": "https://saveandplay.com/deals/indiegala/injustice-2-legendary-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-28",
-      "deal": "indiegala-injustice-2-legendary-edition"
+      "link": "https://saveandplay.com/deals/gog/alan-wake/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-29",
+      "deal": "gog-alan-wake"
     }
   }
 }

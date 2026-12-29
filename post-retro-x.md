@@ -1,8 +1,8 @@
-System Shock: Enhanced Edition: -85% at GOG
-$1.49 (was $9.99)
-Price checked Dec 28. Sale ends Jan 3. Lowest price we've tracked.
+Tomb Raider: Legend: -86% at GOG
+$0.99 (was $6.99)
+Price checked Dec 29. Sale ends Jan 3. Lowest price we've tracked.
 
-https://saveandplay.com/deals/gog/system-shock-enhanced-edition/?utm_source=x-retro&utm_medium=social&utm_campaign=deals-2026-12-28
+https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=x-retro&utm_medium=social&utm_campaign=deals-2026-12-29
 
-#RetroGaming #PCGaming
+#RetroGaming #TombRaider
 Ad
