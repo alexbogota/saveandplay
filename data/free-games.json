@@ -1,19 +1,19 @@
 {
   "_doc": "Written by scripts/free-games.mjs (workflow «Update deals»), never by hand. Giveaways of the official stores only, from GamerPower (attribution with a link on every page that shows them). docs/free-games.md",
-  "checkedAt": "2026-12-28T20:27:41.232Z",
+  "checkedAt": "2026-12-29T17:40:15.119Z",
   "source": "https://www.gamerpower.com",
   "games": [
     {
-      "id": 609,
-      "slug": "alien-isolation",
-      "title": "Alien: Isolation",
+      "id": 3920,
+      "slug": "the-survivalists",
+      "title": "The Survivalists",
       "store": "Epic Games Store",
-      "storeUrl": "https://store.epicgames.com/p/alien-isolation",
-      "image": "https://www.gamerpower.com/offers/1b/6b32885ca554c.jpg",
-      "endsOn": "2026-12-29",
-      "publishedAt": "2026-12-28T11:03:09.000Z",
-      "gamerpowerUrl": "https://www.gamerpower.com/free-alien-isolation-epic-store",
-      "firstSeenAt": "2026-12-28T20:27:41.232Z"
+      "storeUrl": "https://store.epicgames.com/p/the-survivalists-a43bfc",
+      "image": "https://www.gamerpower.com/offers/1b/6b33da71e62f7.jpg",
+      "endsOn": "2026-12-30",
+      "publishedAt": "2026-12-29T11:06:57.000Z",
+      "gamerpowerUrl": "https://www.gamerpower.com/the-survivalists-epic-games-giveaway",
+      "firstSeenAt": "2026-12-29T17:40:15.119Z"
     },
     {
       "id": 3919,
@@ -98,6 +98,19 @@
       "publishedAt": "2026-12-09T20:50:37.000Z",
       "gamerpowerUrl": "https://www.gamerpower.com/wondering-heart-epic-games-giveaway",
       "firstSeenAt": "2026-12-16T19:48:52.933Z"
+    },
+    {
+      "id": 609,
+      "slug": "alien-isolation",
+      "title": "Alien: Isolation",
+      "store": "Epic Games Store",
+      "storeUrl": "https://store.epicgames.com/p/alien-isolation",
+      "image": "https://www.gamerpower.com/offers/1b/6b32885ca554c.jpg",
+      "endsOn": "2026-12-29",
+      "publishedAt": "2026-12-28T11:03:09.000Z",
+      "gamerpowerUrl": "https://www.gamerpower.com/free-alien-isolation-epic-store",
+      "firstSeenAt": "2026-12-28T20:27:41.232Z",
+      "endedAt": "2026-12-29T17:40:15.119Z"
     },
     {
       "id": 3918,
