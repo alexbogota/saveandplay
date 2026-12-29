@@ -4604,6 +4604,54 @@
             "id": "c0045bbb5f5eab76f975f7d250748018380d9df2fd88a2e321e7ae0901a1d186",
             "sig": "855424dc3364cf7234c9921e31b126b7daa07d60f139bb491345b16b9ee27fb81aeb32590f0cda90d2dd287d6a417cf2f2d36b7f7db9005af70a03eea0091cd3"
           }
+        },
+        "article": {
+          "status": "done",
+          "kind": "article",
+          "id": "897347a4e4227c65b40d0e5202b5c37af1d30632b2aacc1fc564d603dade7719",
+          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
+          "article": "co-op-who-needs-a-copy",
+          "postedAt": "2026-12-29T22:33:47.000Z",
+          "accepted": [
+            "wss://relay.damus.io",
+            "wss://nos.lol",
+            "wss://relay.primal.net",
+            "wss://offchain.pub",
+            "wss://nostr.mom"
+          ],
+          "failed": [],
+          "event": {
+            "kind": 1,
+            "created_at": 1798583627,
+            "tags": [
+              [
+                "t",
+                "saveandplay"
+              ],
+              [
+                "t",
+                "saveandplay-article"
+              ],
+              [
+                "t",
+                "pcgaming"
+              ],
+              [
+                "t",
+                "gamedeals"
+              ],
+              [
+                "imeta",
+                "url https://saveandplay.com/og/co-op-who-needs-a-copy.png",
+                "m image/png",
+                "alt Comparison of three cases: with Remote Play Together only the host needs the game; with a Friend's Pass one player owns the full game and the friend installs the pass; a co-op label alone does not say how many copies you need."
+              ]
+            ],
+            "content": "Playing co-op with a friend: does each of you need to buy the game?\n\nRemote Play Together and Friend's Pass can let two people play on one purchase. See what Steam's pages say, where the limits are, and what to check before you buy.\n\n#pcgaming #gamedeals\n\nhttps://saveandplay.com/og/co-op-who-needs-a-copy.png\n\nhttps://saveandplay.com/guides/co-op-who-needs-a-copy/?utm_source=nostr-prices&utm_medium=social&utm_campaign=co-op-who-needs-a-copy",
+            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
+            "id": "897347a4e4227c65b40d0e5202b5c37af1d30632b2aacc1fc564d603dade7719",
+            "sig": "dff92534ad615d900759f3dce9aed4766b9215a20f49c066cbc5f3b34972dc9d732a3436a3188609e2bd80608ebaab5b04fc82baed36a186b9c2c0d1426fb9b0"
+          }
         }
       }
     }
@@ -4769,6 +4817,10 @@
       "game-went-on-sale-after-you-bought": {
         "day": "2026-12-27",
         "id": "fc63807a3cdd6492c5dcc47c29c2294e3e7fd1c1f03191cb667c6ff0b3c131f6"
+      },
+      "co-op-who-needs-a-copy": {
+        "day": "2026-12-29",
+        "id": "897347a4e4227c65b40d0e5202b5c37af1d30632b2aacc1fc564d603dade7719"
       }
     }
   },
