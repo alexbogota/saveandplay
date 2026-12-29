@@ -1,0 +1,69 @@
+{
+  "account": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "platform": "bluesky",
+  "stamp": "20261229-115028",
+  "madeAt": "2026-12-29T11:57:04.932Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:hefspgz4gqukbxbmwv5jazbq/app.bsky.feed.post/3n5seapvdkk25",
+      "url": "https://bsky.app/profile/juli.gordot.dev/post/3n5seapvdkk25",
+      "author": "juli.gordot.dev",
+      "context": "Growing up with a PC instead of consoles makes my memories of a \"first game\" kinda hazy. Just a bunch of floppy disks and programs that got installed for some reason. I remember my grandpa having King's Quest: Mask of Eternity and Might and Magic 6 for some reason, so probably one of those.",
+      "text": "Grandpa had a good shelf. Both are still easy to revisit: GOG sells Mask of Eternity bundled with King's Quest 7, and Might and Magic VI is in its 6-pack.",
+      "group": "childhood",
+      "heated": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:htnwnk2n52oxoz74cailtwln/app.bsky.feed.post/3n5sbdevc422b",
+      "url": "https://bsky.app/profile/carlfoxmarten.bsky.social/post/3n5sbdevc422b",
+      "author": "carlfoxmarten.bsky.social",
+      "context": "Repost with the first video game you remember playing. Unfortunately for me, I'm not entirely certain. Either the first Super Mario Bros game on NES, or one of the Super Solvers games on DOS.\nquotes @sleepyjohn00.bsky.social: Xtrek on a VAX, displayed on a VT100 terminal; sorry, can't find a screen shot.",
+      "text": "Super Solvers is a lovely thing to half remember. Midnight Rescue and Treasure Mountain had a way of sneaking the learning in while you thought you were just playing.",
+      "group": "childhood",
+      "heated": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:q6mzorqqitvb3tquyfm576b3/app.bsky.feed.post/3n5rynyrwbc2p",
+      "url": "https://bsky.app/profile/secretmagician.bsky.social/post/3n5rynyrwbc2p",
+      "author": "secretmagician.bsky.social",
+      "context": "Repost with the first video game you remember playing... GTA 3 on PC was the first game I both played and completed.\nlink card: Gta3 Claude: Airport Scene; quotes @lucaslimapinups.bsky.social: Repost with the first video game you remember playing... Most recent also. Finished it 10 minutes ago 😬",
+      "text": "First one played and finished is a strong start. Driving around Liberty City in the rain with the radio on is still a very specific mood.",
+      "group": "childhood",
+      "heated": false
+    },
+    {
+      "n": 4,
+      "uri": "at://did:plc:ro5dno5o55m7wnuit55m5oqd/app.bsky.feed.post/3n5rpp2oolk2x",
+      "url": "https://bsky.app/profile/gourdisin.space/post/3n5rpp2oolk2x",
+      "author": "gourdisin.space",
+      "context": "The oldest video game I remember playing is \"Hocus Pocus\", and you had to use the MS-DOS command line to start it\nimage: First level from hocus pocus",
+      "text": "Hocus Pocus is a great one to start on. Typing the command was half the ritual, like you had to earn the first level.",
+      "group": "classicPC",
+      "heated": false
+    },
+    {
+      "n": 5,
+      "uri": "at://did:plc:pgqa34q75pb6thusmi3ptk5m/app.bsky.feed.post/3n5rjrxipkc2x",
+      "url": "https://bsky.app/profile/rustynerfekt.bsky.social/post/3n5rjrxipkc2x",
+      "author": "rustynerfekt.bsky.social",
+      "context": "Post the first video game you remember playing - I think I probably saw Pac-Man or Asteroids before this, but Sands of Egypt on the Atari 800 XL via the 1050 drive was the first game I remember actually playing some time around late 1984/early 1985? I learned to use DOS before I was in school.\nlink card: The Sands of Egypt - Datasoft, 1982 - Atari 400/800 (4K); quotes @runwithskizzers.bsky.social: Post the first video game you remember playing (On the NES tho, not arcade)",
+      "text": "Sands of Egypt off a 1050 drive is a proper first memory. Waiting on the disk, then working out what to type in the middle of a desert, taught patience early.",
+      "group": "classicPC",
+      "heated": false
+    },
+    {
+      "n": 6,
+      "uri": "at://did:plc:fovaxznxa3qizw2eovyahkad/app.bsky.feed.post/3n5qt2jppck2n",
+      "url": "https://bsky.app/profile/perplexingruins.bsky.social/post/3n5qt2jppck2n",
+      "author": "perplexingruins.bsky.social",
+      "context": "looking at some PC video games, and occurs to me, it's probably rife with AI generated stuff. anyway, what's your favorite old-school looking crawler/adventure game? something easy to set up on laptop and not too exhausting to play (aka Dark Souls brutality)",
+      "text": "Legend of Grimrock could suit you: a grid-based dungeon crawler from 2012, light on a laptop, with an Easy setting. There's also an optional old-school mode if you enjoy drawing your own map.",
+      "group": "classicPC",
+      "heated": true
+    }
+  ]
+}

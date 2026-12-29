@@ -1,0 +1,29 @@
+{
+  "account": "mastodon-prices",
+  "handle": "saveandplay@mastodon.social",
+  "platform": "mastodon",
+  "stamp": "20261229-115028",
+  "madeAt": "2026-12-29T11:57:04.646Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "https://mastodon.social/@kotking@blorbo.social/117869211347339852",
+      "url": "https://mastodon.social/@kotking@blorbo.social/117869211347339852",
+      "author": "kotking@blorbo.social",
+      "context": "Still no clue what my next main stream game will be. Think I will play Drunk goddess reflux today as I yet to start it. Hmmm maybe hollow knight and after that Silksong as main games starting with January? Though going back to 2024 save file will be rough... do I just start over instead... Anyway that's the plans. #gaming #streaming #owncast",
+      "text": "I'd start fresh if it's been since 2024. The early hours of Hollow Knight bring back both the muscle memory and the map in your head, and Silksong can happily wait until it clicks again.",
+      "group": "broadPlaying",
+      "heated": false
+    },
+    {
+      "n": 2,
+      "uri": "https://mastodon.social/@HiroK@lemmy.world/117865872434659556",
+      "url": "https://mastodon.social/@HiroK@lemmy.world/117865872434659556",
+      "author": "HiroK@lemmy.world",
+      "context": "Patient Gamers? How about Patient Developers? Mutants Rising is a total conversion mod for Fallout 2 and it finally hit 1.0 after 23 years! https://lemmy.world/post/56334219\nimage, no description",
+      "text": "23 years is some serious patience. Great to see a total conversion actually cross the finish line, and a very good excuse to reinstall Fallout 2.",
+      "group": "broadPlaying",
+      "heated": false
+    }
+  ]
+}
