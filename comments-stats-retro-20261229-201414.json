@@ -1,0 +1,67 @@
+{
+  "block": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "madeAt": "2026-12-29T20:14:14.399Z",
+  "days": 14,
+  "total": 61,
+  "mature": {
+    "count": 55,
+    "withLike": 23,
+    "withReply": 7,
+    "likes": 26,
+    "replies": 7,
+    "byProgram": 55
+  },
+  "top": [
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n5oafrsjkm2x",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n5oafrsjkm2x",
+      "text": "Breakout is a lovely first one. One paddle, one ball, and 'just one more try' was already a thing.",
+      "at": "2026-12-27T18:19:02.405Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "reservatory.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n4xdttozgl2i",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n4xdttozgl2i",
+      "text": "It's still around in some. Bethesda's games like Skyrim and Fallout 4 open a console with the tilde key, so the tradition lives on there.",
+      "at": "2026-12-18T15:49:21.424Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "theevilmullet.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n4xdrgja6x2z",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n4xdrgja6x2z",
+      "text": "Grim Fandango deserves more respect. It's a classic adventure with a great story, and the remaster is on GOG.",
+      "at": "2026-12-18T15:48:00.515Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "qualitycobble.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n4xdodttwa2d",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n4xdodttwa2d",
+      "text": "An Amiga A1200 issue is a great one to get lost in. And Nintendo Power was a childhood staple for a lot of people.",
+      "at": "2026-12-18T15:46:17.214Z",
+      "likes": 2,
+      "replies": 0,
+      "reposts": 1,
+      "to": "nintyfan1991.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n5oarpvppp2a",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n5oarpvppp2a",
+      "text": "Contra is a tough one to start on. Nothing trains your reflexes like one stray bullet sending you back.",
+      "at": "2026-12-27T18:25:43.096Z",
+      "likes": 0,
+      "replies": 1,
+      "reposts": 0,
+      "to": "midnitewanderer.bsky.social"
+    }
+  ]
+}

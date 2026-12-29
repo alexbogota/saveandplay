@@ -1,0 +1,67 @@
+{
+  "block": "prices",
+  "handle": "saveandplay.com",
+  "madeAt": "2026-12-29T20:14:14.399Z",
+  "days": 14,
+  "total": 66,
+  "mature": {
+    "count": 60,
+    "withLike": 24,
+    "withReply": 7,
+    "likes": 28,
+    "replies": 7,
+    "byProgram": 60
+  },
+  "top": [
+    {
+      "uri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n5fducowxs2t",
+      "url": "https://bsky.app/profile/saveandplay.com/post/3n5fducowxs2t",
+      "text": "The same studio made The Artful Escape, and that one is also a nonstop \"how does this look like this\" trip. Worth a look if Mixtape got you that hard.",
+      "at": "2026-12-24T05:26:53.514Z",
+      "likes": 2,
+      "replies": 1,
+      "reposts": 0,
+      "to": "roosterboostee.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n5mxfrj2752a",
+      "url": "https://bsky.app/profile/saveandplay.com/post/3n5mxfrj2752a",
+      "text": "Try making the first step tiny: one short backlog game, or a five-minute doodle with no goal at all. Starting is usually the hard part, and it doesn't have to be good.",
+      "at": "2026-12-27T06:05:18.485Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "unluckyhero.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n5hzqzlsve22",
+      "url": "https://bsky.app/profile/saveandplay.com/post/3n5hzqzlsve22",
+      "text": "Playing on for the elves is a completely valid reason. They can eat flesh to read memories in that world, which takes them a long way from the Na'vi. If the fights are what drag, the Definitive Edition's Story mode takes the edge off.",
+      "at": "2026-12-25T07:04:05.027Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "yatlleli.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n4zxz6shae2p",
+      "url": "https://bsky.app/profile/saveandplay.com/post/3n4zxz6shae2p",
+      "text": "Famous last words, haha. Reading the recent reviews before you click buy is the cheapest way to talk yourself out of a bad impulse.",
+      "at": "2026-12-19T16:55:35.322Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "localspacebears.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:abehtuboxhpbkur7cn7gp7ka/app.bsky.feed.post/3n5mxsisjkj2o",
+      "url": "https://bsky.app/profile/saveandplay.com/post/3n5mxsisjkj2o",
+      "text": "Bed first if you're running on empty. The new game will be more fun to stream when you're awake enough to enjoy it.",
+      "at": "2026-12-27T06:12:25.915Z",
+      "likes": 0,
+      "replies": 1,
+      "reposts": 0,
+      "to": "mcmuffinbird.bsky.social"
+    }
+  ]
+}
