@@ -8,43 +8,43 @@
   },
   "sources": {
     "moreGaming": {
-      "runs": 1568,
-      "posts": 65720,
-      "fit": 962,
+      "runs": 1576,
+      "posts": 66080,
+      "fit": 973,
       "last": {
         "posts": 80,
         "fit": 3,
-        "at": "2026-12-29T11:54:35.380Z"
+        "at": "2026-12-29T14:58:52.252Z"
       }
     },
     "moreAsk": {
-      "runs": 980,
-      "posts": 8887,
+      "runs": 985,
+      "posts": 8935,
       "fit": 2,
       "last": {
         "posts": 0,
         "fit": 0,
-        "at": "2026-12-29T11:54:35.380Z"
+        "at": "2026-12-29T14:58:52.252Z"
       }
     },
     "moreRetro": {
-      "runs": 980,
-      "posts": 62000,
-      "fit": 2576,
+      "runs": 985,
+      "posts": 62360,
+      "fit": 2590,
       "last": {
         "posts": 40,
         "fit": 0,
-        "at": "2026-12-29T11:54:35.380Z"
+        "at": "2026-12-29T14:58:52.252Z"
       }
     },
     "morePlaying": {
-      "runs": 980,
-      "posts": 4116,
+      "runs": 985,
+      "posts": 4137,
       "fit": 0,
       "last": {
         "posts": 17,
         "fit": 0,
-        "at": "2026-12-29T11:54:35.380Z"
+        "at": "2026-12-29T14:58:52.252Z"
       }
     }
   },
@@ -281,7 +281,7 @@
       "likes": 1,
       "replies": 0,
       "group": "moreRetro",
-      "query": "retrogaming",
+      "query": "retrogames",
       "score": 5,
       "question": false,
       "heated": false,
@@ -540,33 +540,15 @@
       "name": "eMSequel 🌐",
       "text": "Level 90 #Smithing on #osrs #OldSchoolRuneScape #RuneScape #VideoGames #Games #VideoGame #Game #Mobile #f2p #freetoplay #free2play",
       "createdAt": "2026-12-29T09:45:55.605Z",
-      "likes": 0,
+      "likes": 1,
       "replies": 0,
       "group": "moreGaming",
       "query": "videogame",
-      "score": 5,
+      "score": 6,
       "question": false,
       "heated": false,
       "isReply": false,
       "media": "image, no description",
-      "firstSeen": "2026-12-29T11:54:35.380Z"
-    },
-    "https://mastodon.social/@Dvalin/117869144606798621": {
-      "uri": "https://mastodon.social/@Dvalin/117869144606798621",
-      "url": "https://mastodon.social/@Dvalin/117869144606798621",
-      "handle": "Dvalin@mastodon.social",
-      "name": "Dvalin Gaming",
-      "text": "Johnny Cash has been promoted to Associate Game Director for World of Warcraft: Forever and Classic! 👀 He previously worked on some of WoW's most iconic systems, including Pet Battles, Legion artifact weapons and class halls. I'm excited to see what he and the team have in store for the future of Azeroth. What would you like to see added to WoW: Forever in 2027? #worldofwarcraft #warcraft #mmo #mmorpg #gaming",
-      "createdAt": "2026-12-29T10:33:34.557Z",
-      "likes": 0,
-      "replies": 0,
-      "group": "moreGaming",
-      "query": "mmorpg",
-      "score": 8,
-      "question": true,
-      "heated": false,
-      "isReply": false,
-      "media": "2 images, no description",
       "firstSeen": "2026-12-29T11:54:35.380Z"
     },
     "https://mastodon.social/@Dvalin/117868386870130889": {
@@ -580,7 +562,7 @@
       "replies": 0,
       "group": "moreGaming",
       "query": "mmorpg",
-      "score": 6,
+      "score": 5,
       "question": true,
       "heated": false,
       "isReply": false,
@@ -776,6 +758,80 @@
       "origin": "https://oldbytes.space/@tschak/117867096003250656",
       "media": "video, no description",
       "firstSeen": "2026-12-29T11:54:35.380Z"
+    },
+    "https://mastodon.social/@massivelyop/117869753688737204": {
+      "uri": "https://mastodon.social/@massivelyop/117869753688737204",
+      "url": "https://mastodon.social/@massivelyop/117869753688737204",
+      "handle": "massivelyop@mastodon.social",
+      "name": "MassivelyOP",
+      "text": "The Daily Grind: What 2026 game sunset was the most painful for you? 🔗 https://massivelyop.com/2026/12/29/the-daily-grind-what-2026-game-sunset-was-the-most-painful-for-you #MMORPG",
+      "createdAt": "2026-12-29T13:08:28.386Z",
+      "likes": 0,
+      "replies": 1,
+      "group": "moreGaming",
+      "query": "mmorpg",
+      "score": 8,
+      "question": true,
+      "heated": false,
+      "isReply": false,
+      "media": "image, no description",
+      "firstSeen": "2026-12-29T14:58:52.252Z"
+    },
+    "https://mastodon.social/@erika@sorceress.town/117869910912686198": {
+      "uri": "https://mastodon.social/@erika@sorceress.town/117869910912686198",
+      "url": "https://mastodon.social/@erika@sorceress.town/117869910912686198",
+      "handle": "erika@sorceress.town",
+      "name": "Erika",
+      "text": "I reached out to romhacking.net and asked for their LLM policy and got ghosted. I made an LLM-critical review of a romhack and it got silently removed. I don't want to jump to conclusions and so I'd love for them to make their AI policy clear - there is so much slop on their site now. I used to eagerly go through every hack and translation out there but now I have a hard time even visiting that site. #Gaming #RetroGaming #NoAI",
+      "createdAt": "2026-12-29T13:48:26.000Z",
+      "likes": 1,
+      "replies": 2,
+      "group": "moreRetro",
+      "query": "retrogaming",
+      "score": 4,
+      "question": false,
+      "heated": true,
+      "isReply": false,
+      "origin": "https://sorceress.town/@erika/statuses/01MB10YDK2YGF6S9VGA8V7VG1R",
+      "media": null,
+      "firstSeen": "2026-12-29T14:58:52.252Z"
+    },
+    "https://mastodon.social/@bunnyhearted@vt.social/117869899185615791": {
+      "uri": "https://mastodon.social/@bunnyhearted@vt.social/117869899185615791",
+      "url": "https://mastodon.social/@bunnyhearted@vt.social/117869899185615791",
+      "handle": "bunnyhearted@vt.social",
+      "name": "Bunny Hearted",
+      "text": "Good morning y'all! Assuming power/internet holds out (it wimby💨🐇): today we return to System Shock 2! I think we're moments away from a big reveal (that I won't spoil here), and I'm so excited. Stream's up at 2et! #vtuber #retrogaming",
+      "createdAt": "2026-12-29T13:45:25.000Z",
+      "likes": 1,
+      "replies": 0,
+      "group": "moreRetro",
+      "query": "retrogaming",
+      "score": 4,
+      "question": false,
+      "heated": false,
+      "isReply": false,
+      "origin": "https://vt.social/@bunnyhearted/117869899016864083",
+      "media": "image: A poster for today's stream, which is system shock 2 at 11am pt, 2pm est, and 7pm utc - on Twitch and Altstream! This is part 3, and the poster features a larg…",
+      "firstSeen": "2026-12-29T14:58:52.252Z"
+    },
+    "https://mastodon.social/@stunningshemp/117869701960494886": {
+      "uri": "https://mastodon.social/@stunningshemp/117869701960494886",
+      "url": "https://mastodon.social/@stunningshemp/117869701960494886",
+      "handle": "stunningshemp@mastodon.social",
+      "name": "Chris Coats",
+      "text": "Silly abbreviations #retrogaming #retrogames #stunningshemp #twitch #twitchclips #phantasystar",
+      "createdAt": "2026-12-29T12:55:19.080Z",
+      "likes": 1,
+      "replies": 0,
+      "group": "moreRetro",
+      "query": "retrogaming",
+      "score": 6,
+      "question": false,
+      "heated": false,
+      "isReply": false,
+      "media": "video, no description",
+      "firstSeen": "2026-12-29T14:58:52.252Z"
     }
   }
 }

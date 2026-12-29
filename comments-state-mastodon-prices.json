@@ -24,23 +24,23 @@
       }
     },
     "backlog": {
-      "runs": 1199,
-      "posts": 30638,
+      "runs": 1205,
+      "posts": 30792,
       "fit": 24,
       "last": {
         "posts": 24,
         "fit": 0,
-        "at": "2026-12-29T11:51:51.138Z"
+        "at": "2026-12-29T14:56:54.647Z"
       }
     },
     "deck": {
-      "runs": 1003,
-      "posts": 46036,
-      "fit": 499,
+      "runs": 1008,
+      "posts": 46237,
+      "fit": 501,
       "last": {
         "posts": 40,
         "fit": 0,
-        "at": "2026-12-29T11:51:51.138Z"
+        "at": "2026-12-29T14:56:54.647Z"
       }
     },
     "bundles": {
@@ -54,85 +54,67 @@
       }
     },
     "practical": {
-      "runs": 807,
-      "posts": 38400,
-      "fit": 1152,
+      "runs": 811,
+      "posts": 38560,
+      "fit": 1153,
       "last": {
         "posts": 40,
         "fit": 0,
-        "at": "2026-12-29T11:51:51.138Z"
+        "at": "2026-12-29T14:56:54.647Z"
       }
     },
     "genres": {
-      "runs": 1982,
-      "posts": 79280,
-      "fit": 164,
+      "runs": 1992,
+      "posts": 79680,
+      "fit": 165,
       "last": {
         "posts": 40,
         "fit": 0,
-        "at": "2026-12-29T11:51:51.138Z"
+        "at": "2026-12-29T14:56:54.647Z"
       }
     },
     "seasonal": {
-      "runs": 611,
-      "posts": 25255,
+      "runs": 614,
+      "posts": 25375,
       "fit": 19,
       "last": {
         "posts": 40,
         "fit": 0,
-        "at": "2026-12-29T11:51:51.138Z"
+        "at": "2026-12-29T14:56:54.647Z"
       }
     },
     "broadPlaying": {
-      "runs": 2571,
-      "posts": 327520,
-      "fit": 6772,
+      "runs": 2584,
+      "posts": 329200,
+      "fit": 6798,
       "last": {
         "posts": 240,
         "fit": 2,
-        "at": "2026-12-29T11:51:51.138Z"
+        "at": "2026-12-29T14:56:54.647Z"
       }
     },
     "broadAsk": {
-      "runs": 1591,
-      "posts": 27081,
+      "runs": 1599,
+      "posts": 27234,
       "fit": 2,
       "last": {
         "posts": 16,
         "fit": 0,
-        "at": "2026-12-29T11:51:51.138Z"
+        "at": "2026-12-29T14:56:54.647Z"
       }
     },
     "gta": {
-      "runs": 266,
-      "posts": 12840,
+      "runs": 273,
+      "posts": 13240,
       "fit": 75,
       "last": {
         "posts": 40,
         "fit": 0,
-        "at": "2026-12-29T11:51:51.138Z"
+        "at": "2026-12-29T14:56:54.647Z"
       }
     }
   },
   "pool": {
-    "https://mastodon.social/@ansonkennedy/117862659938974320": {
-      "uri": "https://mastodon.social/@ansonkennedy/117862659938974320",
-      "url": "https://mastodon.social/@ansonkennedy/117862659938974320",
-      "handle": "ansonkennedy@mastodon.social",
-      "name": "Anson",
-      "text": "The power of a good starting word. #Trekle (treklegame.com) 1822 2/6 #StarTrek Difficulty: 🔘🔘🔘 🟩 🖖 ⬜ 🟩 ⬜ 🟩 🟩 🟩 🟩 🟩 #games #puzzles @startrek",
-      "createdAt": "2026-12-28T07:04:26.362Z",
-      "likes": 2,
-      "replies": 0,
-      "group": "broadPlaying",
-      "query": "games",
-      "score": 5,
-      "question": false,
-      "heated": false,
-      "isReply": false,
-      "media": null,
-      "firstSeen": "2026-12-28T16:38:22.372Z"
-    },
     "https://mastodon.social/@jitsumi/117863824871520052": {
       "uri": "https://mastodon.social/@jitsumi/117863824871520052",
       "url": "https://mastodon.social/@jitsumi/117863824871520052",
@@ -243,25 +225,6 @@
       "media": "image, no description",
       "firstSeen": "2026-12-28T16:38:22.372Z"
     },
-    "https://mastodon.social/@Agent_Karyo@piefed.world/117862845775335532": {
-      "uri": "https://mastodon.social/@Agent_Karyo@piefed.world/117862845775335532",
-      "url": "https://mastodon.social/@Agent_Karyo@piefed.world/117862845775335532",
-      "handle": "Agent_Karyo@piefed.world",
-      "name": "Agent_Karyo",
-      "text": "Out of 35,000 new Steam releases this year, “1 in 10” is an incremental game. Why are the big numbers going up?",
-      "createdAt": "2026-12-28T07:51:40.120Z",
-      "likes": 0,
-      "replies": 10,
-      "group": "broadPlaying",
-      "query": "steam",
-      "score": 6,
-      "question": true,
-      "heated": false,
-      "isReply": false,
-      "origin": "https://piefed.world/c/games@lemmy.world/p/1628173/out-of-35000-new-steam-releases-this-year-1-in-10-is-an-incremental-game-why-are-the-big",
-      "media": "link card: Out of 35,000 new Steam releases this year, “1 in 10” is an incremental game. Why are the big numbe…",
-      "firstSeen": "2026-12-28T16:38:22.372Z"
-    },
     "https://mastodon.social/@ChrisPirillo/117865061928983011": {
       "uri": "https://mastodon.social/@ChrisPirillo/117865061928983011",
       "url": "https://mastodon.social/@ChrisPirillo/117865061928983011",
@@ -288,7 +251,7 @@
       "text": "[Discussion] What were your top games of the year? https://sopuli.xyz/post/56661019",
       "createdAt": "2026-12-28T18:58:34.219Z",
       "likes": 0,
-      "replies": 24,
+      "replies": 25,
       "group": "deck",
       "query": "steamdeck",
       "score": 5,
@@ -429,25 +392,6 @@
       "media": null,
       "firstSeen": "2026-12-29T01:49:50.741Z"
     },
-    "https://mastodon.social/@HiroK@lemmy.world/117865872434659556": {
-      "uri": "https://mastodon.social/@HiroK@lemmy.world/117865872434659556",
-      "url": "https://mastodon.social/@HiroK@lemmy.world/117865872434659556",
-      "handle": "HiroK@lemmy.world",
-      "name": "",
-      "text": "Patient Gamers? How about Patient Developers? Mutants Rising is a total conversion mod for Fallout 2 and it finally hit 1.0 after 23 years! https://lemmy.world/post/56334219",
-      "createdAt": "2026-12-28T20:41:25.457Z",
-      "likes": 0,
-      "replies": 1,
-      "group": "broadPlaying",
-      "query": "games",
-      "score": 7,
-      "question": true,
-      "heated": false,
-      "isReply": false,
-      "origin": "https://lemmy.world/post/56334219",
-      "media": "image, no description",
-      "firstSeen": "2026-12-29T01:49:50.741Z"
-    },
     "https://mastodon.social/@LemonSky1970/117865545522817657": {
       "uri": "https://mastodon.social/@LemonSky1970/117865545522817657",
       "url": "https://mastodon.social/@LemonSky1970/117865545522817657",
@@ -484,25 +428,6 @@
       "media": "image: Showing the Gran Turismo 2 game status screen showing 100.91% completion on PlayStation 1 during stream.; video: Finishing Pikes Peak Hill Climb race with a Suzuki Escudo first place in Gran Turismo 2 on PlayStation 1.",
       "firstSeen": "2026-12-29T01:49:50.741Z"
     },
-    "https://mastodon.social/@synlogic4242@vivaldi.net/117865569419540912": {
-      "uri": "https://mastodon.social/@synlogic4242@vivaldi.net/117865569419540912",
-      "url": "https://mastodon.social/@synlogic4242@vivaldi.net/117865569419540912",
-      "handle": "synlogic4242@vivaldi.net",
-      "name": "synlogic4242",
-      "text": "should I try writing a GG DCC adventure module in style/spirit of 80s D&D's Expedition to the Barrier Peaks? (VOTE by boosting, liking or following) #DCC #DungeonCrawlClassics #GoogmanGames #DnD #RPG #TTRPG",
-      "createdAt": "2026-12-28T19:24:18.000Z",
-      "likes": 1,
-      "replies": 0,
-      "group": "broadPlaying",
-      "query": "rpg",
-      "score": 8,
-      "question": true,
-      "heated": false,
-      "isReply": false,
-      "origin": "https://social.vivaldi.net/@synlogic4242/117865569212247714",
-      "media": null,
-      "firstSeen": "2026-12-29T01:49:50.741Z"
-    },
     "https://mastodon.social/@EmpressEevee/117865582437318480": {
       "uri": "https://mastodon.social/@EmpressEevee/117865582437318480",
       "url": "https://mastodon.social/@EmpressEevee/117865582437318480",
@@ -521,25 +446,6 @@
       "media": "video, no description",
       "firstSeen": "2026-12-29T01:49:50.741Z"
     },
-    "https://mastodon.social/@friend_of_satan@lemmy.world/117867130941209187": {
-      "uri": "https://mastodon.social/@friend_of_satan@lemmy.world/117867130941209187",
-      "url": "https://mastodon.social/@friend_of_satan@lemmy.world/117867130941209187",
-      "handle": "friend_of_satan@lemmy.world",
-      "name": "",
-      "text": "Steam Frame charging and storage options? https://lemmy.world/post/56343517",
-      "createdAt": "2026-12-29T02:01:28.826Z",
-      "likes": 0,
-      "replies": 3,
-      "group": "deck",
-      "query": "steamdeck",
-      "score": 7,
-      "question": true,
-      "heated": false,
-      "isReply": false,
-      "origin": "https://lemmy.world/post/56343517",
-      "media": "link card: Steam Frame charging and storage options? - Lemmy.World",
-      "firstSeen": "2026-12-29T11:51:51.138Z"
-    },
     "https://mastodon.social/@eMSequel/117868957243518904": {
       "uri": "https://mastodon.social/@eMSequel/117868957243518904",
       "url": "https://mastodon.social/@eMSequel/117868957243518904",
@@ -547,34 +453,15 @@
       "name": "eMSequel 🌐",
       "text": "Level 90 #Smithing on #osrs #OldSchoolRuneScape #RuneScape #VideoGames #Games #VideoGame #Game #Mobile #f2p #freetoplay #free2play",
       "createdAt": "2026-12-29T09:45:55.605Z",
-      "likes": 0,
+      "likes": 1,
       "replies": 0,
       "group": "broadPlaying",
       "query": "videogames",
-      "score": 5,
+      "score": 6,
       "question": false,
       "heated": false,
       "isReply": false,
       "media": "image, no description",
-      "firstSeen": "2026-12-29T11:51:51.138Z"
-    },
-    "https://mastodon.social/@alex@gamerstavern.online/117868713350679092": {
-      "uri": "https://mastodon.social/@alex@gamerstavern.online/117868713350679092",
-      "url": "https://mastodon.social/@alex@gamerstavern.online/117868713350679092",
-      "handle": "alex@gamerstavern.online",
-      "name": "Alex",
-      "text": "2027 will be the year in which I finally finish Fallout 4 #NewYearGamingPropositions #Gaming #Videogames",
-      "createdAt": "2026-12-29T08:43:42.000Z",
-      "likes": 0,
-      "replies": 0,
-      "group": "broadPlaying",
-      "query": "videogames",
-      "score": 5,
-      "question": false,
-      "heated": false,
-      "isReply": false,
-      "origin": "https://gamerstavern.online/@alex/117868712592090619",
-      "media": null,
       "firstSeen": "2026-12-29T11:51:51.138Z"
     },
     "https://mastodon.social/@blakespot@oldbytes.space/117868365581462009": {
@@ -584,7 +471,7 @@
       "name": "Blake Patterson",
       "text": "Exploring a white grass, autumn leaves world. #NoMansSky #NMS #SciFi #ProcGen #games #gaming #gamers #spacegames #PCgaming #PS4 #PS5 #Xbox #macGaming #Switch #Steam #HelloGames #video #gamevideo #gamevid",
       "createdAt": "2026-12-29T07:14:53.000Z",
-      "likes": 0,
+      "likes": 6,
       "replies": 0,
       "group": "broadPlaying",
       "query": "games",
@@ -594,61 +481,6 @@
       "isReply": false,
       "origin": "https://oldbytes.space/@blakespot/117868363356701277",
       "media": "video: Flying low over a white grass world in No Man's Sky",
-      "firstSeen": "2026-12-29T11:51:51.138Z"
-    },
-    "https://mastodon.social/@jaredwhite@indieweb.social/117867687126138730": {
-      "uri": "https://mastodon.social/@jaredwhite@indieweb.social/117867687126138730",
-      "url": "https://mastodon.social/@jaredwhite@indieweb.social/117867687126138730",
-      "handle": "jaredwhite@indieweb.social",
-      "name": "Jared White (Ho Ho Ho ☃️)",
-      "text": "Y’know, it’s a funny thing. We’ve been told that people are now able to slop-generate whatever game content they can dream up in near real-time. And yet… Is that what’s actually happening? 😂 Nope. Only idiots imagine that’s what is happening. The reality is the best #games were lovingly crafted by artisans, actors, engineers, storytellers, and many other talented people. And you can feel the love from these real humans when you play these games. #blog https://jaredwhite.com/links/20261228/top-games-real-human-work",
-      "createdAt": "2026-12-29T04:22:54.000Z",
-      "likes": 15,
-      "replies": 1,
-      "group": "broadPlaying",
-      "query": "games",
-      "score": 8,
-      "question": true,
-      "heated": true,
-      "isReply": false,
-      "origin": "https://indieweb.social/@jaredwhite/117867687059279417",
-      "media": "link card: Link: Metacritic’s Top 10 Games of the Year, All Made Lovingly by Humans",
-      "firstSeen": "2026-12-29T11:51:51.138Z"
-    },
-    "https://mastodon.social/@JohnSBallway/117867282946854501": {
-      "uri": "https://mastodon.social/@JohnSBallway/117867282946854501",
-      "url": "https://mastodon.social/@JohnSBallway/117867282946854501",
-      "handle": "JohnSBallway@mastodon.social",
-      "name": "John S. Ballway",
-      "text": "@YahooSports @YahooSports How many games did Randy moss get to play in? You got a 1,000 yards in how many games. Give me yards per game please. #douchebag #nfl #recordsmatter #moregames #games #players #football",
-      "createdAt": "2026-12-29T02:40:07.865Z",
-      "likes": 0,
-      "replies": 0,
-      "group": "broadPlaying",
-      "query": "games",
-      "score": 7,
-      "question": true,
-      "heated": false,
-      "isReply": true,
-      "media": null,
-      "firstSeen": "2026-12-29T11:51:51.138Z"
-    },
-    "https://mastodon.social/@JohnSBallway/117867254252071855": {
-      "uri": "https://mastodon.social/@JohnSBallway/117867254252071855",
-      "url": "https://mastodon.social/@JohnSBallway/117867254252071855",
-      "handle": "JohnSBallway@mastodon.social",
-      "name": "John S. Ballway",
-      "text": "@YahooSports How many games did Randy moss get to play in? You got a 1,000 yards in how many games. Give me yards per game please. #douchebag #nfl #recordsmatter #moregames #games #players #football",
-      "createdAt": "2026-12-29T02:32:50.008Z",
-      "likes": 0,
-      "replies": 0,
-      "group": "broadPlaying",
-      "query": "games",
-      "score": 7,
-      "question": true,
-      "heated": false,
-      "isReply": true,
-      "media": null,
       "firstSeen": "2026-12-29T11:51:51.138Z"
     },
     "https://mastodon.social/@boardgamebreakdown@mas.to/117867181879945158": {
@@ -689,43 +521,6 @@
       "media": "image, no description",
       "firstSeen": "2026-12-29T11:51:51.138Z"
     },
-    "https://mastodon.social/@kotking@blorbo.social/117869211347339852": {
-      "uri": "https://mastodon.social/@kotking@blorbo.social/117869211347339852",
-      "url": "https://mastodon.social/@kotking@blorbo.social/117869211347339852",
-      "handle": "kotking@blorbo.social",
-      "name": "Kotking",
-      "text": "Still no clue what my next main stream game will be. Think I will play Drunk goddess reflux today as I yet to start it. Hmmm maybe hollow knight and after that Silksong as main games starting with January? Though going back to 2024 save file will be rough... do I just start over instead... Anyway that's the plans. #gaming #streaming #owncast",
-      "createdAt": "2026-12-29T10:50:30.000Z",
-      "likes": 0,
-      "replies": 0,
-      "group": "broadPlaying",
-      "query": "gaming",
-      "score": 8,
-      "question": true,
-      "heated": false,
-      "isReply": false,
-      "origin": "https://blorbo.social/@kotking/117869211201096419",
-      "media": null,
-      "firstSeen": "2026-12-29T11:51:51.138Z"
-    },
-    "https://mastodon.social/@Dvalin/117869144606798621": {
-      "uri": "https://mastodon.social/@Dvalin/117869144606798621",
-      "url": "https://mastodon.social/@Dvalin/117869144606798621",
-      "handle": "Dvalin@mastodon.social",
-      "name": "Dvalin Gaming",
-      "text": "Johnny Cash has been promoted to Associate Game Director for World of Warcraft: Forever and Classic! 👀 He previously worked on some of WoW's most iconic systems, including Pet Battles, Legion artifact weapons and class halls. I'm excited to see what he and the team have in store for the future of Azeroth. What would you like to see added to WoW: Forever in 2027? #worldofwarcraft #warcraft #mmo #mmorpg #gaming",
-      "createdAt": "2026-12-29T10:33:34.557Z",
-      "likes": 0,
-      "replies": 0,
-      "group": "broadPlaying",
-      "query": "gaming",
-      "score": 8,
-      "question": true,
-      "heated": false,
-      "isReply": false,
-      "media": "2 images, no description",
-      "firstSeen": "2026-12-29T11:51:51.138Z"
-    },
     "https://mastodon.social/@playlootlore/117868768574849953": {
       "uri": "https://mastodon.social/@playlootlore/117868768574849953",
       "url": "https://mastodon.social/@playlootlore/117868768574849953",
@@ -755,40 +550,40 @@
       "replies": 0,
       "group": "broadPlaying",
       "query": "gaming",
-      "score": 6,
+      "score": 5,
       "question": true,
       "heated": false,
       "isReply": false,
       "media": "4 images, no description",
       "firstSeen": "2026-12-29T11:51:51.138Z"
     },
-    "https://mastodon.social/@sortius@beige.party/117868083346807890": {
-      "uri": "https://mastodon.social/@sortius@beige.party/117868083346807890",
-      "url": "https://mastodon.social/@sortius@beige.party/117868083346807890",
-      "handle": "sortius@beige.party",
-      "name": "sortius",
-      "text": "My daughter is having an existential crisis over whether she should delete all her weeaboo games to play Cyberpunk 2077 #gaming",
-      "createdAt": "2026-12-29T06:03:39.000Z",
+    "https://mastodon.social/@FlashMobOfOne@lemmy.world/117869926782173292": {
+      "uri": "https://mastodon.social/@FlashMobOfOne@lemmy.world/117869926782173292",
+      "url": "https://mastodon.social/@FlashMobOfOne@lemmy.world/117869926782173292",
+      "handle": "FlashMobOfOne@lemmy.world",
+      "name": "FlashMobOfOne",
+      "text": "What were your top 3 games you played this year? https://lemmy.world/post/56364559",
+      "createdAt": "2026-12-29T13:52:29.286Z",
       "likes": 0,
-      "replies": 0,
+      "replies": 6,
       "group": "broadPlaying",
-      "query": "gaming",
-      "score": 5,
-      "question": false,
+      "query": "games",
+      "score": 7,
+      "question": true,
       "heated": false,
       "isReply": false,
-      "origin": "https://beige.party/@sortius/117868083264695572",
-      "media": null,
-      "firstSeen": "2026-12-29T11:51:51.138Z"
+      "origin": "https://lemmy.world/post/56364559",
+      "media": "link card: What were your top 3 games you played this year? - Lemmy.World",
+      "firstSeen": "2026-12-29T14:56:54.647Z"
     },
-    "https://mastodon.social/@iivoltagewolf@bark.lgbt/117867312869758041": {
-      "uri": "https://mastodon.social/@iivoltagewolf@bark.lgbt/117867312869758041",
-      "url": "https://mastodon.social/@iivoltagewolf@bark.lgbt/117867312869758041",
-      "handle": "iivoltagewolf@bark.lgbt",
-      "name": "Fulgari",
-      "text": "Alright, everyone. I plan to stream this Thursday at 6:00 PM CST for the New Year’s Eve special. What game should I play first? #twitch #streamer #poll #gaming",
-      "createdAt": "2026-12-29T02:47:43.000Z",
-      "likes": 1,
+    "https://mastodon.social/@spitfire@mastodon.de/117869841820666080": {
+      "uri": "https://mastodon.social/@spitfire@mastodon.de/117869841820666080",
+      "url": "https://mastodon.social/@spitfire@mastodon.de/117869841820666080",
+      "handle": "spitfire@mastodon.de",
+      "name": "Spitfire",
+      "text": "The first GDF mission in the game \"Tempest Rising\" is located in Fljótsdalshérað, Iceland. In the mission briefing your superior struggles with the dropsite's name, which is a nice touch. Then the mission cutscene shows troops walking through a big-ass forest. Uhm, guys? Ever been there? 😆 #gaming #tempestrising #iceland",
+      "createdAt": "2026-12-29T13:30:52.000Z",
+      "likes": 0,
       "replies": 0,
       "group": "broadPlaying",
       "query": "gaming",
@@ -796,9 +591,46 @@
       "question": true,
       "heated": false,
       "isReply": false,
-      "origin": "https://bark.lgbt/@iivoltagewolf/117867312839013406",
+      "origin": "https://mastodon.de/@spitfire/117869841785983767",
       "media": null,
-      "firstSeen": "2026-12-29T11:51:51.138Z"
+      "firstSeen": "2026-12-29T14:56:54.647Z"
+    },
+    "https://mastodon.social/@glen_malley@mstdn.ca/117869766443805254": {
+      "uri": "https://mastodon.social/@glen_malley@mstdn.ca/117869766443805254",
+      "url": "https://mastodon.social/@glen_malley@mstdn.ca/117869766443805254",
+      "handle": "glen_malley@mstdn.ca",
+      "name": "Glen Malley",
+      "text": "I've just discovered that I can wear my diving gear as cosmetic gear, saving 2 backpack slots, and also get the benefit of the helmet light even when not underwater. Not exactly a game changer, but certainly useful. #gaming #Enshrouded",
+      "createdAt": "2026-12-29T13:11:42.000Z",
+      "likes": 1,
+      "replies": 2,
+      "group": "broadPlaying",
+      "query": "gaming",
+      "score": 6,
+      "question": false,
+      "heated": false,
+      "isReply": false,
+      "origin": "https://mstdn.ca/@glen_malley/117869766401213280",
+      "media": null,
+      "firstSeen": "2026-12-29T14:56:54.647Z"
+    },
+    "https://mastodon.social/@Aerialslayer/117869494932418193": {
+      "uri": "https://mastodon.social/@Aerialslayer/117869494932418193",
+      "url": "https://mastodon.social/@Aerialslayer/117869494932418193",
+      "handle": "Aerialslayer@mastodon.social",
+      "name": "Aerialslayer",
+      "text": "Do you read every lore note or skip them all? #gaming",
+      "createdAt": "2026-12-29T12:02:40.078Z",
+      "likes": 0,
+      "replies": 0,
+      "group": "broadPlaying",
+      "query": "gaming",
+      "score": 6,
+      "question": true,
+      "heated": false,
+      "isReply": false,
+      "media": null,
+      "firstSeen": "2026-12-29T14:56:54.647Z"
     }
   }
 }
