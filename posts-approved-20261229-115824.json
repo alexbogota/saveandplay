@@ -1,0 +1,137 @@
+{
+  "approvedAt": "2026-12-29T11:58:24.525Z",
+  "items": [
+    {
+      "n": 1,
+      "kind": "deal",
+      "platform": "bluesky",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "text": "Sleeping Dogs: Definitive Edition: -85% at GOG\n$2.99 (was $19.99)\nPrice checked Dec 28. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/sleeping-dogs-definitive-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-28\n\n#PCGaming #GameDeals #Games #PCGames #GOG\nAd",
+      "link": "https://saveandplay.com/deals/gog/sleeping-dogs-definitive-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-28",
+      "day": "2026-12-28",
+      "key": "prices|2026-12-28|/deals/gog/sleeping-dogs-definitive-edition/",
+      "notBefore": "2026-12-29T11:58:24.525Z"
+    },
+    {
+      "n": 2,
+      "kind": "deal",
+      "platform": "bluesky",
+      "account": "prices-2",
+      "handle": "saveandplay.com",
+      "text": "Injustice™ 2 Legendary Edition: -92% at IndieGala\n$5.08 (was $59.99)\nPrice checked Dec 28. Sale ends Jan 4. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/indiegala/injustice-2-legendary-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-28\n\n#PCGaming #GameDeals #Gaming #Games #IndieGames\nAd",
+      "link": "https://saveandplay.com/deals/indiegala/injustice-2-legendary-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-28",
+      "day": "2026-12-28",
+      "key": "prices-2|2026-12-28|/deals/indiegala/injustice-2-legendary-edition/",
+      "notBefore": "2026-12-29T11:58:24.525Z"
+    },
+    {
+      "n": 4,
+      "kind": "deal",
+      "platform": "bluesky",
+      "account": "cozy",
+      "handle": "cozygame.bsky.social",
+      "text": "Jurassic World Evolution: -80% at IndieGala\n$8.99 (was $44.99)\nPrice checked Dec 28. Sale ends Jan 4. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/indiegala/jurassic-world-evolution/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-28\n\n#GameDeals #PCGaming #JurassicWorldEvolution\nAd",
+      "link": "https://saveandplay.com/deals/indiegala/jurassic-world-evolution/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-28",
+      "day": "2026-12-28",
+      "key": "cozy|2026-12-28|/deals/indiegala/jurassic-world-evolution/",
+      "notBefore": "2026-12-29T11:58:24.525Z"
+    },
+    {
+      "n": 5,
+      "kind": "deal",
+      "platform": "bluesky",
+      "account": "retro",
+      "handle": "retrogamedeals.bsky.social",
+      "text": "System Shock: Enhanced Edition: -85% at GOG\n$1.49 (was $9.99)\nPrice checked Dec 28. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/system-shock-enhanced-edition/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-28\n\n#RetroGaming #GameDeals #PCGaming\nAd",
+      "link": "https://saveandplay.com/deals/gog/system-shock-enhanced-edition/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-28",
+      "day": "2026-12-28",
+      "key": "retro|2026-12-28|/deals/gog/system-shock-enhanced-edition/",
+      "notBefore": "2026-12-29T11:58:24.525Z"
+    },
+    {
+      "n": 7,
+      "kind": "article",
+      "platform": "bluesky",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "text": "Steam's Remote Play Together: only the host needs to own and install the game. Not every game has it.\nOur 5 co-op checks:\nhttps://saveandplay.com/guides/co-op-who-needs-a-copy/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=guide-coop-one-copy\n#PCGaming #GameDeals #CoopGames",
+      "link": "https://saveandplay.com/guides/co-op-who-needs-a-copy/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=guide-coop-one-copy",
+      "day": null,
+      "key": "prices|article|/guides/co-op-who-needs-a-copy/",
+      "notBefore": "2026-12-29T11:58:24.525Z"
+    },
+    {
+      "n": 8,
+      "kind": "coop",
+      "platform": "bluesky",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "text": "V Rising has online co-op on Steam.\nA rented server keeps your world online when the host logs off.\n\nhttps://saveandplay.com/servers/v-rising/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=coop-2026-12-29\n\n#PCGaming #VRising\nAd",
+      "link": "https://saveandplay.com/servers/v-rising/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=coop-2026-12-29",
+      "day": "2026-12-29",
+      "key": "prices|coop-2026-12-29|/servers/v-rising/",
+      "notBefore": "2026-12-29T11:58:24.525Z"
+    },
+    {
+      "n": 9,
+      "kind": "coop",
+      "platform": "bluesky",
+      "account": "cozy",
+      "handle": "cozygame.bsky.social",
+      "text": "Core Keeper is a mining sandbox for 2 to 8 players, with drop-in, drop-out online co-op.\nA rented server keeps your underground base online for the whole group.\n\nhttps://saveandplay.com/servers/core-keeper/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=coop-2026-12-29\n\n#CozyGames #CoreKeeper\nAd",
+      "link": "https://saveandplay.com/servers/core-keeper/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=coop-2026-12-29",
+      "day": "2026-12-29",
+      "key": "cozy|coop-2026-12-29|/servers/core-keeper/",
+      "notBefore": "2026-12-29T11:58:24.525Z"
+    },
+    {
+      "n": 10,
+      "kind": "free",
+      "platform": "bluesky",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "text": "Epic Games Store is giving away Two Skateboards Driving Simulator until Jan 10.\n\nhttps://saveandplay.com/free/two-skateboards-driving-simulator/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=free-2026-12-29\n\n#PCGaming #FreeGames #EpicGames",
+      "link": "https://saveandplay.com/free/two-skateboards-driving-simulator/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=free-2026-12-29",
+      "day": "2026-12-29",
+      "key": "prices|free-2026-12-29|/free/two-skateboards-driving-simulator/",
+      "notBefore": "2026-12-29T11:58:24.525Z"
+    },
+    {
+      "n": 11,
+      "kind": "deal",
+      "platform": "mastodon",
+      "account": "prices",
+      "handle": "saveandplay@mastodon.social",
+      "text": "Sleeping Dogs: Definitive Edition: -85% at GOG\n$2.99 (was $19.99)\nYou save $17.00\nDRM-free\nPrice checked Dec 28. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/sleeping-dogs-definitive-edition/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-28\n\n#GameDeals #PCGaming #GOG #DRMFree #Gaming\nAd",
+      "link": "https://saveandplay.com/deals/gog/sleeping-dogs-definitive-edition/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-28",
+      "day": "2026-12-28",
+      "key": "mastodon:prices|2026-12-28|/deals/gog/sleeping-dogs-definitive-edition/",
+      "notBefore": "2026-12-29T11:58:24.525Z"
+    },
+    {
+      "n": 14,
+      "kind": "article",
+      "platform": "mastodon",
+      "account": "prices",
+      "handle": "saveandplay@mastodon.social",
+      "text": "Playing together does not always mean buying twice. With Steam's Remote Play Together, only the host needs to own and install the game, and Steam says up to four players can join, or more with fast connections.\nOur 5 checks before anyone pays:\nhttps://saveandplay.com/guides/co-op-who-needs-a-copy/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=guide-coop-one-copy\n#PCGaming #GameDeals #Steam #CoopGames\nWhat do you play together?",
+      "link": "https://saveandplay.com/guides/co-op-who-needs-a-copy/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=guide-coop-one-copy",
+      "day": null,
+      "key": "mastodon:prices|article|/guides/co-op-who-needs-a-copy/",
+      "notBefore": "2026-12-29T11:58:24.525Z"
+    },
+    {
+      "n": 15,
+      "kind": "free",
+      "platform": "mastodon",
+      "account": "prices",
+      "handle": "saveandplay@mastodon.social",
+      "text": "Epic Games Store is giving away Two Skateboards Driving Simulator until Jan 10.\n\nhttps://saveandplay.com/free/two-skateboards-driving-simulator/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=free-2026-12-29\n\n#PCGaming #FreeGames #EpicGames",
+      "link": "https://saveandplay.com/free/two-skateboards-driving-simulator/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=free-2026-12-29",
+      "day": "2026-12-29",
+      "key": "mastodon:prices|free-2026-12-29|/free/two-skateboards-driving-simulator/",
+      "notBefore": "2026-12-29T11:58:24.525Z"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "account": "cozy",
+  "handle": "cozygame.bsky.social",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-cozy-20261229-115028.json",
+  "approvedAt": "2026-12-29T11:58:27.736Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:wlusvk3rjx2x7vrydyi2bugz/app.bsky.feed.post/3n5s6ginkvs2e",
+      "url": "https://bsky.app/profile/niallmtin.bsky.social/post/3n5s6ginkvs2e",
+      "author": "niallmtin.bsky.social",
+      "context": "Depends on what you are looking for. Go-to is Portal 2 with the Portal collection. Lot of great recent beat-em ups with Scott Pilgrim, River City Girls and Streets of Rage 4 Stardew Valley I think has Co-Op stuff as well for more cozy approach. Big Walk has a 2 player mode for puzzles",
+      "text": "Stardew co-op is a lovely pick for a calm night. One of you can wander off to the mines while the other looks after the farm, and nobody is rushing anyone.",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:5tdbsqswf2l2gxrjjtejudue/app.bsky.feed.post/3n5rglyztus2l",
+      "url": "https://bsky.app/profile/topherg.bsky.social/post/3n5rglyztus2l",
+      "author": "topherg.bsky.social",
+      "context": "As a long-time Necromancer/Witch Doctor/Warlock enjoyer in the Diablo games, Path of Exile 2's Witch class is like the action RPG equivalent of a warm relaxing bath to me. (I also like the D2 Amazon, so I'm looking forward to trying the Huntress and running around spearing everything.)",
+      "text": "Love that comfort-class feeling, where you know the rhythm so well you can just settle in. Hope the Huntress and all that spear throwing treat you just as kindly.",
+      "edited": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:lgfi5m54gqhfbu24zu6uwrsg/app.bsky.feed.post/3n5sha4ojbc26",
+      "url": "https://bsky.app/profile/josiethemshrm.bsky.social/post/3n5sha4ojbc26",
+      "author": "josiethemshrm.bsky.social",
+      "context": "is that controversial? i think Stardew has probably the most satisfying fishing system of any game tbh",
+      "text": "Not to me. It can feel awkward for the first few evenings, then one day the bar just clicks and a quiet hour by the river becomes the best part of the day.",
+      "edited": false
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "account": "prices",
+  "handle": "saveandplay.com",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-prices-20261229-115028.json",
+  "approvedAt": "2026-12-29T11:58:27.237Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:5oojxifmlvtnoolxz4csphgx/app.bsky.feed.post/3n5sjr47bxs2o",
+      "url": "https://bsky.app/profile/romainmacre.bsky.social/post/3n5sjr47bxs2o",
+      "author": "romainmacre.bsky.social",
+      "context": "For arcade and shmup fans... I want to add a vertical screen option (if you rotate your screen). But for Steam Deck, surely you want the directions to adapt. My catch-all solution would be an extra toggle that says \"Adapt controls to screen rotation\". How does it sound? #shmup #arcade",
+      "text": "A toggle makes sense. I'd turn it on by default when someone picks the vertical view, but let them switch it off: holding a Deck sideways and playing on a rotated monitor with a pad may need different directions.",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:siyzmgpir5s3kb5ghcekkvak/app.bsky.feed.post/3n5re5yjf7k2l",
+      "url": "https://bsky.app/profile/vectorvision.bsky.social/post/3n5re5yjf7k2l",
+      "author": "vectorvision.bsky.social",
+      "context": "$70 for a new game — day one, or wait for the sale? #Gaming #GameTok",
+      "text": "Wait, unless friends are playing it right now. A few months usually means more patches, clearer reviews and a decent chance of a first discount.",
+      "edited": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:6i46ygu27he2l3vmewzsufem/app.bsky.feed.post/3n5sazmenls2i",
+      "url": "https://bsky.app/profile/masterofbalance.bsky.social/post/3n5sazmenls2i",
+      "author": "masterofbalance.bsky.social",
+      "context": "I find myself in a quandary and need some advice. See, I got a game from the Steam Winter sale for a significant discount, but I've noticed several flaws with it. So the question is: should I keep the game because it was relatively cheap or should I get a refund and try to find a game I like?",
+      "text": "Check your playtime first: Steam's standard refund window is 14 days from purchase with under 2 hours played. If you're inside it and the flaws already bother you, I'd refund. A cheap game you won't play isn't much of a saving.",
+      "edited": false
+    },
+    {
+      "n": 4,
+      "uri": "at://did:plc:tepzylxa4b7gp4pfcn6gh3n6/app.bsky.feed.post/3n5sbw32nk22x",
+      "url": "https://bsky.app/profile/destiny-smasher.bsky.social/post/3n5sbw32nk22x",
+      "author": "destiny-smasher.bsky.social",
+      "context": "REALLY, I’d just like a Steam Machine (or even a Deck), but in THIS economy? Yeahhhhhh not so viable lol",
+      "text": "Yeah, it's a rough time to justify new hardware. If you already have a gaming PC, the free Steam Link app can stream it to a phone or TV and gets you some of that couch feeling meanwhile.",
+      "edited": false
+    },
+    {
+      "n": 5,
+      "uri": "at://did:plc:jjwihas75zbplqel6a7iqlxi/app.bsky.feed.post/3n5rwxakpx22q",
+      "url": "https://bsky.app/profile/sirnom.bsky.social/post/3n5rwxakpx22q",
+      "author": "sirnom.bsky.social",
+      "context": "Ayy nicely done on getting MVP 💪👌 But I have to ask, is that game compatible on steam deck? It looks fun and I wanna be ready to not be disappointed if there are no plans for it 👀",
+      "text": "Worth a look at the game's Steam page: it shows a Steam Deck compatibility rating once the game has been reviewed. \"Unknown\" just means it hasn't been checked yet, not that it won't run.",
+      "edited": false
+    },
+    {
+      "n": 6,
+      "uri": "at://did:plc:amxzxtbxayfqz5vazgwupaz2/app.bsky.feed.post/3n5rvlp7sp22y",
+      "url": "https://bsky.app/profile/cheerdream.bsky.social/post/3n5rvlp7sp22y",
+      "author": "cheerdream.bsky.social",
+      "context": "Wait I guess that wasn't for steam deck specifically, i think disregard that What I'm seeing is switching to running in Proton experimental or Proton hotfix maybe? Idk all the threads about this are a mess",
+      "text": "Those threads do get messy. You can force a Proton version per game (Properties, then Compatibility), so try Experimental and Hotfix one at a time without touching your other games.",
+      "edited": false
+    }
+  ]
+}
