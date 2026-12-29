@@ -1,169 +1,171 @@
 # Comment candidates: retro-wide (@retrogamedeals.bsky.social)
-Made 2026-12-28T16:42Z. Searched: childhood: games from my childhood | childhood: first video game | childhood: played this as a kid game | childhood: first pc game | childhood: childhood game | classicPC: dos games | classicPC: classic pc games | classicPC: old pc game | classicPC: retro pc gaming | classicPC: dos game | holdUp: old games hold up | holdUp: aged well game | holdUp: still worth playing old game | gogOld: good old games | gogOld: gog old games | gogOld: old games modern pc | nostalgia: nostalgia video game | nostalgia: nostalgic game | nostalgia: favorite retro game | askRetro: retro games recommend | askRetro: best retro games | askRetro: best old games | askRetro: old game recommend | askRetro: retro game recommendations | retroBuying: gog classic | retroBuying: old game on sale | retroBuying: classic game sale | retroBuying: retro game steam | retroBuying: old pc game worth buying | retroPlaying: replaying old game | retroPlaying: replaying classic game | retroPlaying: playing old game | retroPlaying: childhood game pc | retroPlaying: old game nostalgia pc | retroAsk: best dos games | retroAsk: best old pc games | retroAsk: old game recommend pc | retroAsk: games like diablo | retroAsk: games like age of empires | retroTalk: old school pc | retroTalk: 90s pc games | retroTalk: 2000s pc games | retroTalk: pc gaming memories | retroTalk: first pc game | retroFeed: feed.
-Posts below: 40 + 2 heated. Dropped in this run: not about games 166, replies are limited 25, bot, shop or studio 34, skip word 96, already answered 11, adult or graphic label 7, too short 6, other language (text) 9, promo (link and hashtags) 3, already shown 1, too many hashtags 2, many links 1, empty 1, other language 30, not a question 25.
+Made 2026-12-29T01:52Z. Searched: childhood: game from my childhood | childhood: childhood favorite game | childhood: games from my childhood | childhood: first video game | childhood: played this as a kid game | classicPC: classic pc game | classicPC: old pc games | classicPC: dos games | classicPC: classic pc games | classicPC: old pc game | holdUp: old games hold up | holdUp: aged well game | holdUp: still worth playing old game | gogOld: good old games | gogOld: gog old games | gogOld: old games modern pc | nostalgia: nostalgia video game | nostalgia: nostalgic game | nostalgia: favorite retro game | askRetro: old games recommend | askRetro: retro games recommend | askRetro: best retro games | askRetro: best old games | askRetro: old game recommend | retroBuying: gog classic | retroBuying: old game on sale | retroBuying: classic game sale | retroBuying: retro game steam | retroBuying: old pc game worth buying | retroPlaying: replaying old game | retroPlaying: replaying classic game | retroPlaying: playing old game | retroPlaying: childhood game pc | retroPlaying: old game nostalgia pc | retroAsk: best dos games | retroAsk: best old pc games | retroAsk: old game recommend pc | retroAsk: games like diablo | retroAsk: games like age of empires | retroTalk: old school pc | retroTalk: 90s pc games | retroTalk: 2000s pc games | retroTalk: pc gaming memories | retroTalk: first pc game | retroFeed: feed.
+Posts below: 40 + 2 heated. Dropped in this run: skip word 80, adult or graphic label 6, not about games 133, replies are limited 22, bot, shop or studio 15, too short 6, already shown 2, too many hashtags 5, promo (link and hashtags) 3, many links 1, low score 1, empty 1, already answered 4, not a question 28, other language 17, other language (text) 2, earlier finds: low score 1.
 
 ## Posts
-1. @djheinle.bsky.social (DJHeinle🔜MAGFest) · 2h · likes 1 · replies 0 · question · childhood
-   https://bsky.app/profile/djheinle.bsky.social/post/3n5qertxhys2o
-   Repost with the first video game you remember playing. PC gaming since 1997
-   [image: Jazz Jackrabbit screenshot; quotes @deeliteyears.bsky.social: Repost with the first video game you remember playing. Must've been this when I got handed down my sister's Atari when I was 5]
-2. @hillareads.bsky.social (Hillarie) · 3h · likes 7 · replies 0 · question · childhood
-   https://bsky.app/profile/hillareads.bsky.social/post/3n5qal6s44c2q
-   repost with the first video game you remember playing we got our first pc from a garage sale and then my parents loaded up this baby for me. (honorable mention: the little mermaid floppy disk that i had no use for)
-   [image: screenshot from the land before time pc game (1997); quotes @austinalive.bsky.social: Repost with the first video game you remember playing]
-3. @roryvarina.bsky.social (🎄❄️ 𝓡𝓸𝓻𝔂 / 𝓣𝓮𝓽𝓻𝓪 🍪🎀) · 3h · likes 2 · replies 1 · question · childhood
-   https://bsky.app/profile/roryvarina.bsky.social/post/3n5qajkyvtk2n
-   repost with the first video game you remember playing Fisher-Price: My Very First Little People Play House. PC Gamers from the start (until Nintendo hooked us in good). Bonus: A picture where my little brother is legit playing it in that I found in my Grandma's photo albums recen
-   [4 images, no description; quotes @fabraz.bsky.social: Didn't know it was Sega until much later but in retrospect I realized the Pico was way ahead of its time. Little "books" where you flipped …]
-4. @apsci4.bsky.social (ApSci4) · 3h · likes 1 · replies 0 · question · childhood
-   https://bsky.app/profile/apsci4.bsky.social/post/3n5qahottcc2v
-   I don't know the name of it but there was some PC game where you could make a medieval castle and then explore the castle you made that I have memories of playing when I was little. That might be my first? That or a pinball game that was on the computers at the daycare I went to 
-   [quotes @transversality.bsky.social: Repost with the first video game you remember playing Honestly don't remember, but it was probably one of those educational video games lik…]
-5. @mookhajiit.bsky.social (🖤Kiyo K. Tyrannus🖤) · 3h · likes 2 · replies 0 · question · childhood
-   https://bsky.app/profile/mookhajiit.bsky.social/post/3n5qaaxe66223
-   Repost with the first video game you remember playing While I did play things like Super Mario All Stars for SNES, I didn't play that til at least 98. These three I remember on my win95 in 1996/97 when I was 3. I was bought a lot of learning games for PC as a kid.
-   [3 images, no description; quotes @shweep.dev: repost with the first video game you remember playing]
-6. @ryoku7.bsky.social (The Big Blue Ryoku7) · 3h · likes 0 · replies 1 · question · classicPC
-   https://bsky.app/profile/ryoku7.bsky.social/post/3n5qcacuk222r
-   Fun fact! It can run doom. But uhh not well. Jumping frames, imps lagging when they scream but it does work. But I've got a proper 486 tower of power for that experience if I want to run it seamlessly ^^ I'm mostly using this guy to run OLD dos games like Keen, Duke, and other si
-   [image, no description]
-7. @javedahmed89.bsky.social · 4h · likes 0 · replies 0 · question · childhood
-   https://bsky.app/profile/javedahmed89.bsky.social/post/3n5q76ygkh22z
-   The first video game you remember says everything about your childhood. 🎮 Mine still lives in a room like this — CRT glow, coiled controller, snacks on the carpet, and "just one more level" turning into midnight. What was yours? Name it. First one that comes to mind. 👇
-   [image: A cozy 1990s living room at dusk, a CRT television glowing with a colorful pixel platform game, a retro controller and popcorn on the carpet.]
-8. @lunafortuna.bsky.social (💜[7.56] Luna’s A-side🌙) · 9h · likes 2 · replies 1 · question · childhood
-   https://bsky.app/profile/lunafortuna.bsky.social/post/3n5po3zqfmc2g
-   Repost with the first video game you remember playing!! The original one on PC from 1997 btw. My dad loved car racing, in any capacity. Except NASCAR lol My fondest memories of him are playing NFS together, and I still enjoy racing games today ☺️
-   [image, no description; quotes @lady-deborel.bsky.social: Repost with the first video game you remember playing!! A Link to the Past, back in the early 90s. My very first Zelda game. It was the one…]
-9. @internetskeleton.website (John Skeleton | Skeleton Software) · 9h · likes 1 · replies 0 · question · childhood
-   https://bsky.app/profile/internetskeleton.website/post/3n5pni75gek2h
-   reposting with the first videogames i remember playing. i don't know which was the first, but all 3 were my go-to programs on my win98 PC. kidpix isn't a game per se, but i got endless hours of entertainment out of it so i count it. honorable mention for first console game, monst
-   [4 images, no description; quotes @v4lp4l.bsky.social: repost with the first videogame you remember playing (i wish i was joking)]
-10. @unabridgedgamer.bsky.social (Elijah Beahm - Ver. 3.2) · 10h · likes 2 · replies 1 · question · childhood
-   https://bsky.app/profile/unabridgedgamer.bsky.social/post/3n5pjjdsqkk2m
-   Repost with the first video game you remember playing (It's a toss-up between this and edutainment titles of the 90s.)
-   [link card: Star Wars Rogue Squadron: A-Wing Takeoff; quotes @annacwebs.bsky.social: Repost with the first video game you remember playing]
-11. @bluerosedoujinshi.bsky.social (Blue Rose Doujinshi) · 11h · likes 1 · replies 0 · question · childhood
-   https://bsky.app/profile/bluerosedoujinshi.bsky.social/post/3n5pgiaesv22q
-   repost with the first video game you remember playing I remember watching my mom play "Hocus Pocus" by Moonlite Software on PC when I was super little, then giving it a try, myself. I wonder if anyone remembers that game?
-   [2 images, no description; quotes @fes4ever.northsky.social: repost with the first video game you remember playing]
-12. @elfteiroh.bsky.social (François Potvin Naud) · 17h · likes 1 · replies 1 · question · childhood
+1. @rexor12.bsky.social · 5h · likes 9 · replies 1 · question · retroAsk
+   https://bsky.app/profile/rexor12.bsky.social/post/3n5qzbxdybk2n
+   How THE F*** are these games not on Steam!? I like Planet Zoo, but their hard adherence to "authenticity" has come at the expense of actual FUN. Zoo Tycoon needs the Age of Empires/Mythology treatment.
+   [4 images: Zoo Tycoon: Complete Collection / Zoo Tycoon 2 / Zoo Tycoon 2: Zookeeper Collection / Zoo Tycoon 2: Ultimate Collection; quotes @cheryllynneaton.bsky.social: A weird billionaire has given you a blank check to remake a game and is not asking for any return on their investment. There is only one ru…]
+2. @rustynerfekt.bsky.social · 7m · likes 0 · replies 0 · question · childhood
+   https://bsky.app/profile/rustynerfekt.bsky.social/post/3n5rjrxipkc2x
+   Post the first video game you remember playing - I think I probably saw Pac-Man or Asteroids before this, but Sands of Egypt on the Atari 800 XL via the 1050 drive was the first game I remember actually playing some time around late 1984/early 1985? I learned to use DOS before I 
+   [link card: The Sands of Egypt - Datasoft, 1982 - Atari 400/800 (4K); quotes @runwithskizzers.bsky.social: Post the first video game you remember playing (On the NES tho, not arcade)]
+3. @surlyqueen.bsky.social (Surly Queen) · 1h · likes 0 · replies 0 · question · childhood
+   https://bsky.app/profile/surlyqueen.bsky.social/post/3n5rgnx4cbs2d
+   Repost with the first video game you remember playing: This was an old Dos game that came on my first family computer. I was not good at it 😆
+   [image: The title card for the ms dos game Starquake. Space theme with lightning and an aqua and magenta color palette.; quotes @jongraywb.blacksky.app: repost with the first video game you remember playing I had the first as a 4 year old and the second I played at either age 5 or 6. I was d…]
+4. @gbdudersfeed.bsky.social (GB Duders Feed) · 3h · likes 0 · replies 0 · question · askRetro
+   https://bsky.app/profile/gbdudersfeed.bsky.social/post/3n5r7wwdj7222
+   G-Nitro had a little "fun" handing out special commendations and awards for all of the games they played in 2026. If you want to see what their "Best retro game I played for the first time" of the year was and more, click the link to @giantbomb.com! Link: giantbomb.com/users/6842
+   [link card: G-Nitro's 2026 Gaming Wrap-Up]
+5. @curvedtoelink.bsky.social (Curved Toe Link) · 6h · likes 1 · replies 0 · question · classicPC
+   https://bsky.app/profile/curvedtoelink.bsky.social/post/3n5qvxtimsk2d
+   BattleZone and Castle Adventure were the first games I remember playing on whatever DOS box we had at the time, the wire frame 3d models seemed pretty high tech in the moment.
+6. @elfteiroh.bsky.social (François Potvin Naud) · 26h · likes 1 · replies 1 · question · classicPC
    https://bsky.app/profile/elfteiroh.bsky.social/post/3n5oslfcxmc2a
    Repost with the first video game you remember playing! First uh... It would be a bunch of Commodore 64 games... I'll say the most "C64" game that I know of, that I remember the most: Mr. Robot and his Robot Factory. (Ok, it was later ported on Atari 8-bit, Apple II, and PC-88, bu
    [video: An animated gif of an old 8-bit game. At the top, there's game stats: Score, that goes up everytime the character pick up something or destroy an enemy; Energy…; quotes @scarletmagus.bsky.social: Repost with the first video game you remember playing! While I never had an original GameBoy, I did get a GameBoy Pocket as a kid and took …]
-13. @thesecondbatgirl.bsky.social (TheSecondBatgirl) · 17h · likes 4 · replies 1 · question · classicPC
+7. @thesecondbatgirl.bsky.social (TheSecondBatgirl) · 26h · likes 4 · replies 1 · question · classicPC
    https://bsky.app/profile/thesecondbatgirl.bsky.social/post/3n5osk4qukc2q
    Repost with the first video game you ever remember playing. Ok so I’m not actually positive this is the correct answer because dad bought me a LOT of dos edutainment games and also he “let” me play his NES stuff but I do remember this one from before other dos games and the SNES
    [image: Screencap from Mixed Up Mother Goose; quotes @allreb.bsky.social: Repost with the first videogame you ever remember playing This thing: www.myabandonware.com/game/alice-i... I remember it taking FOREVER to…]
-14. @frstevenclark.bsky.social (Fr. Steven Clark) · 18h · likes 4 · replies 0 · question · classicPC
+8. @frstevenclark.bsky.social (Fr. Steven Clark) · 27h · likes 4 · replies 0 · question · classicPC
    https://bsky.app/profile/frstevenclark.bsky.social/post/3n5oqnvnh4s2a
    "Is the Tao in a video game?" continued the novice. "It is even in a video game," said the master. "And is the Tao in the DOS for a personal computer?" The master coughed and shifted his position slightly and said, "The lesson is over for today.” — The Tao of Programming
-15. @jordanalix.bsky.social (Jordan A. Wruck) · 18h · likes 1 · replies 0 · question · classicPC
+9. @jordanalix.bsky.social (Jordan A. Wruck) · 27h · likes 1 · replies 0 · question · classicPC
    https://bsky.app/profile/jordanalix.bsky.social/post/3n5ooy6hpoc2f
    repost with the first videogame you remember playing I don't have a pic, but it was a Sesame Street educational game on 5.25" floppy (the ACTUAL floppy one) on our DOS-based computer (with a dot-matrix printer) First console game was "Vegas Dream" for NES.
    [quotes @catvincent.bsky.social: repost with the first videogame you remember playing]
-16. @mokosversion.swifties.social (monika⸆⸉ 🎄✨) · 18h · likes 6 · replies 1 · question · classicPC
+10. @mokosversion.swifties.social (monika⸆⸉ 🎄✨) · 28h · likes 6 · replies 1 · question · classicPC
    https://bsky.app/profile/mokosversion.swifties.social/post/3n5onpv74qc2c
    repost with the first video game you remember playing i couldn’t even find a gif 😅 the game was called blockout! and it was like a 3d tetris dos game i obsessively played on my mom’s old work computer she brought home
    [image: blockout dos game interface; quotes @aggiebobaggie.bsky.social: repost with the first video game you remember playing yep. Pacman. on an Atari.]
-17. @samarathedeer.bsky.social (🏳️‍⚧️ Samara, The Werewolf Deer says AC) · 19h · likes 2 · replies 0 · question · classicPC
+11. @tschak909.bsky.social (Thomas Cherryhomes) · 28h · likes 1 · replies 0 · question · classicPC
+   https://bsky.app/profile/tschak909.bsky.social/post/3n5omvu4aqs2s
+   Games for your MS-DOS PC, available in the FujiNet Lobby Eleven networked games, ready to play and many are cross-platform Play on a real PC with a FujiNet: choose the Game Lobby in CONFIG. No FujiNet? FujiNet Go runs the same games on your desktop. fujinet.online
+   [video, no description]
+12. @samarathedeer.bsky.social (🏳️‍⚧️ Samara, The Werewolf Deer says AC) · 28h · likes 2 · replies 0 · question · classicPC
    https://bsky.app/profile/samarathedeer.bsky.social/post/3n5ombjoxec23
    The *actual* answer is some janky helicopter game that looked like shit but idk what that one was called Or some MS-DOS version of a Mario game, no idea which one tbh Vlad Tepes Dracula has a special place in my heart though. Even if I was dumb as bricks and never got past the th
-18. @thethirdjoe.bsky.social (Joe) · 22h · likes 3 · replies 0 · question · classicPC
-   https://bsky.app/profile/thethirdjoe.bsky.social/post/3n5ocpa4tnk24
-   Repost with the first video game you remember playing It was either this or Pac-Man for DOS, and I still have the Monkey handheld somewhere
-   [image: Monkey handheld video game from Radio Shack; quotes @itsmeeph.bsky.social: Repost with the first video game you remember playing #oldestmanonbsky #sorryforparticipatinginoneofthese]
-19. @summerlaverdure.bsky.social (Summer Laverdure) · 22h · likes 1 · replies 0 · question · classicPC
-   https://bsky.app/profile/summerlaverdure.bsky.social/post/3n5oc4g565k2f
-   they're still making adventure games!? damn 0_o i hadn't seen those since they were like run-in-win98-dos things
-20. @manelcamacho.bsky.social (Manu 🌊🐋) · 22h · likes 2 · replies 1 · question · classicPC
-   https://bsky.app/profile/manelcamacho.bsky.social/post/3n5oa67x5ys2z
-   repost with the first video game you remember playing MS-DOS rlz! Formula one grand Prix from the late 80's!
-   [image: An image of an ms dos game called formula one grand Prix, late 80's.; quotes @bugsmaytrix.bsky.social: repost with the first video game you remember playing]
-21. @xrayizzy.bsky.social (It's Izzy is it?) · 23h · likes 3 · replies 0 · question · childhood
-   https://bsky.app/profile/xrayizzy.bsky.social/post/3n5o7mp5zuc2z
-   Repost with the first videogame you remember playing. This may have come free with the PC. I don't really remember dad playing it and I think I largely used it to do free flying and practicing landing.
-   [image: A screenshot from the PC flight simulator Falcon 3.0. A 1991 game. There is a cockpit mock up and HUD of a banking fighter jet over a desert. It's all very pol…; quotes @noralenderbe.bsky.social: Repost with the first video game you remember playing]
-22. @roscone.com (roscone) · 23h · likes 2 · replies 0 · question · childhood
-   https://bsky.app/profile/roscone.com/post/3n5o6v6q7ms24
-   Reskeet with the first video game you remember playing I've been into golf since I first got my hands on my grandfather's PC
-   [image: The main menu of Jack Nicklaus' Greatest 18 Holes on DOS; quotes @weatherishappening.com: RESKEET W/ THE FIRST VIDEO GAME U REMEMBER PLAYING]
-23. @agentravage.bsky.social (💛🧡🤍Candy Corn Afficianado🤍🧡💛) · 23h · likes 6 · replies 0 · question · classicPC
-   https://bsky.app/profile/agentravage.bsky.social/post/3n5o5o7syr22x
-   Repost with the first video game you remember playing As far as I can remember it was this Prehistorik game for MS Dos
-   [image: A screenshot of an old Ms Dos game. It has a caveman, an bonked on the head dino and a platformer style background; quotes @fudderduds.bsky.social: Repost with the first video game you remember playing BC's Quest For Tires. We got a Commodore 64 when I was 3, I was shown how to play and…]
-24. @wavesounds.bsky.social (matilda jay) · 24h · likes 2 · replies 1 · question · childhood
-   https://bsky.app/profile/wavesounds.bsky.social/post/3n5o34pv6cc2c
-   this was hard. my memory for early childhood isn't very good. we had a game boy and a game gear but idk which came first. i do remember playing sonic, tetris and super mario brothers as well, around the same time
-25. @gridgremlin2000.bsky.social (Grid Gremlin) · 24h · likes 2 · replies 0 · question · classicPC
-   https://bsky.app/profile/gridgremlin2000.bsky.social/post/3n5o2klpbvk2x
-   2026 is almost done. Which old PC game would you still haul to a LAN party in 2027? My pick: Armagetron lightcycles, now free in a browser tab (best on a computer with a keyboard). retrocycles.io?c=bsky_lan20... #RetroGaming #BrowserGames
-   [link card: Retrocycles: light cycle battles in your browser]
-26. @sacco.ciarpa.me (Riccardo S.) · 24h · likes 7 · replies 1 · question · childhood
-   https://bsky.app/profile/sacco.ciarpa.me/post/3n5nzfoqq2c2k
-   Repost with the first video game you remember playing. (For a long time I only had access to my father's home office PC, no internet, standard Windows 3.11 install with Office 4.2. Proper videogames arrived years later, but this still counts)
-   [image: A screenshot of Microsoft Solitaire on Windows 3.11; quotes @deeliteyears.bsky.social: Repost with the first video game you remember playing. Must've been this when I got handed down my sister's Atari when I was 5]
-27. @lizardguy64.bsky.social (Lizardguy | check pinned post) · 25h · likes 7 · replies 2 · question · childhood
-   https://bsky.app/profile/lizardguy64.bsky.social/post/3n5nyoyy3l22e
-   Repost with the first video game you remember playing D: CD/MECH2 MECH2 That's the DOS code that I remember using to run this.
-   [image: Mechwarrior 2 boxart for the PC version, Windows 95 specifically. God I remember running DOSmode to play this.; quotes @wulfshield.bsky.social: Repost with the first video game you remember playing I think it was the only game my family ever actually owned for the SNES]
-28. @lozzykinz.bsky.social (Lozzykinz 🛒) · 26h · likes 1 · replies 0 · question · childhood
-   https://bsky.app/profile/lozzykinz.bsky.social/post/3n5nt2vuiss2j
-   Does anyone have a love for a video game that takes them back to their childhood? For me, it's the old skool final fantasy games and Final Fantasy Resonance is really helping with that, with the backstory of the old games through the visions etc. my god 😍
-   [link card: Dancing Black Mage from Final Fantasy]
-29. @thegreatlucario.bsky.social (The Great Lucario) · 1m · likes 2 · replies 0 · question · childhood
-   https://bsky.app/profile/thegreatlucario.bsky.social/post/3n5qntrusw224
-   Repost with the first video game you remember playing (It was one of these, genuinely don't remember which one was first)
-   [3 images, no description; quotes @ikam177.amkitakk.be: Repost with the first video game you remember playing.]
-30. @horatio3k.bsky.social (horatio3k) · 2m · likes 1 · replies 0 · question · childhood
-   https://bsky.app/profile/horatio3k.bsky.social/post/3n5qleuylgc2d
-   Repost with the first video game you remember playing
-   [image: The Dark Crystal on my apple IIe that involved like 8 floppy disks....; quotes @sodomymcscurvylegs.bsky.social: Repost with the first video game you remember playing]
-31. @rachzy.com (rach ⚡︎ ⋆.˚) · 3m · likes 1 · replies 0 · question · childhood
-   https://bsky.app/profile/rachzy.com/post/3n5qld5zxzs2m
-   repost w the first video game u remember playing if u wanna !!
-   [image, no description; quotes @a1yosha.bsky.social: repost w the first video game u remember playing !!]
-32. @beckfast.me (Beckfast) · 7m · likes 1 · replies 0 · question · childhood
-   https://bsky.app/profile/beckfast.me/post/3n5ql4il45c2c
+13. @mathitak.bsky.social (Mark Athitakis) · 6m · likes 2 · replies 0 · question · childhood
+   https://bsky.app/profile/mathitak.bsky.social/post/3n5rju6zzec2f
    Repost with the first video game you remember playing.
-   [link card: Adibou Gateau; quotes @auradventurer.bsky.social: Repost with the first video game you remember playing.]
-33. @mio167.bsky.social (mio) · 9m · likes 1 · replies 0 · question · childhood
-   https://bsky.app/profile/mio167.bsky.social/post/3n5qkyrngvc25
+   [image: Pitfall!; quotes @tcarmody.bsky.social: Repost with the first video game you remember playing. It was all downhill from here]
+14. @eldritchselachii.bsky.social (October/Toby) · 9m · likes 1 · replies 0 · question · childhood
+   https://bsky.app/profile/eldritchselachii.bsky.social/post/3n5rjpkasxk2r
+   Repost with the first video game you remember playing. Driver on PS1 at my friend's house
+   [link card: Driver PS1: City Driving Gameplay; quotes @ovintiaxiv.bsky.social: Repost with the first video game you remember playing. I'll go get my Ensure and prune juice tomorrow.]
+15. @ovintiaxiv.bsky.social (🏳️‍🌈 🐀 Unusual Rat 🐀 🏳️‍⚧️) · 17m · likes 3 · replies 1 · question · childhood
+   https://bsky.app/profile/ovintiaxiv.bsky.social/post/3n5rja76hlk2m
+   Repost with the first video game you remember playing. I'll go get my Ensure and prune juice tomorrow.
+   [link card: Kent's Frogger Arcade Game; quotes @malachitedevil.etheirys.social: repost with the first video game you remember playing i can't find gifs of the game, but i LOVED the pixie hollow game. i genuinely cried w…]
+16. @workingbits.tech (WorkingBits) · 18m · likes 1 · replies 0 · question · childhood
+   https://bsky.app/profile/workingbits.tech/post/3n5rj6sf5es22
+   Repost with the first video game you remember playing. I am ancient and crumbling.
+   [link card: Classic Pong Video Game Gameplay; quotes @annaleen.bsky.social: Repost with the first video game you remember playing. I hate to drive cars in real life, but I've always loved driving games]
+17. @newqueuelure.bsky.social (Jason Smith) · 19m · likes 1 · replies 2 · question · childhood
+   https://bsky.app/profile/newqueuelure.bsky.social/post/3n5rj5q6bak2v
+   Repost with the first video game you remember playing. Either this or "Pitfall!"
+   [image: screenshot of star raiders on the atari showing a starbase and repair shuttle; quotes @annaleen.bsky.social: Repost with the first video game you remember playing. I hate to drive cars in real life, but I've always loved driving games]
+18. @rasplejax.bsky.social (🍨 rasp 🧁 Elbaph 🏴‍☠️) · 22m · likes 2 · replies 0 · question · childhood
+   https://bsky.app/profile/rasplejax.bsky.social/post/3n5rixgvgsc24
    repost with the first video game you remember playing
-   [image, no description; quotes @noralenderbe.bsky.social: Repost with the first video game you remember playing]
-34. @coffingirls.bsky.social (Espii) · 10m · likes 1 · replies 0 · question · childhood
-   https://bsky.app/profile/coffingirls.bsky.social/post/3n5qkx56bik2e
-   repost with the first video game you remember playing
-   [image, no description; quotes @movieoak.bsky.social: repost with the first video game you remember playing]
-35. @qfgbook.bsky.social (Questing for Glory: The Definitive Histo) · 10m · likes 1 · replies 0 · question · childhood
-   https://bsky.app/profile/qfgbook.bsky.social/post/3n5qkwjq4cs2p
-   repost with the first video game you remember playing
-   [image: Screenshot from PARSEC on the TI-99 4/A computer, showing a green spaceship flying over an alien landscape. Text reads "press fire to begin."; quotes @dominicarmato.com: repost with the first video game you remember playing]
-36. @portsie.bsky.social (Cammie the DOG) · 11m · likes 2 · replies 1 · question · childhood
-   https://bsky.app/profile/portsie.bsky.social/post/3n5qkucpdsc2q
-   The first video game I remember playing (can’t find much for the first Zoo Tycoon)
-   [link card: Guns of Glory Panda]
-37. @colliecoffee.bsky.social (CoffeeCollie) · 14m · likes 2 · replies 0 · question · childhood
-   https://bsky.app/profile/colliecoffee.bsky.social/post/3n5qkoshxtk2s
-   Repost with the first video game you remember playing
-   [image, no description; quotes @kdrio.bsky.social: Repost with the first video game you remember playing]
-38. @starrysart.bsky.social (🎄Starry☃️) · 15m · likes 2 · replies 1 · question · childhood
-   https://bsky.app/profile/starrysart.bsky.social/post/3n5qknvju3s2l
-   Repost with the first video game you remember playing
-   [link card: Okami Good Dog; quotes @gbaspgamer.bsky.social: Repost with the first video game you remember playing]
-39. @somehowcreative.bsky.social (Sunny Weather) · 19m · likes 5 · replies 0 · question · childhood
-   https://bsky.app/profile/somehowcreative.bsky.social/post/3n5qkg7wruc2u
+   [link card: Shining Force Final Hit; quotes @koukomo.bsky.social: repost with the first video game you remember playing]
+19. @baroncalamity.bsky.social · 23m · likes 1 · replies 0 · question · childhood
+   https://bsky.app/profile/baroncalamity.bsky.social/post/3n5riw2lpmc2e
    Repost with the first video game you remember playing.
-   [link card: Super Mario Bros. NES Gameplay & Princess Message; quotes @zerocaim.bsky.social: Repost with the first video game you remember playing]
-40. @burnttenda.bsky.social (Tenda) · 24m · likes 1 · replies 0 · question · childhood
-   https://bsky.app/profile/burnttenda.bsky.social/post/3n5qk6f2se224
+   [link card: P Ong; quotes @asliceofcomics.bsky.social: Repost with the first video game you remember playing. I wasn't that good at it, but it was still fun! Also in Fairness I was like just 4 y…]
+20. @cool1weirdo.bsky.social (WeirdoWeirdness) · 25m · likes 2 · replies 0 · question · childhood
+   https://bsky.app/profile/cool1weirdo.bsky.social/post/3n5rit5hzys2f
+   Repost with the first video game you remember playing I couldnt find a gif
+   [image, no description; quotes @cheekydoodler.bsky.social: Repost with the first video game you remember playing… Pew pew pew!]
+21. @yashasauce.bsky.social (Yasha) · 26m · likes 1 · replies 0 · question · childhood
+   https://bsky.app/profile/yashasauce.bsky.social/post/3n5riqcoihk2g
+   repost with the first video game you remember playing (realistically probably not my first EVER video game but definitely close enough)
+   [link card: Lego Star Wars; quotes @cypheroftyr.bsky.social: Repost with the first video game you remember playing.]
+22. @ememe03.bsky.social (A hominid) · 27m · likes 1 · replies 0 · question · childhood
+   https://bsky.app/profile/ememe03.bsky.social/post/3n5ripijr322d
+   > Repost with the first video game you remember playing. This one Xbox 360 game where you play as real cars on dirt tracks and the soundtrack goes (I think) "Rev on due to the other side." No image because I forgot what game it is
+   [quotes @frasca.bsky.social: > Repost with the first video game you remember playing. An early 1970's Star Trek game played on a mainframe.]
+23. @bowlerhatscience.org (Matthew R Francis) · 30m · likes 6 · replies 2 · question · childhood
+   https://bsky.app/profile/bowlerhatscience.org/post/3n5riij6rx22w
+   repost the first video game you remember playing
+   [image: "Summer Games" on the Commodore 64; quotes @talcotts.bsky.social: Repost the first video game you remember playing. I’ve never liked the “Oregon Trail Generation” framing, but maybe that’s just because it …]
+24. @lexiibd.bsky.social (🕸️ Lexii ✨ A’qua) · 32m · likes 1 · replies 0 · question · childhood
+   https://bsky.app/profile/lexiibd.bsky.social/post/3n5rifylwj226
+   Repost with the first video game you remember playing And thus where my first crush came from! Jak. 🥹✨
+   [link card: Okay I Swear; quotes @alexnightingaleff.bsky.social: Repost with the first video game you remember playing.]
+25. @emilyemem.bsky.social (Emily) · 37m · likes 2 · replies 0 · question · childhood
+   https://bsky.app/profile/emilyemem.bsky.social/post/3n5ri4pud522n
+   repost with the first video game you remember playing
+   [image, no description; quotes @arlinghausfamily.com: repost with the first video game you remember playing]
+26. @wendola999army7.bsky.social (Wendola999 ᴀʀᴍʏ ⁷ ⊙⊝⊜) · 42m · likes 2 · replies 0 · question · childhood
+   https://bsky.app/profile/wendola999army7.bsky.social/post/3n5rhtu6ku22x
+   repost with the first video game you remember playing Space Invaders, with the neighbor kid on a console attached to the tv
+   [link card: Space Invaders; quotes @samsaekgoyangi7.bsky.social: repost with the first video game you remember playing Duck hunt. I hate that my first game was hunting related but the controller was a “gu…]
+27. @eunnieverse.com (Eunnie @ uhhhhhh) · 42m · likes 3 · replies 0 · question · childhood
+   https://bsky.app/profile/eunnieverse.com/post/3n5rhtguzo22j
+   repost with the first video game you remember playing
+   [image, no description; quotes @notgodzilla.bsky.social: repost with the first video game you remember playing]
+28. @caias.bsky.social (Caias Ward) · 43m · likes 1 · replies 0 · question · childhood
+   https://bsky.app/profile/caias.bsky.social/post/3n5rhrsieds2t
    Repost with the first video game you remember playing
-   [video: Super Mario Bros. 3 gif with Mario jumping over the Angry Sun as it sweeps across the bottom of the screen.; quotes @gbaspgamer.bsky.social: Repost with the first video game you remember playing]
+   [link card: Space Invaders; quotes @michaeljpatrick.bsky.social: Repost with the first video game you remember playing]
+29. @cujorulesdtown9.bsky.social (Robert) · 44m · likes 1 · replies 0 · question · childhood
+   https://bsky.app/profile/cujorulesdtown9.bsky.social/post/3n5rhqyua7c2p
+   repost with the first video game you remember playing Before I had a game system, I played this while my dad would do laundry because the laundrymat had a arcade cabinet of it.
+   [link card: Classic Pac-Man Gameplay by Eyeofficial; quotes @jpesq.bsky.social: repost with the first video game you remember playing]
+30. @reflectingstars.bsky.social (Dandy Bell) · 46m · likes 4 · replies 0 · question · childhood
+   https://bsky.app/profile/reflectingstars.bsky.social/post/3n5rhn52wic2l
+   Repost with the first video game you remember playing Stole my breath away, honestly.
+   [link card: Super Mario Bros 2D Platformer Gameplay; quotes @rpggemsuk.bsky.social: Repost with the first video game you remember playing I was born 10 years after it was released, but it's the first game my dad played, and…]
+31. @talcotts.bsky.social (Talcott) · 47m · likes 7 · replies 2 · question · childhood
+   https://bsky.app/profile/talcotts.bsky.social/post/3n5rhlsgwzk23
+   Repost the first video game you remember playing. I’ve never liked the “Oregon Trail Generation” framing, but maybe that’s just because it should be Number Munchers instead.
+   [image: Number Munchers on an Apple IIe A green frog creature and an evil red monster on a grid of numbers where you look for multiples of 2.; quotes @delpheous.blacksky.app: Repost the first video game you remember playing. 🤷🏿‍♂️🤷🏿‍♂️I was 2 and its one of two memories I still remember clearly. my sister get…]
+32. @michaeljpatrick.bsky.social (Michael J Patrick) · 47m · likes 1 · replies 1 · question · childhood
+   https://bsky.app/profile/michaeljpatrick.bsky.social/post/3n5rhlr66dk2t
+   Repost with the first video game you remember playing
+   [link card: Classic Atari Adventure Game; quotes @darrylayo.bsky.social: repost with the first video game you remember playing]
+33. @phantum926.bsky.social (PhanTum926) · 51m · likes 2 · replies 1 · question · childhood
+   https://bsky.app/profile/phantum926.bsky.social/post/3n5rhdjnklk2l
+   Repost with the first video game you remember playing. Genuinely the greatest achievement. Also, this is my excuse to post one of the most wild parts of the game.
+   [image: Wario Land 4 Screenshot: One of the ending cards (I believe it only appears when you beat the game in S-Hard mode).; quotes @amity-galaxy.bsky.social: Repost with the first video game you remember playing. I was on that Vsmile shit]
+34. @averagetechnerds.com (Average TechNerds) · 52m · likes 2 · replies 0 · question · retroFeed
+   https://bsky.app/profile/averagetechnerds.com/post/3n5rhcatu3w2b
+   Where We Came From: TurboGrafx-16 (1989) I never had one of these. What gets me is that the Japanese version was this tiny little white box, and for America they put pretty much the same insides in a big black case. Did you know anybody who had one? #RetroGaming
+   [link card: TurboGrafx-16 (1989)]
+35. @mrsilverwolfsp.bsky.social (Mrsilverwolfsp) · 53m · likes 1 · replies 0 · question · childhood
+   https://bsky.app/profile/mrsilverwolfsp.bsky.social/post/3n5rhahyklk2f
+   Repost with the first video game you remember playing Oh lord...
+   [link card: Super Mario Bros. NES Gameplay & Princess Message; quotes @capncvahn.bsky.social: Repost with the first video game you remember playing Trust me, there's no gif for Nethack. But they do have Doom.]
+36. @vgreengoblinv.bsky.social (Hugh Campbell) · 53m · likes 1 · replies 0 · question · childhood
+   https://bsky.app/profile/vgreengoblinv.bsky.social/post/3n5rhagjye22q
+   repost with the first video game you remember playing
+   [link card: Donkey Kong Classic Arcade Gameplay; quotes @pembrokewkorgi.bsky.social: repost with the first video game you remember playing]
+37. @driprail.bsky.social (Cat Toyz in the Attic) · 53m · likes 1 · replies 0 · question · childhood
+   https://bsky.app/profile/driprail.bsky.social/post/3n5rh7jpzgc2v
+   Repost with the first video game you remember playing
+   [link card: Classic Pong Video Game Gameplay; quotes @geekygearhead99.bsky.social: Repost with the first video game you remember playing youtu.be/mpKBaHtg-T4?...]
+38. @golmoreswrath.bsky.social (salem 🦴) · 55m · likes 3 · replies 1 · question · childhood
+   https://bsky.app/profile/golmoreswrath.bsky.social/post/3n5rh3y42tk2a
+   repost with the first video game you remember playing yes, i am unbelievably excited for the reboot :,)
+   [link card: Jet Set Radio Gameplay: Wallrides & Backflips; quotes @malachitedevil.etheirys.social: repost with the first video game you remember playing i can't find gifs of the game, but i LOVED the pixie hollow game. i genuinely cried w…]
+39. @blurredblurbear.bsky.social (blur) · 58m · likes 1 · replies 0 · question · childhood
+   https://bsky.app/profile/blurredblurbear.bsky.social/post/3n5rgxmsuxc2v
+   repost with the first video game you remember playing
+   [image: King’s Quest 3. IYKYK with this room in particular.; quotes @kennethbrandt.bsky.social: repost with the first video game you remember playing]
+40. @natblue0.bsky.social (natblue0) · 1h · likes 1 · replies 0 · question · childhood
+   https://bsky.app/profile/natblue0.bsky.social/post/3n5rgtg6whk2l
+   Repost with the first video game you remember playing! For me, it was either this or Mario All-Stars. Either way, it's a Mario game! XD
+   [link card: Super Mario World Mario; quotes @caffeinerabbit.bsky.social: repost with the first video game you remember playing this and Gunslinger]
 
 ## Heated topics (AI debates etc.): reply only neutrally, with facts
-1. @slowdog.bsky.social (Maggie's Farm) · 1h · likes 0 · replies 0 · question · childhood
-   https://bsky.app/profile/slowdog.bsky.social/post/3n5qgj4zy522r
-   I was thinking that it's hard to tell the difference between these photos and a first-person shooter video game. But that's sort of the point, isn't it? These ICE guys are playing a real life video game. For real bounties. Hell no they're not going to help the people they shot. N
-2. @kiwa.space (kiwa) · 5h · likes 1 · replies 0 · classicPC
-   https://bsky.app/profile/kiwa.space/post/3n5q3epm5op2g
-   i mean i can probably make it in blender, probably someone already made a scene model and stuff but i feel like it making kiwa like "dos game" lower poly count and shit look would kinda look like those "ps2 gta" instagram slop videos
+1. @perplexingruins.bsky.social (Perplexing Ruins) · 7h · likes 9 · replies 3 · question · classicPC
+   https://bsky.app/profile/perplexingruins.bsky.social/post/3n5qt2jppck2n
+   looking at some PC video games, and occurs to me, it's probably rife with AI generated stuff. anyway, what's your favorite old-school looking crawler/adventure game? something easy to set up on laptop and not too exhausting to play (aka Dark Souls brutality)
+2. @faeanimations.bsky.social (Scene Girl Fae) · 2h · likes 0 · replies 0 · question · retroFeed
+   https://bsky.app/profile/faeanimations.bsky.social/post/3n5reb27br72g
+   The Virtual Boy was Nintendo's console with only one color. The color was red. So were your eyes T_T What's the worst thing you ever begged your parents to buy? Follow me, I come in two whole colors xD AI-animated. #virtualboy #nintendo #retrogaming
+   [video, no description]
