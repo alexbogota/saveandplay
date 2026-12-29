@@ -1,113 +1,6 @@
 {
   "accounts": {
     "nostr": {
-      "2026-10-30": {
-        "deal": {
-          "status": "done",
-          "kind": "deal",
-          "id": "524b4d472f2e4318910e02ad193ee5ff8e786e794e503bc3e957bcb4573972bb",
-          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
-          "deal": "indiegala-no-man-s-sky",
-          "title": "No Man's Sky",
-          "postedAt": "2026-10-30T12:07:41.000Z",
-          "accepted": [
-            "wss://relay.damus.io",
-            "wss://relay.primal.net",
-            "wss://offchain.pub",
-            "wss://nostr.mom"
-          ],
-          "failed": [
-            {
-              "url": "wss://nos.lol",
-              "reason": "no answer (timeout)"
-            }
-          ],
-          "event": {
-            "kind": 1,
-            "created_at": 1793362061,
-            "tags": [
-              [
-                "t",
-                "saveandplay"
-              ],
-              [
-                "t",
-                "saveandplay-deal"
-              ],
-              [
-                "t",
-                "pcgaming"
-              ],
-              [
-                "t",
-                "gamedeals"
-              ],
-              [
-                "imeta",
-                "url https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/84d0df065c36eb8ded7bdf0d8fccd19d43b6c005/header.jpg?t=1789479023",
-                "m image/jpeg",
-                "alt Cover art for No Man's Sky"
-              ]
-            ],
-            "content": "No Man's Sky: -60% at IndieGala\n$23.99 (was $59.99)\nPrice checked 2026-10-30 10:19 UTC. Sale ends 2026-11-02 23:59 UTC.\nWhy today: 3 news sites wrote about the game in the last 48 h; lowest price we've tracked (15 days of data).\nAd: we may earn a commission if you buy.\n\n#pcgaming #gamedeals\n\nhttps://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/84d0df065c36eb8ded7bdf0d8fccd19d43b6c005/header.jpg?t=1789479023\n\nhttps://saveandplay.com/deals/indiegala/no-man-s-sky/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-10-30",
-            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
-            "id": "524b4d472f2e4318910e02ad193ee5ff8e786e794e503bc3e957bcb4573972bb",
-            "sig": "1e821efde5d06dc27ac2295d09c80890baad42bdbc3188fca786602bd113ee3d30d3b966c9a73ae6f9d57d63657dacc3dbce9c0802904131adcb36f83d646ec1"
-          }
-        },
-        "article": {
-          "status": "done",
-          "kind": "article",
-          "id": "83d74714b43a14dc2ec8c5d73ad98b52ce5ebd29118072feffafccb8d514c810",
-          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
-          "article": "steam-wallet-funds-what-to-know",
-          "postedAt": "2026-10-30T17:31:59.000Z",
-          "accepted": [
-            "wss://nos.lol",
-            "wss://relay.primal.net",
-            "wss://offchain.pub",
-            "wss://nostr.mom"
-          ],
-          "failed": [
-            {
-              "url": "wss://relay.damus.io",
-              "reason": "connection failed"
-            }
-          ],
-          "event": {
-            "kind": 1,
-            "created_at": 1793381519,
-            "tags": [
-              [
-                "t",
-                "saveandplay"
-              ],
-              [
-                "t",
-                "saveandplay-article"
-              ],
-              [
-                "t",
-                "pcgaming"
-              ],
-              [
-                "t",
-                "gamedeals"
-              ],
-              [
-                "imeta",
-                "url https://saveandplay.com/og/steam-wallet-funds-what-to-know.png",
-                "m image/png",
-                "alt Four rules for Steam Wallet funds from Valve's pages: refund within 14 days if unused, no cash value, not transferable between accounts, and a limit of US$2,000 per 24 hours."
-              ]
-            ],
-            "content": "Steam Wallet funds: what the rules say before you add money\n\nSteam Wallet money has no cash value, cannot be moved to another account, and is refundable only for 14 days if unused. Here is what Valve's own pages say.\n\n#pcgaming #gamedeals\n\nhttps://saveandplay.com/og/steam-wallet-funds-what-to-know.png\n\nhttps://saveandplay.com/guides/steam-wallet-funds-what-to-know/?utm_source=nostr-prices&utm_medium=social&utm_campaign=steam-wallet-funds-what-to-know",
-            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
-            "id": "83d74714b43a14dc2ec8c5d73ad98b52ce5ebd29118072feffafccb8d514c810",
-            "sig": "02e51144f8efc50b8743dbf40a5d0e34b9cbb2640009a69d35b6ba9191713c377dbf1cb59e3253ed36a5806f07be2c2b6ac14f5239033876fac62b334c26df7e"
-          }
-        }
-      },
       "2026-10-31": {
         "deal": {
           "status": "done",
@@ -4659,6 +4552,57 @@
             "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
             "id": "b0ac9184f41bc26e641563a7ef04f4829180a48597796e67f392723fb8e1bd0f",
             "sig": "8049d736362a15e973587e35f445f9f7a516863c3b03c412e0999b776e9b64b18a0a81fdcf1daabe6500cd1b6a1df6d3cd4526773541171a56bc443fd68fb32e"
+          }
+        }
+      },
+      "2026-12-29": {
+        "deal": {
+          "status": "done",
+          "kind": "deal",
+          "id": "c0045bbb5f5eab76f975f7d250748018380d9df2fd88a2e321e7ae0901a1d186",
+          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
+          "deal": "gog-hitman-blood-money",
+          "title": "Hitman: Blood Money",
+          "postedAt": "2026-12-29T18:59:11.000Z",
+          "accepted": [
+            "wss://relay.damus.io",
+            "wss://nos.lol",
+            "wss://relay.primal.net",
+            "wss://offchain.pub",
+            "wss://nostr.mom"
+          ],
+          "failed": [],
+          "event": {
+            "kind": 1,
+            "created_at": 1798570751,
+            "tags": [
+              [
+                "t",
+                "saveandplay"
+              ],
+              [
+                "t",
+                "saveandplay-deal"
+              ],
+              [
+                "t",
+                "pcgaming"
+              ],
+              [
+                "t",
+                "gamedeals"
+              ],
+              [
+                "imeta",
+                "url https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6860/header.jpg?t=1732283123",
+                "m image/jpeg",
+                "alt Cover art for Hitman: Blood Money"
+              ]
+            ],
+            "content": "Hitman: Blood Money: -90% at GOG\n$0.99 (was $9.99)\nPrice checked 2026-12-29 17:28 UTC. Sale ends 2027-01-03 07:59 UTC.\nWhy today: lowest price we've tracked (14 days of data).\nAd: we may earn a commission if you buy.\n\n#pcgaming #gamedeals\n\nhttps://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6860/header.jpg?t=1732283123\n\nhttps://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-29",
+            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
+            "id": "c0045bbb5f5eab76f975f7d250748018380d9df2fd88a2e321e7ae0901a1d186",
+            "sig": "855424dc3364cf7234c9921e31b126b7daa07d60f139bb491345b16b9ee27fb81aeb32590f0cda90d2dd287d6a417cf2f2d36b7f7db9005af70a03eea0091cd3"
           }
         }
       }
