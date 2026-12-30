@@ -1,0 +1,49 @@
+{
+  "account": "mastodon-prices",
+  "handle": "saveandplay@mastodon.social",
+  "platform": "mastodon",
+  "stamp": "20261230-181333",
+  "madeAt": "2026-12-30T18:14:31.324Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "https://mastodon.social/@dyrge@infosec.exchange/117875536439079140",
+      "url": "https://mastodon.social/@dyrge@infosec.exchange/117875536439079140",
+      "author": "dyrge@infosec.exchange",
+      "context": "@gamingonlinux Did Slay the Spire 2 get review bombed? I've played it off and on(350~ hours) since it was released on Early Access and find 66% to be grossly under where it seems like it would land. #slaythespire2 #megacritgames #steam",
+      "text": "Worth opening the review graph on the store page. It shows when the negative ones arrived, which usually points to the patch or news behind it, and the Recent score can differ a lot from Overall.",
+      "group": "broadPlaying",
+      "heated": false
+    },
+    {
+      "n": 2,
+      "uri": "https://mastodon.social/@mrgm/117874478641254523",
+      "url": "https://mastodon.social/@mrgm/117874478641254523",
+      "author": "mrgm@mastodon.social",
+      "context": "In other news, the PC port of Spider-man 2 doesn't run great. Apparently this isn't a Proton thing, it was badly optimized for Windows as well? This is unfortunate, the first game and the Miles Morales game ran smooth as butter on this same hardware. I can get this one to a very playable framerate by kicking the graphical settings way down, but this is still disappointing. #Gaming #Spiderman2",
+      "text": "Shame, when the first two ran so smoothly. Turning ray tracing off and making sure the game and GPU driver are up to date would be my first two tries.",
+      "group": "broadPlaying",
+      "heated": false
+    },
+    {
+      "n": 3,
+      "uri": "https://mastodon.social/@bulbatea@tech.lgbt/117874725616519552",
+      "url": "https://mastodon.social/@bulbatea@tech.lgbt/117874725616519552",
+      "author": "bulbatea@tech.lgbt",
+      "context": "Trying to decide on my next game. Currently torn between Pragmata and Resident Evil Requiem for my next pickup… (Then I need to decide whether to get it on handheld pc or Switch 2) Does anyone have any suggestions for games they’ve enjoyed this year? #gaming",
+      "text": "Nice pair to be stuck between: Requiem if you want nerves, Pragmata if you feel like trying something new with its hack-while-you-shoot combat. Before picking the handheld PC, check how each one runs on your model.",
+      "group": "broadPlaying",
+      "heated": false
+    },
+    {
+      "n": 4,
+      "uri": "https://mastodon.social/@voymomodo/117874399843144424",
+      "url": "https://mastodon.social/@voymomodo/117874399843144424",
+      "author": "voymomodo@mastodon.social",
+      "context": "This weekend I'll make some tests for a few so called AA/AAA games on bazzite through Steam. The family library has gotten a few gems: which one do you think I have to start with? . #gamingonlinux #bazzite #steam",
+      "text": "I'd start with a single-player one. Some multiplayer anti-cheat still blocks Linux, so those are nicer to test once you know your setup runs well.",
+      "group": "broadPlaying",
+      "heated": false
+    }
+  ]
+}
