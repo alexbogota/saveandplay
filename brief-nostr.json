@@ -1,111 +1,117 @@
 {
   "account": "Honest prices",
-  "generatedAt": "2026-12-29T18:32:50.761Z",
-  "builtBy": "commit f2302ce, schedule, run #90 attempt 1",
-  "pricesCheckedAt": "2026-12-29T17:38:44.619Z",
+  "generatedAt": "2026-12-30T18:17:56.086Z",
+  "builtBy": "commit a9aae42, schedule, run #91 attempt 1",
+  "pricesCheckedAt": "2026-12-30T17:18:16.882Z",
   "warnings": [],
   "candidates": [
     {
-      "id": "gog-hitman-blood-money",
+      "id": "gog-hitman-2-silent-assassin",
       "kind": "deal",
-      "title": "Hitman: Blood Money",
+      "title": "Hitman 2: Silent Assassin",
       "store": "GOG",
-      "price": 0.99,
-      "was": 9.99,
+      "price": 0.89,
+      "was": 8.99,
       "discount": 90,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 109,
-      "priceCheckedAt": "2026-12-29T17:28:53.232Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6860/header.jpg?t=1732283123",
+      "endsInHours": 86,
+      "priceCheckedAt": "2026-12-30T17:14:16.425Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6850/header.jpg?t=1732293077",
       "drminfo": null,
-      "coverAlt": "Cover art for Hitman: Blood Money",
+      "coverAlt": "Cover art for Hitman 2: Silent Assassin",
       "facts": {
-        "year": 2006,
+        "year": 2002,
         "genres": [
           "Action",
-          "TPP",
+          "Simulation",
           "Stealth"
         ],
         "tags": [
           "Action",
-          "Atmospheric",
-          "Puzzle",
+          "Simulation",
           "Classic",
-          "Dark",
-          "Great Soundtrack",
           "Third Person",
-          "Sandbox",
-          "Difficult",
+          "Gore",
           "Stealth",
-          "Crime"
+          "Modern",
+          "Thriller"
         ]
       },
       "marketplace": false,
       "compareTo": null,
       "score": 11,
-      "discountRank": 7,
+      "discountRank": 6,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 14,
+        "days": 15,
         "lowest": true,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/hitman-blood-money/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-29",
+      "link": "https://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-30",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (14 days of data)",
-        "deepest-discount rank 7 of 51"
+        "lowest price we've tracked (15 days of data)",
+        "deepest-discount rank 6 of 53"
       ]
     },
     {
-      "id": "gog-tomb-raider-anniversary",
+      "id": "gog-alan-wake",
       "kind": "deal",
-      "title": "Tomb Raider: Anniversary",
+      "title": "Alan Wake",
       "store": "GOG",
-      "price": 0.99,
-      "was": 8.99,
-      "discount": 89,
+      "price": 1.49,
+      "was": 14.99,
+      "discount": 90,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 109,
-      "priceCheckedAt": "2026-12-29T17:28:53.232Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8000/header.jpg?t=1729009457",
+      "endsInHours": 86,
+      "priceCheckedAt": "2026-12-30T17:14:16.425Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/9c1728f937c2a7e632b447b02e442f6a5d88515c/header.jpg?t=1769717716",
       "drminfo": null,
-      "coverAlt": "Cover art for Tomb Raider: Anniversary",
+      "coverAlt": "Cover art for Alan Wake",
       "facts": {
-        "year": 2007,
+        "year": 2012,
         "genres": [
           "Action",
           "Adventure",
-          "Platformer"
+          "Horror"
         ],
         "tags": [
           "Adventure",
           "Action",
-          "2D",
+          "Story Rich",
+          "Atmospheric",
           "Classic",
-          "Platformer",
-          "Good Old Game"
+          "Dark",
+          "Horror",
+          "Great Soundtrack",
+          "Third Person",
+          "Mystery",
+          "Survival",
+          "Survival Horror",
+          "Psychological Horror",
+          "Supernatural",
+          "Thriller"
         ]
       },
       "marketplace": false,
       "compareTo": null,
-      "score": 10.9,
-      "discountRank": 10,
+      "score": 11,
+      "discountRank": 8,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 14,
+        "days": 21,
         "lowest": true,
-        "since": "2026-12-16"
+        "since": "2026-10-05"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-29",
+      "link": "https://saveandplay.com/deals/gog/alan-wake/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-30",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (14 days of data)",
-        "deepest-discount rank 10 of 51"
+        "lowest price we've tracked (21 days of data)",
+        "deepest-discount rank 8 of 53"
       ]
     },
     {
@@ -117,8 +123,8 @@
       "was": 6.99,
       "discount": 86,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 109,
-      "priceCheckedAt": "2026-12-29T17:28:53.232Z",
+      "endsInHours": 86,
+      "priceCheckedAt": "2026-12-30T17:14:16.425Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242940/header.jpg?t=1783003650",
       "drminfo": null,
       "coverAlt": "Cover art for Anachronox",
@@ -144,20 +150,68 @@
       "marketplace": false,
       "compareTo": null,
       "score": 10.6,
-      "discountRank": 12,
+      "discountRank": 11,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 14,
+        "days": 15,
         "lowest": true,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/anachronox/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-29",
+      "link": "https://saveandplay.com/deals/gog/anachronox/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-30",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (14 days of data)",
-        "deepest-discount rank 12 of 51"
+        "lowest price we've tracked (15 days of data)",
+        "deepest-discount rank 11 of 53"
+      ]
+    },
+    {
+      "id": "gog-tomb-raider-legend",
+      "kind": "deal",
+      "title": "Tomb Raider: Legend",
+      "store": "GOG",
+      "price": 0.99,
+      "was": 6.99,
+      "discount": 86,
+      "endsAt": "2027-01-03T09:59:00+02:00",
+      "endsInHours": 86,
+      "priceCheckedAt": "2026-12-30T17:14:16.425Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7000/header.jpg?t=1729009388",
+      "drminfo": null,
+      "coverAlt": "Cover art for Tomb Raider: Legend",
+      "facts": {
+        "year": 2006,
+        "genres": [
+          "Action",
+          "Adventure",
+          "Platformer"
+        ],
+        "tags": [
+          "Adventure",
+          "Action",
+          "Classic",
+          "Platformer",
+          "Good Old Game"
+        ]
+      },
+      "marketplace": false,
+      "compareTo": null,
+      "score": 10.6,
+      "discountRank": 12,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 15,
+        "lowest": true,
+        "since": "2026-12-16"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-30",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "lowest price we've tracked (15 days of data)",
+        "deepest-discount rank 12 of 53"
       ]
     },
     {
@@ -169,8 +223,8 @@
       "was": 9.99,
       "discount": 85,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 109,
-      "priceCheckedAt": "2026-12-29T17:28:53.232Z",
+      "endsInHours": 86,
+      "priceCheckedAt": "2026-12-30T17:14:16.425Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/245450/header.jpg?t=1774276664",
       "drminfo": null,
       "coverAlt": "Cover art for Wizardry 8",
@@ -201,82 +255,81 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 14,
+        "days": 15,
         "lowest": true,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/wizardry-8/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-29",
-      "linkKind": "link to our site",
-      "whyToday": [
-        "lowest price we've tracked (14 days of data)",
-        "deepest-discount rank 16 of 51"
-      ]
-    },
-    {
-      "id": "indiegala-injustice-2-legendary-edition",
-      "kind": "deal",
-      "title": "Injustice™ 2 Legendary Edition",
-      "store": "IndieGala",
-      "price": 5.08,
-      "was": 59.99,
-      "discount": 92,
-      "endsAt": "2027-01-04T23:59:00Z",
-      "endsInHours": 149,
-      "priceCheckedAt": "2026-12-29T17:38:44.619Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/627270/header.jpg?t=1793829728",
-      "drminfo": "Steam key",
-      "coverAlt": "Cover art for Injustice™ 2 Legendary Edition",
-      "facts": {
-        "year": 2017,
-        "genres": [
-          "Action"
-        ],
-        "tags": []
-      },
-      "marketplace": false,
-      "compareTo": null,
-      "score": 10.2,
-      "discountRank": 1,
-      "sites": 0,
-      "mentions": [],
-      "history": {
-        "days": 15,
-        "lowest": true,
-        "since": "2026-10-05"
-      },
-      "offeredOn": null,
-      "link": "https://saveandplay.com/deals/indiegala/injustice-2-legendary-edition/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-29",
+      "link": "https://saveandplay.com/deals/gog/wizardry-8/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-30",
       "linkKind": "link to our site",
       "whyToday": [
         "lowest price we've tracked (15 days of data)",
-        "deepest-discount rank 1 of 51"
+        "deepest-discount rank 16 of 53"
       ]
     }
   ],
   "gogNews": [],
   "topical": [
     {
-      "title": "Get a whole bundle of laughs with two games and DLC for $4.28 on Steam",
-      "source": "gg.deals News",
-      "link": "https://gg.deals/bundle/get-a-whole-bundle-of-laughs-with-two-games-and-dlc-for-428-on-steam/",
-      "t": 1798565923000,
-      "keyword": "bundle",
-      "summary": "Castle Crashers meets BattleBlock Theater."
+      "title": "FREE Evoland 2 Steam key drop is now live on Lenovo Gaming",
+      "source": "gg.deals Freebies",
+      "link": "https://gg.deals/freebie/free-evoland-2-steam-key-drop-is-now-live-on-lenovo-gaming/",
+      "t": 1798650009000,
+      "keyword": "free",
+      "summary": "With 9,500 keys up for grabs, it&rsquo;s time to get in line and snag yours."
     },
     {
-      "title": "Steam's Winter Sale drops a ton of Battlefield games down to their historical lows!",
+      "title": "Steam Winter Sale 2026: 30 fantastic roguelikes under $10",
       "source": "gg.deals News",
-      "link": "https://gg.deals/deal/steams-winter-sale-drops-a-ton-of-battlefield-games-down-to-their-historical-lows/",
-      "t": 1798564860000,
+      "link": "https://gg.deals/wallet-friendly/steam-winter-sale-2026-30-fantastic-roguelikes-under-10/",
+      "t": 1798650000000,
       "keyword": "sale",
-      "summary": "Save 95% across the Battlefield series, with deals including historical low prices on DLC-heavy Ultimate Editions."
+      "summary": "One more run?"
     }
   ],
   "topics": [
     {
-      "headline": "Alien: Isolation is FREE on Epic Games Store",
+      "headline": "Anna's Quest is FREE to keep on GOG for a limited time!",
       "score": 11,
+      "sites": [
+        "gamerpower.com",
+        "gg.deals",
+        "indiegamebundles.com"
+      ],
+      "keywords": [
+        "free"
+      ],
+      "games": [],
+      "items": [
+        {
+          "source": "GamerPower (PC)",
+          "title": "Anna's Quest (GOG) Giveaway",
+          "link": "https://www.gamerpower.com/annas-quest-gog-giveaway",
+          "published": "2026-12-30T14:12:17.000Z"
+        },
+        {
+          "source": "gg.deals Freebies",
+          "title": "Anna's Quest is FREE to keep on GOG for a limited time!",
+          "link": "https://gg.deals/freebie/annas-quest-is-free-to-keep-on-gog-for-a-limited-time/",
+          "published": "2026-12-30T14:36:00.000Z"
+        },
+        {
+          "source": "gg.deals News",
+          "title": "Anna's Quest is FREE to keep on GOG for a limited time!",
+          "link": "https://gg.deals/freebie/annas-quest-is-free-to-keep-on-gog-for-a-limited-time/",
+          "published": "2026-12-30T14:36:00.000Z"
+        },
+        {
+          "source": "Indie Game Bundles",
+          "title": "Grab a FREE DRM-Free Copy of Anna’s Quest on GOG",
+          "link": "https://www.indiegamebundles.com/grab-a-free-drm-free-copy-of-annas-quest-on-gog/",
+          "published": "2026-12-30T16:34:40.000Z"
+        }
+      ]
+    },
+    {
+      "headline": "Another Crab’s Treasure is FREE on Epic Games Store",
+      "score": 8,
       "sites": [
         "gamerpower.com",
         "indiegamebundles.com"
@@ -284,52 +337,30 @@
       "keywords": [
         "free"
       ],
-      "games": [
-        "Alien: Isolation"
-      ],
+      "games": [],
       "items": [
         {
           "source": "GamerPower (PC)",
-          "title": "Alien: Isolation (Epic Games) Giveaway",
-          "link": "https://www.gamerpower.com/free-alien-isolation-epic-store",
-          "published": "2026-12-28T16:03:09.000Z"
+          "title": "Another Crab's Treasure (Epic Games) Giveaway",
+          "link": "https://www.gamerpower.com/another-crabs-treasure-epic-games-giveaway",
+          "published": "2026-12-30T16:04:30.000Z"
+        },
+        {
+          "source": "Indie Game Bundles",
+          "title": "Another Crab’s Treasure is FREE on Epic Games Store",
+          "link": "https://www.indiegamebundles.com/another-crabs-treasure-is-free-on-epic-games-store/",
+          "published": "2026-12-30T16:25:47.000Z"
         },
         {
           "source": "Indie Game Bundles",
           "title": "The Survivalists is FREE on Epic Games Store",
           "link": "https://www.indiegamebundles.com/the-survivalists-is-free-on-epic-games-store/",
           "published": "2026-12-29T16:08:55.000Z"
-        },
-        {
-          "source": "Indie Game Bundles",
-          "title": "Alien: Isolation is FREE on Epic Games Store",
-          "link": "https://www.indiegamebundles.com/alien-isolation-is-free-on-epic-games-store-2/",
-          "published": "2026-12-28T16:08:17.000Z"
         }
       ]
     },
     {
-      "headline": "Megabonk gets smacked down to its best-ever price for the Steam Winter Sale!",
-      "score": 7,
-      "sites": [
-        "gg.deals"
-      ],
-      "keywords": [
-        "sale",
-        "price"
-      ],
-      "games": [],
-      "items": [
-        {
-          "source": "gg.deals News",
-          "title": "Megabonk gets smacked down to its best-ever price for the Steam Winter Sale!",
-          "link": "https://gg.deals/deal/megabonk-gets-smacked-down-to-its-best-ever-price-for-the-steam-winter-sale/",
-          "published": "2026-12-29T18:32:00.000Z"
-        }
-      ]
-    },
-    {
-      "headline": "WinGameStore Holiday Sale boasts over 3,500 deals, including Persona 3 Reload, Ready or Not & more",
+      "headline": "Nintendo eShop deals: Save on Mewgenics, Ikaruga and more in the latest sale",
       "score": 7,
       "sites": [
         "gg.deals"
@@ -342,49 +373,50 @@
       "items": [
         {
           "source": "gg.deals News",
-          "title": "WinGameStore Holiday Sale boasts over 3,500 deals, including Persona 3 Reload, Ready or Not & more",
-          "link": "https://gg.deals/deal/wingamestore-holiday-sale/",
-          "published": "2026-12-29T16:30:00.000Z"
+          "title": "Nintendo eShop deals: Save on Mewgenics, Ikaruga and more in the latest sale",
+          "link": "https://gg.deals/deal/nintendo-eshop-deals-save-on-mewgenics-ikaruga-and-more-in-the-latest-sale/",
+          "published": "2026-12-30T18:13:33.000Z"
         }
       ]
     },
     {
-      "headline": "Gamesplanet Winter Sale 2026: 30 Best Steam Key Deals Under $5",
+      "headline": "Steam Winter Sale deals: BALL x PIT smashes its way to an historical low price!",
       "score": 7,
       "sites": [
         "gg.deals"
       ],
       "keywords": [
         "sale",
+        "price",
         "deals"
       ],
       "games": [],
       "items": [
         {
           "source": "gg.deals News",
-          "title": "Gamesplanet Winter Sale 2026: 30 Best Steam Key Deals Under $5",
-          "link": "https://gg.deals/wallet-friendly/gamesplanet-winter-sale-2026-30-best-steam-key-deals-under-5/",
-          "published": "2026-12-29T13:10:00.000Z"
+          "title": "Steam Winter Sale deals: BALL x PIT smashes its way to an historical low price!",
+          "link": "https://gg.deals/deal/steam-winter-sale-deals-ball-x-pit-smashes-its-way-to-an-historical-low-price/",
+          "published": "2026-12-30T17:49:00.000Z"
         }
       ]
     },
     {
-      "headline": "Xbox rolls out its last weekly sale of 2026, featuring nearly 200 PC & Xbox game deals",
+      "headline": "ENDING SOON: Humble's Women-Led Games Grant Program Bundle gets you 15 titles for $10 (updated)",
       "score": 7,
       "sites": [
         "gg.deals"
       ],
       "keywords": [
-        "sale",
-        "deals"
+        "bundle",
+        "humble"
       ],
       "games": [],
       "items": [
         {
           "source": "gg.deals News",
-          "title": "Xbox rolls out its last weekly sale of 2026, featuring nearly 200 PC & Xbox game deals",
-          "link": "https://gg.deals/deal/xbox-rolls-out-its-last-weekly-sale-of-2026-featuring-nearly-200-pc-xbox-game-deals/",
-          "published": "2026-12-29T13:00:00.000Z"
+          "title": "ENDING SOON: Humble's Women-Led Games Grant Program Bundle gets you 15 titles for $10 (updated)",
+          "link": "https://gg.deals/bundle/humble-women-led-games-grant-program-bundle/",
+          "published": "2026-12-30T16:07:06.000Z"
         }
       ]
     }
@@ -398,7 +430,7 @@
     "repeat": 0,
     "smallDiscount": 0,
     "ended": 0,
-    "endsTooSoon": 2,
+    "endsTooSoon": 0,
     "oldPrice": 0
   },
   "sources": {

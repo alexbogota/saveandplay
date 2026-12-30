@@ -1,66 +1,57 @@
 {
   "account": "Honest prices (second deal of the day)",
-  "generatedAt": "2026-12-29T18:32:50.761Z",
-  "builtBy": "commit f2302ce, schedule, run #90 attempt 1",
-  "pricesCheckedAt": "2026-12-29T17:38:44.619Z",
+  "generatedAt": "2026-12-30T18:17:56.086Z",
+  "builtBy": "commit a9aae42, schedule, run #91 attempt 1",
+  "pricesCheckedAt": "2026-12-30T17:18:16.882Z",
   "warnings": [],
   "candidates": [
     {
-      "id": "gog-alan-wake",
+      "id": "gog-tomb-raider-anniversary",
       "kind": "deal",
-      "title": "Alan Wake",
+      "title": "Tomb Raider: Anniversary",
       "store": "GOG",
-      "price": 1.49,
-      "was": 14.99,
-      "discount": 90,
+      "price": 0.99,
+      "was": 8.99,
+      "discount": 89,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 109,
-      "priceCheckedAt": "2026-12-29T17:28:53.232Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/9c1728f937c2a7e632b447b02e442f6a5d88515c/header.jpg?t=1769717716",
+      "endsInHours": 86,
+      "priceCheckedAt": "2026-12-30T17:14:16.425Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8000/header.jpg?t=1729009457",
       "drminfo": null,
-      "coverAlt": "Cover art for Alan Wake",
+      "coverAlt": "Cover art for Tomb Raider: Anniversary",
       "facts": {
-        "year": 2012,
+        "year": 2007,
         "genres": [
           "Action",
           "Adventure",
-          "Horror"
+          "Platformer"
         ],
         "tags": [
           "Adventure",
           "Action",
-          "Story Rich",
-          "Atmospheric",
+          "2D",
           "Classic",
-          "Dark",
-          "Horror",
-          "Great Soundtrack",
-          "Third Person",
-          "Mystery",
-          "Survival",
-          "Survival Horror",
-          "Psychological Horror",
-          "Supernatural",
-          "Thriller"
+          "Platformer",
+          "Good Old Game"
         ]
       },
       "marketplace": false,
       "compareTo": null,
-      "score": 11,
-      "discountRank": 8,
+      "score": 10.9,
+      "discountRank": 10,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 20,
+        "days": 15,
         "lowest": true,
-        "since": "2026-10-05"
+        "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/alan-wake/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-29",
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-30",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (20 days of data)",
-        "deepest-discount rank 8 of 53"
+        "lowest price we've tracked (15 days of data)",
+        "deepest-discount rank 10 of 55"
       ]
     },
     {
@@ -72,8 +63,8 @@
       "was": 59.99,
       "discount": 92,
       "endsAt": "2027-01-04T23:59:00Z",
-      "endsInHours": 149,
-      "priceCheckedAt": "2026-12-29T17:38:44.619Z",
+      "endsInHours": 126,
+      "priceCheckedAt": "2026-12-30T17:18:16.882Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/920210/header.jpg?t=1793839537",
       "drminfo": "Steam key",
       "coverAlt": "Cover art for LEGO® Star Wars™:The Skywalker Saga Deluxe Edition",
@@ -92,16 +83,16 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 15,
+        "days": 16,
         "lowest": true,
         "since": "2026-10-05"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/indiegala/lego-star-wars-the-skywalker-saga-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-29",
+      "link": "https://saveandplay.com/deals/indiegala/lego-star-wars-the-skywalker-saga-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-30",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (15 days of data)",
-        "deepest-discount rank 2 of 53"
+        "lowest price we've tracked (16 days of data)",
+        "deepest-discount rank 2 of 55"
       ]
     },
     {
@@ -113,8 +104,8 @@
       "was": 59.99,
       "discount": 91,
       "endsAt": "2027-01-04T23:59:00Z",
-      "endsInHours": 149,
-      "priceCheckedAt": "2026-12-29T17:38:44.619Z",
+      "endsInHours": 126,
+      "priceCheckedAt": "2026-12-30T17:18:16.882Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/be2971b1023bccb04f993887d70ef4d2060262cf/header.jpg?t=1790708992",
       "drminfo": "Steam key",
       "coverAlt": "Cover art for Hogwarts Legacy",
@@ -134,16 +125,16 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 15,
+        "days": 16,
         "lowest": true,
         "since": "2026-10-05"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/indiegala/hogwarts-legacy/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-29",
+      "link": "https://saveandplay.com/deals/indiegala/hogwarts-legacy/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-30",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (15 days of data)",
-        "deepest-discount rank 3 of 53"
+        "lowest price we've tracked (16 days of data)",
+        "deepest-discount rank 3 of 55"
       ]
     },
     {
@@ -155,8 +146,8 @@
       "was": 39.99,
       "discount": 90,
       "endsAt": "2027-01-08T23:59:00Z",
-      "endsInHours": 245,
-      "priceCheckedAt": "2026-12-29T17:38:44.619Z",
+      "endsInHours": 222,
+      "priceCheckedAt": "2026-12-30T17:18:16.882Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/870780/ec621653454cdad232187af4eb79f23c05aceca5/header.jpg?t=1781607969",
       "drminfo": "Steam key",
       "coverAlt": "Cover art for Control Ultimate Edition",
@@ -175,16 +166,16 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 15,
+        "days": 16,
         "lowest": true,
         "since": "2026-10-05"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/indiegala/control-ultimate-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-29",
+      "link": "https://saveandplay.com/deals/indiegala/control-ultimate-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-30",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (15 days of data)",
-        "deepest-discount rank 9 of 53"
+        "lowest price we've tracked (16 days of data)",
+        "deepest-discount rank 9 of 55"
       ]
     },
     {
@@ -196,8 +187,8 @@
       "was": 12.99,
       "discount": 80,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 109,
-      "priceCheckedAt": "2026-12-29T17:28:53.232Z",
+      "endsInHours": 86,
+      "priceCheckedAt": "2026-12-30T17:14:16.425Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/46510/header.jpg?t=1743167581",
       "drminfo": null,
       "coverAlt": "Cover art for Syberia II",
@@ -235,16 +226,16 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 24,
+        "days": 25,
         "lowest": true,
         "since": "2026-10-08"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/syberia-ii/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-29",
+      "link": "https://saveandplay.com/deals/gog/syberia-ii/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-30",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (24 days of data)",
-        "deepest-discount rank 28 of 53"
+        "lowest price we've tracked (25 days of data)",
+        "deepest-discount rank 28 of 55"
       ]
     }
   ],
@@ -260,7 +251,7 @@
     "repeat": 0,
     "smallDiscount": 0,
     "ended": 0,
-    "endsTooSoon": 2,
+    "endsTooSoon": 0,
     "oldPrice": 0
   },
   "sources": {
@@ -269,18 +260,18 @@
   },
   "posts": {
     "x": {
-      "text": "Alan Wake: -90% at GOG\n$1.49 (was $14.99)\nPrice checked Dec 29. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/alan-wake/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-29\n\n#PCGaming #GameDeals\nAd",
-      "length": 158,
+      "text": "Tomb Raider: Anniversary: -89% at GOG\n$0.99 (was $8.99)\nPrice checked Dec 30. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-30\n\n#PCGaming #GOG\nAd",
+      "length": 166,
       "max": 270,
-      "link": "https://saveandplay.com/deals/gog/alan-wake/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-29",
-      "deal": "gog-alan-wake"
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-30",
+      "deal": "gog-tomb-raider-anniversary"
     },
     "bluesky": {
-      "text": "Alan Wake: -90% at GOG\n$1.49 (was $14.99)\nPrice checked Dec 29. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/alan-wake/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-29\n\n#PCGaming #GameDeals #DRMFree #PCGames #GOG\nAd",
-      "length": 183,
+      "text": "Tomb Raider: Anniversary: -89% at GOG\n$0.99 (was $8.99)\nPrice checked Dec 30. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-30\n\n#PCGaming #GameDeals #VideoGames #Gaming #TombRaider\nAd",
+      "length": 206,
       "max": 300,
-      "link": "https://saveandplay.com/deals/gog/alan-wake/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-29",
-      "deal": "gog-alan-wake"
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-30",
+      "deal": "gog-tomb-raider-anniversary"
     }
   }
 }

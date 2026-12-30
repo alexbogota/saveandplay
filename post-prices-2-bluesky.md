@@ -1,8 +1,8 @@
-Alan Wake: -90% at GOG
-$1.49 (was $14.99)
-Price checked Dec 29. Sale ends Jan 3. Lowest price we've tracked.
+Tomb Raider: Anniversary: -89% at GOG
+$0.99 (was $8.99)
+Price checked Dec 30. Sale ends Jan 3. Lowest price we've tracked.
 
-https://saveandplay.com/deals/gog/alan-wake/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-29
+https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-30
 
-#PCGaming #GameDeals #DRMFree #PCGames #GOG
+#PCGaming #GameDeals #VideoGames #Gaming #TombRaider
 Ad
