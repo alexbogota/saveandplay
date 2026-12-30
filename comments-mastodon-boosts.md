@@ -1,58 +1,56 @@
 # Boost candidates: mastodon-boosts (@saveandplay@mastodon.social)
-Made 2026-12-30T14:14Z. Searched: sales: gamesale | sales: steamdeals | sales: freegames | indie: screenshotsaturday | indie: indiedev | indie: indiegamedev.
-Posts below: 12. Dropped in this run: too old 122, a reply, not a post 36, shop, news or feed 8, not about games 17, other language 14, bot account 22, own post 1, already shown 1, already boosted 2, skip word 8, profile says no bots or promo 4, bridge or other network 1, content warning 1, too many hashtags 2, heated topic 2, many links 1.
+Made 2026-12-30T23:37Z. Searched: sales: steamsale | sales: gamedeals | sales: steamwintersale | indie: wishlistwednesday | indie: screenshotsaturday | indie: indiedev.
+Posts below: 12. Dropped in this run: too many hashtags 3, too old 129, already boosted 4, already shown 18, a reply, not a post 7, other language 12, shop, news or feed 13, bot account 22, own post 1, skip word 7, not about games 22, profile says no bots or promo 3.
 
 ## Posts to boost (shared as they are, no text of ours)
-1. @lumiolab@mastodon.gamedev.place (LumioLab) · 45m · likes 1 · replies 0 · boosts 0 · deal · indie
-   https://mastodon.social/@lumiolab@mastodon.gamedev.place/117875501077942246
-   original: https://mastodon.gamedev.place/@lumiolab/117875500967016437
-   Starting a game in January? Get the art while it's 40% off: 🌧 Weather & Sky $4.20 🌲 Trees & Foliage $6 🪤 Traps & Props $3.60 🔥 Elemental FX $3 Godot + Unity ready. Ends 5 Jan. https://lumiolab.itch.io #gamedev #indiedev #pixelart
-   [image: Pixel art sunset over hills and a lake. Text: Weather & Sky, 64 pieces, day and night, Godot + Unity.]
-2. @brimlight@mastodon.social (Brimlight) · 2h · likes 2 · replies 0 · boosts 0 · deal · indie
-   https://mastodon.social/@brimlight/117875275949540112
-   Rhythm VFX tip: author the loop in beat time, so the brightest frame lands on the beat. Beat Pulse has 9 stylized 2D rhythm VFX with BPM-synced frames, including these spectrum bars, in Neon and Sunset palettes. PNG sheets plus JSON for Unity, Godot and GameMaker. 30% off in the 
-   [video: Neon blue spectrum bars rising and falling in a loop on a dark background.]
-3. @addforcegaming@mastodon.social (AddForce Gaming) · 4h · likes 2 · replies 1 · boosts 0 · deal · indie
-   https://mastodon.social/@addforcegaming/117874798276738030
-   I added a black hole to Big League. It bends bullets and rockets in real gameplay. Would you use it at point-blank range? #GameDev #IndieDev Play Big League free on Steam (PC, Early Access) https://store.steampowered.com/app/5612300/ https://addforce.games/
+1. @glennmagusharvey@sakurajima.moe (GlennMagusHarvey) · 2h · likes 0 · replies 0 · boosts 1 · deal · sales
+   https://mastodon.social/@glennmagusharvey@sakurajima.moe/117877317429716986
+   original: https://sakurajima.moe/@glennmagusharvey/117877317372116711
+   free game on #GOG: https://www.gog.com/en/game/annas_quest winter sale still going #drmfree #gamedeals #freegame
+   [link card: Anna's Quest 90% off | GOG.COM]
+2. @Deakcor@mastodon.gamedev.place (Deakcor) · 3h · likes 2 · replies 0 · boosts 0 · deal · indie
+   https://mastodon.social/@Deakcor@mastodon.gamedev.place/117877066653878936
+   original: https://mastodon.gamedev.place/@Deakcor/117877066457015757
+   Last chance to get the 3D Retro Art Tools SUPER Bundle on itch.io ! You get 6 tools at a great discount : picoCAD 2, Pixel Art Studio, PixelOver, PixZels, Puck's Seamlessifier + Ripper! 👉 https://itch.io/b/4071/3d-pixel-art-tools-super-bundle 👈 #pixelart #gamedev #indiedev #low
    [video, no description]
-4. @studiochahut@mastodon.gamedev.place (Dog in the Machine - Studio Chahut) · 21h · likes 1 · replies 0 · boosts 1 · deal · sales
-   https://mastodon.social/@studiochahut@mastodon.gamedev.place/117870806348726085
-   original: https://mastodon.gamedev.place/@studiochahut/117870806072831978
-   Line them up. The laser does the rest. 🔴 Last week of the Steam Winter Sale: Dog in the Machine is −20% until January 4. https://store.steampowered.com/app/4613180/?l=english #IndieGames #GameDev #Roguelike #SteamWinterSale
+3. @bluebird_teaching@mastodon.social (Yomen Tohmaz) · 9h · likes 0 · replies 0 · boosts 0 · deal · sales
+   https://mastodon.social/@bluebird_teaching/117875854848392742
+   Just a heads up that the Steam Winter Sale ends on Monday, January 4, so there are five days left to get both of my games for 79 cents each. Thanks again to everyone who has played them, whether you picked them up in the sale or long before it. And if you still haven't taken the 
+   [image: Night on a rainy farm. Um Fatima, a pale, bald ghoul in a ragged black tuxedo, lunges barefoot across the grass with a sandal in her hand. A SWAT officer, seen…]
+4. @iskropixel@mastodon.social (Iskropixel) · 59m · likes 8 · replies 0 · boosts 1 · indie
+   https://mastodon.social/@iskropixel/117877657145006760
+   My third game jam is behind me! 🎮 I didn't win this time either, but I climbed higher than before and even took 1st place in one of the categories: Polish! 🏆 I had a great time making my game and playing everyone else's. I'd love your ratings and comments on gamejolt and on itc
+   [3 images: Pixel art game screenshot. A gray star with an orange trail falls from a purple night sky. Three fluffy creatures, green, purple and pink, run across a grassy … / Pixel art game screenshot. Seven colorful stars with tiny faces hang in the night sky, some joined by bright blue lines and others by dashed lines still to be … / Pixel art game screenshot. Eight smiling constellations fill a bright purple starry sky: a fish, a teapot, a sock, a snail, a whale, an umbrella, a fox and a c…; video: Animated pixel art gameplay. A sad pink star covered in dark soot sits on a purple cushion in a cozy room with a big window. It is scrubbed with a soapy sponge…]
+5. @untiedgames@mastodon.gamedev.place (Will / unTied Games) · 1h · likes 1 · replies 0 · boosts 2 · indie
+   https://mastodon.social/@untiedgames@mastodon.gamedev.place/117877637647357360
+   original: https://mastodon.gamedev.place/@untiedgames/117877637329816467
+   The official "unTied Games 2026 Year In Review" is here: https://untiedgames.com/untied-games-2026-year-in-review It's a look back at all the big stuff I did this year and all the adventures I had, plus some personal writings and aspirations for 2027. Oh yeah, and a TON of #pixel
+   [video: Several pixel art explosion and firework animations / GIF of the game "Atmocopter." A large machine activates in the background and displays a holographic projection. / Zephyr the corgi dashes and splashes in a creek! / GIF of the game "Atmocotper." The player uses a fan to blow away clouds, revealing collectible golden hex nuts.]
+6. @grahammirandaug@mastodon.social · 2h · likes 1 · replies 0 · boosts 1 · indie
+   https://mastodon.social/@grahammirandaug/117877312389531862
+   Coming soon from the same studio: Your Island (a native island builder), Chocolate Fountain Simulator, Feed Your Friends, Kindwave (daily affirmations), RouteDeck and DoneAndDone - Tasks. More: https://medium.com/@grahammiranda13wins/14-ios-apps-one-small-studio-free-private-no-a
+   [link card: 14 iOS Apps, One Small Studio — Free, Private, No Ads]
+7. @HeavyShieldGames@mastodon.social (Heavy Shield Games) · 3h · likes 1 · replies 0 · boosts 0 · indie
+   https://mastodon.social/@HeavyShieldGames/117877207928369611
+   ONE LAST certified banger of a clip from my 'Diablo with Mechs' game! 🔥 *for this year Frame of Suffering - wishlist on Steam! #indiegame #WishlistWednesday #arpg
    [video, no description]
-5. @relicsurvivor@mastodon.social · 3h · likes 0 · replies 0 · boosts 0 · deal · indie
-   https://mastodon.social/@relicsurvivor/117875067221041386
-   I was teaching too much. My mobile RPG walked new players through 19 steps just to explain one screen, and many of them left around level 3. The next beta uses 6 steps, then lets you play. Each new feature explains itself the first time you open it. Relic Survivors is free, no ad
-   [image: Mobile game screenshot titled Endless Hordes: a small fantasy hero on a green field, surrounded by a crowd of enemies.]
-6. @147studio@mastodon.social (147 Studio) · 7h · likes 2 · replies 0 · boosts 0 · deal · indie
-   https://mastodon.social/@147studio/117874016107844321
-   The Low Poly Starter Pack is free right now: 24 game-ready models, FBX, GLB, OBJ + .blend for Unity, Godot & Unreal. https://147studio.itch.io/low-poly-starter-pack-free #gamedev #indiedev #lowpoly #3dassets #Godot #Unity #b3d
-   [link card: Low Poly Starter Pack (FREE) - 3D Assets for Unity, Godot & Unreal by 147 Studio]
-7. @hokogames@mastodon.social (Hoko Games) · 3h · likes 1 · replies 0 · boosts 0 · sales
-   https://mastodon.social/@hokogames/117874852603762059
-   Explore all 16 free browser game genres on Hoko Games (no downloads, works on PC, mobile & Chromebook): https://www.hokogames.com/ Top picks: Cafe Racer, Truck Simulator Ultimate 3D, Chess Titans, Dice Party Royale, Bounce Tales & Flat Zombies. Genres: /action /adventure /board /
-   [link card: Hoko Games – Play Free Online Games Instantly!]
-8. @dre_erd@mastodon.social (Andrii Zhukovskyi) · 2h · likes 1 · replies 0 · boosts 0 · indie
-   https://mastodon.social/@dre_erd/117875173413472942
-   Without the words, 75% of the games found had the "Contains ads" label. With "no ads" added, 78% did. Only the top of the list got better. 3,203 results from seven countries, with the data. https://zhukovskyi.space/blog/does-searching-no-ads-work-on-google-play/ #IndieDev #GameDe
-   [link card: Does searching "no ads" on Google Play work? 7 countries]
-9. @studiopond@mastodon.gamedev.place (Studio Pond) · 2h · likes 2 · replies 0 · boosts 1 · indie
-   https://mastodon.social/@studiopond@mastodon.gamedev.place/117875152653376159
-   original: https://mastodon.gamedev.place/@studiopond/117875152412150016
-   The jukebox is on and Mable has business in the Holly Bush Bar. 🐱 #indiedev #indiegamedev #adventuregame #puzzlegame #pixelart #wishlistwednesday
+8. @oleh_husiev@mastodon.social (Oleh Husiev) · 3h · likes 2 · replies 0 · boosts 0 · indie
+   https://mastodon.social/@oleh_husiev/117877153605876774
+   I'm doing some testing in my survival game: party mechanics, performance in the city, and how the client and server work together. This one's the party. Up to three survivors, and you can see each teammate's health and distance. #buildinpublic #gamedev #indiedev #godotengine
+   [video: Game footage with sound: three survivors with rifles move down a snowy street, past a hardware store and a post office to a bank, shooting zombies that come fr…]
+9. @skyreavegame@mastodon.social (Skyreave) · 3h · likes 1 · replies 0 · boosts 0 · indie
+   https://mastodon.social/@skyreavegame/117877068169119739
+   Early morning, the Bodkin leaves the base and follows the track until there's a truck in front of it. The last shot is from the Jackdaw, high above. Do you fly this one in the goggles or from behind? #indiedev #RTS
+   [video: At dawn a small FPV quad takes off from a desert base, seen through goggles and from behind. It flies low along a track to a truck. The hit is shown from high …]
+10. @playtesterhq@mastodon.social (Playtester) · 4h · likes 2 · replies 0 · boosts 0 · indie
+   https://mastodon.social/@playtesterhq/117876963888918420
+   Peel the Earth is a 1–4 player online co-op clicker demo where you start peeling grass by hand, then upgrade tools to strip off country-sized chunks of the planet. Play the demo: https://playtester.io/peel-the-earth #IndieGaming #GameDev #Gaming #IndieDev #IndieGame
    [video, no description]
-10. @holdtheministry@mastodon.social (Hold the Ministry) · 3h · likes 1 · replies 0 · boosts 0 · indie
-   https://mastodon.social/@holdtheministry/117874911868797295
-   Can your base survive this? Hold the Ministry: 5000 clones, one ministry. Tower defense, out February 25 on Steam. Wishlist: https://store.steampowered.com/app/5876850 #towerdefense #indiegame #gamedev #godot #screenshotsaturday
+11. @holdtheministry@mastodon.social (Hold the Ministry) · 4h · likes 1 · replies 0 · boosts 0 · indie
+   https://mastodon.social/@holdtheministry/117876918366166517
+   Attacked from both sides. Hold the Ministry: 5000 clones, one ministry. Tower defense, out February 25 on Steam. Wishlist: https://store.steampowered.com/app/5876850 #towerdefense #indiegame #gamedev #godot #screenshotsaturday
    [video, no description]
-11. @TinyLittleStudio@mastodon.gamedev.place (tinylittledev) · 4h · likes 2 · replies 2 · boosts 0 · indie
-   https://mastodon.social/@TinyLittleStudio@mastodon.gamedev.place/117874641104865434
-   original: https://mastodon.gamedev.place/@TinyLittleStudio/117874641014071050
-   I call this one charles 🦆 #gamedev #indiedev #madewithunity
-   [video: Short gameplay animation of the player demonstrating the charles family in the roguelike game titled „Oddbound“]
-12. @smeg@feddit.uk · 5h · likes 0 · replies 0 · boosts 1 · sales
-   https://mastodon.social/@smeg@feddit.uk/117874534975707561
-   original: https://feddit.uk/post/60660581
-   [Itch] *Rulebound*, arcade game in a horror environment https://feddit.uk/post/60660581
-   [link card: Rulebound by garage monke]
+12. @playtesterhq@mastodon.social (Playtester) · 4h · likes 2 · replies 0 · boosts 0 · indie
+   https://mastodon.social/@playtesterhq/117876867363083502
+   Play the Winds of Viridia demo: explore the Grantree valley, battle grand beasts and bosses, befriend locals, uncover relics, and trace the cause of the wild frenzy. Play the demo: https://playtester.io/winds-of-viridia #IndieGaming #GameDev #Gaming #IndieDev #IndieGame
+   [video, no description]

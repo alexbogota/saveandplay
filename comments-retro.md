@@ -1,59 +1,56 @@
 # Comment candidates: retro (@retrogamedeals.bsky.social)
-Made 2026-12-30T14:15Z. Searched: childhood: played this as a kid game | childhood: first pc game | childhood: childhood game | childhood: game from my childhood | classicPC: retro pc gaming | classicPC: dos game | classicPC: classic pc game | classicPC: old pc games | holdUp: old games hold up | holdUp: aged well game | holdUp: still worth playing old game | gogOld: good old games | gogOld: gog old games | gogOld: old games modern pc | nostalgia: nostalgia video game | nostalgia: nostalgic game | nostalgia: favorite retro game | askRetro: best old games | askRetro: old game recommend | askRetro: retro game recommendations | askRetro: old games recommend | retroFeed: feed.
-Posts below: 12 + 2 heated. Dropped in this run: not about games 95, bot, shop or studio 21, skip word 53, replies are limited 6, already answered 2, too short 8, already shown 3, other language (text) 19, empty 2, many links 1, low score 2, other language 30, not a question 25, promo (link and hashtags) 1, too many hashtags 2, earlier finds: low score 1.
+Made 2026-12-30T23:38Z. Searched: childhood: childhood favorite game | childhood: games from my childhood | childhood: first video game | childhood: played this as a kid game | classicPC: dos games | classicPC: classic pc games | classicPC: old pc game | classicPC: retro pc gaming | holdUp: old games hold up | holdUp: aged well game | holdUp: still worth playing old game | gogOld: good old games | gogOld: gog old games | gogOld: old games modern pc | nostalgia: nostalgia video game | nostalgia: nostalgic game | nostalgia: favorite retro game | askRetro: retro games recommend | askRetro: best retro games | askRetro: best old games | askRetro: old game recommend | retroFeed: feed.
+Posts below: 12 + 2 heated. Dropped in this run: not about games 80, bot, shop or studio 28, low score 8, skip word 62, adult or graphic label 1, replies are limited 11, promo (link and hashtags) 6, other language (text) 7, already shown 5, many links 3, too short 10, empty 1, already answered 1, not a question 31, other language 24, too many hashtags 1.
 
 ## Posts
-1. @jorion.bsky.social (JOrion) · 1h · likes 1 · replies 1 · question · classicPC
-   https://bsky.app/profile/jorion.bsky.social/post/3n5v7eyvw7k2w
-   Is lemonade stand a browser game or is it one of those old dos games?
-2. @techneti.bsky.social (Techneti …um) · 3h · likes 6 · replies 1 · question · nostalgia
-   https://bsky.app/profile/techneti.bsky.social/post/3n5uz2k4g4s2v
-   You know the Nostalgic Tunes badge in the TTYD remake? It would be really funny if in a SPM remake they wouldn’t let you change the music to the Wii soundtrack until you get Piccolo (late in the game still) (they would’ve made a new Pixl for this but she’s already music themed)
-3. @coreflux.bsky.social (Fluxo 🏳️‍🌈 🇵🇸 🇺🇦) · 4h · likes 6 · replies 1 · question · nostalgia
-   https://bsky.app/profile/coreflux.bsky.social/post/3n5uvusbauk2h
-   Looking for something to watch? Retro games to your taste? May I suggest this fully hand-crafted treatise on what is my favorite GameCube game?
-   [link card: The best horror game, which almost no one can play]
-4. @bigstupidgrin.bsky.social (Bigstupidgrin 🩶🩵🤍🩵🩶) · 20h · likes 3 · replies 0 · question · childhood
-   https://bsky.app/profile/bigstupidgrin.bsky.social/post/3n5tbenbjck25
-   Repost with the first video game you remember playing I forget if we had the NES first or the IBM PC AT so it’s either:
-   [2 images: Super Mario Bros. / Pac-Man for DOS (1983); quotes @boobayaga.bsky.social: repost with the first video game you remember playing Microsoft SkiFree]
-5. @jmazski.bsky.social · 21h · likes 1 · replies 0 · question · classicPC
-   https://bsky.app/profile/jmazski.bsky.social/post/3n5t7f4mczc2x
-   Time to get back into MTG…. Is there a way to play with physical cards online? I do like MTG Arena but ¿por que no los dos? Ps: I do want to head to the local card shop for some games too in the near future
-6. @ohgodwhatdoiput.bsky.social (ohgodwhatdoiput) · 21h · likes 1 · replies 1 · question · childhood
-   https://bsky.app/profile/ohgodwhatdoiput.bsky.social/post/3n5t5fhqnyk2f
-   One thing in particular I remember VERY well was I think it was the first PC CD ROM game I had and the soundtrack is all Aussie grunge bands and there's some great tunes on it.
-7. @mills5.bsky.social (mills5) · 22h · likes 28 · replies 1 · question · classicPC
-   https://bsky.app/profile/mills5.bsky.social/post/3n5t2qj3iss2p
-   NEW DISCOVERY (CW: MS-DOS gore): In Capstone's card game Bridge Master (DOS, 1992), type "BOBBY" and press Shift in-game. It plays a weird voice clip and cycles through 3 gruesome hidden card back images, one with bloody eye gore. (Not sure about the other 2 - burning face with a
-   [video, no description]
-8. @spawngo.bsky.social (Sarah Birdy🦜) · 24h · likes 1 · replies 1 · question · childhood
-   https://bsky.app/profile/spawngo.bsky.social/post/3n5ssverfcs2o
-   repost with the first video game you remember playing! Had to dig thru the archives, but I’ve an early memory playing Mickey Mouse Crosswords on my papa’s PC in the early 90s, 5yo. Shortly thereafter I played bomberman at the neighbor’s, watched another play OoT, got an N64, & ne
-   [image, no description; quotes @fes4ever.northsky.social: repost with the first video game you remember playing]
-9. @ilphilly.bsky.social (Ilphilly) · 25h · likes 1 · replies 0 · question · classicPC
-   https://bsky.app/profile/ilphilly.bsky.social/post/3n5sp5hyb5k2n
-   Repost with the first video game you remember playing. An old DOS game called "The Three Little Pigs". It had old-school DRM: a giant sheet of of paper with colour-coded squares, each paired with a code word, and then you had to match the square displayed on the screen with its c
-   [quotes @hntdove.bsky.social: Repost with the first video game you remember playing.]
-10. @simplyhexagon.com (hex 🦈) · 3h · likes 1 · replies 1 · question · classicPC
-   https://bsky.app/profile/simplyhexagon.com/post/3n5v243wwpk2p
-   Repost with the first video game you remember playing
-   [image: A screenshot of "Prehistorik", a side-scrolling platformer for MS-DOS and many other platforms. It features a caveman with a club, hitting dinosaurs and many o…; quotes @mefi.be: Repost with the first video game you remember playing]
-11. @reconnect.quest (Reconnect, The games writing discovery p) · 15h · likes 0 · replies 0 · question · askRetro
-   https://bsky.app/profile/reconnect.quest/post/3n5ttlqsazc2c
-   Reconnect Recommends: Best of 2026: The SuperStation One Is Our Pick for the Best Retro Hardware of 2026 #gaming #videogames
-   [link card: Best of 2026: The SuperStation One Is Our Pick for the Best Retro Hardware of 2026]
-12. @yewdiva.bsky.social (Diva ✍️ Currently Writing: Anchor Point) · 18h · likes 0 · replies 0 · question · classicPC
-   https://bsky.app/profile/yewdiva.bsky.social/post/3n5tgnrprzs2a
-   Repost with the first video game you remember playing For me it's a toss up between these two DOS games. Couldn't tell you which one came first because everyone in my family was obsessed with both of them for several years.
-   [2 images, no description; quotes @molniya.bsky.social: Repost with the first video game you remember playing]
+1. @ptoing.bsky.social (Sven "ptoing" Ruthner) · 2h · likes 2 · replies 0 · question · classicPC
+   https://bsky.app/profile/ptoing.bsky.social/post/3n5w3s7xfec24
+   When it comes to game recommendations, hm. Lemmings has a nice font, simple but effective. As far as DOS games go Quake is at the top of the list for iconic fonts. As I said, a lot of DOS games esp just used DPaint fonts with a bit of styling. If something will pop into my head I
+2. @yookalaylee.bsky.social (Zel) · 4h · likes 2 · replies 2 · question · childhood
+   https://bsky.app/profile/yookalaylee.bsky.social/post/3n5vws75mbs2k
+   uhhhhh video game resolutions for next year since jojo was asking -ff9 (first playthrough) -fields of mistria (dl'd on my steamdeck back in august and haven't started) -chrono trigger (bookclub w/ jojo maybe??) -dk bananza -lads (if infold gets their shit together) -evercold -???
+3. @rhubarbgames.bsky.social (Rhubarb) · 9h · likes 2 · replies 2 · question · classicPC
+   https://bsky.app/profile/rhubarbgames.bsky.social/post/3n5vevulc7k2y
+   What are your favourite maximalist game HUDs/UI from old games? I’m doing a bit of research. I’m thinking of PC 88 games and the Ys games come to mind. I like a bit of filagree. I like gothic borders and by that I mean classic and not like jagged tribal tattoos.
+   [2 images: Ys II on PC-88 the the border of the image had a leafy filagree / Interface from a later Ys Chronicles game. Two angels booked the HUD]
+4. @stitch1993.bsky.social (Stitch1993) · 11h · likes 6 · replies 1 · question · classicPC
+   https://bsky.app/profile/stitch1993.bsky.social/post/3n5v7bgvo3224
+   Random Game of the Day Day 679 - Agony: Unrated I've never played this game. Solely because my PC is somewhat old and I don't believe it could handle the graphics. It was given away for free by GOG. Com so that's the reason why I even own it Anyone here ever played this?
+   [image: Agony: Unrated for the PC thumbnail]
+5. @brandonmills.bsky.social (Brandon Mills) · 1h · likes 1 · replies 0 · question · retroFeed
+   https://bsky.app/profile/brandonmills.bsky.social/post/3n5w74cftdc2o
+   Casually going through DQ1 on my phone, and a bit surprised how much I've forgotten. Last time I played it may have been SNES 1-2 translation in early 2000s? I should grab HD remix at some point.
+6. @banzaidotexe.bsky.social (Banzai 🦇💜) · 4h · likes 1 · replies 1 · question · childhood
+   https://bsky.app/profile/banzaidotexe.bsky.social/post/3n5vw55cvh22t
+   i wanna make a video game. i've had an idea for years now, i think it'll be really good and fun. i put off starting because i wanna learn coding for it, so i wanna get other projects done first. years have passed as i finish these projects up. and then here comes claude. how do i
+7. @sasuraiger.bsky.social (Dave@Forgot To Put Anything Jolly Up) · 5h · likes 5 · replies 0 · question · childhood
+   https://bsky.app/profile/sasuraiger.bsky.social/post/3n5vuf65yt223
+   NES rampage was the first video game i ever stayed up all night beating when i was a kid. i remember it very well because i was so tired and the ending was a CONGRATULATIONS screen
+   [quotes @gamemagprintads.famiconsumer.com: Data East NES games: Cobra Command & Rampage Source: VideoGames and Computer Entertainment 2 (February 1989) Scan Source: RetroMags #retrog…]
+8. @rootbeercutie.bsky.social (Rootbeercutiebooty) · 5h · likes 1 · replies 0 · question · childhood
+   https://bsky.app/profile/rootbeercutie.bsky.social/post/3n5vs6zgnck2l
+   Repost with the first video game you remember playing.
+   [link card: Freddi Fish Something Seems Fishy Here; quotes @jadpeanut.bsky.social: Repost with the first video game you remember playing.]
+9. @magicrectangle.bsky.social (Magic Rectangle) · 5h · likes 1 · replies 0 · question · childhood
+   https://bsky.app/profile/magicrectangle.bsky.social/post/3n5vrx647v32i
+   My actual first thought was “why are they using an image of a video game model to promote the show? It’s an okay model but why not use a real person?”
+   [quotes @lem0nb0iii.bsky.social: He looks like AI and I mean that derogatorily.]
+10. @samlapis.bsky.social (Big Tiddie Quattro Bajeena) · 6h · likes 2 · replies 1 · question · childhood
+   https://bsky.app/profile/samlapis.bsky.social/post/3n5vqzcal722a
+   Jaheira. She was my first video game romance, and honestly after all these years she's hotter than ever. A bad ass fighter, a skilled spellcaster, and frankly? The best Harper to ever do it.
+   [link card: Jaheira: That's my girl (Baldur's Gate 3)]
+11. @patrickrainville.bsky.social (Patrick Rainville) · 6h · likes 3 · replies 0 · question · childhood
+   https://bsky.app/profile/patrickrainville.bsky.social/post/3n5vquhta5k2r
+   Finally starting GTAVI and I LOVE that it defaults to subs off and that dialogue is clearly and consistently audible in the mix. Is this the first good video game???????????????
+12. @commierider.bsky.social (Storm 🦧) · 6h · likes 1 · replies 0 · question · childhood
+   https://bsky.app/profile/commierider.bsky.social/post/3n5vqn2hds22n
+   Repost the first video game you remember playing
+   [image, no description; quotes @sunskunk.bsky.social: repost with the first video game you remember playing]
 
 ## Heated topics (AI debates etc.): reply only neutrally, with facts
-1. @feed.igeek.gamer-geek-news.com.ap.brid.gy (input) · 1h · likes 1 · replies 0 · classicPC
-   https://bsky.app/profile/feed.igeek.gamer-geek-news.com.ap.brid.gy/post/3n5vav26kpil2
-   📰 **Batman NES remaster is coming to the PC via AI/KCGames Studio** The Dark Knight is heading back to the PC as KCGames Studio prepares to launch its ambitious HD remaster of the classic NES title, Batman: The Video Game. Arriving on Windows on January 1, 2027, vi... 📰 Source:
-   [link card: Original post on igeek.gamer-geek-news.com]
-2. @illogicaljoker.bsky.social (Aaron Riccio) · 18h · likes 0 · replies 0 · question · gogOld
-   https://bsky.app/profile/illogicaljoker.bsky.social/post/3n5tiudig3l2i
-   If you like silly (but serious puzzler) games like A Good Snowman Is Hard to Build, TRIFOLIUM gives the old Snake treatment to a giraffe, and you've got to wind its neck all around the map to find your way to a solution. AI could never. store.steampowered.com/app/3350860/...
-   [link card: Trifolium: The Adventures of Gary Pretzelneck on Steam]
+1. @useaitoolsdaily.bsky.social (Culture & Big Debate) · 22h · likes 0 · replies 0 · question · childhood
+   https://bsky.app/profile/useaitoolsdaily.bsky.social/post/3n5tzmt4bnc22
+   First video game you remember vs the game that changed you. Same or different? aitoolsdailyfreehub.blogspot.com/p/free-ai-to...
+2. @numberers.media (numberers 🟨⬜️🟪⬛️‼️) · 4h · likes 1 · replies 0 · childhood
+   https://bsky.app/profile/numberers.media/post/3n5vuuzktwc2l
+   You are not the first person I see raving about the game so it's deffo going on my list, when I next have time! Right now I am **extremely** busy kickstarting an entire anti ai video game dev project outta nothing >:D and it is SO FUN TO DO. This is my calling! And then I am also

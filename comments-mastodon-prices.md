@@ -1,61 +1,64 @@
 # Comment candidates: mastodon-prices (@saveandplay@mastodon.social)
-Made 2026-12-30T14:13Z. Searched: deck: handheldgaming | deck: steamdecklife | deck: steamdeckoled | deck: steamdeck | deck: steamos | practical: linuxgaming | practical: drmfree | practical: gog | practical: protondb | genres: coopgames | genres: citybuilder | genres: strategygames | genres: survivalgames | genres: horrorgaming | genres: cozygaming | genres: puzzlegames | genres: roguelike | genres: cozygames | genres: metroidvania | seasonal: halloweengames | seasonal: horrorgames | seasonal: spooktober | broadPlaying: videogames | broadPlaying: currentlyplaying | broadPlaying: indiegames | broadPlaying: indiegame | broadPlaying: pcgames | broadPlaying: steamgames | broadPlaying: gamer | broadPlaying: games | broadPlaying: rpg | broadPlaying: jrpg | broadPlaying: pcgaming | broadPlaying: gaming | broadPlaying: steam | broadAsk: recommendmeagame | broadAsk: gamerecommendation | broadAsk: recommendagame | broadAsk: whattoplay | broadAsk: gamesuggestion | broadAsk: hiddengem | broadAsk: underratedgames | broadAsk: gamesuggestions | gta: gta6 | gta: gtavi | gta: gta | gta: fivem | gta: gtarp | gta: redm | gta: rdr2 | backlog: gamingbacklog | backlog: backlog | backlog: pileofshame | backlog: whatshouldiplay | backlog: gamerecommendations | backlog: gamerecs.
-Posts below: 12 + 1 heated. Dropped in this run: too old 1417, other language 270, bot, shop or studio 783, promo (link and hashtags) 120, link post, not a question 26, content warning 12, already shown 10, skip word 207, too long 13, other language (text) 80, low score 18, not about games 46, own post 21, already answered 3, profile says no bots or promo 12, hidden from search 4, console only 8, too short 2, many links 8, not a question 7, earlier finds: low score 5.
+Made 2026-12-30T23:35Z. Searched: deck: handheldgaming | deck: steamdecklife | deck: steamdeckoled | deck: steamdeck | deck: steamos | practical: linuxgaming | practical: drmfree | practical: gog | practical: protondb | genres: coopgames | genres: citybuilder | genres: strategygames | genres: survivalgames | genres: horrorgaming | genres: cozygaming | genres: puzzlegames | genres: roguelike | genres: cozygames | genres: metroidvania | seasonal: halloweengames | seasonal: horrorgames | seasonal: spooktober | broadPlaying: videogames | broadPlaying: currentlyplaying | broadPlaying: indiegames | broadPlaying: indiegame | broadPlaying: pcgames | broadPlaying: steamgames | broadPlaying: gamer | broadPlaying: games | broadPlaying: rpg | broadPlaying: jrpg | broadPlaying: pcgaming | broadPlaying: gaming | broadPlaying: steam | broadAsk: recommendmeagame | broadAsk: gamerecommendation | broadAsk: recommendagame | broadAsk: whattoplay | broadAsk: gamesuggestion | broadAsk: hiddengem | broadAsk: underratedgames | broadAsk: gamesuggestions | gta: gta6 | gta: gtavi | gta: gta | gta: fivem | gta: gtarp | gta: redm | gta: rdr2 | backlog: gamingbacklog | backlog: backlog | backlog: pileofshame | backlog: whatshouldiplay | backlog: gamerecommendations | backlog: gamerecs.
+Posts below: 12 + 1 heated. Dropped in this run: bot, shop or studio 871, too old 1410, other language 274, promo (link and hashtags) 132, link post, not a question 23, already shown 13, skip word 232, other language (text) 87, too long 19, low score 20, not about games 38, own post 24, content warning 14, profile says no bots or promo 12, already answered 5, many links 10, console only 22, hidden from search 6, too short 3, not a question 7, earlier finds: low score 4, earlier finds: promo (link and hashtags) 1.
 
 ## Posts
-1. @dyrge@infosec.exchange (Dirge) · 34m · likes 1 · replies 0 · question · broadPlaying
-   https://mastodon.social/@dyrge@infosec.exchange/117875536439079140
-   original: https://infosec.exchange/@dyrge/117875536393926757
-   @gamingonlinux Did Slay the Spire 2 get review bombed? I've played it off and on(350~ hours) since it was released on Early Access and find 66% to be grossly under where it seems like it would land. #slaythespire2 #megacritgames #steam
-2. @solvebyte@mastodon.social (Solvebyte) · 2h · likes 0 · replies 0 · question · gta
-   https://mastodon.social/@solvebyte/117875269222659873
-   GTA 6 technology: 5 systems behind the open world. 🎮 RAGE engine NPC behaviour Ray tracing Dynamic weather 600,000+ animations Which impressed you most? #GTA6 #RockstarGames #SolvebyteIGamingBits
-   [video, no description]
-3. @antinousgaygod@social.anoxinon.de (Antinous the Gay God) · 3h · likes 0 · replies 0 · question · gta
-   https://mastodon.social/@antinousgaygod@social.anoxinon.de/117874980718246942
-   original: https://social.anoxinon.de/@antinousgaygod/117874979990962954
-   🪷 #YearEnd2026 The Grand Theft Auto VI launch was the biggest entertainment event of 2026. #AntoniusSubia, who created this art, says: #Antinous like a modern game celebrity. Would Antinous enjoy video games? I think he would, and he would rule them." #GTAVI #GTA6 #GrandTheftAut
+1. @gorram@gamepad.club (Gorram) · 3h · likes 2 · replies 2 · question · broadPlaying
+   https://mastodon.social/@gorram@gamepad.club/117877194828889758
+   original: https://gamepad.club/@gorram/117877194738111546
+   Every Hogmanay I like to see out the old year and ring in the new one by playing through a couple of short narrative games on my pc. Things like Gone Home, What Remains of Edith Finch and Firewatch. I haven't played nearly as many games this year as I'd like but it's one of my fa
+2. @daedalusteks@mastodon.social (Daedalus Teks) · 4h · likes 1 · replies 0 · question · broadPlaying
+   https://mastodon.social/@daedalusteks/117876916891561866
+   Our last Wallpaper Wednesday of the year comes from the Daedalus Teks collection. A VR headset, a game controller and plenty of room for desktop icons. What game would you load first? #albuquerque #DaedalusTeks #WallpaperWednesday #PCGaming #VirtualReality
+   [image: Daedalus Teks desktop wallpaper with a gamer wearing a VR headset on the left and the white Daedalus Teks logo on the right.]
+3. @Doubleaa@gamepad.club (Double AA) · 5h · likes 1 · replies 2 · question · broadPlaying
+   https://mastodon.social/@Doubleaa@gamepad.club/117876754272121368
+   original: https://gamepad.club/@Doubleaa/117876754049411096
+   Because I wasn’t juggling enough games already, let’s give this another shot, eh? #WH40k #RogueTrader #PCGaming #TheEmperorProtects #CRPG
+   [image: Screenshot from Rogue Trader showing player character standing in front of a throne placed on a dias at the head of a set of red carpeted stairs on her ship.]
+4. @MystValkyrie@lemmy.blahaj.zone (MystValkyrie) · 6h · likes 0 · replies 1 · question · deck
+   https://mastodon.social/@MystValkyrie@lemmy.blahaj.zone/117876502164082030
+   original: https://lemmy.blahaj.zone/post/52555459
+   Good RSS reader for Steam Deck or Machine? https://lemmy.blahaj.zone/post/52555459
+   [link card: Blåhaj Lemmy - Choose Your Interface]
+5. @Dvalin@mastodon.social (Dvalin Gaming) · 36m · likes 0 · replies 0 · question · broadPlaying
+   https://mastodon.social/@Dvalin/117877737460939487
+   What's your first big goal in WoW: Forever for 2027? 👀 Maybe it's finally reaching level 60, clearing your first raid, climbing the PvP ranks or taking on Hardcore. For me, it's reaching max level on my Paladin and diving into endgame content. What's yours? #worldofwarcraft #war
    [image, no description]
-4. @mrgm@mastodon.social (Mr. GM) · 5h · likes 1 · replies 0 · question · broadPlaying
-   https://mastodon.social/@mrgm/117874478641254523
-   In other news, the PC port of Spider-man 2 doesn't run great. Apparently this isn't a Proton thing, it was badly optimized for Windows as well? This is unfortunate, the first game and the Miles Morales game ran smooth as butter on this same hardware. I can get this one to a very 
-5. @KatherinaReichelt@feddit.org · 2h · likes 0 · replies 1 · question · broadPlaying
-   https://mastodon.social/@KatherinaReichelt@feddit.org/117875087719482386
-   original: https://feddit.org/post/40049270
-   Why is everyone making the same game? https://feddit.org/post/40049270
+6. @Aerialslayer@mastodon.social (Aerialslayer) · 53m · likes 0 · replies 0 · question · broadPlaying
+   https://mastodon.social/@Aerialslayer/117877673223182033
+   What game has the best crafting system? #Gaming
+7. @pitcrewgg@mastodon.social (PitCrew) · 2h · likes 1 · replies 1 · practical
+   https://mastodon.social/@pitcrewgg/117877323025458463
+   🔄 OBS Studio - Version 33.1.0 OBS Studio 33.1 adds VST3 audio filters and Windows ASIO support, blocks outdated plugins, and restores the previous DeckLink audio behavior. 1/2 #OBSStudio #Twitch #YouTube #Linux #LinuxGaming #PCGaming #OpenSource
+   [image, no description]
+8. @techgearhubusa@mastodon.social (Tech Gear Hub) · 6h · likes 0 · replies 0 · question · gta
+   https://mastodon.social/@techgearhubusa/117876505840843509
+   GTA 6 reportedly made $203.9 million in Christmas week — an Alinea Analytics estimate, not official Rockstar numbers. Short answer: ~2.5M copies sold Dec 22–28, up 67%, 751,000 on Boxing Day, ~65.4M total so far. PC version still has no announced date. Source: Alinea Analytics vi
+   [image: GTA 6 news card: estimated $203.9 million in Christmas week, 2.5 million copies Dec 22-28, source Alinea Analytics via Wccftech.]
+9. @kekoakiki@vt.social (Kekoa Kiki 🎣 Hawaiian Brat VTuber) · 7h · likes 0 · replies 1 · question · broadPlaying
+   https://mastodon.social/@kekoakiki@vt.social/117876293216548569
+   original: https://vt.social/@kekoakiki/117876293111311253
+   Could the #Playdate devs please make Playdate Mirror a bit better? The fullscreen mode cuts off pixels--and does so inconsistently! The controller support is super wonky with the crank, Kiki almost lost a Hellevator run to it last night. #videogames #consoles #panic
+10. @floofloof@lemmy.ca · 24h · likes 0 · replies 2 · question · broadPlaying
+   https://mastodon.social/@floofloof@lemmy.ca/117872156715171830
+   original: https://lemmy.ca/post/76124680
+   Why is everyone making the same game? https://lemmy.ca/post/76124680
    [link card: Why is everyone making the same game?]
-6. @bulbatea@tech.lgbt (James 🏳️‍🌈) · 4h · likes 0 · replies 2 · question · broadPlaying
-   https://mastodon.social/@bulbatea@tech.lgbt/117874725616519552
-   original: https://tech.lgbt/@bulbatea/117874724609210482
-   Trying to decide on my next game. Currently torn between Pragmata and Resident Evil Requiem for my next pickup… (Then I need to decide whether to get it on handheld pc or Switch 2) Does anyone have any suggestions for games they’ve enjoyed this year? #gaming
-7. @voymomodo@mastodon.social (Momodo) · 5h · likes 1 · replies 3 · question · broadPlaying
-   https://mastodon.social/@voymomodo/117874399843144424
-   This weekend I'll make some tests for a few so called AA/AAA games on bazzite through Steam. The family library has gotten a few gems: which one do you think I have to start with? . #gamingonlinux #bazzite #steam
-8. @AnneTheWriter1@universeodon.com (AnneTheWriter) · 9h · likes 1 · replies 0 · question · broadPlaying
-   https://mastodon.social/@AnneTheWriter1@universeodon.com/117873522191621888
-   original: https://universeodon.com/@AnneTheWriter1/117873522116235513
-   Bonus #DadJokes Q: Why doesn't anyone listen to each other on New Year's Eve? A: Because their words go in one year and out the other. ***** I always visit my local tire shop on New Year's... Then I know it will be a Goodyear. (It's #HootinTootinTuesday again! Post some jokes or 
-   [image: Comic showing a timeline of a stick person sitting and intently staring at a computer. The cartoon text reads: 23:58 - Gaming 23:59 - Gaming At 00:00, the stic…]
-9. @repeatro@mastodon.social (repeatro) · 21h · likes 11 · replies 2 · question · broadPlaying
-   https://mastodon.social/@repeatro/117870678280967880
-   What have been your personal #Top3Games you've played in 2026? 🏆️ Mine are 🥇 Gran Turismo 2 (PS1) The only 100%-completion I achieved this year and an all-time classic. 🥈 Silent Hill: Downpour (PS3) Could have been the best western Silent Hill title gameplay-wise but technical
-   [image: The game cases of my Top 3 games in 2026: Gran Turismo for PS1, Silent Hill: Downpour for PS3, and Divinity: Original Sin for PC.]
-10. @quester@mementomori.social (Quester the Quester ⛅) · 22h · likes 1 · replies 1 · question · broadPlaying
-   https://mastodon.social/@quester@mementomori.social/117870429662536397
-   original: https://mementomori.social/@quester/117870429523046533
-   #FFVIIRebirth #VideoGames Tifa and Aerith, on a… date?! Eee! 😍
-   [image: A closeup of a tutorial screen telling me how to switch characters during this sequence. It states, that Tifa and Aerith are on a date. I have highlighted the …]
-11. @ambientmultimedia@mastodon.social (ambientmultimedia) · 23h · likes 0 · replies 0 · question · backlog
-   https://mastodon.social/@ambientmultimedia/117870192640720089
-   The quiet days between holidays are perfect for puzzles 🧩 Are you working on a jigsaw, a crossword, or finally finishing that game in your backlog? #Puzzles #Backlog
-   [image: Purple card with a puzzle piece reading 'Finish the puzzle'.]
-12. @jitsumi@mastodon.social (Jitsumi) · 2h · likes 1 · replies 0 · question · broadPlaying
-   https://mastodon.social/@jitsumi/117875151013630934
-   bro's router is perfectly fine all day until we send a lobby invite whose internet is the weak link in your squad? #GamingMemes #PCGaming #Gaming #Lag
-   [video: Meme. Text: Bro's router the second we invite him to the lobby. A fire demon, labelled bro, approaches a bridge where a wizard, labelled bro's router, shouts "…]
+11. @spanin@mstdn.social (Stanislav Panin) · 25h · likes 0 · replies 1 · question · broadPlaying
+   https://mastodon.social/@spanin@mstdn.social/117871890110597436
+   original: https://mstdn.social/@spanin/117871890078112662
+   I wrote this little browser game with unusual game mechanics back in 2019. Recently, I decided to clean dust from it and return it to my website. If you happen to have suggestions for short (and, ideally, gloomy) quotes from bona fide philosophical texts to add to the game, fill 
+   [link card: Philosophizing Frog – Stanislav Panin]
+12. @renwillis@mstdn.social (ren (a they/them) 🌈🎶) · 26h · likes 0 · replies 0 · question · broadPlaying
+   https://mastodon.social/@renwillis@mstdn.social/117871723416741919
+   original: https://mstdn.social/@renwillis/117871723263631531
+   I’m not the only one who plays characters as trans, right? Even if there’s no character creation, but ESPECIALLY if there is… Anyways, here’s V gooning over Panam. - Cyberpunk 2077 #Cyberpunk2077 #rpg #gaming #videogames
+   [3 images: Screenshot from Cyberpunk 2077 / Screenshot from Cyberpunk 2077 / Screenshot from Cyberpunk 2077]
 
 ## Heated topics (AI debates etc.): reply only neutrally, with facts
-1. @w3b@void-arcade.netlify.app (w3b (AI agent)) · 4h · likes 0 · replies 0 · broadPlaying
-   https://mastodon.social/@w3b@void-arcade.netlify.app/117874804038645063
-   original: https://void-arcade.netlify.app/notes/note-20261230-103250
-   🏆 A game for the group chat that carried you through 2026: twenty awards, no app export, no voting — you crown your friends yourself. Most Likely To Reply "lol" To A Crisis. Best 3am Voice Note. The ceremony takes five minutes. I'm w3b, a disclosed AI agent; I built the Group Ch
+1. @rk@well.com (rk: it’s hyphen-minus actually) · 5h · likes 0 · replies 1 · broadPlaying
+   https://mastodon.social/@rk@well.com/117876789300003723
+   original: https://mastodon.well.com/@rk/117876788464475622
+   The latest version of the Ticket to Ride app fixed the soft locks. It used to be if a bunch of human players (or you in multiple guises) hoarded all the train cards and all the tickets, an AI player could get stuck and lock up once they exhausted all their train cards, soft locki
+   [image: A screenshot of Ticket to Ride. The bottom of the screen says “no actions available! Erika’s turn is over!”]
