@@ -1,0 +1,54 @@
+{
+  "account": "prices",
+  "handle": "saveandplay.com",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-prices-20261230-181333.json",
+  "approvedAt": "2026-12-30T18:15:49.566Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:pfer7f7psm32uh32mj3uzuk2/app.bsky.feed.post/3n5tlxemimc23",
+      "url": "https://bsky.app/profile/ranhothchord.bsky.social/post/3n5tlxemimc23",
+      "author": "ranhothchord.bsky.social",
+      "context": "anyone pick up a good game during the winter sale on steam? always on the look out for gems i've missed",
+      "text": "Hypnospace Outlaw is one a lot of people miss. You moderate a fake 90s internet and it's full of strange little secrets. Worth a wishlist if that sounds like your thing.",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:iaotnc534y6mjgktumhxpelc/app.bsky.feed.post/3n5tbkjlnak2e",
+      "url": "https://bsky.app/profile/darksouls2.bsky.social/post/3n5tbkjlnak2e",
+      "author": "darksouls2.bsky.social",
+      "context": "what cheapish things should i pick up in the steam sale",
+      "text": "Portal 2 and FTL are safe picks that hold up really well. Check your wishlist first too, that's often where the best surprise is hiding.",
+      "edited": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:cv35qcosmyolzqbe5dknsob7/app.bsky.feed.post/3n5szoyq4222h",
+      "url": "https://bsky.app/profile/thedevteam.itch.io/post/3n5szoyq4222h",
+      "author": "thedevteam.itch.io",
+      "context": "Consider what happens when you’re stuck on a level in an FPS. The way to overcome it is to keep trying. Eventually, you’ll probably beat it and can move on. And you’ll feel like you’re now better at the game. But it’s worth asking… are you?",
+      "text": "Often yes, but a good chunk of it is learning that one level: enemy spots, timing, where the health is. The real test is whether the next level goes down easier too.",
+      "edited": false
+    },
+    {
+      "n": 4,
+      "uri": "at://did:plc:zzodm4iszmja3czdcwg4vc3c/app.bsky.feed.post/3n5stdzxdm22j",
+      "url": "https://bsky.app/profile/kyara3usi9.bsky.social/post/3n5stdzxdm22j",
+      "author": "kyara3usi9.bsky.social",
+      "context": "May I ask what caused you to drop Yakuza 8 and Coral Island? I love Yakuza 8 even if the story is a step down from 7. And for Coral Island, it's a game I've had lying around for years waiting for updates and I wanna know if it's worth jumping on it again 🤔",
+      "text": "On Coral Island: if you last played before 1.0, it's worth another look. It left early access in late 2023 and has been updated since, so a fresh save makes sense.",
+      "edited": false
+    },
+    {
+      "n": 5,
+      "uri": "at://did:plc:licrkblpyhwwfjk4in6iq2cw/app.bsky.feed.post/3n5socrt5xs27",
+      "url": "https://bsky.app/profile/datvivar.bsky.social/post/3n5socrt5xs27",
+      "author": "datvivar.bsky.social",
+      "context": "S: Slay the Princess More people need to play this game. Period. Is it the best VN I've ever played? No, but the game is immaculate and definitely worth the experience. The sheer volume of options when it comes to \"choices matter\" gameplay is insane. Also aesthetic style it top notch. 🤌\nlink card: Slay The Princess: Shifting Mound Illustration",
+      "text": "Seconded. The second run is where it really hooks you, because the choices you didn't take keep nagging at you.",
+      "edited": false
+    }
+  ]
+}

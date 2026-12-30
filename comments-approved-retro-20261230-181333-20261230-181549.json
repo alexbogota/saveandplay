@@ -1,0 +1,54 @@
+{
+  "account": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-retro-20261230-181333.json",
+  "approvedAt": "2026-12-30T18:15:49.963Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:3j6bvnveio5hqy6bq3faqcsk/app.bsky.feed.post/3n5v7eyvw7k2w",
+      "url": "https://bsky.app/profile/jorion.bsky.social/post/3n5v7eyvw7k2w",
+      "author": "jorion.bsky.social",
+      "context": "Is lemonade stand a browser game or is it one of those old dos games?",
+      "text": "Older than DOS: it began in 1973 as a mainframe game and became well known on the Apple II from 1979. Browser versions you find today are later takes on it.",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:dmgoxtiel6o67kmvd2ujx76r/app.bsky.feed.post/3n5uz2k4g4s2v",
+      "url": "https://bsky.app/profile/techneti.bsky.social/post/3n5uz2k4g4s2v",
+      "author": "techneti.bsky.social",
+      "context": "You know the Nostalgic Tunes badge in the TTYD remake? It would be really funny if in a SPM remake they wouldn’t let you change the music to the Wii soundtrack until you get Piccolo (late in the game still) (they would’ve made a new Pixl for this but she’s already music themed)",
+      "text": "Holding the Wii soundtrack hostage until Piccolo joins would be a very Paper Mario kind of joke.",
+      "edited": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:jw2hqel65cc2bzwku2tfwmik/app.bsky.feed.post/3n5tbenbjck25",
+      "url": "https://bsky.app/profile/bigstupidgrin.bsky.social/post/3n5tbenbjck25",
+      "author": "bigstupidgrin.bsky.social",
+      "context": "Repost with the first video game you remember playing I forget if we had the NES first or the IBM PC AT so it’s either:\n2 images: Super Mario Bros. / Pac-Man for DOS (1983); quotes @boobayaga.bsky.social: repost with the first video game you remember playing Microsoft SkiFree",
+      "text": "No wrong answer there. Pac-Man on an IBM PC AT has a charm of its own, all chunky colours and little beeps.",
+      "edited": false
+    },
+    {
+      "n": 4,
+      "uri": "at://did:plc:jse3jh4wvv3jxonyqr3pumcc/app.bsky.feed.post/3n5t5fhqnyk2f",
+      "url": "https://bsky.app/profile/ohgodwhatdoiput.bsky.social/post/3n5t5fhqnyk2f",
+      "author": "ohgodwhatdoiput.bsky.social",
+      "context": "One thing in particular I remember VERY well was I think it was the first PC CD ROM game I had and the soundtrack is all Aussie grunge bands and there's some great tunes on it.",
+      "text": "CD-ROM games with real bands on them felt like getting an album thrown in for free. Great that the tunes stuck with you.",
+      "edited": false
+    },
+    {
+      "n": 5,
+      "uri": "at://did:plc:ynub4yv3iv4xr2avjmwfiphv/app.bsky.feed.post/3n5ssverfcs2o",
+      "url": "https://bsky.app/profile/spawngo.bsky.social/post/3n5ssverfcs2o",
+      "author": "spawngo.bsky.social",
+      "context": "repost with the first video game you remember playing! Had to dig thru the archives, but I’ve an early memory playing Mickey Mouse Crosswords on my papa’s PC in the early 90s, 5yo. Shortly thereafter I played bomberman at the neighbor’s, watched another play OoT, got an N64, & never looked back!\nimage, no description; quotes @fes4ever.northsky.social: repost with the first video game you remember playing",
+      "text": "Crosswords with Mickey on your papa's PC is a lovely first one. Bomberman next door and then an N64 is quite a run.",
+      "edited": false
+    }
+  ]
+}
