@@ -1,64 +1,6 @@
 {
   "accounts": {
     "nostr": {
-      "2026-10-31": {
-        "deal": {
-          "status": "done",
-          "kind": "deal",
-          "id": "378b46992f0eadeb30c37466c7c074fd161737a8a9ec80d9cba889c5ee96bbf3",
-          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
-          "deal": "gog-shadow-tactics-blades-of-the-shogun",
-          "title": "Shadow Tactics: Blades of the Shogun",
-          "postedAt": "2026-10-31T11:59:05.000Z",
-          "accepted": [
-            "wss://relay.primal.net",
-            "wss://offchain.pub",
-            "wss://nostr.mom"
-          ],
-          "failed": [
-            {
-              "url": "wss://relay.damus.io",
-              "reason": "connection timed out"
-            },
-            {
-              "url": "wss://nos.lol",
-              "reason": "no answer (timeout)"
-            }
-          ],
-          "event": {
-            "kind": 1,
-            "created_at": 1793447945,
-            "tags": [
-              [
-                "t",
-                "saveandplay"
-              ],
-              [
-                "t",
-                "saveandplay-deal"
-              ],
-              [
-                "t",
-                "pcgaming"
-              ],
-              [
-                "t",
-                "gamedeals"
-              ],
-              [
-                "imeta",
-                "url https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418240/header.jpg?t=1789475696",
-                "m image/jpeg",
-                "alt Cover art for Shadow Tactics: Blades of the Shogun"
-              ]
-            ],
-            "content": "Shadow Tactics: Blades of the Shogun: -90% at GOG\n$3.99 (was $39.99)\nPrice checked 2026-10-31 10:09 UTC. Sale ends 2026-11-05 07:59 UTC.\nWhy today: lowest price we've tracked (22 days of data); deepest-discount rank 1 of 8.\nAd: we may earn a commission if you buy.\n\n#pcgaming #gamedeals\n\nhttps://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418240/header.jpg?t=1789475696\n\nhttps://saveandplay.com/deals/gog/shadow-tactics-blades-of-the-shogun/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-10-31",
-            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
-            "id": "378b46992f0eadeb30c37466c7c074fd161737a8a9ec80d9cba889c5ee96bbf3",
-            "sig": "ae219d0133a2129b78d868df53dd1fb8792b70b7011a2580deba00aba45ecbc5d4fe22ee856085c2d57a0dc641d0ee2ed72e3d71f9465dc3df21be7417703125"
-          }
-        }
-      },
       "2026-11-01": {
         "deal": {
           "status": "done",
@@ -4651,6 +4593,57 @@
             "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
             "id": "897347a4e4227c65b40d0e5202b5c37af1d30632b2aacc1fc564d603dade7719",
             "sig": "dff92534ad615d900759f3dce9aed4766b9215a20f49c066cbc5f3b34972dc9d732a3436a3188609e2bd80608ebaab5b04fc82baed36a186b9c2c0d1426fb9b0"
+          }
+        }
+      },
+      "2026-12-30": {
+        "deal": {
+          "status": "done",
+          "kind": "deal",
+          "id": "60cee101b78999bafbec1e77d7b7f23ca4b0b4623aaf30831bd6912a774aa951",
+          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
+          "deal": "gog-hitman-2-silent-assassin",
+          "title": "Hitman 2: Silent Assassin",
+          "postedAt": "2026-12-30T18:38:23.000Z",
+          "accepted": [
+            "wss://relay.damus.io",
+            "wss://nos.lol",
+            "wss://relay.primal.net",
+            "wss://offchain.pub",
+            "wss://nostr.mom"
+          ],
+          "failed": [],
+          "event": {
+            "kind": 1,
+            "created_at": 1798655903,
+            "tags": [
+              [
+                "t",
+                "saveandplay"
+              ],
+              [
+                "t",
+                "saveandplay-deal"
+              ],
+              [
+                "t",
+                "pcgaming"
+              ],
+              [
+                "t",
+                "gamedeals"
+              ],
+              [
+                "imeta",
+                "url https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6850/header.jpg?t=1732293077",
+                "m image/jpeg",
+                "alt Cover art for Hitman 2: Silent Assassin"
+              ]
+            ],
+            "content": "Hitman 2: Silent Assassin: -90% at GOG\n$0.89 (was $8.99)\nPrice checked 2026-12-30 17:14 UTC. Sale ends 2027-01-03 07:59 UTC.\nWhy today: lowest price we've tracked (15 days of data).\nAd: we may earn a commission if you buy.\n\n#pcgaming #gamedeals\n\nhttps://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6850/header.jpg?t=1732293077\n\nhttps://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-12-30",
+            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
+            "id": "60cee101b78999bafbec1e77d7b7f23ca4b0b4623aaf30831bd6912a774aa951",
+            "sig": "cbfe514fb48d6053ec2373a0fe06820ba7dd2beedb8aae75a7596eae2f6e681aa8eae90fa7c4ea6526ed75f1eefe0821226cdd9daeb415c3758ce98ab9a9b5ec"
           }
         }
       }
