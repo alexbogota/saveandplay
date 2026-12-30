@@ -1,19 +1,31 @@
 {
   "_doc": "Written by scripts/free-games.mjs (workflow «Update deals»), never by hand. Giveaways of the official stores only, from GamerPower (attribution with a link on every page that shows them). docs/free-games.md",
-  "checkedAt": "2026-12-29T17:40:15.119Z",
+  "checkedAt": "2026-12-30T17:20:17.552Z",
   "source": "https://www.gamerpower.com",
   "games": [
     {
-      "id": 3920,
-      "slug": "the-survivalists",
-      "title": "The Survivalists",
+      "id": 3922,
+      "slug": "another-crab-s-treasure",
+      "title": "Another Crab's Treasure",
       "store": "Epic Games Store",
-      "storeUrl": "https://store.epicgames.com/p/the-survivalists-a43bfc",
-      "image": "https://www.gamerpower.com/offers/1b/6b33da71e62f7.jpg",
-      "endsOn": "2026-12-30",
-      "publishedAt": "2026-12-29T11:06:57.000Z",
-      "gamerpowerUrl": "https://www.gamerpower.com/the-survivalists-epic-games-giveaway",
-      "firstSeenAt": "2026-12-29T17:40:15.119Z"
+      "storeUrl": "https://store.epicgames.com/p/another-crabs-treasure-643c46",
+      "image": "https://www.gamerpower.com/offers/1b/6b352b122c532.jpg",
+      "endsOn": "2026-12-31",
+      "publishedAt": "2026-12-30T11:04:30.000Z",
+      "gamerpowerUrl": "https://www.gamerpower.com/another-crabs-treasure-epic-games-giveaway",
+      "firstSeenAt": "2026-12-30T17:20:17.552Z"
+    },
+    {
+      "id": 3921,
+      "slug": "anna-s-quest",
+      "title": "Anna's Quest",
+      "store": "GOG",
+      "storeUrl": "https://www.gog.com/en/game/annas_quest",
+      "image": "https://www.gamerpower.com/offers/1b/6b3510a9390fa.jpg",
+      "endsOn": "2027-01-02",
+      "publishedAt": "2026-12-30T09:12:17.000Z",
+      "gamerpowerUrl": "https://www.gamerpower.com/annas-quest-gog-giveaway",
+      "firstSeenAt": "2026-12-30T17:20:17.552Z"
     },
     {
       "id": 3919,
@@ -37,18 +49,6 @@
       "endsOn": "2027-01-02",
       "publishedAt": "2026-12-25T21:16:39.000Z",
       "gamerpowerUrl": "https://www.gamerpower.com/together-after-dark-epic-games-giveaway",
-      "firstSeenAt": "2026-12-26T15:51:35.130Z"
-    },
-    {
-      "id": 3915,
-      "slug": "the-seven-enchantments",
-      "title": "The Seven Enchantments",
-      "store": "Epic Games Store",
-      "storeUrl": "https://store.epicgames.com/p/the-seven-enchantments-374db8",
-      "image": "https://www.gamerpower.com/offers/1b/6b2ee6f83ade8.jpg",
-      "endsOn": "2026-12-29",
-      "publishedAt": "2026-12-25T17:02:30.000Z",
-      "gamerpowerUrl": "https://www.gamerpower.com/the-seven-enchantments-epic-games-giveaway",
       "firstSeenAt": "2026-12-26T15:51:35.130Z"
     },
     {
@@ -98,6 +98,32 @@
       "publishedAt": "2026-12-09T20:50:37.000Z",
       "gamerpowerUrl": "https://www.gamerpower.com/wondering-heart-epic-games-giveaway",
       "firstSeenAt": "2026-12-16T19:48:52.933Z"
+    },
+    {
+      "id": 3920,
+      "slug": "the-survivalists",
+      "title": "The Survivalists",
+      "store": "Epic Games Store",
+      "storeUrl": "https://store.epicgames.com/p/the-survivalists-a43bfc",
+      "image": "https://www.gamerpower.com/offers/1b/6b33da71e62f7.jpg",
+      "endsOn": "2026-12-30",
+      "publishedAt": "2026-12-29T11:06:57.000Z",
+      "gamerpowerUrl": "https://www.gamerpower.com/the-survivalists-epic-games-giveaway",
+      "firstSeenAt": "2026-12-29T17:40:15.119Z",
+      "endedAt": "2026-12-30T17:20:17.552Z"
+    },
+    {
+      "id": 3915,
+      "slug": "the-seven-enchantments",
+      "title": "The Seven Enchantments",
+      "store": "Epic Games Store",
+      "storeUrl": "https://store.epicgames.com/p/the-seven-enchantments-374db8",
+      "image": "https://www.gamerpower.com/offers/1b/6b2ee6f83ade8.jpg",
+      "endsOn": "2026-12-29",
+      "publishedAt": "2026-12-25T17:02:30.000Z",
+      "gamerpowerUrl": "https://www.gamerpower.com/the-seven-enchantments-epic-games-giveaway",
+      "firstSeenAt": "2026-12-26T15:51:35.130Z",
+      "endedAt": "2026-12-30T17:20:17.552Z"
     },
     {
       "id": 609,
