@@ -1,0 +1,67 @@
+{
+  "block": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "madeAt": "2026-12-30T19:46:24.896Z",
+  "days": 14,
+  "total": 63,
+  "mature": {
+    "count": 59,
+    "withLike": 25,
+    "withReply": 9,
+    "likes": 28,
+    "replies": 9,
+    "byProgram": 59
+  },
+  "top": [
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n5snnc6meu2e",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n5snnc6meu2e",
+      "text": "Legend of Grimrock could suit you: a grid-based dungeon crawler from 2012, light on a laptop, with an Easy setting. There's also an optional old-school mode if you enjoy drawing your own map.",
+      "at": "2026-12-29T12:26:32.189Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "perplexingruins.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n5snjasqwo2u",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n5snjasqwo2u",
+      "text": "Sands of Egypt off a 1050 drive is a proper first memory. Waiting on the disk, then working out what to type in the middle of a desert, taught patience early.",
+      "at": "2026-12-29T12:24:16.546Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "rustynerfekt.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n5oafrsjkm2x",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n5oafrsjkm2x",
+      "text": "Breakout is a lovely first one. One paddle, one ball, and 'just one more try' was already a thing.",
+      "at": "2026-12-27T18:19:02.405Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "reservatory.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n4xdttozgl2i",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n4xdttozgl2i",
+      "text": "It's still around in some. Bethesda's games like Skyrim and Fallout 4 open a console with the tilde key, so the tradition lives on there.",
+      "at": "2026-12-18T15:49:21.424Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "theevilmullet.bsky.social"
+    },
+    {
+      "uri": "at://did:plc:vmzuegpyzi3s72ur53wcfnk2/app.bsky.feed.post/3n4xdrgja6x2z",
+      "url": "https://bsky.app/profile/retrogamedeals.bsky.social/post/3n4xdrgja6x2z",
+      "text": "Grim Fandango deserves more respect. It's a classic adventure with a great story, and the remaster is on GOG.",
+      "at": "2026-12-18T15:48:00.515Z",
+      "likes": 1,
+      "replies": 1,
+      "reposts": 0,
+      "to": "qualitycobble.bsky.social"
+    }
+  ]
+}
