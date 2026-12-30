@@ -1,16 +1,6 @@
 {
   "accounts": {
     "tumblr": {
-      "2026-10-31": {
-        "deal": {
-          "id": "gog-shadow-tactics-blades-of-the-shogun",
-          "title": "Shadow Tactics: Blades of the Shogun",
-          "status": "done",
-          "postId": "831996710078316544",
-          "url": "https://saveandplay.tumblr.com/post/831996710078316544",
-          "postedAt": "2026-10-31T13:38:12.961Z"
-        }
-      },
       "2026-11-01": {
         "deal": {
           "id": "gog-this-war-of-mine",
@@ -581,6 +571,16 @@
           "postId": "837368253104914432",
           "url": "https://saveandplay.tumblr.com/post/837368253104914432",
           "postedAt": "2026-12-29T20:36:35.534Z"
+        }
+      },
+      "2026-12-30": {
+        "deal": {
+          "id": "gog-hitman-2-silent-assassin",
+          "title": "Hitman 2: Silent Assassin",
+          "status": "done",
+          "postId": "837456637674602496",
+          "url": "https://saveandplay.tumblr.com/post/837456637674602496",
+          "postedAt": "2026-12-30T20:01:25.776Z"
         }
       }
     }
