@@ -1,16 +1,6 @@
 {
   "accounts": {
     "tumblr": {
-      "2026-11-01": {
-        "deal": {
-          "id": "gog-this-war-of-mine",
-          "title": "This War of Mine",
-          "status": "done",
-          "postId": "832087392593838080",
-          "url": "https://saveandplay.tumblr.com/post/832087392593838080",
-          "postedAt": "2026-11-01T13:39:34.835Z"
-        }
-      },
       "2026-11-02": {
         "deal": {
           "id": "gog-dragon-s-dogma-dark-arisen",
@@ -581,6 +571,16 @@
           "postId": "837456637674602496",
           "url": "https://saveandplay.tumblr.com/post/837456637674602496",
           "postedAt": "2026-12-30T20:01:25.776Z"
+        }
+      },
+      "2026-12-31": {
+        "deal": {
+          "id": "gog-alan-wake",
+          "title": "Alan Wake",
+          "status": "done",
+          "postId": "837548629974794240",
+          "url": "https://saveandplay.tumblr.com/post/837548629974794240",
+          "postedAt": "2026-12-31T20:23:36.306Z"
         }
       }
     }
