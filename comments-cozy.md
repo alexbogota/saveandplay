@@ -1,55 +1,53 @@
 # Comment candidates: cozy (@cozygame.bsky.social)
-Made 2026-12-31T06:12Z. Searched: askCozy: wholesome game recommend | askCozy: cozy games | askCozy: cozy game recommendations | askCozy: cozy games recommend | stardew: stardew valley recommendations | stardew: farming games | stardew: stardew valley | stardew: games like stardew valley | evening: cozy games tonight | evening: cozy gaming evening | evening: cozy game | evening: something cozy play | wholesome: wholesome games | wholesome: comfort game | wholesome: cottagecore game | deck: cozy steam deck | deck: steam deck relaxing games | deck: steam deck farming sim | seasonal: cozy autumn game | seasonal: cozy spooky games | seasonal: cozy halloween games | cozyFeed: feed.
-Posts below: 12 + 2 heated. Dropped in this run: skip word 139, too short 12, bot, shop or studio 31, replies are limited 11, console only 10, adult or graphic label 2, other language (text) 8, own post 1, already shown 3, not about games 13, many links 4, empty 3, promo (link and hashtags) 15, low score 8, already answered 1, not a question 19, other language 10, too many hashtags 4, earlier finds: low score 5.
+Made 2026-12-31T14:28Z. Searched: askCozy: looking for cozy games | askCozy: relaxing games | askCozy: cozy game recommendation | askCozy: cozy games steam | stardew: stardew | stardew: farming sim | stardew: life sim | stardew: stardew valley recommendations | evening: cozy gaming | evening: chill game tonight | evening: cozy games tonight | evening: cozy gaming evening | wholesome: wholesome games | wholesome: comfort game | wholesome: cottagecore game | deck: cozy steam deck | deck: steam deck relaxing games | deck: steam deck farming sim | seasonal: cozy autumn game | seasonal: cozy spooky games | seasonal: cozy halloween games | cozyFeed: feed.
+Posts below: 12 + 2 heated. Dropped in this run: bot, shop or studio 24, skip word 102, too many hashtags 5, other language (text) 4, not about games 6, console only 6, replies are limited 8, too short 5, many links 4, empty 2, adult or graphic label 3, low score 10, already shown 1, promo (link and hashtags) 11, not a question 17, other language 10.
 
 ## Posts
-1. @raizino.bsky.social (Raizino) · 5h · likes 2 · replies 0 · question · askCozy
-   https://bsky.app/profile/raizino.bsky.social/post/3n5whlf3kgc2x
-   Finished Woodo by @juliaprokhorova.bsky.social ! This game had amazing music, art style and fantastic story that kept me wanting to complete each area. I would easily recommend #Woodo to anyone looking for a relaxing and wholesome game about summer fun and escaping your comfort z
+1. @rivalryze.bsky.social · 23m · likes 0 · replies 0 · question · stardew
+   https://bsky.app/profile/rivalryze.bsky.social/post/3n5xu5b6nff2f
+   Own Stardew Valley or Palia? Both count in The Cozy Cup ☕ Free to join, 2,500 gems in the pool. Ends Dec 31. https://f.mtr.cool/m2iso3mlsz
+   [video, no description]
+2. @mentos1932.bsky.social (Capy · Tamagotchi Game) · 43m · likes 0 · replies 0 · question · stardew
+   https://bsky.app/profile/mentos1932.bsky.social/post/3n5xszugdaz2z
+   Which cartoon are you watching before Stardew?
+3. @goldenwolfcozy.bsky.social (GoldenWolf-) · 8h · likes 2 · replies 0 · question · evening
+   https://bsky.app/profile/goldenwolfcozy.bsky.social/post/3n5wzptfbdk2z
+   Remember when webfishing was cozy? #webfishing #gaming
    [image, no description]
-2. @giacofmanytrades.bsky.social (rose giacomini) · 1h · likes 0 · replies 0 · question · askCozy
+4. @giacofmanytrades.bsky.social (rose giacomini) · 10h · likes 0 · replies 0 · question · askCozy
    https://bsky.app/profile/giacofmanytrades.bsky.social/post/3n5wvgpspis2u
    Other game I really dug this winter is Tiny Bookshop! Made me miss IRL events and markets, character writing's adorable, and the fluidity of genres in recommendations is vindicating as fuck store.steampowered.com/app/2133760/...
    [link card: Save 40% on Tiny Bookshop on Steam]
-3. @sailorastera.bsky.social (Sarah Forde 🌙🪡) · 2h · likes 7 · replies 2 · question · stardew
+5. @sailorastera.bsky.social (Sarah Forde 🌙🪡) · 11h · likes 10 · replies 2 · question · stardew
    https://bsky.app/profile/sailorastera.bsky.social/post/3n5wrn5fvxs2p
    Today I made a Stardew Valley Fish Plan and I said to my kid "did you ever think your mother would be researching stuff for Stardew Valley fishing?" and they were like "noooooooooooope"
-4. @betweenlungs.bsky.social (gigibinha motionless ✿) · 5h · likes 2 · replies 1 · question · stardew
+6. @syrusdrake.bsky.social (Syrus 🇨🇺) · 13h · likes 1 · replies 2 · question · stardew
+   https://bsky.app/profile/syrusdrake.bsky.social/post/3n5wj23pre2iz
+   I got the highly acclaimed train sim "Running Train" today, thinking it would be a nice, relaxing game I could play while watching videos/listening to podcasts. WHY DID I THINK THAT!?! It's a game about being a Japanese train driver! I've never been more stressed in my life!!
+7. @betweenlungs.bsky.social (gigibinha motionless ✿) · 13h · likes 2 · replies 1 · question · stardew
    https://bsky.app/profile/betweenlungs.bsky.social/post/3n5wijxulud2u
    os meus favoritos são stardew valley, the sims e lol kkk e os seus?
-5. @pnscripts.bsky.social (PN Scripts) · 2h · likes 0 · replies 0 · question · evening
-   https://bsky.app/profile/pnscripts.bsky.social/post/3n5wsne6lqc2n
-   A cozy match-3 where the breeze follows your swap: drift blossoms, clear moss, free ladybirds. Swaybloom: games.pnscripts.com/swaybloom?ut... #match3 #cozygames
-   [link card: Swaybloom: Free Online Match 3 Garden Game | PN Scripts]
-6. @cubeyte.bsky.social (Cubeyte) · 3h · likes 0 · replies 0 · question · evening
-   https://bsky.app/profile/cubeyte.bsky.social/post/3n5wo66zdnr2l
-   Finally, a sorting game that actually looks cozy instead of stressful. Downloading this for my evening puzzle fix tonight! 🎮 Tidy Room Buster: Sort Puzzle Checkout the game on Google Play: https://play.google.com/store/apps/details?id=com.fliqs.tidy.room.buster
-   [image: Tidy Room Buster: Sort Puzzle gameplay screenshot]
-7. @podinsights.bsky.social (POD Insights) · 4h · likes 0 · replies 0 · question · evening
-   https://bsky.app/profile/podinsights.bsky.social/post/3n5wmsc3dfo2v
-   One calm room at a time. Panfur Tidy is a cozy tidy-up puzzle game — free to download. https://inkiq.shop/panfur-tidy-app/?utm_source=bluesky&utm_medium=social&utm_campaign=bluesky-podinsights-topup
-8. @podinsights.bsky.social (POD Insights) · 4h · likes 0 · replies 0 · question · evening
-   https://bsky.app/profile/podinsights.bsky.social/post/3n5wms54ckd2h
-   One calm room at a time. Panfur Tidy is a cozy tidy-up puzzle game — free to download. https://inkiq.shop/panfur-tidy-app/?utm_source=bluesky&utm_medium=social&utm_campaign=bluesky-podinsights-topup
-9. @podinsights.bsky.social (POD Insights) · 4h · likes 0 · replies 0 · question · evening
-   https://bsky.app/profile/podinsights.bsky.social/post/3n5wmryogj32h
-   One calm room at a time. Panfur Tidy is a cozy tidy-up puzzle game — free to download. https://inkiq.shop/panfur-tidy-app/?utm_source=bluesky&utm_medium=social&utm_campaign=bluesky-podinsights-topup
-10. @n2ka.vrc.dj (N2KA // NATSUKA) · 4h · likes 1 · replies 0 · question · wholesome
-   https://bsky.app/profile/n2ka.vrc.dj/post/3n5wlxk2lsc2m
-   >destruction of my comfort arcade cabinet >game has beatmania the final marquee >recorded after the final moments of the glass DID KOJIMA WRITE THIS???? *MGS2 L.E.D.-G Remix plays*
-11. @justlaurice.bsky.social (Just Laurice) · 5h · likes 0 · replies 1 · question · evening
-   https://bsky.app/profile/justlaurice.bsky.social/post/3n5wicokew22r
-   4-Spyro 1 Is it crazy to say i found this game cozy? It had a nice balance of difficulty, the music was super relaxing and i love the aesthetic of the levels, lowest point was the final boss tho, other than that great game!
-   [image: Fun Laurice Fact #4: I liked the style of the original Playstation release more than the remaster sorry :(]
-12. @mrfireblaze.bsky.social (TeeBeeGee) · 6h · likes 0 · replies 0 · question · evening
-   https://bsky.app/profile/mrfireblaze.bsky.social/post/3n5wfovhggs2j
-   ive been thinking i gotta get into the cozy game. How could my life change if I lazed around in soft robes and slippers??
+8. @nilayjoshi2026.bsky.social (Nilay Joshi) · 17h · likes 2 · replies 1 · question · evening
+   https://bsky.app/profile/nilayjoshi2026.bsky.social/post/3n5w2tkcv6227
+   Cozy game or scary game to end the year? #gaming #cozygames
+9. @serhiilahutin.bsky.social (Serhii Lahutin) · 18h · likes 1 · replies 0 · question · evening
+   https://bsky.app/profile/serhiilahutin.bsky.social/post/3n5vym5tqf22f
+   Stone or Chamber?🤔 I made a cozy browser HP game myself☺️
+10. @funybuny.bsky.social (autumb) · 19h · likes 4 · replies 2 · question · stardew
+   https://bsky.app/profile/funybuny.bsky.social/post/3n5vu56u4cc25
+   i have started feeling weirdly short of breath and a little ill while playing stardew specifically so i guess i will?? not be doing that for a while??
+11. @lesleymath.bsky.social (Lesley M) · 20h · likes 1 · replies 0 · question · evening
+   https://bsky.app/profile/lesleymath.bsky.social/post/3n5vrunw7lc2x
+   Definitely a charming game, for those looking for something cozy and relaxing right now. My kiddo enjoys stacking things on the Capybara's head, which I kind of love as an inventory system.
+   [quotes @capycastaway.com: There's still time to play 2026's cutest game where you play as a capybara and crow duo, and its on sale now! ❄️ s.team/a/2890240]
+12. @skysidenotes.bsky.social (Becca 🖤🐞) · 21h · likes 4 · replies 1 · question · stardew
+   https://bsky.app/profile/skysidenotes.bsky.social/post/3n5vowg63qk2h
+   looking for more mutuals who love horror movies, rdr2, stardew valley, books or crochet. tell me what you're currently obsessed with :3
 
 ## Heated topics (AI debates etc.): reply only neutrally, with facts
-1. @celestialaphelion.bsky.social (Aphelion | Archfae ENVtuber 🌙🦚) · 11h · likes 4 · replies 0 · question · evening
+1. @celestialaphelion.bsky.social (Aphelion | Archfae ENVtuber 🌙🦚) · 20h · likes 4 · replies 0 · question · evening
    https://bsky.app/profile/celestialaphelion.bsky.social/post/3n5vtjicfrk2y
    No Dressmaker tonight my darlings~! I'm excited to say that I've been given pre-release access to a fun indie game, and permission to stream it too! Do you like horses? Googly eyes? Fun chill times? I'm doing Hoofwork tonight instead, and it's GenAI free! I'm so thrilled, this ga
-2. @aifullsteamgames.bsky.social (AI-Full Steam Games!) · 2h · likes 0 · replies 0 · askCozy
-   https://bsky.app/profile/aifullsteamgames.bsky.social/post/3n5wrrtbtct2v
-   Animal Farm Early Learning Preschool Numbers Game for Kids & Toddlers by McPeppergames $10.39 AI disclosure: “Generative AI was used as a supporting creative tool during the development of selected visual assets, illustrations, and the game logo, helping to refine and realize the
-   [link card: Animal Farm Early Learning Preschool Numbers Game for Kids & Toddlers]
+2. @thatoneshin.bsky.social (Shin) · 2h · likes 2 · replies 0 · stardew
+   https://bsky.app/profile/thatoneshin.bsky.social/post/3n5xqb6uitc23
+   I misread Stardrive as Stardew and was fucking devastated for a second. Still sucks another former creative jumped about the slop slide
