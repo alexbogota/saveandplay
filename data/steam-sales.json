@@ -1,6 +1,6 @@
 {
   "_doc": "Dates of Steam's own sales and fests, read daily by scripts/steam-sales.mjs (workflow «Update deals») from Steam's public calendar for developers. Do not edit: the next read writes it again. docs/steam-sales.md.",
-  "checkedAt": "2026-12-30T17:20:18.120Z",
+  "checkedAt": "2026-12-31T17:35:23.899Z",
   "source": "https://partner.steamgames.com/doc/marketing/upcoming_events",
   "events": [
     {

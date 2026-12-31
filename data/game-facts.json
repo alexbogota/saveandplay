@@ -1497,5 +1497,15 @@
   "tags": [],
   "mature": false,
   "at": "2026-12-27"
+ },
+ "indiegala-uncharted-legacy-of-thieves-collection": {
+  "source": "steam",
+  "year": 2022,
+  "genres": [
+   "Adventure"
+  ],
+  "tags": [],
+  "mature": false,
+  "at": "2026-12-31"
  }
 }

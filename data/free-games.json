@@ -1,19 +1,19 @@
 {
   "_doc": "Written by scripts/free-games.mjs (workflow «Update deals»), never by hand. Giveaways of the official stores only, from GamerPower (attribution with a link on every page that shows them). docs/free-games.md",
-  "checkedAt": "2026-12-30T17:20:17.552Z",
+  "checkedAt": "2026-12-31T17:35:23.205Z",
   "source": "https://www.gamerpower.com",
   "games": [
     {
-      "id": 3922,
-      "slug": "another-crab-s-treasure",
-      "title": "Another Crab's Treasure",
+      "id": 3923,
+      "slug": "payday-3",
+      "title": "PAYDAY 3",
       "store": "Epic Games Store",
-      "storeUrl": "https://store.epicgames.com/p/another-crabs-treasure-643c46",
-      "image": "https://www.gamerpower.com/offers/1b/6b352b122c532.jpg",
-      "endsOn": "2026-12-31",
-      "publishedAt": "2026-12-30T11:04:30.000Z",
-      "gamerpowerUrl": "https://www.gamerpower.com/another-crabs-treasure-epic-games-giveaway",
-      "firstSeenAt": "2026-12-30T17:20:17.552Z"
+      "storeUrl": "https://store.epicgames.com/p/payday-3",
+      "image": "https://www.gamerpower.com/offers/1b/6b367c9252a53.jpg",
+      "endsOn": "2027-01-07",
+      "publishedAt": "2026-12-31T11:06:14.000Z",
+      "gamerpowerUrl": "https://www.gamerpower.com/payday-3-epic-games-giveaway",
+      "firstSeenAt": "2026-12-31T17:35:23.205Z"
     },
     {
       "id": 3921,
@@ -98,6 +98,19 @@
       "publishedAt": "2026-12-09T20:50:37.000Z",
       "gamerpowerUrl": "https://www.gamerpower.com/wondering-heart-epic-games-giveaway",
       "firstSeenAt": "2026-12-16T19:48:52.933Z"
+    },
+    {
+      "id": 3922,
+      "slug": "another-crab-s-treasure",
+      "title": "Another Crab's Treasure",
+      "store": "Epic Games Store",
+      "storeUrl": "https://store.epicgames.com/p/another-crabs-treasure-643c46",
+      "image": "https://www.gamerpower.com/offers/1b/6b352b122c532.jpg",
+      "endsOn": "2026-12-31",
+      "publishedAt": "2026-12-30T11:04:30.000Z",
+      "gamerpowerUrl": "https://www.gamerpower.com/another-crabs-treasure-epic-games-giveaway",
+      "firstSeenAt": "2026-12-30T17:20:17.552Z",
+      "endedAt": "2026-12-31T17:35:23.205Z"
     },
     {
       "id": 3920,
@@ -340,7 +353,6 @@
     "3628": "https://ravenhome.itch.io/liminal-lane",
     "3676": "https://truegamesstudio.itch.io/dire-echo",
     "3697": "https://truegamesstudio.itch.io/nightbell",
-    "3716": "https://na.alienwarearena.com/ucf/show/2175676/boards/contest-and-giveaways-global/Giveaway/dwarven-realms-steam-game-key-giveaway",
     "3771": "https://ravenhome.itch.io/liminal-space-holiday",
     "3861": "https://garagemonke.itch.io/rulebound",
     "3911": "https://snugpig.itch.io/easy-as-pi",
