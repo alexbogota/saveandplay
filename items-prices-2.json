@@ -1,9 +1,385 @@
 {
  "account": "Honest prices (second deal of the day)",
- "generatedAt": "2026-12-30T18:17:56.086Z",
+ "generatedAt": "2026-12-31T18:26:33.553Z",
  "windowHours": 48,
  "count": 72,
  "items": [
+  {
+   "source": "Eurogamer",
+   "domain": "eurogamer.net",
+   "title": "GTA 6 has sold over 65 million copies, according to new analyst estimates",
+   "link": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
+   "published": "2026-12-31T17:24:40.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "2026 was meant to be the year of Linux, but I reckon 2027 will be the year Windows gets its mojo back",
+   "link": "https://www.pcgamer.com/software/operating-systems/2026-was-meant-to-be-the-year-of-linux-but-i-reckon-2027-will-be-the-year-windows-gets-its-mojo-back/",
+   "published": "2026-12-31T17:00:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Rock Paper Shotgun",
+   "domain": "rockpapershotgun.com",
+   "title": "Jeremy's most anticipated PC games for 2027",
+   "link": "https://www.rockpapershotgun.com/jeremys-most-anticipated-pc-games-for-2027",
+   "published": "2026-12-31T17:00:00.000Z",
+   "status": "dropped",
+   "storyHeadline": "Jeremy's most anticipated PC games for 2027",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Eurogamer",
+   "domain": "eurogamer.net",
+   "title": "Russia declares Metro developer 4A Games \"undesirable\" weeks before Metro 2039's release",
+   "link": "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation",
+   "published": "2026-12-31T16:57:30.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Green Man Gaming blog",
+   "domain": "greenmangaming.com",
+   "title": "Indie Game Release Round-Up: January 2027",
+   "link": "https://www.greenmangaming.com/blog/indie-game-release-round-up-january-2027/",
+   "published": "2026-12-31T16:50:21.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals Freebies",
+   "domain": "gg.deals",
+   "title": "Epic’s new mobile FREEBIE is bound to leave a deep mark",
+   "link": "https://gg.deals/freebie/epics-new-mobile-freebie-is-bound-to-leave-a-deep-mark/",
+   "published": "2026-12-31T16:44:00.000Z",
+   "status": "dropped",
+   "storyHeadline": "Epic’s new mobile FREEBIE is bound to leave a deep mark",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "Epic’s new mobile FREEBIE is bound to leave a deep mark",
+   "link": "https://gg.deals/freebie/epics-new-mobile-freebie-is-bound-to-leave-a-deep-mark/",
+   "published": "2026-12-31T16:44:00.000Z",
+   "status": "dropped",
+   "storyHeadline": "Epic’s new mobile FREEBIE is bound to leave a deep mark",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "Steam Winter Sale 2026: the 50 Best Indie Game Deals Under $5",
+   "link": "https://gg.deals/wallet-friendly/steam-winter-sale-2026-the-50-best-indie-game-deals-under-5/",
+   "published": "2026-12-31T16:27:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Green Man Gaming blog",
+   "domain": "greenmangaming.com",
+   "title": "2026 in Gaming: 10 Games to Suit Every Kind of Player",
+   "link": "https://www.greenmangaming.com/blog/2026-in-gaming-10-games-to-suit-every-kind-of-player/",
+   "published": "2026-12-31T16:17:06.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "GamerPower (PC)",
+   "domain": "gamerpower.com",
+   "title": "PAYDAY 3 (Epic Games) Giveaway",
+   "link": "https://www.gamerpower.com/payday-3-epic-games-giveaway",
+   "published": "2026-12-31T16:06:14.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals Freebies",
+   "domain": "gg.deals",
+   "title": "Epic's final mystery freebie of 2026 is here! Get ready for some heist action",
+   "link": "https://gg.deals/freebie/epic-final-mystery-freebie-of-2026/",
+   "published": "2026-12-31T16:00:00.000Z",
+   "status": "dropped",
+   "storyHeadline": "Epic's final mystery freebie of 2026 is here! Get ready for some heist action",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "Epic's final mystery freebie of 2026 is here! Get ready for some heist action",
+   "link": "https://gg.deals/freebie/epic-final-mystery-freebie-of-2026/",
+   "published": "2026-12-31T16:00:00.000Z",
+   "status": "dropped",
+   "storyHeadline": "Epic's final mystery freebie of 2026 is here! Get ready for some heist action",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Rock Paper Shotgun",
+   "domain": "rockpapershotgun.com",
+   "title": "The RPS Selection Box: Edwin's bonus games of the year 2026",
+   "link": "https://www.rockpapershotgun.com/the-rps-selection-box-edwins-bonus-games-of-the-year-2026",
+   "published": "2026-12-31T16:00:00.000Z",
+   "status": "dropped",
+   "storyHeadline": "The RPS Selection Box: Edwin's bonus games of the year 2026",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Eurogamer",
+   "domain": "eurogamer.net",
+   "title": "Stalker 2's next chapter teased in cryptic New Year video pointing to 2027",
+   "link": "https://www.eurogamer.net/stalker-2-next-chapter-teaser-2027-monolith",
+   "published": "2026-12-31T15:41:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Eurogamer",
+   "domain": "eurogamer.net",
+   "title": "Warren Spector's Thick as Thieves goes open source now that development has ended",
+   "link": "https://www.eurogamer.net/thick-as-thieves-open-source-warren-spector-otherside",
+   "published": "2026-12-31T14:57:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "PC Gamer indie fanatic Jody Macgregor's top 10 games of 2026",
+   "link": "https://www.pcgamer.com/games/pc-gamer-indie-fanatic-jody-macgregors-top-10-games-of-2026/",
+   "published": "2026-12-31T14:55:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "Fanatical's BYO New Year Bundle offers cheap Steam keys for under $1!",
+   "link": "https://gg.deals/bundle/fanaticals-byo-new-year-bundle-offers-cheap-steam-keys-for-under-1/",
+   "published": "2026-12-31T14:47:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "Save on EA games & more with the latest Nintendo eShop deals in Europe",
+   "link": "https://gg.deals/deal/save-on-ea-games-more-with-the-latest-nintendo-eshop-deals-in-europe/",
+   "published": "2026-12-31T14:30:00.000Z",
+   "status": "dropped",
+   "storyHeadline": "Save on EA games & more with the latest Nintendo eShop deals in Europe",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Eurogamer",
+   "domain": "eurogamer.net",
+   "title": "Kingdom Come: Deliverance 2 director Daniel Vávra is building an open-world RPG on his own with AI",
+   "link": "https://www.eurogamer.net/kingdom-come-deliverance-2-daniel-vavra-ai-open-world-rpg",
+   "published": "2026-12-31T14:13:40.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "Generational life-sim RPG Kynseed is down to its best-ever price this Steam Winter Sale!",
+   "link": "https://gg.deals/deal/generational-life-sim-rpg-kynseed-is-down-to-its-best-ever-price-this-steam-winter-sale/",
+   "published": "2026-12-31T13:42:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals Freebies",
+   "domain": "gg.deals",
+   "title": "Strip the planet bare in this new free Steam demo, playable solo or in co-op",
+   "link": "https://gg.deals/freebie/strip-the-planet-until-its-gone-with-this-new-free-steam-demo-playable-solo-or-in-co-op/",
+   "published": "2026-12-31T12:23:00.000Z",
+   "status": "dropped",
+   "storyHeadline": "Strip the planet bare in this new free Steam demo, playable solo or in co-op",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "Strip the planet bare in this new free Steam demo, playable solo or in co-op",
+   "link": "https://gg.deals/freebie/strip-the-planet-until-its-gone-with-this-new-free-steam-demo-playable-solo-or-in-co-op/",
+   "published": "2026-12-31T12:23:00.000Z",
+   "status": "dropped",
+   "storyHeadline": "Strip the planet bare in this new free Steam demo, playable solo or in co-op",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "Steam Winter Sale steals: Grab Mewgenics at a record-low price",
+   "link": "https://gg.deals/deal/steam-winter-sale-steals-grab-mewgenics-at-a-record-low-price/",
+   "published": "2026-12-31T12:10:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "PC Gamer Hardware Awards 2026: All the best hardware from what's been a tough year for PC gamers",
+   "link": "https://www.pcgamer.com/hardware/pc-gamer-hardware-awards-2026-all-the-best-hardware-from-whats-been-a-tough-year-for-pc-gamers/",
+   "published": "2026-12-31T12:00:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Eurogamer",
+   "domain": "eurogamer.net",
+   "title": "GTA 6 is Eurogamer's game of the year 2026: Five developers from across the industry tell us why it's so special",
+   "link": "https://www.eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special",
+   "published": "2026-12-31T11:32:40.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "Postal 3 is no longer available on Steam! Here's where you can still buy it",
+   "link": "https://gg.deals/gaming-news/postal-3-is-no-longer-available-on-steam-heres-where-you-can-still-buy-it/",
+   "published": "2026-12-31T11:00:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Rock Paper Shotgun",
+   "domain": "rockpapershotgun.com",
+   "title": "The seventh RPS Christmas Cracker 2026",
+   "link": "https://www.rockpapershotgun.com/the-seventh-rps-christmas-cracker-2026",
+   "published": "2026-12-31T10:00:00.000Z",
+   "status": "dropped",
+   "storyHeadline": "The seventh RPS Christmas Cracker 2026",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "Eurogamer",
+   "domain": "eurogamer.net",
+   "title": "We cannot allow Grand Theft Auto 6 to be the last game of its kind",
+   "link": "https://www.eurogamer.net/gta-6-game-of-the-year-cannot-be-last-game-of-its-kind",
+   "published": "2026-12-31T10:00:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "Humble Gold Star Loadout Bundle packs 12 action-packed games for just $12!",
+   "link": "https://gg.deals/bundle/humble-gold-star-loadout-bundle/",
+   "published": "2026-12-31T09:55:20.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "Humble Kalypso Tycoons Bundle features Tropico 6, Railway Empire & more for just $15!",
+   "link": "https://gg.deals/bundle/humble-kalypso-tycoons-bundle/",
+   "published": "2026-12-31T08:55:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up",
+   "link": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
+   "published": "2026-12-31T03:06:04.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "GOG front page",
+   "domain": "gog.com",
+   "title": "Release: Butcher's Creek",
+   "link": "http://www.gog.com/news/release_butcher_s_creek",
+   "published": "2026-12-31T01:04:49.000Z",
+   "status": "store-own-news"
+  },
+  {
+   "source": "GOG front page",
+   "domain": "gog.com",
+   "title": "Release: Deck of Ashes",
+   "link": "http://www.gog.com/news/release_deck_of_ashes",
+   "published": "2026-12-31T01:02:47.000Z",
+   "status": "store-own-news"
+  },
+  {
+   "source": "PC Gamer",
+   "domain": "pcgamer.com",
+   "title": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
+   "link": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
+   "published": "2026-12-30T23:15:21.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "Tactical Breach Wizards returns to its best-ever price on Steam! Grab the acclaimed strategy game at 50% off",
+   "link": "https://gg.deals/deal/tactical-breach-wizards-returns-to-its-best-ever-price-on-steam-grab-the-acclaimed-strategy-game-at-50-off/",
+   "published": "2026-12-30T20:30:00.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "Two monster racing games are getting DELISTED TOMORROW: both are 92% off right now!",
+   "link": "https://gg.deals/gaming-news/two-monster-racing-games-are-getting-delisted-tomorrow-both-are-92-off-right-now/",
+   "published": "2026-12-30T20:01:31.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
+  {
+   "source": "gg.deals News",
+   "domain": "gg.deals",
+   "title": "Humble’s new bundle holds the keys to a collection of escape room mysteries",
+   "link": "https://gg.deals/bundle/humbles-new-bundle-holds-the-keys-to-a-collection-of-escape-room-mysteries/",
+   "published": "2026-12-30T19:32:11.000Z",
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
+  },
   {
    "source": "gg.deals News",
    "domain": "gg.deals",
@@ -11,6 +387,7 @@
    "link": "https://gg.deals/deal/nintendo-eshop-deals-save-on-mewgenics-ikaruga-and-more-in-the-latest-sale/",
    "published": "2026-12-30T18:13:33.000Z",
    "status": "dropped",
+   "storyHeadline": "Save on EA games & more with the latest Nintendo eShop deals in Europe",
    "score": 3,
    "note": "one site, no keyword of the account, not about a game we list"
   },
@@ -83,19 +460,9 @@
    "link": "https://www.rockpapershotgun.com/marks-most-anticipated-pc-games-for-2027",
    "published": "2026-12-30T17:00:00.000Z",
    "status": "dropped",
-   "storyHeadline": "Mark's most anticipated PC games for 2027",
+   "storyHeadline": "Jeremy's most anticipated PC games for 2027",
    "score": 3,
    "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "Indie Game Bundles",
-   "domain": "indiegamebundles.com",
-   "title": "Grab a FREE DRM-Free Copy of Anna’s Quest on GOG",
-   "link": "https://www.indiegamebundles.com/grab-a-free-drm-free-copy-of-annas-quest-on-gog/",
-   "published": "2026-12-30T16:34:40.000Z",
-   "status": "topic-below-cut",
-   "storyHeadline": "Anna's Quest is FREE to keep on GOG for a limited time!",
-   "score": 9
   },
   {
    "source": "gg.deals Freebies",
@@ -104,7 +471,7 @@
    "link": "https://gg.deals/freebie/epics-latest-mystery-freebie-december-30-is-a-real-treasure/",
    "published": "2026-12-30T16:31:00.000Z",
    "status": "dropped",
-   "storyHeadline": "Epic's latest mystery freebie (December 29) isn't one to castaway",
+   "storyHeadline": "Epic's latest mystery freebie (December 30) is a real treasure",
    "score": 3,
    "note": "one site, no keyword of the account, not about a game we list"
   },
@@ -115,19 +482,9 @@
    "link": "https://gg.deals/freebie/epics-latest-mystery-freebie-december-30-is-a-real-treasure/",
    "published": "2026-12-30T16:31:00.000Z",
    "status": "dropped",
-   "storyHeadline": "Epic's latest mystery freebie (December 29) isn't one to castaway",
+   "storyHeadline": "Epic's latest mystery freebie (December 30) is a real treasure",
    "score": 3,
    "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "Indie Game Bundles",
-   "domain": "indiegamebundles.com",
-   "title": "Another Crab’s Treasure is FREE on Epic Games Store",
-   "link": "https://www.indiegamebundles.com/another-crabs-treasure-is-free-on-epic-games-store/",
-   "published": "2026-12-30T16:25:47.000Z",
-   "status": "topic-below-cut",
-   "storyHeadline": "Another Crab’s Treasure is FREE on Epic Games Store",
-   "score": 6
   },
   {
    "source": "PC Gamer",
@@ -175,9 +532,9 @@
    "title": "Another Crab's Treasure (Epic Games) Giveaway",
    "link": "https://www.gamerpower.com/another-crabs-treasure-epic-games-giveaway",
    "published": "2026-12-30T16:04:30.000Z",
-   "status": "topic-below-cut",
-   "storyHeadline": "Another Crab’s Treasure is FREE on Epic Games Store",
-   "score": 6
+   "status": "dropped",
+   "score": 3,
+   "note": "one site, no keyword of the account, not about a game we list"
   },
   {
    "source": "PC Gamer",
@@ -196,7 +553,7 @@
    "link": "https://www.rockpapershotgun.com/the-rps-selection-box-jeremys-bonus-games-of-the-year-2026",
    "published": "2026-12-30T16:00:00.000Z",
    "status": "dropped",
-   "storyHeadline": "The RPS Selection Box: Jeremy's bonus games of the year 2026",
+   "storyHeadline": "The RPS Selection Box: Edwin's bonus games of the year 2026",
    "score": 3,
    "note": "one site, no keyword of the account, not about a game we list"
   },
@@ -238,7 +595,7 @@
    "published": "2026-12-30T14:36:00.000Z",
    "status": "topic-below-cut",
    "storyHeadline": "Anna's Quest is FREE to keep on GOG for a limited time!",
-   "score": 9
+   "score": 6
   },
   {
    "source": "gg.deals News",
@@ -248,7 +605,7 @@
    "published": "2026-12-30T14:36:00.000Z",
    "status": "topic-below-cut",
    "storyHeadline": "Anna's Quest is FREE to keep on GOG for a limited time!",
-   "score": 9
+   "score": 6
   },
   {
    "source": "GamerPower (PC)",
@@ -258,7 +615,7 @@
    "published": "2026-12-30T14:12:17.000Z",
    "status": "topic-below-cut",
    "storyHeadline": "Anna's Quest is FREE to keep on GOG for a limited time!",
-   "score": 9
+   "score": 6
   },
   {
    "source": "gg.deals News",
@@ -297,18 +654,6 @@
    "link": "https://gg.deals/freebie/free-dave-the-diver-godzilla-content-pack-is-back/",
    "published": "2026-12-30T13:19:49.000Z",
    "status": "dropped",
-   "storyHeadline": "FREE Dave the Diver Godzilla Content Pack is back! Grab it while you can (updated)",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "FREE Dave the Diver Godzilla Content Pack is back! Grab it while you can (updated)",
-   "link": "https://gg.deals/freebie/free-dave-the-diver-godzilla-content-pack-is-back/",
-   "published": "2026-12-30T13:19:49.000Z",
-   "status": "dropped",
-   "storyHeadline": "FREE Dave the Diver Godzilla Content Pack is back! Grab it while you can (updated)",
    "score": 3,
    "note": "one site, no keyword of the account, not about a game we list"
   },
@@ -319,38 +664,6 @@
    "link": "https://gg.deals/freebie/deep-drift-signal-below-is-currently-free-to-keep-on-steam-but-thats-about-to-change/",
    "published": "2026-12-30T13:14:00.000Z",
    "status": "dropped",
-   "storyHeadline": "Deep Drift Signal Below is currently FREE to keep on Steam, but that's about to change",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "Deep Drift Signal Below is currently FREE to keep on Steam, but that's about to change",
-   "link": "https://gg.deals/freebie/deep-drift-signal-below-is-currently-free-to-keep-on-steam-but-thats-about-to-change/",
-   "published": "2026-12-30T13:14:00.000Z",
-   "status": "dropped",
-   "storyHeadline": "Deep Drift Signal Below is currently FREE to keep on Steam, but that's about to change",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "Last chance to redeem your Legacy Games codes! The store shuts down tomorrow",
-   "link": "https://gg.deals/gaming-news/last-chance-to-redeem-your-legacy-games-codes-the-store-shuts-down-tomorrow/",
-   "published": "2026-12-30T12:45:51.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "Epic Games Holiday Sale 2026: the 50 Best Historical Low Deals",
-   "link": "https://gg.deals/deal/epic-games-holiday-sale-2026-the-50-best-historical-low-deals/",
-   "published": "2026-12-30T12:09:00.000Z",
-   "status": "dropped",
    "score": 3,
    "note": "one site, no keyword of the account, not about a game we list"
   },
@@ -360,26 +673,6 @@
    "title": "PC Gamer Hardware Awards: The best webcam of 2026 is... the Yololiv Yolocam S3",
    "link": "https://www.pcgamer.com/hardware/webcams/pc-gamer-hardware-awards-the-best-webcam-of-2026-is-the-yololiv-yolocam-s3/",
    "published": "2026-12-30T12:00:00.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "Fanatical's Winter Sale 2026 brings Warner Bros. games at up to 90% off",
-   "link": "https://gg.deals/deal/fanaticals-winter-sale-2026/",
-   "published": "2026-12-30T11:37:36.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "FANTASY LIFE i: The Girl Who Steals Time hits a new all-time low on Steam!",
-   "link": "https://gg.deals/deal/fantasy-life-i-the-girl-who-steals-time-hits-a-new-all-time-low-on-steam/",
-   "published": "2026-12-30T10:31:33.000Z",
    "status": "dropped",
    "score": 3,
    "note": "one site, no keyword of the account, not about a game we list"
@@ -401,17 +694,7 @@
    "link": "https://www.rockpapershotgun.com/the-sixth-rps-christmas-cracker-2026",
    "published": "2026-12-30T10:00:00.000Z",
    "status": "dropped",
-   "storyHeadline": "The sixth RPS Christmas Cracker 2026",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "Here are Steam's 100 best-selling games of 2026! Did your favorites make the cut?",
-   "link": "https://gg.deals/gaming-news/here-are-steams-100-best-selling-games-of-2026-did-your-favorites-make-the-cut/",
-   "published": "2026-12-30T09:18:00.000Z",
-   "status": "dropped",
+   "storyHeadline": "The seventh RPS Christmas Cracker 2026",
    "score": 3,
    "note": "one site, no keyword of the account, not about a game we list"
   },
@@ -444,16 +727,6 @@
    "note": "one site, no keyword of the account, not about a game we list"
   },
   {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "Warhammer 40,000: Dark Heresy faces a short delay by the Emperor’s decree",
-   "link": "https://gg.deals/gaming-news/warhammer-40000-dark-heresy-faces-a-short-delay-by-the-emperors-decree/",
-   "published": "2026-12-29T19:14:37.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
    "source": "PC Gamer",
    "domain": "pcgamer.com",
    "title": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out",
@@ -462,281 +735,6 @@
    "status": "topic-below-cut",
    "storyHeadline": "PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out",
    "score": 6
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "Megabonk gets smacked down to its best-ever price for the Steam Winter Sale!",
-   "link": "https://gg.deals/deal/megabonk-gets-smacked-down-to-its-best-ever-price-for-the-steam-winter-sale/",
-   "published": "2026-12-29T18:32:00.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "Prime Gaming (Amazon Luna) rounds off 2026 with one final FREEBIE",
-   "link": "https://gg.deals/subscription-news/prime-gaming-amazon-luna-rounds-off-2026-with-one-final-freebie/",
-   "published": "2026-12-29T18:01:25.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "PC Gamer",
-   "domain": "pcgamer.com",
-   "title": "GTA 6 just made me love Crimson Desert even more",
-   "link": "https://www.pcgamer.com/games/rpg/gta-6-just-made-me-love-crimson-desert-even-more/",
-   "published": "2026-12-29T18:00:00.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "Get a whole bundle of laughs with two games and DLC for $4.28 on Steam",
-   "link": "https://gg.deals/bundle/get-a-whole-bundle-of-laughs-with-two-games-and-dlc-for-428-on-steam/",
-   "published": "2026-12-29T17:38:43.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "Steam's Winter Sale drops a ton of Battlefield games down to their historical lows!",
-   "link": "https://gg.deals/deal/steams-winter-sale-drops-a-ton-of-battlefield-games-down-to-their-historical-lows/",
-   "published": "2026-12-29T17:21:00.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "Rock Paper Shotgun",
-   "domain": "rockpapershotgun.com",
-   "title": "Edwin's most anticipated PC games for 2027",
-   "link": "https://www.rockpapershotgun.com/edwins-most-anticipated-pc-games-for-2027",
-   "published": "2026-12-29T17:00:00.000Z",
-   "status": "dropped",
-   "storyHeadline": "Mark's most anticipated PC games for 2027",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "WinGameStore Holiday Sale boasts over 3,500 deals, including Persona 3 Reload, Ready or Not & more",
-   "link": "https://gg.deals/deal/wingamestore-holiday-sale/",
-   "published": "2026-12-29T16:30:00.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "Indie Game Bundles",
-   "domain": "indiegamebundles.com",
-   "title": "The Survivalists is FREE on Epic Games Store",
-   "link": "https://www.indiegamebundles.com/the-survivalists-is-free-on-epic-games-store/",
-   "published": "2026-12-29T16:08:55.000Z",
-   "status": "topic-below-cut",
-   "storyHeadline": "Another Crab’s Treasure is FREE on Epic Games Store",
-   "score": 6
-  },
-  {
-   "source": "GamerPower (PC)",
-   "domain": "gamerpower.com",
-   "title": "The Survivalists (Epic Games) Giveaway",
-   "link": "https://www.gamerpower.com/the-survivalists-epic-games-giveaway",
-   "published": "2026-12-29T16:06:57.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "gg.deals Freebies",
-   "domain": "gg.deals",
-   "title": "Epic's latest mystery freebie (December 29) isn't one to castaway",
-   "link": "https://gg.deals/freebie/epics-latest-mystery-freebie-december-29-isnt-one-to-castaway/",
-   "published": "2026-12-29T16:02:00.000Z",
-   "status": "dropped",
-   "storyHeadline": "Epic's latest mystery freebie (December 29) isn't one to castaway",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "gg.deals News",
-   "domain": "gg.deals",
-   "title": "Epic's latest mystery freebie (December 29) isn't one to castaway",
-   "link": "https://gg.deals/freebie/epics-latest-mystery-freebie-december-29-isnt-one-to-castaway/",
-   "published": "2026-12-29T16:02:00.000Z",
-   "status": "dropped",
-   "storyHeadline": "Epic's latest mystery freebie (December 29) isn't one to castaway",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "PC Gamer",
-   "domain": "pcgamer.com",
-   "title": "I've loved a few painfully expensive laptops this year, but the utterly endearing Framework 13 Pro still has hold of my heart",
-   "link": "https://www.pcgamer.com/hardware/gaming-laptops/ive-loved-a-few-painfully-expensive-laptops-this-year-but-the-utterly-endearing-framework-13-pro-still-has-hold-of-my-heart/",
-   "published": "2026-12-29T16:00:00.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "Rock Paper Shotgun",
-   "domain": "rockpapershotgun.com",
-   "title": "The RPS Selection Box: James' bonus games of the year 2026",
-   "link": "https://www.rockpapershotgun.com/the-rps-selection-box-james-bonus-games-of-the-year-2026",
-   "published": "2026-12-29T16:00:00.000Z",
-   "status": "dropped",
-   "storyHeadline": "The RPS Selection Box: Jeremy's bonus games of the year 2026",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "Eurogamer",
-   "domain": "eurogamer.net",
-   "title": "Marbles on Stream developer says it won't \"abandon\" AI tools after Twitch boycott and Steam review backlash",
-   "link": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds",
-   "published": "2026-12-29T15:52:10.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "Eurogamer",
-   "domain": "eurogamer.net",
-   "title": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
-   "link": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
-   "published": "2026-12-29T15:14:20.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "PC Gamer",
-   "domain": "pcgamer.com",
-   "title": "2026 was an all-timer year for classic games, including some that seemed totally dead",
-   "link": "https://www.pcgamer.com/games/2026-was-an-all-timer-year-for-classic-games-including-some-that-seemed-totally-dead/",
-   "published": "2026-12-29T15:00:00.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "Eurogamer",
-   "domain": "eurogamer.net",
-   "title": "Konami wants \"second and third waves\" of Silent Hill games, with more Silent Hill 1 remake news to come",
-   "link": "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto",
-   "published": "2026-12-29T14:30:30.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "gg.deals Freebies",
-   "domain": "gg.deals",
-   "title": "All Passengers Buckle Up's FREE Steam demo reaches new heights, with 325K concurrent players!",
-   "link": "https://gg.deals/freebie/all-passengers-buckle-ups-free-steam-demo-reaches-new-heights-with-325k-concurrent-players/",
-   "published": "2026-12-29T14:25:00.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "PC Gamer",
-   "domain": "pcgamer.com",
-   "title": "Having correctly predicted every beat of PC gaming in 2026* I am once more using my prophetic powers to manifest a banging 2027",
-   "link": "https://www.pcgamer.com/hardware/having-correctly-predicted-every-beat-of-pc-gaming-in-2026-i-am-once-more-using-my-prophetic-powers-to-manifest-a-banging-2027/",
-   "published": "2026-12-29T14:00:00.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "PC Gamer",
-   "domain": "pcgamer.com",
-   "title": "PC Gamer Hardware Awards: The best VR headset of 2026 is... the Steam Frame",
-   "link": "https://www.pcgamer.com/hardware/vr-hardware/pc-gamer-hardware-awards-the-best-vr-headset-of-2026-is-the-steam-frame/",
-   "published": "2026-12-29T14:00:00.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "PC Gamer",
-   "domain": "pcgamer.com",
-   "title": "PC Gamer survival sicko Christopher Livingston's top 10 games of the year",
-   "link": "https://www.pcgamer.com/games/pc-gamer-survival-dweeb-christopher-livingstons-top-10-games-of-the-year/",
-   "published": "2026-12-29T13:00:00.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "PC Gamer",
-   "domain": "pcgamer.com",
-   "title": "PC Gamer Hardware Awards: The best gaming mouse of 2026 is... the Razer Viper V4 Pro",
-   "link": "https://www.pcgamer.com/hardware/gaming-mice/pc-gamer-hardware-awards-the-best-gaming-mouse-of-2026-is-the-razer-viper-v4-pro/",
-   "published": "2026-12-29T12:00:00.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "gg.deals Freebies",
-   "domain": "gg.deals",
-   "title": "This brutal side-scrolling beat 'em up is now FREE to keep on IndieGala!",
-   "link": "https://gg.deals/freebie/this-brutal-side-scrolling-beat-em-up-is-now-free-to-keep-on-indiegala/",
-   "published": "2026-12-29T11:09:44.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "Rock Paper Shotgun",
-   "domain": "rockpapershotgun.com",
-   "title": "The fifth RPS Christmas Cracker 2026",
-   "link": "https://www.rockpapershotgun.com/the-fifth-rps-christmas-cracker-2026",
-   "published": "2026-12-29T10:00:00.000Z",
-   "status": "dropped",
-   "storyHeadline": "The sixth RPS Christmas Cracker 2026",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "Eurogamer",
-   "domain": "eurogamer.net",
-   "title": "My favourite moment of the year was the worst part of GTA 6",
-   "link": "https://www.eurogamer.net/gta-6-best-of-2026",
-   "published": "2026-12-29T10:00:00.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "Indie Game Bundles",
-   "domain": "indiegamebundles.com",
-   "title": "Get Microsoft Office 2024 Professional Plus for Just $39.97 – Lifetime License, No Subscription",
-   "link": "https://www.indiegamebundles.com/get-microsoft-office-2024-professional-plus/",
-   "published": "2026-12-29T09:14:00.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
-  },
-  {
-   "source": "PC Gamer",
-   "domain": "pcgamer.com",
-   "title": "Tabletop Simulator dev uses 'AI-assisted programming' but denies use of AI-generated art following community suspicions",
-   "link": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/",
-   "published": "2026-12-28T22:42:48.000Z",
-   "status": "dropped",
-   "score": 3,
-   "note": "one site, no keyword of the account, not about a game we list"
   }
  ]
 }

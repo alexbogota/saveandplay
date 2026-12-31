@@ -1,5 +1,5 @@
-# Brief: Honest prices (@saveandplay@lemmy.zip), 2026-12-30 18:17 UTC
-Prices checked 2026-12-30 17:18 UTC (1 h ago). News: 11 of 11 sources read, 72 items from the last 48 h, 0 of 53 offered deals mentioned.
+# Brief: Honest prices (@saveandplay@lemmy.zip), 2026-12-31 18:26 UTC
+Prices checked 2026-12-31 17:33 UTC (1 h ago). News: 10 of 11 sources read, 72 items from the last 48 h, 0 of 53 offered deals mentioned.
 
 Write ONE post about the first item below (take another one only if it looks wrong, and say why).
 Rules:
@@ -10,65 +10,63 @@ Rules:
 - Say lowest price we've tracked only if the brief says so; never write lowest ever.
 - The post is made by scripts/post-lemmy.mjs from a template, without AI. This account is automated and some links are affiliate links; the profile says so.
 
-## 1. Hitman 2: Silent Assassin: GOG $0.89 (was $8.99, -90%)
-Sale ends 2027-01-03 07:59 UTC (in 4 days). Price checked 2026-12-30 17:14 UTC. Score 11.
-Why today: lowest price we've tracked (15 days of data); deepest-discount rank 6 of 53.
-Link for the post (link to our site): https://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=lemmy-prices&utm_medium=social&utm_campaign=deals-2026-12-30
-Cover image: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/6850/header.jpg?t=1732293077
-Alt text: Cover art for Hitman 2: Silent Assassin
-
-## 2. Alan Wake: GOG $1.49 (was $14.99, -90%)
-Sale ends 2027-01-03 07:59 UTC (in 4 days). Price checked 2026-12-30 17:14 UTC. Score 11.
-Why today: lowest price we've tracked (21 days of data); deepest-discount rank 8 of 53.
-Link for the post (link to our site): https://saveandplay.com/deals/gog/alan-wake/?utm_source=lemmy-prices&utm_medium=social&utm_campaign=deals-2026-12-30
+## 1. Alan Wake: GOG $1.49 (was $14.99, -90%)
+Sale ends 2027-01-03 07:59 UTC (in 3 days). Price checked 2026-12-31 17:27 UTC. Score 11.
+Why today: lowest price we've tracked (22 days of data); deepest-discount rank 6 of 53.
+Link for the post (link to our site): https://saveandplay.com/deals/gog/alan-wake/?utm_source=lemmy-prices&utm_medium=social&utm_campaign=deals-2026-12-31
 Cover image: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108710/9c1728f937c2a7e632b447b02e442f6a5d88515c/header.jpg?t=1769717716
 Alt text: Cover art for Alan Wake
 
-## 3. Anachronox: GOG $0.99 (was $6.99, -86%)
-Sale ends 2027-01-03 07:59 UTC (in 4 days). Price checked 2026-12-30 17:14 UTC. Score 10.6.
-Why today: lowest price we've tracked (15 days of data); deepest-discount rank 11 of 53.
-Link for the post (link to our site): https://saveandplay.com/deals/gog/anachronox/?utm_source=lemmy-prices&utm_medium=social&utm_campaign=deals-2026-12-30
+## 2. Castlevania: Lords of Shadow 2: IndieGala $7.99 (was $39.99, -80%)
+Sale ends 2027-01-01 23:59 UTC (in 30 h). Price checked 2026-12-31 17:33 UTC. Score 11.
+Why today: sale ends in 30 h; lowest price we've tracked (15 days of data); deepest-discount rank 32 of 53.
+Link for the post (link to our site): https://saveandplay.com/deals/indiegala/castlevania-lords-of-shadow-2/?utm_source=lemmy-prices&utm_medium=social&utm_campaign=deals-2026-12-31
+Cover image: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239250/header.jpg?t=1737506536
+Alt text: Cover art for Castlevania: Lords of Shadow 2
+
+## 3. Tomb Raider: Anniversary: GOG $0.99 (was $8.99, -89%)
+Sale ends 2027-01-03 07:59 UTC (in 3 days). Price checked 2026-12-31 17:27 UTC. Score 10.9.
+Why today: lowest price we've tracked (16 days of data); deepest-discount rank 8 of 53.
+Link for the post (link to our site): https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=lemmy-prices&utm_medium=social&utm_campaign=deals-2026-12-31
+Cover image: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8000/header.jpg?t=1729009457
+Alt text: Cover art for Tomb Raider: Anniversary
+
+## 4. Anachronox: GOG $0.99 (was $6.99, -86%)
+Sale ends 2027-01-03 07:59 UTC (in 3 days). Price checked 2026-12-31 17:27 UTC. Score 10.6.
+Why today: lowest price we've tracked (16 days of data); deepest-discount rank 10 of 53.
+Link for the post (link to our site): https://saveandplay.com/deals/gog/anachronox/?utm_source=lemmy-prices&utm_medium=social&utm_campaign=deals-2026-12-31
 Cover image: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242940/header.jpg?t=1783003650
 Alt text: Cover art for Anachronox
 
-## 4. Tomb Raider: Legend: GOG $0.99 (was $6.99, -86%)
-Sale ends 2027-01-03 07:59 UTC (in 4 days). Price checked 2026-12-30 17:14 UTC. Score 10.6.
-Why today: lowest price we've tracked (15 days of data); deepest-discount rank 12 of 53.
-Link for the post (link to our site): https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=lemmy-prices&utm_medium=social&utm_campaign=deals-2026-12-30
+## 5. Tomb Raider: Legend: GOG $0.99 (was $6.99, -86%)
+Sale ends 2027-01-03 07:59 UTC (in 3 days). Price checked 2026-12-31 17:27 UTC. Score 10.6.
+Why today: lowest price we've tracked (16 days of data); deepest-discount rank 11 of 53.
+Link for the post (link to our site): https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=lemmy-prices&utm_medium=social&utm_campaign=deals-2026-12-31
 Cover image: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7000/header.jpg?t=1729009388
 Alt text: Cover art for Tomb Raider: Legend
 
-## 5. Wizardry 8: GOG $1.49 (was $9.99, -85%)
-Sale ends 2027-01-03 07:59 UTC (in 4 days). Price checked 2026-12-30 17:14 UTC. Score 10.5.
-Why today: lowest price we've tracked (15 days of data); deepest-discount rank 16 of 53.
-Link for the post (link to our site): https://saveandplay.com/deals/gog/wizardry-8/?utm_source=lemmy-prices&utm_medium=social&utm_campaign=deals-2026-12-30
-Cover image: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/245450/header.jpg?t=1774276664
-Alt text: Cover art for Wizardry 8
-
 ## News on the topic (no deal)
-- gg.deals Freebies, Dec 30: "FREE Evoland 2 Steam key drop is now live on Lenovo Gaming" https://gg.deals/freebie/free-evoland-2-steam-key-drop-is-now-live-on-lenovo-gaming/ | With 9,500 keys up for grabs, it&rsquo;s time to get in line and snag yours.
-- gg.deals News, Dec 30: "Steam Winter Sale 2026: 30 fantastic roguelikes under $10" https://gg.deals/wallet-friendly/steam-winter-sale-2026-30-fantastic-roguelikes-under-10/ | One more run?
+- gg.deals News, Dec 31: "Fanatical's BYO New Year Bundle offers cheap Steam keys for under $1!" https://gg.deals/bundle/fanaticals-byo-new-year-bundle-offers-cheap-steam-keys-for-under-1/ | New year, new games.
+- gg.deals Freebies, Dec 31: "Strip the planet bare in this new free Steam demo, playable solo or in co-op" https://gg.deals/freebie/strip-the-planet-until-its-gone-with-this-new-free-steam-demo-playable-solo-or-in-co-op/ | The peel deal.
 
 ## Topics for articles (stories without a deal; headlines and links only. Write an article only if the owner asks)
-1. Anna's Quest is FREE to keep on GOG for a limited time! (score 11)
-Why now: 3 sites wrote about it in the last 48 h (gamerpower.com, gg.deals, indiegamebundles.com); matches keywords: free; newest Dec 30.
-- Indie Game Bundles, Dec 30: "Grab a FREE DRM-Free Copy of Anna’s Quest on GOG" https://www.indiegamebundles.com/grab-a-free-drm-free-copy-of-annas-quest-on-gog/
+1. Anna's Quest is FREE to keep on GOG for a limited time! (score 8)
+Why now: 2 sites wrote about it in the last 48 h (gamerpower.com, gg.deals); matches keywords: free; newest Dec 30.
 - gg.deals Freebies, Dec 30: "Anna's Quest is FREE to keep on GOG for a limited time!" https://gg.deals/freebie/annas-quest-is-free-to-keep-on-gog-for-a-limited-time/
 - GamerPower (PC), Dec 30: "Anna's Quest (GOG) Giveaway" https://www.gamerpower.com/annas-quest-gog-giveaway
-2. Another Crab’s Treasure is FREE on Epic Games Store (score 8)
-Why now: 2 sites wrote about it in the last 48 h (gamerpower.com, indiegamebundles.com); matches keywords: free; newest Dec 30.
-- Indie Game Bundles, Dec 30: "Another Crab’s Treasure is FREE on Epic Games Store" https://www.indiegamebundles.com/another-crabs-treasure-is-free-on-epic-games-store/
-- GamerPower (PC), Dec 30: "Another Crab's Treasure (Epic Games) Giveaway" https://www.gamerpower.com/another-crabs-treasure-epic-games-giveaway
-3. Nintendo eShop deals: Save on Mewgenics, Ikaruga and more in the latest sale (score 7)
-Why now: 1 site wrote about it in the last 48 h (gg.deals); matches keywords: sale, deals; newest Dec 30.
-- gg.deals News, Dec 30: "Nintendo eShop deals: Save on Mewgenics, Ikaruga and more in the latest sale" https://gg.deals/deal/nintendo-eshop-deals-save-on-mewgenics-ikaruga-and-more-in-the-latest-sale/
-4. Steam Winter Sale deals: BALL x PIT smashes its way to an historical low price! (score 7)
-Why now: 1 site wrote about it in the last 48 h (gg.deals); matches keywords: sale, price, deals; newest Dec 30.
-- gg.deals News, Dec 30: "Steam Winter Sale deals: BALL x PIT smashes its way to an historical low price!" https://gg.deals/deal/steam-winter-sale-deals-ball-x-pit-smashes-its-way-to-an-historical-low-price/
-5. ENDING SOON: Humble's Women-Led Games Grant Program Bundle gets you 15 titles for $10 (updated) (score 7)
-Why now: 1 site wrote about it in the last 48 h (gg.deals); matches keywords: bundle, humble; newest Dec 30.
-- gg.deals News, Dec 30: "ENDING SOON: Humble's Women-Led Games Grant Program Bundle gets you 15 titles for $10 (updated)" https://gg.deals/bundle/humble-women-led-games-grant-program-bundle/
+2. Steam Winter Sale 2026: the 50 Best Indie Game Deals Under $5 (score 7)
+Why now: 1 site wrote about it in the last 48 h (gg.deals); matches keywords: sale, deals; newest Dec 31.
+- gg.deals News, Dec 31: "Steam Winter Sale 2026: the 50 Best Indie Game Deals Under $5" https://gg.deals/wallet-friendly/steam-winter-sale-2026-the-50-best-indie-game-deals-under-5/
+3. Save on EA games & more with the latest Nintendo eShop deals in Europe (score 7)
+Why now: 1 site wrote about it in the last 48 h (gg.deals); matches keywords: sale, deals; newest Dec 31.
+- gg.deals News, Dec 31: "Save on EA games & more with the latest Nintendo eShop deals in Europe" https://gg.deals/deal/save-on-ea-games-more-with-the-latest-nintendo-eshop-deals-in-europe/
+4. Generational life-sim RPG Kynseed is down to its best-ever price this Steam Winter Sale! (score 7)
+Why now: 1 site wrote about it in the last 48 h (gg.deals); matches keywords: sale, price; newest Dec 31.
+- gg.deals News, Dec 31: "Generational life-sim RPG Kynseed is down to its best-ever price this Steam Winter Sale!" https://gg.deals/deal/generational-life-sim-rpg-kynseed-is-down-to-its-best-ever-price-this-steam-winter-sale/
+5. Steam Winter Sale steals: Grab Mewgenics at a record-low price (score 7)
+Why now: 1 site wrote about it in the last 48 h (gg.deals); matches keywords: sale, price; newest Dec 31.
+- gg.deals News, Dec 31: "Steam Winter Sale steals: Grab Mewgenics at a record-low price" https://gg.deals/deal/steam-winter-sale-steals-grab-mewgenics-at-a-record-low-price/
 
 Left out: 15 other-store deals, 1 hidden duplicates, 0 under 50%, 0 ended, 0 ending within 6 h, 0 old prices, 3 taken by another account today.
-Sources not read: none.
-Built by: commit a9aae42, schedule, run #91 attempt 1.
+Sources not read: Indie Game Bundles (HTTP 415).
+Built by: commit 9c48b67, schedule, run #92 attempt 1.

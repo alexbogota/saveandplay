@@ -1,57 +1,159 @@
 {
   "account": "Honest prices (second deal of the day)",
-  "generatedAt": "2026-12-30T18:17:56.086Z",
-  "builtBy": "commit a9aae42, schedule, run #91 attempt 1",
-  "pricesCheckedAt": "2026-12-30T17:18:16.882Z",
+  "generatedAt": "2026-12-31T18:26:33.553Z",
+  "builtBy": "commit 9c48b67, schedule, run #92 attempt 1",
+  "pricesCheckedAt": "2026-12-31T17:33:02.413Z",
   "warnings": [],
   "candidates": [
     {
-      "id": "gog-tomb-raider-anniversary",
+      "id": "gog-divinity-2-developer-s-cut",
       "kind": "deal",
-      "title": "Tomb Raider: Anniversary",
+      "title": "Divinity 2: Developer's Cut",
       "store": "GOG",
-      "price": 0.99,
-      "was": 8.99,
-      "discount": 89,
+      "price": 1.99,
+      "was": 19.99,
+      "discount": 90,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 86,
-      "priceCheckedAt": "2026-12-30T17:14:16.425Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8000/header.jpg?t=1729009457",
+      "endsInHours": 62,
+      "priceCheckedAt": "2026-12-31T17:27:13.302Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219780/header.jpg?t=1765504781",
       "drminfo": null,
-      "coverAlt": "Cover art for Tomb Raider: Anniversary",
+      "coverAlt": "Cover art for Divinity 2: Developer's Cut",
       "facts": {
-        "year": 2007,
+        "year": 2012,
         "genres": [
-          "Action",
-          "Adventure",
-          "Platformer"
+          "Role-playing",
+          "TPP",
+          "Fantasy"
         ],
         "tags": [
-          "Adventure",
-          "Action",
-          "2D",
+          "Fantasy",
+          "Story Rich",
+          "Atmospheric",
+          "Role-playing",
           "Classic",
-          "Platformer",
-          "Good Old Game"
+          "Female Protagonist",
+          "Great Soundtrack",
+          "Funny",
+          "Third Person",
+          "Open World",
+          "Difficult",
+          "Magic",
+          "Medieval",
+          "CRPG"
         ]
       },
       "marketplace": false,
       "compareTo": null,
-      "score": 10.9,
-      "discountRank": 10,
+      "score": 11,
+      "discountRank": 8,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 17,
+        "lowest": true,
+        "since": "2026-10-05"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/gog/divinity-2-developer-s-cut/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-31",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "lowest price we've tracked (17 days of data)",
+        "deepest-discount rank 8 of 55"
+      ]
+    },
+    {
+      "id": "indiegala-castlevania-lords-of-shadow-2",
+      "kind": "deal",
+      "title": "Castlevania: Lords of Shadow 2",
+      "store": "IndieGala",
+      "price": 7.99,
+      "was": 39.99,
+      "discount": 80,
+      "endsAt": "2027-01-01T23:59:00Z",
+      "endsInHours": 30,
+      "priceCheckedAt": "2026-12-31T17:33:02.413Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239250/header.jpg?t=1737506536",
+      "drminfo": "Steam key",
+      "coverAlt": "Cover art for Castlevania: Lords of Shadow 2",
+      "facts": {
+        "year": 2014,
+        "genres": [
+          "Action",
+          "Adventure"
+        ],
+        "tags": []
+      },
+      "marketplace": false,
+      "compareTo": null,
+      "score": 11,
+      "discountRank": 34,
       "sites": 0,
       "mentions": [],
       "history": {
         "days": 15,
         "lowest": true,
+        "since": "2026-10-05"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/indiegala/castlevania-lords-of-shadow-2/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-31",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "sale ends in 30 h",
+        "lowest price we've tracked (15 days of data)",
+        "deepest-discount rank 34 of 55"
+      ]
+    },
+    {
+      "id": "gog-anachronox",
+      "kind": "deal",
+      "title": "Anachronox",
+      "store": "GOG",
+      "price": 0.99,
+      "was": 6.99,
+      "discount": 86,
+      "endsAt": "2027-01-03T09:59:00+02:00",
+      "endsInHours": 62,
+      "priceCheckedAt": "2026-12-31T17:27:13.302Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242940/header.jpg?t=1783003650",
+      "drminfo": null,
+      "coverAlt": "Cover art for Anachronox",
+      "facts": {
+        "year": 2001,
+        "genres": [
+          "Role-playing",
+          "Action",
+          "Sci-fi"
+        ],
+        "tags": [
+          "Action",
+          "Story Rich",
+          "Role-playing",
+          "Sci-fi",
+          "Classic",
+          "Science",
+          "Funny",
+          "Third Person",
+          "Tactical RPG"
+        ]
+      },
+      "marketplace": false,
+      "compareTo": null,
+      "score": 10.6,
+      "discountRank": 12,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 16,
+        "lowest": true,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-30",
+      "link": "https://saveandplay.com/deals/gog/anachronox/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-31",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (15 days of data)",
-        "deepest-discount rank 10 of 55"
+        "lowest price we've tracked (16 days of data)",
+        "deepest-discount rank 12 of 55"
       ]
     },
     {
@@ -63,8 +165,8 @@
       "was": 59.99,
       "discount": 92,
       "endsAt": "2027-01-04T23:59:00Z",
-      "endsInHours": 126,
-      "priceCheckedAt": "2026-12-30T17:18:16.882Z",
+      "endsInHours": 102,
+      "priceCheckedAt": "2026-12-31T17:33:02.413Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/920210/header.jpg?t=1793839537",
       "drminfo": "Steam key",
       "coverAlt": "Cover art for LEGO® Star Wars™:The Skywalker Saga Deluxe Edition",
@@ -83,15 +185,15 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 16,
+        "days": 17,
         "lowest": true,
         "since": "2026-10-05"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/indiegala/lego-star-wars-the-skywalker-saga-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-30",
+      "link": "https://saveandplay.com/deals/indiegala/lego-star-wars-the-skywalker-saga-deluxe-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-31",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (16 days of data)",
+        "lowest price we've tracked (17 days of data)",
         "deepest-discount rank 2 of 55"
       ]
     },
@@ -104,8 +206,8 @@
       "was": 59.99,
       "discount": 91,
       "endsAt": "2027-01-04T23:59:00Z",
-      "endsInHours": 126,
-      "priceCheckedAt": "2026-12-30T17:18:16.882Z",
+      "endsInHours": 102,
+      "priceCheckedAt": "2026-12-31T17:33:02.413Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/be2971b1023bccb04f993887d70ef4d2060262cf/header.jpg?t=1790708992",
       "drminfo": "Steam key",
       "coverAlt": "Cover art for Hogwarts Legacy",
@@ -125,117 +227,16 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 16,
+        "days": 17,
         "lowest": true,
         "since": "2026-10-05"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/indiegala/hogwarts-legacy/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-30",
+      "link": "https://saveandplay.com/deals/indiegala/hogwarts-legacy/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-31",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (16 days of data)",
+        "lowest price we've tracked (17 days of data)",
         "deepest-discount rank 3 of 55"
-      ]
-    },
-    {
-      "id": "indiegala-control-ultimate-edition",
-      "kind": "deal",
-      "title": "Control Ultimate Edition",
-      "store": "IndieGala",
-      "price": 3.99,
-      "was": 39.99,
-      "discount": 90,
-      "endsAt": "2027-01-08T23:59:00Z",
-      "endsInHours": 222,
-      "priceCheckedAt": "2026-12-30T17:18:16.882Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/870780/ec621653454cdad232187af4eb79f23c05aceca5/header.jpg?t=1781607969",
-      "drminfo": "Steam key",
-      "coverAlt": "Cover art for Control Ultimate Edition",
-      "facts": {
-        "year": 2020,
-        "genres": [
-          "Action",
-          "Adventure"
-        ],
-        "tags": []
-      },
-      "marketplace": false,
-      "compareTo": null,
-      "score": 10,
-      "discountRank": 9,
-      "sites": 0,
-      "mentions": [],
-      "history": {
-        "days": 16,
-        "lowest": true,
-        "since": "2026-10-05"
-      },
-      "offeredOn": null,
-      "link": "https://saveandplay.com/deals/indiegala/control-ultimate-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-30",
-      "linkKind": "link to our site",
-      "whyToday": [
-        "lowest price we've tracked (16 days of data)",
-        "deepest-discount rank 9 of 55"
-      ]
-    },
-    {
-      "id": "gog-syberia-ii",
-      "kind": "deal",
-      "title": "Syberia II",
-      "store": "GOG",
-      "price": 2.59,
-      "was": 12.99,
-      "discount": 80,
-      "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 86,
-      "priceCheckedAt": "2026-12-30T17:14:16.425Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/46510/header.jpg?t=1743167581",
-      "drminfo": null,
-      "coverAlt": "Cover art for Syberia II",
-      "facts": {
-        "year": 2004,
-        "genres": [
-          "Adventure",
-          "Point-and-click",
-          "Detective-mystery"
-        ],
-        "tags": [
-          "Adventure",
-          "Story Rich",
-          "Atmospheric",
-          "Exploration",
-          "Puzzle",
-          "Classic",
-          "Female Protagonist",
-          "Great Soundtrack",
-          "Third Person",
-          "Mystery",
-          "Point&Click",
-          "Logic",
-          "Emotional",
-          "Investigation",
-          "Detective-mystery",
-          "Hidden Object",
-          "Steampunk"
-        ]
-      },
-      "marketplace": false,
-      "compareTo": null,
-      "score": 10,
-      "discountRank": 28,
-      "sites": 0,
-      "mentions": [],
-      "history": {
-        "days": 25,
-        "lowest": true,
-        "since": "2026-10-08"
-      },
-      "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/syberia-ii/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-30",
-      "linkKind": "link to our site",
-      "whyToday": [
-        "lowest price we've tracked (25 days of data)",
-        "deepest-discount rank 28 of 55"
       ]
     }
   ],
@@ -256,22 +257,27 @@
   },
   "sources": {
     "total": 11,
-    "failed": []
+    "failed": [
+      {
+        "name": "Indie Game Bundles",
+        "why": "HTTP 415"
+      }
+    ]
   },
   "posts": {
     "x": {
-      "text": "Tomb Raider: Anniversary: -89% at GOG\n$0.99 (was $8.99)\nPrice checked Dec 30. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-30\n\n#PCGaming #GOG\nAd",
-      "length": 166,
+      "text": "Divinity 2: Developer's Cut: -90% at GOG\n$1.99 (was $19.99)\nPrice checked Dec 31. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/divinity-2-developer-s-cut/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-31\n\n#PCGaming #Divinity2\nAd",
+      "length": 176,
       "max": 270,
-      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-30",
-      "deal": "gog-tomb-raider-anniversary"
+      "link": "https://saveandplay.com/deals/gog/divinity-2-developer-s-cut/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-31",
+      "deal": "gog-divinity-2-developer-s-cut"
     },
     "bluesky": {
-      "text": "Tomb Raider: Anniversary: -89% at GOG\n$0.99 (was $8.99)\nPrice checked Dec 30. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-30\n\n#PCGaming #GameDeals #VideoGames #Gaming #TombRaider\nAd",
-      "length": 206,
+      "text": "Divinity 2: Developer's Cut: -90% at GOG\n$1.99 (was $19.99)\nPrice checked Dec 31. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/divinity-2-developer-s-cut/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-31\n\n#PCGaming #GameDeals #Games #DRMFree #PCGames\nAd",
+      "length": 203,
       "max": 300,
-      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-30",
-      "deal": "gog-tomb-raider-anniversary"
+      "link": "https://saveandplay.com/deals/gog/divinity-2-developer-s-cut/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-31",
+      "deal": "gog-divinity-2-developer-s-cut"
     }
   }
 }
