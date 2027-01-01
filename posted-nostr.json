@@ -1,61 +1,6 @@
 {
   "accounts": {
     "nostr": {
-      "2026-11-02": {
-        "deal": {
-          "status": "done",
-          "kind": "deal",
-          "id": "d97862699ec985357d5d7b8adbfa56508392dbb27e24cf703fd471c0ed99dde9",
-          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
-          "deal": "gog-dragon-s-dogma-dark-arisen",
-          "title": "Dragon's Dogma: Dark Arisen",
-          "postedAt": "2026-11-02T20:51:00.000Z",
-          "accepted": [
-            "wss://nos.lol",
-            "wss://relay.primal.net",
-            "wss://offchain.pub",
-            "wss://nostr.mom"
-          ],
-          "failed": [
-            {
-              "url": "wss://relay.damus.io",
-              "reason": "connection failed"
-            }
-          ],
-          "event": {
-            "kind": 1,
-            "created_at": 1793652660,
-            "tags": [
-              [
-                "t",
-                "saveandplay"
-              ],
-              [
-                "t",
-                "saveandplay-deal"
-              ],
-              [
-                "t",
-                "pcgaming"
-              ],
-              [
-                "t",
-                "gamedeals"
-              ],
-              [
-                "imeta",
-                "url https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367500/header.jpg?t=1768870344",
-                "m image/jpeg",
-                "alt Cover art for Dragon's Dogma: Dark Arisen"
-              ]
-            ],
-            "content": "Dragon's Dogma: Dark Arisen: -84% at GOG\n$4.79 (was $29.99)\nPrice checked 2026-11-02 19:41 UTC. Sale ends 2026-11-05 07:59 UTC.\nWhy today: lowest price we've tracked (14 days of data).\nAd: we may earn a commission if you buy.\n\n#pcgaming #gamedeals\n\nhttps://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367500/header.jpg?t=1768870344\n\nhttps://saveandplay.com/deals/gog/dragon-s-dogma-dark-arisen/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-11-02",
-            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
-            "id": "d97862699ec985357d5d7b8adbfa56508392dbb27e24cf703fd471c0ed99dde9",
-            "sig": "ae28b7e97135b66415ddf1ecb6ece40e17529d01b8ac4e4e48e649f4b9970e5d33e5d9cd71f54460f574b2847502d42f9a6f9df484011ac505088fb43f79a74e"
-          }
-        }
-      },
       "2026-11-03": {
         "deal": {
           "status": "done",
@@ -4600,6 +4545,61 @@
             "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
             "id": "3b5aa86ded829fe51555adcd5f55126ffbc53708efc51055f80853472bd4f483",
             "sig": "0c450063212c4acbfd7075cc83ff35965a6ef74195ca2bec8277016c6c5b6329ce10c966b04633adefb61cc1947780f91bc6bfe46ef6be64b8cd9de7ec1463a2"
+          }
+        }
+      },
+      "2027-01-01": {
+        "deal": {
+          "status": "done",
+          "kind": "deal",
+          "id": "0badeb8aef57768bcf804f6346ce8cbcb840230c3730100543348688a04f35be",
+          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
+          "deal": "gog-the-saboteur",
+          "title": "The Saboteur",
+          "postedAt": "2027-01-01T18:58:09.000Z",
+          "accepted": [
+            "wss://nos.lol",
+            "wss://relay.primal.net",
+            "wss://offchain.pub",
+            "wss://nostr.mom"
+          ],
+          "failed": [
+            {
+              "url": "wss://relay.damus.io",
+              "reason": "connection failed"
+            }
+          ],
+          "event": {
+            "kind": 1,
+            "created_at": 1798829889,
+            "tags": [
+              [
+                "t",
+                "saveandplay"
+              ],
+              [
+                "t",
+                "saveandplay-deal"
+              ],
+              [
+                "t",
+                "pcgaming"
+              ],
+              [
+                "t",
+                "gamedeals"
+              ],
+              [
+                "imeta",
+                "url https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24880/header.jpg?t=1777484749",
+                "m image/jpeg",
+                "alt Cover art for The Saboteur"
+              ]
+            ],
+            "content": "The Saboteur: -90% at GOG\n$1.99 (was $19.99)\nPrice checked 2027-01-01 17:39 UTC. Sale ends 2027-01-03 07:59 UTC.\nWhy today: sale ends in 37 h; lowest price we've tracked (29 days of data).\nAd: we may earn a commission if you buy.\n\n#pcgaming #gamedeals\n\nhttps://shared.akamai.steamstatic.com/store_item_assets/steam/apps/24880/header.jpg?t=1777484749\n\nhttps://saveandplay.com/deals/gog/the-saboteur/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2027-01-01",
+            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
+            "id": "0badeb8aef57768bcf804f6346ce8cbcb840230c3730100543348688a04f35be",
+            "sig": "44c3cee48ca9a5e720b1916a8bc8f075613fd2afba9ce0a4f68491c6a6c998cf6eb4c9cd4fea1bfbad7396c15df9c598cd55bf1c3477609cbeb871e77e9959bb"
           }
         }
       }
