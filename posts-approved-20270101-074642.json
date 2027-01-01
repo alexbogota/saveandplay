@@ -1,0 +1,161 @@
+{
+  "approvedAt": "2027-01-01T07:46:42.306Z",
+  "items": [
+    {
+      "n": 1,
+      "kind": "deal",
+      "platform": "bluesky",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "text": "Alan Wake: -90% at GOG\n$1.49 (was $14.99)\nPrice checked Dec 31. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/alan-wake/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-31\n\n#PCGaming #GameDeals #GOG #Gaming #AlanWake\nAd",
+      "link": "https://saveandplay.com/deals/gog/alan-wake/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-31",
+      "day": "2026-12-31",
+      "key": "prices|2026-12-31|/deals/gog/alan-wake/",
+      "notBefore": "2027-01-01T07:46:42.306Z"
+    },
+    {
+      "n": 2,
+      "kind": "deal",
+      "platform": "bluesky",
+      "account": "prices-2",
+      "handle": "saveandplay.com",
+      "text": "Divinity 2: Developer's Cut: -90% at GOG\n$1.99 (was $19.99)\nPrice checked Dec 31. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/divinity-2-developer-s-cut/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-31\n\n#PCGaming #GameDeals #Games #DRMFree #PCGames\nAd",
+      "link": "https://saveandplay.com/deals/gog/divinity-2-developer-s-cut/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-31",
+      "day": "2026-12-31",
+      "key": "prices-2|2026-12-31|/deals/gog/divinity-2-developer-s-cut/",
+      "notBefore": "2027-01-01T07:46:42.306Z"
+    },
+    {
+      "n": 3,
+      "kind": "deal",
+      "platform": "bluesky",
+      "account": "prices-kinguin",
+      "handle": "saveandplay.com",
+      "text": "Skul: The Hero Slayer: $4.89 at Kinguin, 51% below the current Steam price ($9.99).\nMarketplace key from an independent seller, so check the seller and region. Price checked Dec 31.\n\nhttps://saveandplay.com/deals/kinguin/skul-the-hero-slayer/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-31\n\n#PCGaming #GameDeals #Games #PCGames\nAd",
+      "link": "https://saveandplay.com/deals/kinguin/skul-the-hero-slayer/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2026-12-31",
+      "day": "2026-12-31",
+      "key": "prices-kinguin|2026-12-31|/deals/kinguin/skul-the-hero-slayer/",
+      "notBefore": "2027-01-01T07:46:42.306Z"
+    },
+    {
+      "n": 4,
+      "kind": "deal",
+      "platform": "bluesky",
+      "account": "cozy",
+      "handle": "cozygame.bsky.social",
+      "text": "Deponia: -90% at GOG\n$0.99 (was $9.99)\nPrice checked Dec 31. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/deponia/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-31\n\n#GameDeals #PCGaming #PointAndClick #GOG\nAd",
+      "link": "https://saveandplay.com/deals/gog/deponia/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-31",
+      "day": "2026-12-31",
+      "key": "cozy|2026-12-31|/deals/gog/deponia/",
+      "notBefore": "2027-01-01T07:46:42.306Z"
+    },
+    {
+      "n": 5,
+      "kind": "deal",
+      "platform": "bluesky",
+      "account": "retro",
+      "handle": "retrogamedeals.bsky.social",
+      "text": "Hitman 2: Silent Assassin: -90% at GOG\n$0.89 (was $8.99)\nPrice checked Dec 31. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-31\n\n#RetroGaming #GameDeals #PCGaming\nAd",
+      "link": "https://saveandplay.com/deals/gog/hitman-2-silent-assassin/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2026-12-31",
+      "day": "2026-12-31",
+      "key": "retro|2026-12-31|/deals/gog/hitman-2-silent-assassin/",
+      "notBefore": "2027-01-01T07:46:42.306Z"
+    },
+    {
+      "n": 7,
+      "kind": "article",
+      "platform": "bluesky",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "text": "32-bit apps stopped working on Macs with macOS 10.15. A macOS tab alone may not tell you if a game fits your Mac.\nOur 5 checks for Mac and Linux:\nhttps://saveandplay.com/guides/mac-linux-check-before-buying/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=guide-mac-linux-check\n#PCGaming #GameDeals #MacGaming",
+      "link": "https://saveandplay.com/guides/mac-linux-check-before-buying/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=guide-mac-linux-check",
+      "day": null,
+      "key": "prices|article|/guides/mac-linux-check-before-buying/",
+      "notBefore": "2027-01-01T07:46:42.306Z"
+    },
+    {
+      "n": 8,
+      "kind": "coop",
+      "platform": "bluesky",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "text": "Enshrouded has online co-op on Steam.\nA rented server keeps your world online when the host logs off.\n\nhttps://saveandplay.com/servers/enshrouded/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=coop-2027-01-01\n\n#PCGaming #Enshrouded\nAd",
+      "link": "https://saveandplay.com/servers/enshrouded/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=coop-2027-01-01",
+      "day": "2027-01-01",
+      "key": "prices|coop-2027-01-01|/servers/enshrouded/",
+      "notBefore": "2027-01-01T07:46:42.306Z"
+    },
+    {
+      "n": 9,
+      "kind": "coop",
+      "platform": "bluesky",
+      "account": "cozy",
+      "handle": "cozygame.bsky.social",
+      "text": "One farm, up to 8 farmers. Stardew Valley lets you share a farm online with up to 7 friends.\nWith your own server, nobody has to stay online so the others can play.\n\nhttps://saveandplay.com/servers/stardew-valley/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=coop-2027-01-01\n\n#CozyGames #StardewValley\nAd",
+      "link": "https://saveandplay.com/servers/stardew-valley/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=coop-2027-01-01",
+      "day": "2027-01-01",
+      "key": "cozy|coop-2027-01-01|/servers/stardew-valley/",
+      "notBefore": "2027-01-01T07:46:42.306Z"
+    },
+    {
+      "n": 10,
+      "kind": "free",
+      "platform": "bluesky",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "text": "Epic Games Store is giving away PAYDAY 3 until Jan 7.\n\nhttps://saveandplay.com/free/payday-3/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=free-2027-01-01\n\n#PCGaming #FreeGames #EpicGames",
+      "link": "https://saveandplay.com/free/payday-3/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=free-2027-01-01",
+      "day": "2027-01-01",
+      "key": "prices|free-2027-01-01|/free/payday-3/",
+      "notBefore": "2027-01-01T07:46:42.306Z"
+    },
+    {
+      "n": 11,
+      "kind": "deal",
+      "platform": "mastodon",
+      "account": "prices",
+      "handle": "saveandplay@mastodon.social",
+      "text": "Alan Wake: -90% at GOG\n$1.49 (was $14.99)\nYou save $13.50\nDRM-free\nPrice checked Dec 31. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/alan-wake/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-31\n\n#GameDeals #PCGaming #GOG #DRMFree #Gaming\nAd",
+      "link": "https://saveandplay.com/deals/gog/alan-wake/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-31",
+      "day": "2026-12-31",
+      "key": "mastodon:prices|2026-12-31|/deals/gog/alan-wake/",
+      "notBefore": "2027-01-01T07:46:42.306Z"
+    },
+    {
+      "n": 12,
+      "kind": "deal",
+      "platform": "mastodon",
+      "account": "prices-kinguin",
+      "handle": "saveandplay@mastodon.social",
+      "text": "Skul: The Hero Slayer: $4.89 at Kinguin\n51% below the current Steam price ($9.99).\nMarketplace key from an independent seller: check the seller's rating and the region before you buy.\nPrice checked Dec 31.\n\nhttps://saveandplay.com/deals/kinguin/skul-the-hero-slayer/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-31\n\n#GameDeals #PCGaming #Kinguin #VideoGames\nAd",
+      "link": "https://saveandplay.com/deals/kinguin/skul-the-hero-slayer/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2026-12-31",
+      "day": "2026-12-31",
+      "key": "mastodon:prices-kinguin|2026-12-31|/deals/kinguin/skul-the-hero-slayer/",
+      "notBefore": "2027-01-01T07:46:42.306Z"
+    },
+    {
+      "n": 14,
+      "kind": "article",
+      "platform": "mastodon",
+      "account": "prices",
+      "handle": "saveandplay@mastodon.social",
+      "text": "Apple says Rosetta, which runs Intel apps on Apple silicon Macs, is available through macOS 27. From macOS 28 it covers only certain older games.\nOur guide: what to check before buying a game for a Mac or Linux PC, with 5 quick checks.\nhttps://saveandplay.com/guides/mac-linux-check-before-buying/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=guide-mac-linux-check\n#PCGaming #GameDeals #MacGaming #Linux #Steam\nDo you play on a Mac or on Linux?",
+      "link": "https://saveandplay.com/guides/mac-linux-check-before-buying/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=guide-mac-linux-check",
+      "day": null,
+      "key": "mastodon:prices|article|/guides/mac-linux-check-before-buying/",
+      "notBefore": "2027-01-01T07:46:42.306Z"
+    },
+    {
+      "n": 15,
+      "kind": "free",
+      "platform": "mastodon",
+      "account": "prices",
+      "handle": "saveandplay@mastodon.social",
+      "text": "Epic Games Store is giving away PAYDAY 3 until Jan 7.\n\nhttps://saveandplay.com/free/payday-3/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=free-2027-01-01\n\n#PCGaming #FreeGames #EpicGames",
+      "link": "https://saveandplay.com/free/payday-3/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=free-2027-01-01",
+      "day": "2027-01-01",
+      "key": "mastodon:prices|free-2027-01-01|/free/payday-3/",
+      "notBefore": "2027-01-01T07:46:42.306Z"
+    }
+  ]
+}

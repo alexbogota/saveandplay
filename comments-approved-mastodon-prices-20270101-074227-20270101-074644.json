@@ -1,0 +1,18 @@
+{
+  "account": "mastodon-prices",
+  "handle": "saveandplay@mastodon.social",
+  "platform": "mastodon",
+  "drafts": "comments-drafts-mastodon-prices-20270101-074227.json",
+  "approvedAt": "2027-01-01T07:46:44.965Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "https://mastodon.social/@ClipTy@lemmy.zip/117883912217753814",
+      "url": "https://mastodon.social/@ClipTy@lemmy.zip/117883912217753814",
+      "author": "ClipTy@lemmy.zip",
+      "context": "Looking for a new Racing Game https://lemmy.zip/post/78014268\nlink card: Looking for a new Racing Game - Lemmy.zip",
+      "text": "Depends what mood you're after: Art of Rally is relaxed and stylish, while DiRT Rally 2.0 is the one if you want every corner to be a challenge.",
+      "edited": false
+    }
+  ]
+}
