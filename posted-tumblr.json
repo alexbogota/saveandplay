@@ -1,16 +1,6 @@
 {
   "accounts": {
     "tumblr": {
-      "2026-11-02": {
-        "deal": {
-          "id": "gog-dragon-s-dogma-dark-arisen",
-          "title": "Dragon's Dogma: Dark Arisen",
-          "status": "done",
-          "postId": "832209907080183808",
-          "url": "https://saveandplay.tumblr.com/post/832209907080183808",
-          "postedAt": "2026-11-02T22:06:53.150Z"
-        }
-      },
       "2026-11-03": {
         "deal": {
           "id": "gog-darkest-dungeon",
@@ -581,6 +571,16 @@
           "postId": "837548629974794240",
           "url": "https://saveandplay.tumblr.com/post/837548629974794240",
           "postedAt": "2026-12-31T20:23:36.306Z"
+        }
+      },
+      "2027-01-01": {
+        "deal": {
+          "id": "gog-the-saboteur",
+          "title": "The Saboteur",
+          "status": "done",
+          "postId": "837640236729286656",
+          "url": "https://saveandplay.tumblr.com/post/837640236729286656",
+          "postedAt": "2027-01-01T20:39:39.530Z"
         }
       }
     }
