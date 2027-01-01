@@ -1,8 +1,8 @@
-Alan Wake: -90% at GOG
-$1.49 (was $14.99)
-Price checked Dec 31. Sale ends Jan 3. Lowest price we've tracked.
+The Saboteur: -90% at GOG
+$1.99 (was $19.99)
+Price checked Jan 1. Sale ends Jan 3. Lowest price we've tracked.
 
-https://saveandplay.com/deals/gog/alan-wake/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-31
+https://saveandplay.com/deals/gog/the-saboteur/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2027-01-01
 
-#PCGaming #AlanWake
+#PCGaming #GameDeals
 Ad

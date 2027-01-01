@@ -1,110 +1,57 @@
 {
   "account": "Cozy and calm games",
-  "generatedAt": "2026-12-31T18:26:33.553Z",
-  "builtBy": "commit 9c48b67, schedule, run #92 attempt 1",
-  "pricesCheckedAt": "2026-12-31T17:33:02.413Z",
+  "generatedAt": "2027-01-01T18:44:45.440Z",
+  "builtBy": "commit 3187aa4, schedule, run #93 attempt 1",
+  "pricesCheckedAt": "2027-01-01T17:43:09.941Z",
   "warnings": [],
   "niche": {
     "label": "Cozy",
     "fit": 9,
-    "postable": 3
+    "postable": 2
   },
   "candidates": [
     {
-      "id": "gog-deponia",
+      "id": "indiegala-my-time-at-sandrock",
       "kind": "deal",
-      "title": "Deponia",
-      "store": "GOG",
-      "price": 0.99,
-      "was": 9.99,
-      "discount": 90,
-      "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 62,
-      "priceCheckedAt": "2026-12-31T17:27:13.302Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214340/header.jpg?t=1793896446",
-      "drminfo": null,
-      "coverAlt": "Cover art for Deponia",
-      "facts": {
-        "year": 2012,
-        "genres": [
-          "Modern",
-          "Adventure",
-          "Point-and-click"
-        ],
-        "tags": [
-          "Adventure",
-          "Indie",
-          "Story Rich",
-          "2D",
-          "Puzzle",
-          "Classic",
-          "Science",
-          "Great Soundtrack",
-          "Funny",
-          "Point&Click",
-          "Modern",
-          "Dystopian",
-          "Hidden Object",
-          "Steampunk"
-        ]
-      },
-      "marketplace": false,
-      "compareTo": null,
-      "score": 11,
-      "discountRank": 1,
-      "sites": 0,
-      "mentions": [],
-      "history": {
-        "days": 26,
-        "lowest": true,
-        "since": "2026-10-08"
-      },
-      "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/deponia/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-31",
-      "linkKind": "link to our site",
-      "whyToday": [
-        "lowest price we've tracked (26 days of data)",
-        "deepest-discount rank 1 of 3"
-      ]
-    },
-    {
-      "id": "indiegala-yu-gi-oh-legacy-of-the-duelist-link-evolution",
-      "kind": "deal",
-      "title": "Yu-Gi-Oh! Legacy of the Duelist: Link Evolution",
+      "title": "My Time at Sandrock",
       "store": "IndieGala",
-      "price": 9.99,
+      "price": 9.78,
       "was": 39.99,
-      "discount": 75,
-      "endsAt": "2027-01-01T23:59:00Z",
-      "endsInHours": 30,
-      "priceCheckedAt": "2026-12-31T17:33:02.413Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1150640/header.jpg?t=1737488349",
+      "discount": 76,
+      "endsAt": "2027-01-04T23:59:00Z",
+      "endsInHours": 77,
+      "priceCheckedAt": "2027-01-01T17:43:09.941Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084600/header.jpg?t=1796035160",
       "drminfo": "Steam key",
-      "coverAlt": "Cover art for Yu-Gi-Oh! Legacy of the Duelist: Link Evolution",
+      "coverAlt": "Cover art for My Time at Sandrock",
       "facts": {
-        "year": 2020,
+        "year": 2023,
         "genres": [
+          "Adventure",
+          "Casual",
+          "Indie",
+          "RPG",
           "Simulation"
         ],
         "tags": []
       },
       "marketplace": false,
       "compareTo": null,
-      "score": 9.5,
-      "discountRank": 3,
+      "score": 8.6,
+      "discountRank": 1,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 6,
-        "lowest": false,
-        "since": "2026-12-21"
+        "days": 21,
+        "lowest": true,
+        "since": "2026-10-05"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/indiegala/yu-gi-oh-legacy-of-the-duelist-link-evolution/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-31",
+      "link": "https://saveandplay.com/deals/indiegala/my-time-at-sandrock/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2027-01-01",
       "linkKind": "link to our site",
       "whyToday": [
-        "sale ends in 30 h",
-        "deepest-discount rank 3 of 3"
+        "lowest price we've tracked (21 days of data)",
+        "deepest-discount rank 1 of 2"
       ]
     },
     {
@@ -116,8 +63,8 @@
       "was": 39.99,
       "discount": 75,
       "endsAt": "2027-01-04T23:59:00Z",
-      "endsInHours": 102,
-      "priceCheckedAt": "2026-12-31T17:33:02.413Z",
+      "endsInHours": 77,
+      "priceCheckedAt": "2027-01-01T17:43:09.941Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220200/header.jpg?t=1738037585",
       "drminfo": "Steam key",
       "coverAlt": "Cover art for Kerbal Space Program",
@@ -136,15 +83,15 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 17,
+        "days": 18,
         "lowest": false,
         "since": "2026-10-05"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/indiegala/kerbal-space-program/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-31",
+      "link": "https://saveandplay.com/deals/indiegala/kerbal-space-program/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2027-01-01",
       "linkKind": "link to our site",
       "whyToday": [
-        "deepest-discount rank 2 of 3"
+        "deepest-discount rank 2 of 2"
       ]
     }
   ],
@@ -160,32 +107,27 @@
     "repeat": 6,
     "smallDiscount": 0,
     "ended": 0,
-    "endsTooSoon": 0,
+    "endsTooSoon": 1,
     "oldPrice": 0
   },
   "sources": {
     "total": 11,
-    "failed": [
-      {
-        "name": "Indie Game Bundles",
-        "why": "HTTP 415"
-      }
-    ]
+    "failed": []
   },
   "posts": {
     "x": {
-      "text": "Deponia: -90% at GOG\n$0.99 (was $9.99)\nPrice checked Dec 31. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/deponia/?utm_source=x-cozy&utm_medium=social&utm_campaign=deals-2026-12-31\n\n#PCGaming #PointAndClick\nAd",
-      "length": 159,
+      "text": "My Time at Sandrock: -76% at IndieGala\n$9.78 (was $39.99)\nPrice checked Jan 1. Sale ends Jan 4. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/indiegala/my-time-at-sandrock/?utm_source=x-cozy&utm_medium=social&utm_campaign=deals-2027-01-01\n\n#PCGaming #MyTimeAtSandrock\nAd",
+      "length": 180,
       "max": 270,
-      "link": "https://saveandplay.com/deals/gog/deponia/?utm_source=x-cozy&utm_medium=social&utm_campaign=deals-2026-12-31",
-      "deal": "gog-deponia"
+      "link": "https://saveandplay.com/deals/indiegala/my-time-at-sandrock/?utm_source=x-cozy&utm_medium=social&utm_campaign=deals-2027-01-01",
+      "deal": "indiegala-my-time-at-sandrock"
     },
     "bluesky": {
-      "text": "Deponia: -90% at GOG\n$0.99 (was $9.99)\nPrice checked Dec 31. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/deponia/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-31\n\n#GameDeals #PCGaming #PointAndClick #GOG\nAd",
-      "length": 177,
+      "text": "My Time at Sandrock: -76% at IndieGala\n$9.78 (was $39.99)\nPrice checked Jan 1. Sale ends Jan 4. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/indiegala/my-time-at-sandrock/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2027-01-01\n\n#GameDeals #PCGaming #MyTimeAtSandrock\nAd",
+      "length": 193,
       "max": 300,
-      "link": "https://saveandplay.com/deals/gog/deponia/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2026-12-31",
-      "deal": "gog-deponia"
+      "link": "https://saveandplay.com/deals/indiegala/my-time-at-sandrock/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2027-01-01",
+      "deal": "indiegala-my-time-at-sandrock"
     }
   }
 }
