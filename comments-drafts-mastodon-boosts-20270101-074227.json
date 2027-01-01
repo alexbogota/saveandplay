@@ -1,0 +1,40 @@
+{
+  "account": "mastodon-boosts",
+  "handle": "saveandplay@mastodon.social",
+  "platform": "mastodon",
+  "kind": "boost",
+  "stamp": "20270101-074227",
+  "madeAt": "2027-01-01T07:43:17.967Z",
+  "items": [
+    {
+      "n": 1,
+      "kind": "boost",
+      "uri": "https://mastodon.social/@Sikorsky78@infosec.exchange/117882802028204345",
+      "url": "https://mastodon.social/@Sikorsky78@infosec.exchange/117882802028204345",
+      "author": "Sikorsky78@infosec.exchange",
+      "context": "Personal recommendation: Forget about commanding a conventional squad of soldiers. In Tactical Breach Wizards, you lead a rather peculiar group of wizards dressed in tactical gear as they attempt to unravel a modern-day conspiracy. What's particularly neat about the game is that it actively encourages experimentation. If your seemingly brilliant plan doesn't quite work out, you can simply rewind your actions and try a different approach without being punished for it. Add to that some witty dialogue and an entertaining cast of characters, and you've got a rather refreshing take on the genre. Tactical Breach Wizards is 50% off in the Steam Winter Sale 2026 https://store.steampowered.com/app/1043810/Tactical_Breach_Wizards/ #SteamWinterSale #TacticalBreachWizards #pcgaming\nlink card: Save 50% on Tactical Breach Wizards on Steam",
+      "group": "sales",
+      "deal": true
+    },
+    {
+      "n": 2,
+      "kind": "boost",
+      "uri": "https://mastodon.social/@confinedspacecrew@mastodon.gamedev.place/117883405342637554",
+      "url": "https://mastodon.social/@confinedspacecrew@mastodon.gamedev.place/117883405342637554",
+      "author": "confinedspacecrew@mastodon.gamedev.place",
+      "context": "Happy 2027 from the five of us at Confined Space! Thank you for playing, wishlisting and reporting bugs in the year we released Module Madness – a lot of the game was shaped by what you told us. It's still 84% off in the Steam Winter Sale until Jan 4. https://store.steampowered.com/app/5124870/Confined_Space__Module_Madness/?utm_source=mastodon&utm_campaign=neujahr&utm_content=01-happy #indiedev #roguelite #shmup #gamedev\nimage: Confined Space – Module Madness logo above the words Happy 2027 in red and Thank you for playing in white, next to a red laser beam and rings of red bullets fr…",
+      "group": "indie",
+      "deal": true
+    },
+    {
+      "n": 3,
+      "kind": "boost",
+      "uri": "https://mastodon.social/@thegloaminghand/117880506513966008",
+      "url": "https://mastodon.social/@thegloaminghand/117880506513966008",
+      "author": "thegloaminghand@mastodon.social",
+      "context": "Last day of 2026. The Gloaming Hand came out ten days ago. Thank you to everyone who claimed it, played it and told us what they thought. Get it for free now, and keep the First Light Pack DLC: https://store.steampowered.com/app/5485540/?utm_source=mastodon&utm_medium=social #IndieGame #IndieDev\nlink card: The Gloaming Hand on Steam",
+      "group": "indie",
+      "deal": true
+    }
+  ]
+}
