@@ -1,6 +1,6 @@
 {
   "_doc": "Written by scripts/free-games.mjs (workflow «Update deals»), never by hand. Giveaways of the official stores only, from GamerPower (attribution with a link on every page that shows them). docs/free-games.md",
-  "checkedAt": "2026-12-31T17:35:23.205Z",
+  "checkedAt": "2027-01-01T17:44:40.598Z",
   "source": "https://www.gamerpower.com",
   "games": [
     {
@@ -64,18 +64,6 @@
       "firstSeenAt": "2026-12-16T19:48:52.933Z"
     },
     {
-      "id": 3886,
-      "slug": "bunnyhop",
-      "title": "Bunnyhop",
-      "store": "Epic Games Store",
-      "storeUrl": "https://store.epicgames.com/p/bunnyhop-a179fb",
-      "image": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg",
-      "endsOn": "2026-12-31",
-      "publishedAt": "2026-12-14T17:50:51.000Z",
-      "gamerpowerUrl": "https://www.gamerpower.com/bunnyhop-epic-games-giveaway",
-      "firstSeenAt": "2026-12-16T19:48:52.933Z"
-    },
-    {
       "id": 3877,
       "slug": "pinlody-midnight-gold",
       "title": "PInlody Midnight Gold",
@@ -98,6 +86,19 @@
       "publishedAt": "2026-12-09T20:50:37.000Z",
       "gamerpowerUrl": "https://www.gamerpower.com/wondering-heart-epic-games-giveaway",
       "firstSeenAt": "2026-12-16T19:48:52.933Z"
+    },
+    {
+      "id": 3886,
+      "slug": "bunnyhop",
+      "title": "Bunnyhop",
+      "store": "Epic Games Store",
+      "storeUrl": "https://store.epicgames.com/p/bunnyhop-a179fb",
+      "image": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg",
+      "endsOn": "2026-12-31",
+      "publishedAt": "2026-12-14T17:50:51.000Z",
+      "gamerpowerUrl": "https://www.gamerpower.com/bunnyhop-epic-games-giveaway",
+      "firstSeenAt": "2026-12-16T19:48:52.933Z",
+      "endedAt": "2027-01-01T17:44:40.598Z"
     },
     {
       "id": 3922,
@@ -351,10 +352,7 @@
     "3553": "https://ravenhome.itch.io/sleep-demon",
     "3595": "https://ravenhome.itch.io/the-lost-painter",
     "3628": "https://ravenhome.itch.io/liminal-lane",
-    "3676": "https://truegamesstudio.itch.io/dire-echo",
-    "3697": "https://truegamesstudio.itch.io/nightbell",
     "3771": "https://ravenhome.itch.io/liminal-space-holiday",
-    "3861": "https://garagemonke.itch.io/rulebound",
     "3911": "https://snugpig.itch.io/easy-as-pi",
     "3912": "https://bluescarfgames.itch.io/what-happened-to-squad-7",
     "3913": "https://imranaziz.itch.io/hotdogkiller",
