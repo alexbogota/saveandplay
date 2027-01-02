@@ -1,6 +1,6 @@
 {
   "_doc": "Written by scripts/free-games.mjs (workflow «Update deals»), never by hand. Giveaways of the official stores only, from GamerPower (attribution with a link on every page that shows them). docs/free-games.md",
-  "checkedAt": "2027-01-01T17:44:40.598Z",
+  "checkedAt": "2027-01-02T16:34:49.145Z",
   "source": "https://www.gamerpower.com",
   "games": [
     {
@@ -349,13 +349,8 @@
     "3346": "https://freebies.indiegala.com/my-darkest-witch",
     "3386": "https://kimimaru.itch.io/maze-burrow",
     "3446": "https://store.onstove.com/en/games/3515",
-    "3553": "https://ravenhome.itch.io/sleep-demon",
-    "3595": "https://ravenhome.itch.io/the-lost-painter",
-    "3628": "https://ravenhome.itch.io/liminal-lane",
-    "3771": "https://ravenhome.itch.io/liminal-space-holiday",
     "3911": "https://snugpig.itch.io/easy-as-pi",
     "3912": "https://bluescarfgames.itch.io/what-happened-to-squad-7",
-    "3913": "https://imranaziz.itch.io/hotdogkiller",
     "3914": "https://artbane.itch.io/labyrinthine-dreams"
   }
 }
