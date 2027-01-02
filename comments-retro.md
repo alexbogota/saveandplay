@@ -1,59 +1,56 @@
 # Comment candidates: retro (@retrogamedeals.bsky.social)
-Made 2027-01-01T19:51Z. Searched: childhood: game from my childhood | childhood: childhood favorite game | childhood: games from my childhood | childhood: first video game | classicPC: old pc games | classicPC: dos games | classicPC: classic pc games | classicPC: old pc game | holdUp: old games hold up | holdUp: aged well game | holdUp: still worth playing old game | gogOld: good old games | gogOld: gog old games | gogOld: old games modern pc | nostalgia: nostalgia video game | nostalgia: nostalgic game | nostalgia: favorite retro game | askRetro: best old games | askRetro: old game recommend | askRetro: retro game recommendations | askRetro: old games recommend | retroFeed: feed.
-Posts below: 12 + 2 heated. Dropped in this run: not about games 112, skip word 90, adult or graphic label 5, promo (link and hashtags) 3, replies are limited 11, too short 6, many links 1, low score 11, bot, shop or studio 16, other language (text) 8, already shown 1, empty 1, too old 1, already answered 1, other language 22, too many hashtags 1, not a question 35, earlier finds: low score 2.
+Made 2027-01-02T04:58Z. Searched: childhood: played this as a kid game | childhood: first pc game | childhood: childhood game | childhood: game from my childhood | classicPC: retro pc gaming | classicPC: dos game | classicPC: classic pc game | classicPC: old pc games | holdUp: old games hold up | holdUp: aged well game | holdUp: still worth playing old game | gogOld: good old games | gogOld: gog old games | gogOld: old games modern pc | nostalgia: nostalgia video game | nostalgia: nostalgic game | nostalgia: favorite retro game | askRetro: retro games recommend | askRetro: best retro games | askRetro: best old games | askRetro: old game recommend | retroFeed: feed.
+Posts below: 12 + 2 heated. Dropped in this run: too short 10, not about games 116, low score 4, too many hashtags 5, bot, shop or studio 19, skip word 57, replies are limited 5, promo (link and hashtags) 6, adult or graphic label 4, other language (text) 6, already shown 1, many links 3, other language 14, not a question 34, earlier finds: low score 3.
 
 ## Posts
-1. @rcj-70.bsky.social (Rob) · 1h · likes 3 · replies 0 · question · retroFeed
-   https://bsky.app/profile/rcj-70.bsky.social/post/3n62typj3cc24
-   Looney Tunes: Road Runner #Snes #retrogaming retroarcadememories.wordpress.com?page_id=24892
-   [link card: Looney Tunes: Road Runner]
-2. @retrocoucharcade.bsky.social (Retro Couch Arcade) · 1h · likes 1 · replies 0 · question · retroFeed
-   https://bsky.app/profile/retrocoucharcade.bsky.social/post/3n62ta5fdvk2u
-   Early cartridge limits forced Capcom to cut two-player co-op, an entire stage, and one of the three main heroes from Final Fight on SNES in 1991. Do you remember which character got cut—and how Blockbuster helped bring him back? #FinalFight #SNES #RetroGaming
-   [video, no description]
-3. @eligit.bsky.social (Eli Friedmann ) · 4h · likes 1 · replies 1 · question · childhood
-   https://bsky.app/profile/eligit.bsky.social/post/3n62ktu7q6c26
-   As someone who has always distrusted censorship I'm skeptical of people ranting about the "dangers" of media. In the case of the "first person shooter" video game tho? Certainly pushes that principle right to it's limit. The experience of playing the game and doing if for real is
-4. @basildaaurachef.lucario.social (Basil Da Chefcario ΘΔ 🍳) · 20h · likes 6 · replies 3 · question · childhood
+1. @badluckkomi.bsky.social (komi 🩷💜💙) · 4h · likes 3 · replies 0 · question · childhood
+   https://bsky.app/profile/badluckkomi.bsky.social/post/3n63i2x76ws26
+   Repost with the first video game you remember playing At some point in my childhood I clearly remember playing Crazy Taxi and DOA2 on a Dreamcast. Probably explains a lot.
+   [2 images, no description; quotes @tannarts.bsky.social: Repost with the first video game you remember playing One of these 3 for sure. Maybe Altered Beast, since I played it a lot with my dad, bu…]
+2. @paulmart1n84.bsky.social (Possum Paul 🔜 MAL) · 52m · likes 0 · replies 1 · question · classicPC
+   https://bsky.app/profile/paulmart1n84.bsky.social/post/3n63tkq2vcc2e
+   Fun fact, I played Leisure Suit Larry on my family’s old ms-dos based computer off a floppy disk, and was likely too young for the subject matter of that game (12 or 13 I think?🤔) 😅😅😅
+3. @74xx.bsky.social (74XX Arcade Repair) · 4h · likes 3 · replies 0 · question · retroFeed
+   https://bsky.app/profile/74xx.bsky.social/post/3n63k4ciei22d
+   I'm playing Another World (Out of This World) tonight for the first time. I've got the 20th Anniversary version on Steam and the Sega CD version. I'm playing on CRT regardless. Which version should I pick?
+4. @ojrart.bsky.social (ojr🎍| Commissions Open!) · 6h · likes 0 · replies 1 · question · nostalgia
+   https://bsky.app/profile/ojrart.bsky.social/post/3n63dyyctps2n
+   But honestly now that I got to Part 3 I'm sort of nostalgic for when I just started? I mean, damn, I'm gonna miss this game.
+5. @elucidating.extradimensional.space (Elixir of Progress) · 8h · likes 5 · replies 2 · question · nostalgia
+   https://bsky.app/profile/elucidating.extradimensional.space/post/3n632gqp34s27
+   Imagine your favorite retro game. Imagine it with modern path tracing, procedural generation. Imagine the multiplayer parts use AT proto, with seamless leaping into games from posts. Imagine agentically managed long context updates for the game world. These are doable in 2027!
+6. @ecmajor.bsky.social (E C M) · 21h · likes 29 · replies 8 · question · childhood
+   https://bsky.app/profile/ecmajor.bsky.social/post/3n5zojlutk22y
+   store.steampowered.com/app/4313160/... oh man this is free on steam? i mean i wouldn't expect it to cost anything but... sweet. convenient. this game was a big part of my childhood. has a surprising amount of depth, and is a good roguelike with randomized levels that's not overly
+   [link card: Castle of the Winds on Steam]
+7. @basildaaurachef.lucario.social (Basil Da Chefcario ΘΔ 🍳) · 30h · likes 6 · replies 3 · question · childhood
    https://bsky.app/profile/basildaaurachef.lucario.social/post/3n5ytd43kgs2s
    Random Gaming thing: The original Xbox was the first console I remember getting new in the box as a kid in the early 2000s, I played a LOT of games on this baby, like the Spongebob Movie game, Tony Hawk's Underground 2, that Burger King Pocket Bike game, Halo 1 - 3, and more, I l
    [image: A pic of an original Xbox and a single Controller]
-5. @cardboardluigi.bsky.social (CardboardLuigi) · 25h · likes 0 · replies 1 · question · classicPC
-   https://bsky.app/profile/cardboardluigi.bsky.social/post/3n5yfkjm5pk2c
-   From one remake of a PS1 classic to another, next I played the remake of Spyro 1 from the Reignited Trilogy. This was a pretty good game. Incidentally, a friend had told me afterwards that the flying levels, which I wasn't a fan of, are a "love-it-or-hate-it" deal in the fandom, 
-   [image: A remade version of the key artwork of Spyro the Dragon (1998, PS1) made for its remake included in Spyro Reignited Trilogy (2018, PS4/Xbox One / 2019, Switch/…]
-6. @lugidog.bsky.social (Jenna Noelle) · 28h · likes 0 · replies 1 · question · childhood
-   https://bsky.app/profile/lugidog.bsky.social/post/3n5y2ttuess2d
-   Basically anything that's not a first-party Nintendo game eventually comes to PC. If I'm not getting a physical copy of the game for my console, why bother owning the console? I dunno... We'll see how the next couple years play out.
-7. @yaru.itch.io (Yal) · 31m · likes 1 · replies 1 · classicPC
-   https://bsky.app/profile/yaru.itch.io/post/3n62w6k6pvc2j
-   even ignoring the legal situation, being able to actually RUN the games is gonna be a big issue if you've been following any "let's take a look at quirky old PC games" youtuber you've probably noticed they always start by talking about how hard this thing is to get to run on a mo
-8. @vsmcgrath.bsky.social (V.S. McGrath/Vicki Essex) · 58m · likes 1 · replies 0 · askRetro
-   https://bsky.app/profile/vsmcgrath.bsky.social/post/3n62uoov35s2f
-   Y'all, I finally got myself THE INCIDENT AT GALLEY HOUSE, which my old college chum @mikedrach.bsky.social helped make and I AM OBSESSED. It's a murder mystery puzzle game with an incredible story, and touted as one of the best games of 2026! On sale now on Steam! galley.house
-   [link card: The Incident at Galley House]
-9. @christhecap21.bsky.social (Chris) · 2h · likes 0 · replies 0 · question · childhood
-   https://bsky.app/profile/christhecap21.bsky.social/post/3n62rzs4jgk2j
-   Repost with the first video game you remember playing!
-   [link card: GET ON MARIO KART WII; quotes @yalexrawr.bsky.social: Repost with the first video game you remember playing!]
-10. @dustinquillen.bsky.social (Dustin Quillen) · 2h · likes 0 · replies 2 · question · childhood
-   https://bsky.app/profile/dustinquillen.bsky.social/post/3n62rflb4l224
-   Every year I keep a record of which video games I managed to play through from start to finish. I find this stuff interesting; you may or may not! This year I completed A LOT of games. Like maybe more than I ever have before?
-   [3 images: Games Completed in 2026 1. Guadia Quest (Retro Game Challenge/DS) 01/07/26 2. Cosmic Gate (Retro Game Challenge/DS) 01/07/26 3. Robot Ninja Haggle Man (Retro G… / 17. Street Fighter II (Game Boy/Analogue Pocket) 01/24/26 18. Super Mario Galaxy (Switch 2) 02/25/26 19. Mewgenics (PC) 03/04/26 20. Marvel Cosmic Invasion (Xb… / 43. PaRappa the Rapper (PS1) 09/09/26 44. Blast Corps (N64) 09/11/26 45. UmJammer Lammy (PS1) 09/12/26 46. Suicide Squad Kill the Justice League (PC) 09/22/26 …]
-11. @theletterten.lol (Ten | "Hold On, Let Me Save") · 2h · likes 5 · replies 5 · question · childhood
-   https://bsky.app/profile/theletterten.lol/post/3n62qcfzfis27
-   Happy New Year! What is the first video game you're going to be playing this year?!
-   [quotes @holdonpod.omg.lol: We hope that everyone has a wonderful New Year! Thank you to each and every one of you for supporting our small little podcast for 2026.. w…]
-12. @lizblackdog.bsky.social (Lady Stardust) · 2h · likes 0 · replies 0 · question · childhood
-   https://bsky.app/profile/lizblackdog.bsky.social/post/3n62q5gzg322x
-   repost with the first video game you remember playing I was 12, my parents took us on the most miserable holiday ever, shortly before they told us they were divorcing. Edinburgh is lovely but the atmosphere was venomous and we didn't know why. but the hotel had a Space Invaders m
-   [link card: Space Invaders Classic Arcade Gameplay; quotes @christine1711.bsky.social: repost with the first video game you remember playing]
+8. @scottycalcote.bsky.social (Scotty Calcote || Puppet Proctor) · 43m · likes 2 · replies 0 · classicPC
+   https://bsky.app/profile/scottycalcote.bsky.social/post/3n63u25z7zs27
+   tehsnakerer has some amazing DEEP dives on Yakuza and weird old PC games. And his Dead Rising videos are amazing!
+9. @moronicpaladin.bsky.social (Z-Paladin) · 3h · likes 1 · replies 0 · classicPC
+   https://bsky.app/profile/moronicpaladin.bsky.social/post/3n63o252cps2q
+   Fun to have classic game rom sites be run nicely and professionally but the moment you wanna put a switch game on pc shit's all Gunked Up
+10. @rainbowmon.bsky.social (Rainbowmon of the Care-monic Spirits) · 5h · likes 0 · replies 0 · question · retroFeed
+   https://bsky.app/profile/rainbowmon.bsky.social/post/3n63h3fh6ks2v
+   RetroAchievements Progress, 1/1/2027: JUMP 1/2 (SNES, hack) - I've reached the checkpoint in Bowser's Castle, but haven't cleared it. I *DID* finally remember I had some items to go nab now that I have enough Dragon Coins, though. I don't thiiiiiink there's any others that I've f
+   [2 images, no description; quotes @rainbowmon.bsky.social: RetroAchievements Progress, 12/19/2026: JUMP 1/2 (SNES, hack) - Been working on this with my backup save during the occasional car ride and…]
+11. @alexrineh.art (New Year, New Alex) · 5h · likes 0 · replies 1 · question · childhood
+   https://bsky.app/profile/alexrineh.art/post/3n63fjg6sz22l
+   I finished 20 video games (not counting ongoing games like Rogue Trader). My favorite was Astro Bot, which was also the first I finished. Close second was Dispatch.
+   [image: Table of games played, sorted by rating ascending. Name Release Year ~length (hrs) Platform Date Completed Rating Review 1 Khimera: Puzzle Island Puzzle 2026 2…]
+12. @rcj-70.bsky.social (Rob) · 10h · likes 3 · replies 0 · question · retroFeed
+   https://bsky.app/profile/rcj-70.bsky.social/post/3n62typj3cc24
+   Looney Tunes: Road Runner #Snes #retrogaming retroarcadememories.wordpress.com?page_id=24892
+   [link card: Looney Tunes: Road Runner]
 
 ## Heated topics (AI debates etc.): reply only neutrally, with facts
-1. @catteoo.bsky.social · 5h · likes 1 · replies 1 · gogOld
+1. @catteoo.bsky.social · 14h · likes 1 · replies 1 · gogOld
    https://bsky.app/profile/catteoo.bsky.social/post/3n62glksfe22f
    To boycott Xbox, I have sold my G7 Pro Xbox too. Sad because I bought it when I started playing the Outer Worlds 2 and there were a lot of good memories. Also I love trigger rumbles. But I still have a G7 Pro 8K and Vader 4 Pro, and I primarily play old people games on my steam d
-2. @keyofw.bsky.social (Matlock) · 21h · likes 2 · replies 2 · childhood
-   https://bsky.app/profile/keyofw.bsky.social/post/3n5yqaiwxas2k
-   Since 2026 is coming to a close, time to brag about stuff I did this year, please like me First up, the video game I made. A short Metroidvania open-world platformer with adorable retro aesthetics and awful coding. Oh also everything in this thread is human-made, no AI, and often
-   [link card: Pod's Itty Bitty Adventure on Steam]
+2. @feed.igeek.gamer-geek-news.com.ap.brid.gy (input) · 15h · likes 0 · replies 0 · classicPC
+   https://bsky.app/profile/feed.igeek.gamer-geek-news.com.ap.brid.gy/post/3n62dbnfd53n2
+   📰 **Batman NES remaster is coming to the PC via AI/KCGames Studio** The Dark Knight is heading back to the PC as KCGames Studio prepares to launch its ambitious HD remaster of the classic NES title, Batman: The Video Game. Arriving on Windows on January 1, 2027, vi... 📰 Source:
+   [link card: Original post on igeek.gamer-geek-news.com]
