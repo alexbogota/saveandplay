@@ -1,56 +1,59 @@
 # Boost candidates: mastodon-boosts (@saveandplay@mastodon.social)
-Made 2027-01-02T06:02Z. Searched: sales: gamesale | sales: steamdeals | sales: freegames | indie: screenshotsaturday | indie: indiedev | indie: indiegamedev.
-Posts below: 12. Dropped in this run: already shown 8, too old 128, a reply, not a post 38, other language 13, not about games 17, shop, news or feed 9, bot account 3, own post 1, heated topic 3, profile says no bots or promo 1, too many hashtags 4, console only 1, skip word 6, other language (text) 1, hidden from search 1, low score 1, bridge or other network 1.
+Made 2027-01-02T13:37Z. Searched: sales: steamsale | sales: gamedeals | sales: steamwintersale | indie: wishlistwednesday | indie: screenshotsaturday | indie: indiedev.
+Posts below: 12. Dropped in this run: too old 130, already boosted 3, already shown 22, a reply, not a post 9, shop, news or feed 13, own post 5, bot account 9, other language (text) 2, other language 13, not about games 17, heated topic 3, profile says no bots or promo 2, skip word 9, console only 2, too many hashtags 2.
 
 ## Posts to boost (shared as they are, no text of ours)
-1. @fixgamingchannel@mastodon.social (Fix Gaming Channel) · 4h · likes 1 · replies 0 · boosts 0 · indie
-   https://mastodon.social/@fixgamingchannel/117889841614305781
-   Fix Stories: I Could Tell You How Much Ore I Was Mining. I Couldn’t See the Tank. #FixStories #Indiedev #indiegame https://www.fixgamingchannel.com/fix-stories-i-could-tell-you-how-much-ore-i-was-mining-i-couldnt-see-the-tank/
-   [link card: Fix Stories: I Could Tell You How Much Ore I Was Mining. I Couldn’t See the Tank. | Fix Gaming Chan…]
-2. @PabloSmolKitten@mastodon.gamedev.place (Pablo Barrón) · 6h · likes 2 · replies 1 · boosts 1 · indie
-   https://mastodon.social/@PabloSmolKitten@mastodon.gamedev.place/117889381977026807
-   original: https://mastodon.gamedev.place/@PabloSmolKitten/117889381761734787
-   Happy New Year! The last week of the year in Nescient was all about improving keyboard controls and making the interface more intuitive: https://playnescient.com/devlog/02-01-2027_keyboard-inventory-and-contextual-help.php #gamedev #traditionalroguelike #godot #indiedev #turnbase
+1. @TournamentPK@mastodon.social (TournamentPK) · 3h · likes 1 · replies 0 · boosts 0 · deal · sales
+   https://mastodon.social/@TournamentPK/117891802182546248
+   LAST CHANCE TO VOTE 🏆 Steam Awards voting closes TODAY at 10AM PT / 1PM ET / 6PM UK — winners announced after voting closes! 🗳️ Plus: the Steam Winter Sale runs until Jan 4 ❄️ Don't miss the deals! https://tournamentpk.com/blog/ #SteamAwards #Steam #PCGaming #GamingNews #SteamW
+   [image: Steam Winter Sale promotional artwork by TournamentPK]
+2. @jame_581@mastodon.gamedev.place (JaMe) · 2h · likes 2 · replies 1 · boosts 2 · indie
+   https://mastodon.social/@jame_581@mastodon.gamedev.place/117892008572620411
+   original: https://mastodon.gamedev.place/@jame_581/117892008204677713
+   #ScreenshotSaturday, but nobody is playing. This is a bot running through Chivalric Quest with real button presses. It has to finish every level before I release a build. When it gets stuck, I check if a player would too. #GodotEngine #IndieDev #GameDev #PixelArt #ScreenshotSatur
+   [video, no description]
+3. @cidwel@mastodon.gamedev.place (Cidwel) · 2h · likes 2 · replies 0 · boosts 2 · indie
+   https://mastodon.social/@cidwel@mastodon.gamedev.place/117891977294504302
+   original: https://mastodon.gamedev.place/@cidwel/117891977057668182
+   Snowy deathmatch in Teraluna Kingdom, DX Legends Eight bots, every one for himself, first to 20 kills wins. The match ends in about five minutes. #indiedev #gamedev #ScreenshotSaturday
+   [video, no description]
+4. @PseudoPsyPlay@mastodon.gamedev.place (Pseudo-Psy Studio) · 3h · likes 3 · replies 0 · boosts 1 · indie
+   https://mastodon.social/@PseudoPsyPlay@mastodon.gamedev.place/117891916076966646
+   original: https://mastodon.gamedev.place/@PseudoPsyPlay/117891915931796336
+   Happy New Year, everyone! Wishing you all the best in 2027 🎉 My horror game, Pseudo-Psy Play, officially launches in 11 days on January 13th! Wishlist now on Steam to get notified at launch: https://store.steampowered.com/app/1859970/PseudoPsy_Play/ #indiegame #horrorgame #scree
+   [video, no description]
+5. @flunkel@mastodon.social (Flunkel) · 3h · likes 2 · replies 3 · boosts 0 · indie
+   https://mastodon.social/@flunkel/117891903487949387
+   This is the desk in the story mode of Flunkel, my logic puzzle game about suspects who lie. Its 70 case files live here. Nearly everything on it does something: the record player plays, the magnifying glass magnifies, the pencil writes on the pad, and a sheet you crumple may or m
+   [image: Screenshot of the story mode of the puzzle game Flunkel: a wooden desk seen from above. In the middle lies a case folder labelled Case 01, Murder, The Last Sup…]
+6. @lisyarus@mastodon.gamedev.place (Nikita Lisitsa) · 3h · likes 5 · replies 2 · boosts 2 · indie
+   https://mastodon.social/@lisyarus@mastodon.gamedev.place/117891853862579557
+   original: https://mastodon.gamedev.place/@lisyarus/117891853693016549
+   Working on dynamic entity spawning, not sure if I'm doing it correctly #indiedev #gamedev #indiegames
    [image, no description]
-3. @ayubazizidigital@mastodon.social (Ayub Azizi Digital) · 40m · likes 0 · replies 0 · boosts 0 · indie
-   https://mastodon.social/@ayubazizidigital/117890568642429626
-   Build a bright fantasy interface with the Pixel Fantasy UI Kit. It includes 561 pixel-art sprites, 5 matching themes, 152 RPG icons and an interactive Godot 4 demo. Get it for $5.99: https://happytoonsstudio.itch.io/pixel-fantasy-ui-kit #PixelArt #GameUI #GameDev #Godot #IndieGam
-   [link card: Pixel Fantasy UI Kit - 5 Themes and 152 RPG Icons by HappyToonsStudio]
-4. @ayubazizidigital@mastodon.social (Ayub Azizi Digital) · 41m · likes 0 · replies 0 · boosts 0 · indie
-   https://mastodon.social/@ayubazizidigital/117890567108610107
-   Add 14 animated pixel monsters to your RPG, including the Slime King mini-boss. Each monster has idle, move, attack, hurt and death animations, with transparent sprite sheets and a Godot 4 demo included. Get the Pixel RPG Monsters Pack for $6.99: https://happytoonsstudio.itch.io/
-   [link card: Pixel RPG Monsters Pack - 14 Animated Enemies with Mini-Boss by HappyToonsStudio]
-5. @Mkdinteractive@mastodon.social (MKD Interactive) · 2h · likes 0 · replies 0 · boosts 0 · indie
-   https://mastodon.social/@Mkdinteractive/117890139096305641
-   I am so excited to finally share⁠⁠⁠ that my new game is officially ⁠out on Android today! It has bee⁠n such a fun journey bringing th⁠ese little creatures to life. I ⁠⁠cannot wait for you all to start⁠ your own stampede and see how f⁠ar you can go. If you are on an ⁠⁠⁠Apple devic
-   [video: Video of mobile game Slime Stampede]
-6. @somestudiojp@mastodon.social (Some Game Studio) · 3h · likes 0 · replies 0 · boosts 0 · indie
-   https://mastodon.social/@somestudiojp/117889917974083715
-   Working on board readability in Aethelgard for #ScreenshotSaturday. The hardest trade-off on a sci-fi hex frontier is visual hierarchy: keeping resource icons, hex borders, and colony hubs legible at a glance without drowning out the underlying terrain. Dialing back grid line con
-   [image: Screenshot of Aethelgard showing a sci-fi hex frontier board on a dark space background, with numbered hex tiles, colony outposts, resource icons, and a bottom…]
-7. @memoryapartment@mastodon.social (Memory Apartment) · 6h · likes 3 · replies 0 · boosts 0 · indie
-   https://mastodon.social/@memoryapartment/117889307732940012
-   A scene from my horror game, recorded in the engine. You drop a bag down the trash chute and it never lands. Then something knocks from the inside, the light goes out, and a man with a pumpkin on his head crawls out of the hatch to give it back. Memory Apartment is a first-person
-   [video, no description]
-8. @TrappedChest@mastodon.social (Trapped Chest) · 6h · likes 2 · replies 0 · boosts 0 · indie
-   https://mastodon.social/@TrappedChest/117889196139300030
-   The Key Powered License has been updated to version 1.1, adding protections for creators by making it perpetual and irrevocable. We also discuss plans for 2027. https://www.trappedchest.com/2027/01/01/the-key-powered-license-hits-1-1/ #ttrpg #boardgames #indiedev #gaming #newyear
-   [image: A logo for the Key Powered License version 1.1]
-9. @alsakin@mastodon.gamedev.place (alsakin) · 7h · likes 1 · replies 0 · boosts 0 · indie
-   https://mastodon.social/@alsakin@mastodon.gamedev.place/117889127190412522
-   original: https://mastodon.gamedev.place/@alsakin/117889126645644700
-   The Red Weight OST: Drink Your Drink, Ya Masry (al-Iskandarani Remix) #indiegame #gamemusic #VGM #gamedev #indiedev
-   [video, no description]
-10. @ratstudios@mastodon.social (Rat Studios (I Am Mouse)) · 7h · likes 2 · replies 0 · boosts 1 · indie
-   https://mastodon.social/@ratstudios/117889097393001846
-   👉When you’ve celebrated the New Year well and wake up on January 1st to have a glass of water... 👉Коли ти добре відсвяткував Новий рік і прокидаєшся 1 січня, щоб випити склянку води... 🐭 Wishlist I Am Mouse: https://store.steampowered.com/app/1421520?utm_source=mast #Screensho
-   [video, no description]
-11. @scavrise@mastodon.gamedev.place (scavrise) · 7h · likes 2 · replies 1 · boosts 0 · indie
-   https://mastodon.social/@scavrise@mastodon.gamedev.place/117889075501616824
-   original: https://mastodon.gamedev.place/@scavrise/117889074827346752
-   New in Scavrise 0.3.2: Harvest offers come from the body. The parts offered are now only ones the killed enemy's body carries, and the enemy core is gone from harvests. That means Patrol Unit parts are taken from its own body, like any other part. The first harvest also no longer
-   [video: Two split scenes from the game: the top shows the player robot fighting a swarm of green-seamed Scuttlers in a grey scrapyard; the bottom shows a blue-tinted H…]
-12. @playtesterhq@mastodon.social (Playtester) · 8h · likes 1 · replies 0 · boosts 0 · indie
-   https://mastodon.social/@playtesterhq/117888943561553693
-   Wild Wild Eden is a beta open-world survival crafting game where you lead a tribe, build a base, and raise monster companions by petting, feeding, and protecting them. Sign up for the playtest: https://playtester.io/wild-wild-eden #IndieGaming #GameDev #Gaming #IndieDev #IndieGam
-   [video, no description]
+7. @daemondeveloper@mastodon.social (Daemon Developer) · 3h · likes 2 · replies 1 · boosts 0 · indie
+   https://mastodon.social/@daemondeveloper/117891712068717750
+   I'm really happy with how the Jump Pilot space stations let players come together to form parties before tackling quests and dungeons together. Wishlist: https://store.steampowered.com/app/5514950/Jump_Pilot/?utm_source=mastodon #gamedev #indiedev #SoloGameDev #JumpPilot
+   [image, no description]
+8. @lisyarus@mastodon.gamedev.place (Nikita Lisitsa) · 3h · likes 9 · replies 1 · boosts 2 · indie
+   https://mastodon.social/@lisyarus@mastodon.gamedev.place/117891710547269152
+   original: https://mastodon.gamedev.place/@lisyarus/117891710281039709
+   It's so nice being able to spawn absolutely anything in the game's world #indiedev #gamedev #indiegames
+   [2 images, no description]
+9. @daemondeveloper@mastodon.social (Daemon Developer) · 4h · likes 1 · replies 0 · boosts 0 · indie
+   https://mastodon.social/@daemondeveloper/117891687546141476
+   In The Kennel dungeon you have to dogfight your way into the pirate stronghold. Then you can disembark your ship to head deeper on foot. Wishlist: https://store.steampowered.com/app/5514950/Jump_Pilot/?utm_source=mastodon #gamedev #indiedev #SoloGameDev #JumpPilot
+   [image, no description]
+10. @BloomShroom@mastodon.social (Vesta's Hollow) · 5h · likes 2 · replies 0 · boosts 0 · indie
+   https://mastodon.social/@BloomShroom/117891399239492372
+   The morning after. Here's the tab. 📃 #ScreenshotSaturday #gamedev #godotengine #b3d
+   [video: Looping animation in two halves. Left: an isometric steampunk bar room, the camera swaying gently while wall gears and a clock turn. It has a brass-trimmed upr…]
+11. @fixgamingchannel@mastodon.social (Fix Gaming Channel) · 13m · likes 0 · replies 0 · boosts 0 · indie
+   https://mastodon.social/@fixgamingchannel/117892465324512436
+   I get a lot of emails with a short note and a press kit. If you’re asking me to write a news story, what’s the news? Here’s how I’d pitch the same game to a journalist and a YouTuber. #FixAccess #IndieDev #GameDev https://www.fixgamingchannel.com/game-pitches-press-and-creators/
+   [link card: How to Pitch Your Game to the Press and Content Creators]
+12. @studiopond@mastodon.gamedev.place (Studio Pond) · 2h · likes 0 · replies 0 · boosts 1 · indie
+   https://mastodon.social/@studiopond@mastodon.gamedev.place/117892137319121996
+   original: https://mastodon.gamedev.place/@studiopond/117892137150720886
+   Mable faces the fence, and beyond it, only mystery awaits 🐾 #indiedev #indiegamedev #adventuregame #puzzlegame #pixelart #screenshotsaturday
+   [image, no description]
