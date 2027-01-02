@@ -1,0 +1,89 @@
+{
+  "approvedAt": "2027-01-02T05:30:16.716Z",
+  "items": [
+    {
+      "n": 1,
+      "kind": "deal",
+      "platform": "bluesky",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "text": "The Saboteur: -90% at GOG\n$1.99 (was $19.99)\nPrice checked Jan 1. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/the-saboteur/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2027-01-01\n\n#PCGaming #GameDeals #VideoGames #DRMFree #Games\nAd",
+      "link": "https://saveandplay.com/deals/gog/the-saboteur/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2027-01-01",
+      "day": "2027-01-01",
+      "key": "prices|2027-01-01|/deals/gog/the-saboteur/",
+      "notBefore": "2027-01-02T05:30:16.716Z"
+    },
+    {
+      "n": 2,
+      "kind": "deal",
+      "platform": "bluesky",
+      "account": "prices-2",
+      "handle": "saveandplay.com",
+      "text": "Anachronox: -86% at GOG\n$0.99 (was $6.99)\nPrice checked Jan 1. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/anachronox/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2027-01-01\n\n#PCGaming #GameDeals #GOG #VideoGames #Gaming\nAd",
+      "link": "https://saveandplay.com/deals/gog/anachronox/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2027-01-01",
+      "day": "2027-01-01",
+      "key": "prices-2|2027-01-01|/deals/gog/anachronox/",
+      "notBefore": "2027-01-02T05:30:16.716Z"
+    },
+    {
+      "n": 4,
+      "kind": "deal",
+      "platform": "bluesky",
+      "account": "cozy",
+      "handle": "cozygame.bsky.social",
+      "text": "My Time at Sandrock: -76% at IndieGala\n$9.78 (was $39.99)\nPrice checked Jan 1. Sale ends Jan 4. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/indiegala/my-time-at-sandrock/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2027-01-01\n\n#GameDeals #PCGaming #MyTimeAtSandrock\nAd",
+      "link": "https://saveandplay.com/deals/indiegala/my-time-at-sandrock/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2027-01-01",
+      "day": "2027-01-01",
+      "key": "cozy|2027-01-01|/deals/indiegala/my-time-at-sandrock/",
+      "notBefore": "2027-01-02T05:30:16.716Z"
+    },
+    {
+      "n": 5,
+      "kind": "deal",
+      "platform": "bluesky",
+      "account": "retro",
+      "handle": "retrogamedeals.bsky.social",
+      "text": "Tomb Raider: Anniversary: -89% at GOG\n$0.99 (was $8.99)\nPrice checked Jan 1. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2027-01-01\n\n#RetroGaming #GameDeals #TombRaider\nAd",
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-anniversary/?utm_source=bluesky-retro&utm_medium=social&utm_campaign=deals-2027-01-01",
+      "day": "2027-01-01",
+      "key": "retro|2027-01-01|/deals/gog/tomb-raider-anniversary/",
+      "notBefore": "2027-01-02T05:30:16.716Z"
+    },
+    {
+      "n": 7,
+      "kind": "article",
+      "platform": "bluesky",
+      "account": "prices",
+      "handle": "saveandplay.com",
+      "text": "On itch.io, downloading a free game does not make you its owner by default. Paying or getting a download key does.\nOur 4 checks before you close the tab:\nhttps://saveandplay.com/guides/itch-io-free-download-or-owned/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=guide-itch-io-owned\n#PCGaming #GameDeals #IndieGames",
+      "link": "https://saveandplay.com/guides/itch-io-free-download-or-owned/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=guide-itch-io-owned",
+      "day": null,
+      "key": "prices|article|/guides/itch-io-free-download-or-owned/",
+      "notBefore": "2027-01-02T05:30:16.716Z"
+    },
+    {
+      "n": 11,
+      "kind": "deal",
+      "platform": "mastodon",
+      "account": "prices",
+      "handle": "saveandplay@mastodon.social",
+      "text": "The Saboteur: -90% at GOG\n$1.99 (was $19.99)\nYou save $18.00\nDRM-free\nPrice checked Jan 1. Sale ends Jan 3. Lowest price we've tracked.\nWhy today: sale ends in 37 h.\n\nhttps://saveandplay.com/deals/gog/the-saboteur/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2027-01-01\n\n#GameDeals #PCGaming #GOG #DRMFree #VideoGames\nAd",
+      "link": "https://saveandplay.com/deals/gog/the-saboteur/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2027-01-01",
+      "day": "2027-01-01",
+      "key": "mastodon:prices|2027-01-01|/deals/gog/the-saboteur/",
+      "notBefore": "2027-01-02T05:30:16.716Z"
+    },
+    {
+      "n": 14,
+      "kind": "article",
+      "platform": "mastodon",
+      "account": "prices",
+      "handle": "saveandplay@mastodon.social",
+      "text": "On itch.io, downloading a free game does not make you its owner by default. Paying, or getting a download key, does.\nOur guide covers claiming, buying without an account and refunds, with 4 quick checks. Do you keep backups of your itch.io games?\nhttps://saveandplay.com/guides/itch-io-free-download-or-owned/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=guide-itch-io-owned\n#PCGaming #GameDeals #IndieGames #itchio #DRMFree",
+      "link": "https://saveandplay.com/guides/itch-io-free-download-or-owned/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=guide-itch-io-owned",
+      "day": null,
+      "key": "mastodon:prices|article|/guides/itch-io-free-download-or-owned/",
+      "notBefore": "2027-01-02T05:30:16.716Z"
+    }
+  ]
+}
