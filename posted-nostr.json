@@ -1,105 +1,6 @@
 {
   "accounts": {
     "nostr": {
-      "2026-11-03": {
-        "deal": {
-          "status": "done",
-          "kind": "deal",
-          "id": "7c2734a10e3b5818950286d44abfb22a5800db6437658d15534999cc28c8c019",
-          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
-          "deal": "gog-darkest-dungeon",
-          "title": "Darkest Dungeon",
-          "postedAt": "2026-11-03T18:34:09.000Z",
-          "accepted": [
-            "wss://relay.damus.io",
-            "wss://nos.lol",
-            "wss://relay.primal.net",
-            "wss://offchain.pub",
-            "wss://nostr.mom"
-          ],
-          "failed": [],
-          "event": {
-            "kind": 1,
-            "created_at": 1793730849,
-            "tags": [
-              [
-                "t",
-                "saveandplay"
-              ],
-              [
-                "t",
-                "saveandplay-deal"
-              ],
-              [
-                "t",
-                "pcgaming"
-              ],
-              [
-                "t",
-                "gamedeals"
-              ],
-              [
-                "imeta",
-                "url https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/262060/58cc9af814f8767242167a3f8ad013c1ac471074/header.jpg?t=1789168187",
-                "m image/jpeg",
-                "alt Cover art for Darkest Dungeon"
-              ]
-            ],
-            "content": "Darkest Dungeon: -85% at GOG\n$3.75 (was $24.99)\nPrice checked 2026-11-03 17:15 UTC. Sale ends 2026-11-05 07:59 UTC.\nWhy today: sale ends in 38 h; lowest price we've tracked (25 days of data).\nAd: we may earn a commission if you buy.\n\n#pcgaming #gamedeals\n\nhttps://shared.akamai.steamstatic.com/store_item_assets/steam/apps/262060/58cc9af814f8767242167a3f8ad013c1ac471074/header.jpg?t=1789168187\n\nhttps://saveandplay.com/deals/gog/darkest-dungeon/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2026-11-03",
-            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
-            "id": "7c2734a10e3b5818950286d44abfb22a5800db6437658d15534999cc28c8c019",
-            "sig": "2dec8b8fe64849eca2f28ab16b48861d41fbdeb6bb467d4acb459ed5973ea1701f139b419703c9db7a679aca153fbec016492867c945acaaca8b5f1ce2258838"
-          }
-        },
-        "article": {
-          "status": "done",
-          "kind": "article",
-          "id": "a15cfda2458cd58f10d52aa8e2282fa1e9cd9f61347cfb9ad4ac9afee7bcf994",
-          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
-          "article": "how-to-read-steam-reviews",
-          "postedAt": "2026-11-03T22:10:55.000Z",
-          "accepted": [
-            "wss://relay.damus.io",
-            "wss://nos.lol",
-            "wss://relay.primal.net",
-            "wss://offchain.pub",
-            "wss://nostr.mom"
-          ],
-          "failed": [],
-          "event": {
-            "kind": 1,
-            "created_at": 1793743855,
-            "tags": [
-              [
-                "t",
-                "saveandplay"
-              ],
-              [
-                "t",
-                "saveandplay-article"
-              ],
-              [
-                "t",
-                "pcgaming"
-              ],
-              [
-                "t",
-                "gamedeals"
-              ],
-              [
-                "imeta",
-                "url https://saveandplay.com/og/how-to-read-steam-reviews.png",
-                "m image/png",
-                "alt Diagram: Steam shows two review scores, one for the past 30 days and one for the lifetime of the game. Reviews from key activations count toward neither score, though you can still read them. No real scores are shown."
-              ]
-            ],
-            "content": "How to read Steam reviews: what the score counts and what it leaves out\n\nSteam shows two review scores and counts only some reviews. Here is what Steam's own documentation says, and five checks to read reviews before you buy.\n\n#pcgaming #gamedeals\n\nhttps://saveandplay.com/og/how-to-read-steam-reviews.png\n\nhttps://saveandplay.com/guides/how-to-read-steam-reviews/?utm_source=nostr-prices&utm_medium=social&utm_campaign=how-to-read-steam-reviews",
-            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
-            "id": "a15cfda2458cd58f10d52aa8e2282fa1e9cd9f61347cfb9ad4ac9afee7bcf994",
-            "sig": "889eaaafc4c0f0ff00359b6a210790067a5de4a42ede1de34dcd565285dab17548e1c1dd95271f66d7f590f16c08aa6f0d6b81d768240310802f8e8ee2d30c3d"
-          }
-        }
-      },
       "2026-11-04": {
         "deal": {
           "status": "done",
@@ -4652,6 +4553,61 @@
             "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
             "id": "e5c53adfd2942a2ff8a17bdb4ee3fd7bd1d146ef82d4a360ec70f8447adb49ff",
             "sig": "c84e576a07d9abb615bcce218f1ee8273f030c2bc26c82b4f79102c6f25ed2461edbabf9cf51373dae6d720d2548db8acc1dfcc93976841456f503b0016be0c1"
+          }
+        }
+      },
+      "2027-01-02": {
+        "deal": {
+          "status": "done",
+          "kind": "deal",
+          "id": "370e41c65d30f7c250f644d2a0e301b4dca3d60e030f86783cb8875086de3ab0",
+          "npub": "npub1ufhslaeldvx86hh2x6hsseg3vr3lgk2jvs0j8pls83emfj8s2w0qa38av8",
+          "deal": "gog-deponia",
+          "title": "Deponia",
+          "postedAt": "2027-01-02T17:29:25.000Z",
+          "accepted": [
+            "wss://nos.lol",
+            "wss://relay.primal.net",
+            "wss://offchain.pub",
+            "wss://nostr.mom"
+          ],
+          "failed": [
+            {
+              "url": "wss://relay.damus.io",
+              "reason": "connection failed"
+            }
+          ],
+          "event": {
+            "kind": 1,
+            "created_at": 1798910965,
+            "tags": [
+              [
+                "t",
+                "saveandplay"
+              ],
+              [
+                "t",
+                "saveandplay-deal"
+              ],
+              [
+                "t",
+                "pcgaming"
+              ],
+              [
+                "t",
+                "gamedeals"
+              ],
+              [
+                "imeta",
+                "url https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214340/header.jpg?t=1793896446",
+                "m image/jpeg",
+                "alt Cover art for Deponia"
+              ]
+            ],
+            "content": "Deponia: -90% at GOG\n$0.99 (was $9.99)\nPrice checked 2027-01-02 16:30 UTC. Sale ends 2027-01-03 07:59 UTC.\nWhy today: sale ends in 15 h; lowest price we've tracked (28 days of data).\nAd: we may earn a commission if you buy.\n\n#pcgaming #gamedeals\n\nhttps://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214340/header.jpg?t=1793896446\n\nhttps://saveandplay.com/deals/gog/deponia/?utm_source=nostr-prices&utm_medium=social&utm_campaign=deals-2027-01-02",
+            "pubkey": "e26f0ff73f6b0c7d5eea36af08651160e3f45952641f2387f03c73b4c8f0539e",
+            "id": "370e41c65d30f7c250f644d2a0e301b4dca3d60e030f86783cb8875086de3ab0",
+            "sig": "b89d9a8ce53beee3d879ce05b9af5be3db7b3b572141e61f51270be2e8a164e860e1909f65e39f80f04d56c4c964ab3832d3a3e2da482da70b82a321fd91098d"
           }
         }
       }
