@@ -1,8 +1,251 @@
 {
   "account": "Honest prices (Kinguin keys)",
-  "generatedAt": "2027-01-01T18:44:45.440Z",
-  "offDay": true,
-  "nextPostDay": "2027-01-02",
-  "candidates": [],
-  "posts": {}
+  "generatedAt": "2027-01-02T17:15:39.948Z",
+  "builtBy": "commit 5a4bbbd, schedule, run #94 attempt 1",
+  "pricesCheckedAt": "2027-01-02T16:33:04.448Z",
+  "warnings": [],
+  "candidates": [
+    {
+      "id": "kinguin-farming-simulator-22",
+      "kind": "deal",
+      "title": "Farming Simulator 22",
+      "store": "Kinguin",
+      "price": 6.35,
+      "was": 19.99,
+      "discount": 68,
+      "endsAt": null,
+      "endsInHours": null,
+      "priceCheckedAt": "2027-01-02T15:43:59.266Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1248130/7ff56320788fa4b1f46ac9a62ff955d3ef3f109c/header.jpg?t=1786456269",
+      "drminfo": null,
+      "coverAlt": "Cover art for Farming Simulator 22",
+      "facts": {
+        "year": 2021,
+        "genres": [
+          "Simulation"
+        ],
+        "tags": []
+      },
+      "marketplace": true,
+      "compareTo": "Steam",
+      "score": 6.8,
+      "discountRank": 1,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 15,
+        "lowest": false,
+        "since": "2026-12-19"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/kinguin/farming-simulator-22/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2027-01-02",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 1 of 15"
+      ]
+    },
+    {
+      "id": "kinguin-farming-simulator-19",
+      "kind": "deal",
+      "title": "Farming Simulator 19",
+      "store": "Kinguin",
+      "price": 7.29,
+      "was": 14.99,
+      "discount": 51,
+      "endsAt": null,
+      "endsInHours": null,
+      "priceCheckedAt": "2027-01-02T15:43:59.268Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787860/header.jpg?t=1786447399",
+      "drminfo": null,
+      "coverAlt": "Cover art for Farming Simulator 19",
+      "facts": {
+        "year": 2018,
+        "genres": [
+          "Simulation"
+        ],
+        "tags": []
+      },
+      "marketplace": true,
+      "compareTo": "Steam",
+      "score": 5.1,
+      "discountRank": 7,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 15,
+        "lowest": false,
+        "since": "2026-12-19"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/kinguin/farming-simulator-19/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2027-01-02",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 7 of 15"
+      ]
+    },
+    {
+      "id": "kinguin-kenshi",
+      "kind": "deal",
+      "title": "Kenshi",
+      "store": "Kinguin",
+      "price": 7.03,
+      "was": 11.99,
+      "discount": 41,
+      "endsAt": null,
+      "endsInHours": null,
+      "priceCheckedAt": "2027-01-02T15:43:59.270Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/233860/fa72ac8a032fd876780cd5b554e4c03b4976ef74/header.jpg?t=1779293333",
+      "drminfo": null,
+      "coverAlt": "Cover art for Kenshi",
+      "facts": {
+        "year": 2018,
+        "genres": [
+          "Action",
+          "Indie",
+          "RPG",
+          "Simulation",
+          "Strategy"
+        ],
+        "tags": []
+      },
+      "marketplace": true,
+      "compareTo": "Steam",
+      "score": 5.1,
+      "discountRank": 9,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 16,
+        "lowest": true,
+        "since": "2026-12-18"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/kinguin/kenshi/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2027-01-02",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "lowest price we've tracked (16 days of data)",
+        "deepest-discount rank 9 of 15"
+      ]
+    },
+    {
+      "id": "kinguin-northgard-definitive-edition",
+      "kind": "deal",
+      "title": "Northgard: Definitive Edition",
+      "store": "Kinguin",
+      "price": 6.56,
+      "was": 9.79,
+      "discount": 33,
+      "endsAt": null,
+      "endsInHours": null,
+      "priceCheckedAt": "2027-01-02T15:44:00.670Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/466560/45008ebe47821718edc5ac93e392023813403e91/header.jpg?t=1791289604",
+      "drminfo": null,
+      "coverAlt": "Cover art for Northgard: Definitive Edition",
+      "facts": {
+        "year": 2018,
+        "genres": [
+          "Adventure",
+          "Indie",
+          "Simulation",
+          "Strategy"
+        ],
+        "tags": []
+      },
+      "marketplace": true,
+      "compareTo": "Steam",
+      "score": 4.3,
+      "discountRank": 14,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 14,
+        "lowest": true,
+        "since": "2026-12-20"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/kinguin/northgard-definitive-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2027-01-02",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "lowest price we've tracked (14 days of data)",
+        "deepest-discount rank 14 of 15"
+      ]
+    },
+    {
+      "id": "kinguin-barotrauma",
+      "kind": "deal",
+      "title": "Barotrauma",
+      "store": "Kinguin",
+      "price": 10.07,
+      "was": 17.49,
+      "discount": 42,
+      "endsAt": null,
+      "endsInHours": null,
+      "priceCheckedAt": "2027-01-02T15:43:59.267Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/602960/c0d46191eb25aea4e146feb6d6b509f36a7de1cd/header.jpg?t=1796221614",
+      "drminfo": null,
+      "coverAlt": "Cover art for Barotrauma",
+      "facts": {
+        "year": 2023,
+        "genres": [
+          "Action",
+          "Indie",
+          "Simulation",
+          "Strategy"
+        ],
+        "tags": []
+      },
+      "marketplace": true,
+      "compareTo": "Steam",
+      "score": 4.2,
+      "discountRank": 8,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 12,
+        "lowest": false,
+        "since": "2026-12-22"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/kinguin/barotrauma/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2027-01-02",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "deepest-discount rank 8 of 15"
+      ]
+    }
+  ],
+  "gogNews": [],
+  "topical": [],
+  "topics": [],
+  "left": {
+    "otherStore": 56,
+    "hidden": 0,
+    "notNiche": 0,
+    "noFacts": 0,
+    "taken": 0,
+    "repeat": 0,
+    "smallDiscount": 0,
+    "ended": 0,
+    "endsTooSoon": 0,
+    "oldPrice": 0
+  },
+  "sources": {
+    "total": 11,
+    "failed": []
+  },
+  "posts": {
+    "bluesky": {
+      "text": "Farming Simulator 22: $6.35 at Kinguin, 68% below the current Steam price ($19.99).\nMarketplace key from an independent seller, so check the seller and region. Price checked Jan 2.\n\nhttps://saveandplay.com/deals/kinguin/farming-simulator-22/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2027-01-02\n\n#PCGaming #GameDeals #Kinguin #Gaming\nAd",
+      "length": 249,
+      "max": 300,
+      "link": "https://saveandplay.com/deals/kinguin/farming-simulator-22/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2027-01-02",
+      "deal": "kinguin-farming-simulator-22"
+    },
+    "mastodon": {
+      "text": "Farming Simulator 22: $6.35 at Kinguin\n68% below the current Steam price ($19.99).\nMarketplace key from an independent seller: check the seller's rating and the region before you buy.\nPrice checked Jan 2.\n\nhttps://saveandplay.com/deals/kinguin/farming-simulator-22/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2027-01-02\n\n#GameDeals #PCGaming #Kinguin #FarmingSimulator22\nAd",
+      "length": 283,
+      "max": 500,
+      "link": "https://saveandplay.com/deals/kinguin/farming-simulator-22/?utm_source=mastodon-prices&utm_medium=social&utm_campaign=deals-2027-01-02",
+      "deal": "kinguin-farming-simulator-22"
+    }
+  }
 }

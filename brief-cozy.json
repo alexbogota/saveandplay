@@ -1,56 +1,73 @@
 {
   "account": "Cozy and calm games",
-  "generatedAt": "2027-01-01T18:44:45.440Z",
-  "builtBy": "commit 3187aa4, schedule, run #93 attempt 1",
-  "pricesCheckedAt": "2027-01-01T17:43:09.941Z",
+  "generatedAt": "2027-01-02T17:15:39.948Z",
+  "builtBy": "commit 5a4bbbd, schedule, run #94 attempt 1",
+  "pricesCheckedAt": "2027-01-02T16:33:04.448Z",
   "warnings": [],
   "niche": {
     "label": "Cozy",
-    "fit": 9,
+    "fit": 8,
     "postable": 2
   },
   "candidates": [
     {
-      "id": "indiegala-my-time-at-sandrock",
+      "id": "gog-syberia-ii",
       "kind": "deal",
-      "title": "My Time at Sandrock",
-      "store": "IndieGala",
-      "price": 9.78,
-      "was": 39.99,
-      "discount": 76,
-      "endsAt": "2027-01-04T23:59:00Z",
-      "endsInHours": 77,
-      "priceCheckedAt": "2027-01-01T17:43:09.941Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1084600/header.jpg?t=1796035160",
-      "drminfo": "Steam key",
-      "coverAlt": "Cover art for My Time at Sandrock",
+      "title": "Syberia II",
+      "store": "GOG",
+      "price": 2.59,
+      "was": 12.99,
+      "discount": 80,
+      "endsAt": "2027-01-03T09:59:00+02:00",
+      "endsInHours": 15,
+      "priceCheckedAt": "2027-01-02T16:30:11.032Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/46510/header.jpg?t=1743167581",
+      "drminfo": null,
+      "coverAlt": "Cover art for Syberia II",
       "facts": {
-        "year": 2023,
+        "year": 2004,
         "genres": [
           "Adventure",
-          "Casual",
-          "Indie",
-          "RPG",
-          "Simulation"
+          "Point-and-click",
+          "Detective-mystery"
         ],
-        "tags": []
+        "tags": [
+          "Adventure",
+          "Story Rich",
+          "Atmospheric",
+          "Exploration",
+          "Puzzle",
+          "Classic",
+          "Female Protagonist",
+          "Great Soundtrack",
+          "Third Person",
+          "Mystery",
+          "Point&Click",
+          "Logic",
+          "Emotional",
+          "Investigation",
+          "Detective-mystery",
+          "Hidden Object",
+          "Steampunk"
+        ]
       },
       "marketplace": false,
       "compareTo": null,
-      "score": 8.6,
+      "score": 12,
       "discountRank": 1,
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 21,
+        "days": 28,
         "lowest": true,
-        "since": "2026-10-05"
+        "since": "2026-10-08"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/indiegala/my-time-at-sandrock/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2027-01-01",
+      "link": "https://saveandplay.com/deals/gog/syberia-ii/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2027-01-02",
       "linkKind": "link to our site",
       "whyToday": [
-        "lowest price we've tracked (21 days of data)",
+        "sale ends in 15 h",
+        "lowest price we've tracked (28 days of data)",
         "deepest-discount rank 1 of 2"
       ]
     },
@@ -63,8 +80,8 @@
       "was": 39.99,
       "discount": 75,
       "endsAt": "2027-01-04T23:59:00Z",
-      "endsInHours": 77,
-      "priceCheckedAt": "2027-01-01T17:43:09.941Z",
+      "endsInHours": 55,
+      "priceCheckedAt": "2027-01-02T16:33:04.448Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220200/header.jpg?t=1738037585",
       "drminfo": "Steam key",
       "coverAlt": "Cover art for Kerbal Space Program",
@@ -83,12 +100,12 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 18,
+        "days": 19,
         "lowest": false,
         "since": "2026-10-05"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/indiegala/kerbal-space-program/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2027-01-01",
+      "link": "https://saveandplay.com/deals/indiegala/kerbal-space-program/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2027-01-02",
       "linkKind": "link to our site",
       "whyToday": [
         "deepest-discount rank 2 of 2"
@@ -103,11 +120,11 @@
     "hidden": 1,
     "notNiche": 47,
     "noFacts": 0,
-    "taken": 0,
-    "repeat": 6,
+    "taken": 1,
+    "repeat": 5,
     "smallDiscount": 0,
     "ended": 0,
-    "endsTooSoon": 1,
+    "endsTooSoon": 0,
     "oldPrice": 0
   },
   "sources": {
@@ -116,18 +133,18 @@
   },
   "posts": {
     "x": {
-      "text": "My Time at Sandrock: -76% at IndieGala\n$9.78 (was $39.99)\nPrice checked Jan 1. Sale ends Jan 4. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/indiegala/my-time-at-sandrock/?utm_source=x-cozy&utm_medium=social&utm_campaign=deals-2027-01-01\n\n#PCGaming #MyTimeAtSandrock\nAd",
-      "length": 180,
+      "text": "Syberia II: -80% at GOG\n$2.59 (was $12.99)\nPrice checked Jan 2. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/syberia-ii/?utm_source=x-cozy&utm_medium=social&utm_campaign=deals-2027-01-02\n\n#PCGaming #PointAndClick\nAd",
+      "length": 162,
       "max": 270,
-      "link": "https://saveandplay.com/deals/indiegala/my-time-at-sandrock/?utm_source=x-cozy&utm_medium=social&utm_campaign=deals-2027-01-01",
-      "deal": "indiegala-my-time-at-sandrock"
+      "link": "https://saveandplay.com/deals/gog/syberia-ii/?utm_source=x-cozy&utm_medium=social&utm_campaign=deals-2027-01-02",
+      "deal": "gog-syberia-ii"
     },
     "bluesky": {
-      "text": "My Time at Sandrock: -76% at IndieGala\n$9.78 (was $39.99)\nPrice checked Jan 1. Sale ends Jan 4. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/indiegala/my-time-at-sandrock/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2027-01-01\n\n#GameDeals #PCGaming #MyTimeAtSandrock\nAd",
-      "length": 193,
+      "text": "Syberia II: -80% at GOG\n$2.59 (was $12.99)\nPrice checked Jan 2. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/syberia-ii/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2027-01-02\n\n#GameDeals #PCGaming #PointAndClick #GOG\nAd",
+      "length": 180,
       "max": 300,
-      "link": "https://saveandplay.com/deals/indiegala/my-time-at-sandrock/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2027-01-01",
-      "deal": "indiegala-my-time-at-sandrock"
+      "link": "https://saveandplay.com/deals/gog/syberia-ii/?utm_source=bluesky-cozy&utm_medium=social&utm_campaign=deals-2027-01-02",
+      "deal": "gog-syberia-ii"
     }
   }
 }

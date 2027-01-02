@@ -1,63 +1,10 @@
 {
   "account": "Honest prices (second deal of the day)",
-  "generatedAt": "2027-01-01T18:44:45.440Z",
-  "builtBy": "commit 3187aa4, schedule, run #93 attempt 1",
-  "pricesCheckedAt": "2027-01-01T17:43:09.941Z",
+  "generatedAt": "2027-01-02T17:15:39.948Z",
+  "builtBy": "commit 5a4bbbd, schedule, run #94 attempt 1",
+  "pricesCheckedAt": "2027-01-02T16:33:04.448Z",
   "warnings": [],
   "candidates": [
-    {
-      "id": "gog-anachronox",
-      "kind": "deal",
-      "title": "Anachronox",
-      "store": "GOG",
-      "price": 0.99,
-      "was": 6.99,
-      "discount": 86,
-      "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 37,
-      "priceCheckedAt": "2027-01-01T17:39:14.957Z",
-      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242940/header.jpg?t=1783003650",
-      "drminfo": null,
-      "coverAlt": "Cover art for Anachronox",
-      "facts": {
-        "year": 2001,
-        "genres": [
-          "Role-playing",
-          "Action",
-          "Sci-fi"
-        ],
-        "tags": [
-          "Action",
-          "Story Rich",
-          "Role-playing",
-          "Sci-fi",
-          "Classic",
-          "Science",
-          "Funny",
-          "Third Person",
-          "Tactical RPG"
-        ]
-      },
-      "marketplace": false,
-      "compareTo": null,
-      "score": 12.6,
-      "discountRank": 12,
-      "sites": 0,
-      "mentions": [],
-      "history": {
-        "days": 17,
-        "lowest": true,
-        "since": "2026-12-16"
-      },
-      "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/anachronox/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2027-01-01",
-      "linkKind": "link to our site",
-      "whyToday": [
-        "sale ends in 37 h",
-        "lowest price we've tracked (17 days of data)",
-        "deepest-discount rank 12 of 53"
-      ]
-    },
     {
       "id": "gog-tomb-raider-legend",
       "kind": "deal",
@@ -67,8 +14,8 @@
       "was": 6.99,
       "discount": 86,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 37,
-      "priceCheckedAt": "2027-01-01T17:39:14.957Z",
+      "endsInHours": 15,
+      "priceCheckedAt": "2027-01-02T16:30:11.032Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7000/header.jpg?t=1729009388",
       "drminfo": null,
       "coverAlt": "Cover art for Tomb Raider: Legend",
@@ -94,17 +41,71 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 17,
+        "days": 18,
         "lowest": true,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2027-01-01",
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2027-01-02",
       "linkKind": "link to our site",
       "whyToday": [
-        "sale ends in 37 h",
-        "lowest price we've tracked (17 days of data)",
-        "deepest-discount rank 13 of 53"
+        "sale ends in 15 h",
+        "lowest price we've tracked (18 days of data)",
+        "deepest-discount rank 13 of 54"
+      ]
+    },
+    {
+      "id": "gog-wizardry-8",
+      "kind": "deal",
+      "title": "Wizardry 8",
+      "store": "GOG",
+      "price": 1.49,
+      "was": 9.99,
+      "discount": 85,
+      "endsAt": "2027-01-03T09:59:00+02:00",
+      "endsInHours": 15,
+      "priceCheckedAt": "2027-01-02T16:30:11.032Z",
+      "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/245450/header.jpg?t=1774276664",
+      "drminfo": null,
+      "coverAlt": "Cover art for Wizardry 8",
+      "facts": {
+        "year": 2001,
+        "genres": [
+          "Role-playing",
+          "Turn-based",
+          "Fantasy"
+        ],
+        "tags": [
+          "Fantasy",
+          "Atmospheric",
+          "Role-playing",
+          "Exploration",
+          "Turn-Based",
+          "Classic",
+          "First-Person",
+          "Science",
+          "Dungeon Crawler",
+          "CRPG"
+        ]
+      },
+      "marketplace": false,
+      "compareTo": null,
+      "score": 12.5,
+      "discountRank": 17,
+      "sites": 0,
+      "mentions": [],
+      "history": {
+        "days": 18,
+        "lowest": true,
+        "since": "2026-12-16"
+      },
+      "offeredOn": null,
+      "link": "https://saveandplay.com/deals/gog/wizardry-8/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2027-01-02",
+      "linkKind": "link to our site",
+      "whyToday": [
+        "sale ends in 15 h",
+        "lowest price we've tracked (18 days of data)",
+        "deepest-discount rank 17 of 54"
       ]
     },
     {
@@ -116,8 +117,8 @@
       "was": 12.99,
       "discount": 80,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 37,
-      "priceCheckedAt": "2027-01-01T17:39:14.957Z",
+      "endsInHours": 15,
+      "priceCheckedAt": "2027-01-02T16:30:11.032Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/46510/header.jpg?t=1743167581",
       "drminfo": null,
       "coverAlt": "Cover art for Syberia II",
@@ -155,17 +156,17 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 27,
+        "days": 28,
         "lowest": true,
         "since": "2026-10-08"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/syberia-ii/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2027-01-01",
+      "link": "https://saveandplay.com/deals/gog/syberia-ii/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2027-01-02",
       "linkKind": "link to our site",
       "whyToday": [
-        "sale ends in 37 h",
-        "lowest price we've tracked (27 days of data)",
-        "deepest-discount rank 28 of 53"
+        "sale ends in 15 h",
+        "lowest price we've tracked (28 days of data)",
+        "deepest-discount rank 28 of 54"
       ]
     },
     {
@@ -177,8 +178,8 @@
       "was": 19.99,
       "discount": 80,
       "endsAt": "2027-01-03T10:00:00+02:00",
-      "endsInHours": 37,
-      "priceCheckedAt": "2027-01-01T17:39:14.957Z",
+      "endsInHours": 15,
+      "priceCheckedAt": "2027-01-02T16:30:11.032Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/973760/f748e07df077bb0cf4c49d4bc0f6437f510c5251/header.jpg?t=1761829221",
       "drminfo": null,
       "coverAlt": "Cover art for Thronebreaker: The Witcher Tales",
@@ -217,17 +218,17 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 41,
+        "days": 42,
         "lowest": true,
         "since": "2026-10-07"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2027-01-01",
+      "link": "https://saveandplay.com/deals/gog/thronebreaker-the-witcher-tales/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2027-01-02",
       "linkKind": "link to our site",
       "whyToday": [
-        "sale ends in 37 h",
-        "lowest price we've tracked (41 days of data)",
-        "deepest-discount rank 23 of 53"
+        "sale ends in 15 h",
+        "lowest price we've tracked (42 days of data)",
+        "deepest-discount rank 23 of 54"
       ]
     },
     {
@@ -239,8 +240,8 @@
       "was": 19.99,
       "discount": 80,
       "endsAt": "2027-01-03T09:59:00+02:00",
-      "endsInHours": 37,
-      "priceCheckedAt": "2027-01-01T17:39:14.957Z",
+      "endsInHours": 15,
+      "priceCheckedAt": "2027-01-02T16:30:11.032Z",
       "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257350/486ef7ce52fdb1ee5d2909ac97f26d4e26da18d3/header.jpg?t=1793821593",
       "drminfo": null,
       "coverAlt": "Cover art for Baldur's Gate II: Enhanced Edition",
@@ -274,17 +275,17 @@
       "sites": 0,
       "mentions": [],
       "history": {
-        "days": 17,
+        "days": 18,
         "lowest": true,
         "since": "2026-12-16"
       },
       "offeredOn": null,
-      "link": "https://saveandplay.com/deals/gog/baldur-s-gate-ii-enhanced-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2027-01-01",
+      "link": "https://saveandplay.com/deals/gog/baldur-s-gate-ii-enhanced-edition/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2027-01-02",
       "linkKind": "link to our site",
       "whyToday": [
-        "sale ends in 37 h",
-        "lowest price we've tracked (17 days of data)",
-        "deepest-discount rank 24 of 53"
+        "sale ends in 15 h",
+        "lowest price we've tracked (18 days of data)",
+        "deepest-discount rank 24 of 54"
       ]
     }
   ],
@@ -300,7 +301,7 @@
     "repeat": 0,
     "smallDiscount": 0,
     "ended": 0,
-    "endsTooSoon": 2,
+    "endsTooSoon": 0,
     "oldPrice": 0
   },
   "sources": {
@@ -309,18 +310,18 @@
   },
   "posts": {
     "x": {
-      "text": "Anachronox: -86% at GOG\n$0.99 (was $6.99)\nPrice checked Jan 1. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/anachronox/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2027-01-01\n\n#PCGaming #GameDeals\nAd",
-      "length": 157,
+      "text": "Tomb Raider: Legend: -86% at GOG\n$0.99 (was $6.99)\nPrice checked Jan 2. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2027-01-02\n\n#PCGaming #GOG\nAd",
+      "length": 160,
       "max": 270,
-      "link": "https://saveandplay.com/deals/gog/anachronox/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2027-01-01",
-      "deal": "gog-anachronox"
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2027-01-02",
+      "deal": "gog-tomb-raider-legend"
     },
     "bluesky": {
-      "text": "Anachronox: -86% at GOG\n$0.99 (was $6.99)\nPrice checked Jan 1. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/anachronox/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2027-01-01\n\n#PCGaming #GameDeals #GOG #VideoGames #Gaming\nAd",
-      "length": 184,
+      "text": "Tomb Raider: Legend: -86% at GOG\n$0.99 (was $6.99)\nPrice checked Jan 2. Sale ends Jan 3. Lowest price we've tracked.\n\nhttps://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2027-01-02\n\n#PCGaming #GameDeals #TombRaider #Games #DRMFree\nAd",
+      "length": 196,
       "max": 300,
-      "link": "https://saveandplay.com/deals/gog/anachronox/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2027-01-01",
-      "deal": "gog-anachronox"
+      "link": "https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=bluesky-prices&utm_medium=social&utm_campaign=deals-2027-01-02",
+      "deal": "gog-tomb-raider-legend"
     }
   }
 }

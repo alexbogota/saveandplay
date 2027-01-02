@@ -1,5 +1,33 @@
 [
  {
+  "day": "2027-01-02",
+  "account": "prices",
+  "post": "Deponia: -90% at GOG | $0.99 (was $9.99) | Price checked Jan 2. Sale ends Jan 3. Lowest price we've tracked. https://saveandplay.com/deals/gog/deponia/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2027-01-02 #PCGaming #GOG Ad",
+  "chars": 150,
+  "order": 1
+ },
+ {
+  "day": "2027-01-02",
+  "account": "prices-2",
+  "post": "Tomb Raider: Legend: -86% at GOG | $0.99 (was $6.99) | Price checked Jan 2. Sale ends Jan 3. Lowest price we've tracked. https://saveandplay.com/deals/gog/tomb-raider-legend/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2027-01-02 #PCGaming #GOG Ad",
+  "chars": 162,
+  "order": 2
+ },
+ {
+  "day": "2027-01-02",
+  "account": "cozy",
+  "post": "Syberia II: -80% at GOG | $2.59 (was $12.99) | Price checked Jan 2. Sale ends Jan 3. Lowest price we've tracked. https://saveandplay.com/deals/gog/syberia-ii/?utm_source=x-cozy&utm_medium=social&utm_campaign=deals-2027-01-02 #PCGaming #PointAndClick Ad",
+  "chars": 164,
+  "order": 3
+ },
+ {
+  "day": "2027-01-02",
+  "account": "retro",
+  "post": "Anachronox: -86% at GOG | $0.99 (was $6.99) | Price checked Jan 2. Sale ends Jan 3. Lowest price we've tracked. https://saveandplay.com/deals/gog/anachronox/?utm_source=x-retro&utm_medium=social&utm_campaign=deals-2027-01-02 #RetroGaming #GOG Ad",
+  "chars": 156,
+  "order": 4
+ },
+ {
   "day": "2027-01-01",
   "account": "prices",
   "post": "The Saboteur: -90% at GOG | $1.99 (was $19.99) | Price checked Jan 1. Sale ends Jan 3. Lowest price we've tracked. https://saveandplay.com/deals/gog/the-saboteur/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2027-01-01 #PCGaming #GameDeals Ad",
@@ -165,34 +193,6 @@
   "account": "retro",
   "post": "Syberia II: -80% at GOG | $2.59 (was $12.99) | Price checked Dec 27. Sale ends Jan 3. Lowest price we've tracked. https://saveandplay.com/deals/gog/syberia-ii/?utm_source=x-retro&utm_medium=social&utm_campaign=deals-2026-12-27 #RetroGaming #GOG Ad",
   "chars": 158,
-  "order": 4
- },
- {
-  "day": "2026-12-26",
-  "account": "prices",
-  "post": "Deponia: -90% at GOG | $0.99 (was $9.99) | Price checked Dec 26. Sale ends Jan 3. Lowest price we've tracked. https://saveandplay.com/deals/gog/deponia/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-26 #PCGaming #GameDeals Ad",
-  "chars": 157,
-  "order": 1
- },
- {
-  "day": "2026-12-26",
-  "account": "prices-2",
-  "post": "Wizardry 8: -85% at GOG | $1.49 (was $9.99) | Price checked Dec 26. Sale ends Jan 3. https://saveandplay.com/deals/gog/wizardry-8/?utm_source=x-prices&utm_medium=social&utm_campaign=deals-2026-12-26 #PCGaming #GameDeals Ad",
-  "chars": 132,
-  "order": 2
- },
- {
-  "day": "2026-12-26",
-  "account": "cozy",
-  "post": "Syberia II: -80% at GOG | $2.59 (was $12.99) | Price checked Dec 26. Sale ends Jan 3. Lowest price we've tracked. https://saveandplay.com/deals/gog/syberia-ii/?utm_source=x-cozy&utm_medium=social&utm_campaign=deals-2026-12-26 #PCGaming #PointAndClick Ad",
-  "chars": 165,
-  "order": 3
- },
- {
-  "day": "2026-12-26",
-  "account": "retro",
-  "post": "Anachronox: -86% at GOG | $0.99 (was $6.99) | Price checked Dec 26. Sale ends Jan 3. https://saveandplay.com/deals/gog/anachronox/?utm_source=x-retro&utm_medium=social&utm_campaign=deals-2026-12-26 #RetroGaming #Anachronox Ad",
-  "chars": 136,
   "order": 4
  }
 ]

@@ -1,8 +1,8 @@
-My Time at Sandrock: -76% at IndieGala
-$9.78 (was $39.99)
-Price checked Jan 1. Sale ends Jan 4. Lowest price we've tracked.
+Syberia II: -80% at GOG
+$2.59 (was $12.99)
+Price checked Jan 2. Sale ends Jan 3. Lowest price we've tracked.
 
-https://saveandplay.com/deals/indiegala/my-time-at-sandrock/?utm_source=x-cozy&utm_medium=social&utm_campaign=deals-2027-01-01
+https://saveandplay.com/deals/gog/syberia-ii/?utm_source=x-cozy&utm_medium=social&utm_campaign=deals-2027-01-02
 
-#PCGaming #MyTimeAtSandrock
+#PCGaming #PointAndClick
 Ad
