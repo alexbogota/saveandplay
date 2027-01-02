@@ -1,0 +1,54 @@
+{
+  "account": "retro",
+  "handle": "retrogamedeals.bsky.social",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-retro-20270102-045447.json",
+  "approvedAt": "2027-01-02T05:30:27.549Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:xddfitgb73et76i3kcl2eh36/app.bsky.feed.post/3n63k4ciei22d",
+      "url": "https://bsky.app/profile/74xx.bsky.social/post/3n63k4ciei22d",
+      "author": "74xx.bsky.social",
+      "context": "I'm playing Another World (Out of This World) tonight for the first time. I've got the 20th Anniversary version on Steam and the Sega CD version. I'm playing on CRT regardless. Which version should I pick?",
+      "text": "First time, lucky you. I'd start with the 20th Anniversary one, since you can switch between the original and redrawn graphics on your CRT. Then the Sega CD has Heart of the Alien, the sequel, waiting.",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:bnjg3h4bhxtdh5tvjmhtgpil/app.bsky.feed.post/3n5zojlutk22y",
+      "url": "https://bsky.app/profile/ecmajor.bsky.social/post/3n5zojlutk22y",
+      "author": "ecmajor.bsky.social",
+      "context": "store.steampowered.com/app/4313160/... oh man this is free on steam? i mean i wouldn't expect it to cost anything but... sweet. convenient. this game was a big part of my childhood. has a surprising amount of depth, and is a good roguelike with randomized levels that's not overly punishing\nlink card: Castle of the Winds on Steam",
+      "text": "What a childhood pick. An early Windows roguelike with packs, belts and drag and drop inventory had a lot going on for its time.",
+      "edited": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:uej2bisws6xq7qios7x67eeh/app.bsky.feed.post/3n63i2x76ws26",
+      "url": "https://bsky.app/profile/badluckkomi.bsky.social/post/3n63i2x76ws26",
+      "author": "badluckkomi.bsky.social",
+      "context": "Repost with the first video game you remember playing At some point in my childhood I clearly remember playing Crazy Taxi and DOA2 on a Dreamcast. Probably explains a lot.\n2 images, no description; quotes @tannarts.bsky.social: Repost with the first video game you remember playing One of these 3 for sure. Maybe Altered Beast, since I played it a lot with my dad, bu…",
+      "text": "Crazy Taxi as a first memory explains a healthy disregard for traffic rules. That soundtrack is probably still stuck in there somewhere.",
+      "edited": false
+    },
+    {
+      "n": 4,
+      "uri": "at://did:plc:b7vpz7mpsqoghk4etbhua3l6/app.bsky.feed.post/3n5ytd43kgs2s",
+      "url": "https://bsky.app/profile/basildaaurachef.lucario.social/post/3n5ytd43kgs2s",
+      "author": "basildaaurachef.lucario.social",
+      "context": "Random Gaming thing: The original Xbox was the first console I remember getting new in the box as a kid in the early 2000s, I played a LOT of games on this baby, like the Spongebob Movie game, Tony Hawk's Underground 2, that Burger King Pocket Bike game, Halo 1 - 3, and more, I loved this thing..\nimage: A pic of an original Xbox and a single Controller",
+      "text": "That's a strong starting library. Tony Hawk's Underground 2 alone could eat a whole summer, and the Burger King bike game is a wonderfully specific memory.",
+      "edited": false
+    },
+    {
+      "n": 5,
+      "uri": "at://did:plc:qrnrd47foqqmlksaiu7am5aq/app.bsky.feed.post/3n63dyyctps2n",
+      "url": "https://bsky.app/profile/ojrart.bsky.social/post/3n63dyyctps2n",
+      "author": "ojrart.bsky.social",
+      "context": "But honestly now that I got to Part 3 I'm sort of nostalgic for when I just started? I mean, damn, I'm gonna miss this game.",
+      "text": "That mix of wanting to see the ending and not wanting it to end is the sign of a good one. Enjoy the last stretch.",
+      "edited": false
+    }
+  ]
+}

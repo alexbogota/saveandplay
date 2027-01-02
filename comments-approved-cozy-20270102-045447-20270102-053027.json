@@ -1,0 +1,45 @@
+{
+  "account": "cozy",
+  "handle": "cozygame.bsky.social",
+  "platform": "bluesky",
+  "drafts": "comments-drafts-cozy-20270102-045447.json",
+  "approvedAt": "2027-01-02T05:30:27.399Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:siyzmgpir5s3kb5ghcekkvak/app.bsky.feed.post/3n63mr2cjts2u",
+      "url": "https://bsky.app/profile/vectorvision.bsky.social/post/3n63mr2cjts2u",
+      "author": "vectorvision.bsky.social",
+      "context": "Defend your side in ONE sentence: cozy or competitive — better start to the year? #Gaming",
+      "text": "Cozy, because a slow morning on a little farm never asks you to be faster than a stranger.",
+      "edited": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:ue2zyqr5qjyypsitcdazc47e/app.bsky.feed.post/3n63d6zqvlc2r",
+      "url": "https://bsky.app/profile/melonayo.bsky.social/post/3n63d6zqvlc2r",
+      "author": "melonayo.bsky.social",
+      "context": "🌱Questing and grinding in Loftia, Palia, DDV 🎮 Hidden-gem indie cozy games ⚔️ Weekly story game Thursdays (currently The Witcher!) How you can support for free: 💛 Pull up a tab & lurk 🔁 Share clips or going-live posts 💬 Drop cozy indie recs in the replies!",
+      "text": "If it isn't on your list yet, A Short Hike is a lovely one: a small island, no rush, and plenty of gliding back down from wherever you wandered.",
+      "edited": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:mewqe3fwfisowicd6hixispx/app.bsky.feed.post/3n5zold3om22c",
+      "url": "https://bsky.app/profile/artoflisamorgan.northsky.social/post/3n5zold3om22c",
+      "author": "artoflisamorgan.northsky.social",
+      "context": "Minor video game complaint: Most of the cozy games I play have weapons/tools that are progressively 'better'...for example, gold is the highest level in this game. But gold is softer than steel, so HOW is a gold pickax supposed to be stronger? It's prettier, yes. But stronger? No.",
+      "text": "Completely fair, a real gold pickaxe would bend on the first good rock. In game logic shinier means better, and the rocks have agreed to go along with it.",
+      "edited": false
+    },
+    {
+      "n": 4,
+      "uri": "at://did:plc:6mwkcdjplscorazaxe6aahks/app.bsky.feed.post/3n5zgscvmt225",
+      "url": "https://bsky.app/profile/anjichigo.bsky.social/post/3n5zgscvmt225",
+      "author": "anjichigo.bsky.social",
+      "context": "new year, new moots? (⁠⁠ꈍ⁠ᴗ⁠ꈍ⁠) hey there, i'm anji and let's be moots if you like any of the following! ♡ anime ♡ manga ♡ art ♡ cozy games ♡ journaling ♡ alnst ♡ ppop ♡ kpop ♡ jpop ♡︎/⟳ appreciated~ (⁠≧⁠▽⁠≦⁠)\nlink card: Sleepy Sonico",
+      "text": "Happy new year, anji! Cozy games and journaling go so nicely together. Which game has been your comfort pick lately?",
+      "edited": false
+    }
+  ]
+}
