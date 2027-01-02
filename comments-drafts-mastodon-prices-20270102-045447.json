@@ -1,0 +1,49 @@
+{
+  "account": "mastodon-prices",
+  "handle": "saveandplay@mastodon.social",
+  "platform": "mastodon",
+  "stamp": "20270102-045447",
+  "madeAt": "2027-01-02T04:59:50.332Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "https://mastodon.social/@LaurenZannah@tech.lgbt/117890237003393168",
+      "url": "https://mastodon.social/@LaurenZannah@tech.lgbt/117890237003393168",
+      "author": "LaurenZannah@tech.lgbt",
+      "context": "I need everyone to know that there is a free game on #Steam called \"Mycroft Holmes Simulator\" and it's kind of amazing?? You walk around in the Diogenes club and if you talk too much you lose?? And you just walk slowly look at stuff and that's it?? I might buy their full game just because this idea made me smile so much https://store.steampowered.com/app/3715350/Mycroft_Holmes_Simulator/ #SherlockHolmes\nlink card: Mycroft Holmes Simulator on Steam",
+      "text": "A game where talking too much gets you thrown out suits the Diogenes Club perfectly. Silence was the whole point of that place in the Sherlock Holmes stories.",
+      "group": "broadPlaying",
+      "heated": false
+    },
+    {
+      "n": 2,
+      "uri": "https://mastodon.social/@renwillis@mstdn.social/117890282619757366",
+      "url": "https://mastodon.social/@renwillis@mstdn.social/117890282619757366",
+      "author": "renwillis@mstdn.social",
+      "context": "Speaking of Cyberpunk 2077. Panam is STRAIGHT??? Damn. What a waste… #Cyberpunk2077 #rpg #gaming #videogames\nimage: Screenshot from Cyberpunk 2077",
+      "text": "She is, yes. Judy is the one for a V with a female body and voice, so there's still a lovely romance on that side.",
+      "group": "broadPlaying",
+      "heated": false
+    },
+    {
+      "n": 3,
+      "uri": "https://mastodon.social/@kekoakiki@vt.social/117889084623211132",
+      "url": "https://mastodon.social/@kekoakiki@vt.social/117889084623211132",
+      "author": "kekoakiki@vt.social",
+      "context": "If you could give one #Retrogame the #OcarinaofTime remake treatment, what would you pick? Kiki would kill for a Sonic Adventure 1 + 2 remake that had an actual budget. But...#Sega never gives Sonic games a budget. #gaming #videogames #retrogames #retrogaming",
+      "text": "I'd pick the first Deus Ex. The level design still holds up, so a real budget could go into the faces, animation and controls.",
+      "group": "broadPlaying",
+      "heated": false
+    },
+    {
+      "n": 4,
+      "uri": "https://mastodon.social/@jitsumi/117886485530917069",
+      "url": "https://mastodon.social/@jitsumi/117886485530917069",
+      "author": "jitsumi@mastodon.social",
+      "context": "How to fix your PC — works 99% of the time. Be honest: do you troubleshoot first, or just restart and hope for the best? #PCGaming #PCGamer #GamingMemes #TechSupport\nvideo: Beat-synced PC gaming meme: How to fix your PC — crossing out update drivers, clean dust, check Task Manager, Google the error, and dropping into GigaChad with…",
+      "text": "Restart first, it's free and takes a minute. If the problem comes back, the next question is what changed recently: a driver, an update, something new.",
+      "group": "broadPlaying",
+      "heated": false
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "account": "prices",
+  "handle": "saveandplay.com",
+  "platform": "bluesky",
+  "stamp": "20270102-045447",
+  "madeAt": "2027-01-02T04:59:50.142Z",
+  "items": [
+    {
+      "n": 1,
+      "uri": "at://did:plc:vqgxrhcbfcezfwa5am5b2jt2/app.bsky.feed.post/3n62ndh26ek24",
+      "url": "https://bsky.app/profile/lauramaven4492.bsky.social/post/3n62ndh26ek24",
+      "author": "lauramaven4492.bsky.social",
+      "context": "Okay, the DLCs. The clans are worth it, fall of the samurai is definitely worth it, the blood pack... I mean... Sure...? Rise of the samurai sucks. I played it once and I never want to do it again. It's cool for the history part, but play and game about the Genji and you'll have more fun.",
+      "text": "Agreed on Fall of the Samurai. Gunpowder and railways change the feel so much that it's a great one to grab first if the budget is tight.",
+      "group": "waitForSale",
+      "heated": false
+    },
+    {
+      "n": 2,
+      "uri": "at://did:plc:lltasocsk5t5mocbrjexaogs/app.bsky.feed.post/3n62g5yad7k2u",
+      "url": "https://bsky.app/profile/stitch1993.bsky.social/post/3n62g5yad7k2u",
+      "author": "stitch1993.bsky.social",
+      "context": "Random Game of the Day Day 681 - Alekon I bought this on a Steam Sale some time ago and completely forgot about it. I still haven't gotten around to playing it nor remember what you do in the game Anybody here know anything about this one?\nimage: Alekon for PC thumbnail",
+      "text": "It's a creature photography game: you explore, snap odd creatures called fictions, then get to know them through little quests and minigames. Good one for a relaxed evening.",
+      "group": "waitForSale",
+      "heated": false
+    },
+    {
+      "n": 3,
+      "uri": "at://did:plc:sxvfykm7fx46smfsxp6p4sjo/app.bsky.feed.post/3n62um5zghs26",
+      "url": "https://bsky.app/profile/graymat1er3301.bsky.social/post/3n62um5zghs26",
+      "author": "graymat1er3301.bsky.social",
+      "context": "I asked people to recommend me puzzle games and I got like 3 replies from game devs that I don’t know promoting their shit",
+      "text": "Three easy ones to recommend: Portal 2, Baba Is You and The Talos Principle. Baba Is You will make you feel both very clever and very silly, sometimes in the same level.",
+      "group": "backlog",
+      "heated": false
+    },
+    {
+      "n": 4,
+      "uri": "at://did:plc:hghygy3ewaffngg6gfqpdh2n/app.bsky.feed.post/3n63bfyx3zc2i",
+      "url": "https://bsky.app/profile/tweedle.bsky.social/post/3n63bfyx3zc2i",
+      "author": "tweedle.bsky.social",
+      "context": "also def wait for a sale cuz the dlc make late game shit tolerable n its kinda bs",
+      "text": "Good call. When a sale does come, check whether a bundle or complete edition works out cheaper than picking up the DLC one by one.",
+      "group": "waitForSale",
+      "heated": false
+    },
+    {
+      "n": 5,
+      "uri": "at://did:plc:a6b7a4rl2myffuqw3zb6tkjp/app.bsky.feed.post/3n62ugx3d7c2w",
+      "url": "https://bsky.app/profile/zunelhak.bsky.social/post/3n62ugx3d7c2w",
+      "author": "zunelhak.bsky.social",
+      "context": "Me: \"how could you not even try something you bought?\" My steam library: 🤨",
+      "text": "The Steam library sees everything. Picking one unplayed game and giving it just half an hour is a painless way to start.",
+      "group": "practical",
+      "heated": false
+    },
+    {
+      "n": 6,
+      "uri": "at://did:plc:lxjf3zpjti6g7ekg5u7xjqth/app.bsky.feed.post/3n62xjqvr622m",
+      "url": "https://bsky.app/profile/tempesttim.bsky.social/post/3n62xjqvr622m",
+      "author": "tempesttim.bsky.social",
+      "context": "More fighting games (well games in general) should include concept art in their games. I like seeing this stuff and the thought processes behind what goes into making a character or environment.",
+      "text": "Agreed. Concept art galleries are some of the best unlockables, especially the early designs that look nothing like the final character.",
+      "group": "backlog",
+      "heated": false
+    },
+    {
+      "n": 7,
+      "uri": "at://did:plc:znyhi367fsipwkxvsufruwae/app.bsky.feed.post/3n62vlavggc2u",
+      "url": "https://bsky.app/profile/carringtontv.bsky.social/post/3n62vlavggc2u",
+      "author": "carringtontv.bsky.social",
+      "context": "I don't see any music-based games in there. How 'bout something like Aaero, Thumper, or Child of Eden? Or even Disney's Fantasia, if you have a Kinect? 🎹",
+      "text": "Thumper is a great shout. The controls are tiny, but with headphones on the speed and that soundtrack hit really hard.",
+      "group": "backlog",
+      "heated": false
+    },
+    {
+      "n": 8,
+      "uri": "at://did:plc:p7xioukkavlsj3c74ffyby3m/app.bsky.feed.post/3n62q45jns225",
+      "url": "https://bsky.app/profile/thesparehour.bsky.social/post/3n62q45jns225",
+      "author": "thesparehour.bsky.social",
+      "context": "Happy New Year, gamers! 🎉 What’s the one game you’re determined to make time for in 2027? It doesn’t have to be a new release. It could be something that’s been sitting in your library for years! #GamingCommunity #PCGaming #TheSpareHour #gaminggoals #GamingParents",
+      "text": "Love that framing. When time is tight, Into the Breach is a great pick: missions are short, so one fits into almost any spare moment.",
+      "group": "pcGaming",
+      "heated": false
+    }
+  ]
+}

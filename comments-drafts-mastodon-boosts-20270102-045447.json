@@ -1,0 +1,20 @@
+{
+  "account": "mastodon-boosts",
+  "handle": "saveandplay@mastodon.social",
+  "platform": "mastodon",
+  "kind": "boost",
+  "stamp": "20270102-045447",
+  "madeAt": "2027-01-02T04:59:50.718Z",
+  "items": [
+    {
+      "n": 1,
+      "kind": "boost",
+      "uri": "https://mastodon.social/@moirazenovis/117890263534094185",
+      "url": "https://mastodon.social/@moirazenovis/117890263534094185",
+      "author": "moirazenovis@mastodon.social",
+      "context": "Read the sign over the door. Now read it again. #ScreenshotSaturday #psx #lowpoly #gamedev #indiedev\n2 images: PS1-style train door with an amber LED sign above it reading NEXT: HOLLOW BAY. / The same door. The LED sign now reads DO NOT GET OFF, partly hidden behind a grab pole.",
+      "group": "indie",
+      "deal": false
+    }
+  ]
+}
