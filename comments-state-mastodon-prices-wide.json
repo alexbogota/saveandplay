@@ -8,85 +8,47 @@
   },
   "sources": {
     "moreGaming": {
-      "runs": 1656,
-      "posts": 69480,
-      "fit": 1030,
+      "runs": 1664,
+      "posts": 69800,
+      "fit": 1034,
       "last": {
         "posts": 40,
-        "fit": 3,
-        "at": "2027-01-02T04:57:29.973Z"
+        "fit": 2,
+        "at": "2027-01-02T06:02:33.627Z"
       }
     },
     "moreAsk": {
-      "runs": 1035,
-      "posts": 9415,
+      "runs": 1040,
+      "posts": 9463,
       "fit": 9,
       "last": {
         "posts": 0,
         "fit": 0,
-        "at": "2027-01-02T04:57:29.973Z"
+        "at": "2027-01-02T06:02:33.627Z"
       }
     },
     "moreRetro": {
-      "runs": 1035,
-      "posts": 65560,
-      "fit": 2741,
+      "runs": 1040,
+      "posts": 65880,
+      "fit": 2758,
       "last": {
         "posts": 40,
         "fit": 0,
-        "at": "2027-01-02T04:57:29.973Z"
+        "at": "2027-01-02T06:02:33.627Z"
       }
     },
     "morePlaying": {
-      "runs": 1035,
-      "posts": 4347,
+      "runs": 1040,
+      "posts": 4368,
       "fit": 0,
       "last": {
         "posts": 17,
         "fit": 0,
-        "at": "2027-01-02T04:57:29.973Z"
+        "at": "2027-01-02T06:02:33.627Z"
       }
     }
   },
   "pool": {
-    "https://mastodon.social/@erika@sorceress.town/117883508244666288": {
-      "uri": "https://mastodon.social/@erika@sorceress.town/117883508244666288",
-      "url": "https://mastodon.social/@erika@sorceress.town/117883508244666288",
-      "handle": "erika@sorceress.town",
-      "name": "Erika",
-      "text": "Time for some Fightcade with Lily! :neodeer_knives: @weedcatra420 #Gaming #RetroGaming #StreetFighter #FGC",
-      "createdAt": "2026-12-31T23:26:21.000Z",
-      "likes": 1,
-      "replies": 1,
-      "group": "moreRetro",
-      "query": "retrogaming",
-      "score": 3,
-      "question": false,
-      "heated": false,
-      "isReply": false,
-      "origin": "https://sorceress.town/@erika/statuses/01MB76T1TXT1YPE2B8XYTM0H60",
-      "media": "image: Lily vs. Erika in Street Fighter Alpha 3",
-      "firstSeen": "2026-12-31T23:33:22.707Z"
-    },
-    "https://mastodon.social/@retrodanuart@ioc.exchange/117883500992032059": {
-      "uri": "https://mastodon.social/@retrodanuart@ioc.exchange/117883500992032059",
-      "url": "https://mastodon.social/@retrodanuart@ioc.exchange/117883500992032059",
-      "handle": "retrodanuart@ioc.exchange",
-      "name": "Retro Danuart",
-      "text": "From #RetroDanuart we wish you a #HappyNewYear. The race towards an exciting season begins!!! #OutRun #Sega #RetroGaming #VideoGames",
-      "createdAt": "2026-12-31T23:24:33.000Z",
-      "likes": 1,
-      "replies": 0,
-      "group": "moreRetro",
-      "query": "retrogaming",
-      "score": 5,
-      "question": false,
-      "heated": false,
-      "isReply": false,
-      "origin": "https://ioc.exchange/@retrodanuart/117883500851228723",
-      "media": "image: RetroNewYear",
-      "firstSeen": "2026-12-31T23:33:22.707Z"
-    },
     "https://mastodon.social/@paco@infosec.exchange/117884366786569435": {
       "uri": "https://mastodon.social/@paco@infosec.exchange/117884366786569435",
       "url": "https://mastodon.social/@paco@infosec.exchange/117884366786569435",
@@ -121,24 +83,6 @@
       "question": false,
       "heated": false,
       "isReply": true,
-      "media": "image, no description",
-      "firstSeen": "2027-01-01T06:46:35.104Z"
-    },
-    "https://mastodon.social/@Dvalin/117883632700327968": {
-      "uri": "https://mastodon.social/@Dvalin/117883632700327968",
-      "url": "https://mastodon.social/@Dvalin/117883632700327968",
-      "handle": "Dvalin@mastodon.social",
-      "name": "Dvalin Gaming",
-      "text": "Happy New Year, everyone! ❤️ 2026 has been an amazing year for Warcraft, and I hope 2027 brings us even more exciting World of Warcraft content. I'm especially hyped for February, when we’ll learn more about the future of WoW: Forever. Here's to another year of adventures in Azeroth! 🎉 #worldofwarcraft #warcraft #mmo #mmorpg #gaming",
-      "createdAt": "2026-12-31T23:58:05.296Z",
-      "likes": 1,
-      "replies": 0,
-      "group": "moreGaming",
-      "query": "mmorpg",
-      "score": 3,
-      "question": false,
-      "heated": false,
-      "isReply": false,
       "media": "image, no description",
       "firstSeen": "2027-01-01T06:46:35.104Z"
     },
@@ -197,44 +141,6 @@
       "media": "video, no description",
       "firstSeen": "2027-01-01T06:46:35.104Z"
     },
-    "https://mastodon.social/@root42@chaos.social/117883582608517993": {
-      "uri": "https://mastodon.social/@root42@chaos.social/117883582608517993",
-      "url": "https://mastodon.social/@root42@chaos.social/117883582608517993",
-      "handle": "root42@chaos.social",
-      "name": "root42",
-      "text": "My resolution for 2027? Finally finishing Wonderland! Such a big, complex game! #retrogaming #interactivefiction",
-      "createdAt": "2026-12-31T23:45:17.000Z",
-      "likes": 7,
-      "replies": 0,
-      "group": "moreRetro",
-      "query": "retrogaming",
-      "score": 8,
-      "question": true,
-      "heated": false,
-      "isReply": false,
-      "origin": "https://chaos.social/@root42/117883582401942952",
-      "media": "image: A photo of my 1084S showing the Amiga 500 running the Wonderland text adventure with the Magnetic Windows interface.",
-      "firstSeen": "2027-01-01T06:46:35.104Z"
-    },
-    "https://mastodon.social/@diegopds@loops.video/117883516703946448": {
-      "uri": "https://mastodon.social/@diegopds@loops.video/117883516703946448",
-      "url": "https://mastodon.social/@diegopds@loops.video/117883516703946448",
-      "handle": "diegopds@loops.video",
-      "name": "diegopds",
-      "text": "Flashback - The Quest For Identity (Mega Drive / Sega Genesis, 1993) - Useful Stone from previous mission. #Flashback #MegaDrive #SegaGenesis #RetroGaming #Games #SciFi #Fyp",
-      "createdAt": "2026-12-31T23:28:35.000Z",
-      "likes": 1,
-      "replies": 0,
-      "group": "moreRetro",
-      "query": "retrogaming",
-      "score": 5,
-      "question": false,
-      "heated": false,
-      "isReply": false,
-      "origin": "https://loops.video/v/kiqeiXPHpY",
-      "media": "video: A 2D platform game for Mega Drive / Sega Genesis in which the character you control uses a stone to activate sensors e detonate landmines.",
-      "firstSeen": "2027-01-01T06:46:35.104Z"
-    },
     "https://mastodon.social/@ItalianSkeletonGaming/117888194629220899": {
       "uri": "https://mastodon.social/@ItalianSkeletonGaming/117888194629220899",
       "url": "https://mastodon.social/@ItalianSkeletonGaming/117888194629220899",
@@ -242,11 +148,11 @@
       "name": "Italian Skeleton",
       "text": "I've reached the ladder section in #MetalGearSolid3 for the longest time I thought it was an inside joke from the community, like someone made a deranged shitpost that people thought was endearing, turns out no, the music just appears out of nowhere, I wish I were in the pre-production room to witness Kojima explain his idea to the team #gaming #videogames #pcgaming #retrogaming #MetalGear",
       "createdAt": "2027-01-01T19:18:14.827Z",
-      "likes": 0,
-      "replies": 0,
+      "likes": 1,
+      "replies": 1,
       "group": "moreRetro",
       "query": "retrogaming",
-      "score": 4,
+      "score": 5,
       "question": false,
       "heated": false,
       "isReply": false,
@@ -464,7 +370,7 @@
       "text": "Finally got round to some actual #retrogaming. Two CD drives, one reseated sound card, and a couple of hours of driver wrangling, and now they’re waiting for me, “in the test chamber”. I bought this copy of #halflife in 1996 along with a 3Dfx card, and it’s been sat in my attic for the last 30 years.",
       "createdAt": "2027-01-02T01:06:53.000Z",
       "likes": 0,
-      "replies": 0,
+      "replies": 1,
       "group": "moreRetro",
       "query": "retrogaming",
       "score": 3,
@@ -542,31 +448,12 @@
       "replies": 0,
       "group": "moreRetro",
       "query": "retrogaming",
-      "score": 4,
+      "score": 3,
       "question": false,
       "heated": false,
       "isReply": false,
       "origin": "https://oldbytes.space/@EC64/117889130208688285",
       "media": "video, no description",
-      "firstSeen": "2027-01-02T04:57:29.973Z"
-    },
-    "https://mastodon.social/@kekoakiki@vt.social/117889084623211132": {
-      "uri": "https://mastodon.social/@kekoakiki@vt.social/117889084623211132",
-      "url": "https://mastodon.social/@kekoakiki@vt.social/117889084623211132",
-      "handle": "kekoakiki@vt.social",
-      "name": "Kekoa Kiki 🎣 Hawaiian Brat VTuber",
-      "text": "If you could give one #Retrogame the #OcarinaofTime remake treatment, what would you pick? Kiki would kill for a Sonic Adventure 1 + 2 remake that had an actual budget. But...#Sega never gives Sonic games a budget. #gaming #videogames #retrogames #retrogaming",
-      "createdAt": "2027-01-01T23:04:33.000Z",
-      "likes": 2,
-      "replies": 3,
-      "group": "moreRetro",
-      "query": "retrogaming",
-      "score": 8,
-      "question": true,
-      "heated": false,
-      "isReply": false,
-      "origin": "https://vt.social/@kekoakiki/117889084550297195",
-      "media": null,
       "firstSeen": "2027-01-02T04:57:29.973Z"
     },
     "https://mastodon.social/@cyberknight@mastodon.neon-horizon.net/117888769493379907": {
@@ -606,6 +493,25 @@
       "origin": "https://mastodon.neon-horizon.net/@cyberknight/117888761838298345",
       "media": "image, no description",
       "firstSeen": "2027-01-02T04:57:29.973Z"
+    },
+    "https://mastodon.social/@argv_minus_one@mastodon.sdf.org/117890493019545267": {
+      "uri": "https://mastodon.social/@argv_minus_one@mastodon.sdf.org/117890493019545267",
+      "url": "https://mastodon.social/@argv_minus_one@mastodon.sdf.org/117890493019545267",
+      "handle": "argv_minus_one@mastodon.sdf.org",
+      "name": "argv[-1]",
+      "text": "It pines for its precious. #Zangband #retrogaming",
+      "createdAt": "2027-01-02T05:02:42.000Z",
+      "likes": 0,
+      "replies": 1,
+      "group": "moreRetro",
+      "query": "retrogaming",
+      "score": 3,
+      "question": false,
+      "heated": false,
+      "isReply": false,
+      "origin": "https://mastodon.sdf.org/@argv_minus_one/117890492819413414",
+      "media": null,
+      "firstSeen": "2027-01-02T06:02:33.627Z"
     }
   }
 }

@@ -1,55 +1,52 @@
 # Comment candidates: cozy (@cozygame.bsky.social)
-Made 2027-01-02T04:57Z. Searched: askCozy: cozy game recommendations | askCozy: cozy games recommend | askCozy: looking for cozy games | askCozy: relaxing games | stardew: life sim | stardew: stardew valley recommendations | stardew: farming games | stardew: stardew valley | evening: cozy game | evening: something cozy play | evening: cozy gaming | evening: chill game tonight | wholesome: wholesome games | wholesome: comfort game | wholesome: cottagecore game | deck: cozy steam deck | deck: steam deck relaxing games | deck: steam deck farming sim | seasonal: cozy autumn game | seasonal: cozy spooky games | seasonal: cozy halloween games | cozyFeed: feed.
-Posts below: 12 + 2 heated. Dropped in this run: skip word 177, bot, shop or studio 41, not about games 16, console only 16, adult or graphic label 6, replies are limited 21, low score 17, too short 10, already shown 2, many links 1, empty 1, promo (link and hashtags) 13, too many hashtags 5, other language (text) 3, not a question 14, other language 10, earlier finds: low score 6.
+Made 2027-01-02T06:02Z. Searched: askCozy: cozy game recommendation | askCozy: cozy games steam | askCozy: recommend cozy game | askCozy: wholesome game recommend | stardew: games like stardew valley | stardew: stardew | stardew: farming sim | stardew: life sim | evening: cozy games tonight | evening: cozy gaming evening | evening: cozy game | evening: something cozy play | wholesome: wholesome games | wholesome: comfort game | wholesome: cottagecore game | deck: cozy steam deck | deck: steam deck relaxing games | deck: steam deck farming sim | seasonal: cozy autumn game | seasonal: cozy spooky games | seasonal: cozy halloween games | cozyFeed: feed.
+Posts below: 12 + 2 heated. Dropped in this run: replies are limited 15, skip word 125, bot, shop or studio 34, not about games 15, console only 16, too short 7, many links 1, empty 1, adult or graphic label 4, own post 2, already shown 4, promo (link and hashtags) 10, already answered 1, too many hashtags 4, low score 12, not a question 12, other language 10, other language (text) 2.
 
 ## Posts
-1. @vectorvision.bsky.social (Vector_Vision) · 3h · likes 1 · replies 0 · question · evening
-   https://bsky.app/profile/vectorvision.bsky.social/post/3n63mr2cjts2u
-   Defend your side in ONE sentence: cozy or competitive — better start to the year? #Gaming
-2. @vectorvision.bsky.social (Vector_Vision) · 3h · likes 1 · replies 0 · question · evening
-   https://bsky.app/profile/vectorvision.bsky.social/post/3n63mpzenac2u
-   Team cozy tonight — starting 2027 relaxed. Competitive-mode people, you're braver than me. Which side are you on? #Gaming #NewYear
-3. @melonayo.bsky.social (Melon 🍈) · 6h · likes 2 · replies 2 · question · evening
-   https://bsky.app/profile/melonayo.bsky.social/post/3n63d6zqvlc2r
-   🌱Questing and grinding in Loftia, Palia, DDV 🎮 Hidden-gem indie cozy games ⚔️ Weekly story game Thursdays (currently The Witcher!) How you can support for free: 💛 Pull up a tab & lurk 🔁 Share clips or going-live posts 💬 Drop cozy indie recs in the replies!
-4. @howtovideogame.com (How To Video Game) · 10h · likes 1 · replies 0 · question · askCozy
-   https://bsky.app/profile/howtovideogame.com/post/3n62tuoiqpm25
-   15 Best Games Like Slime Rancher (2026): Cute Creature Sims #SlimeRancher
-   [link card: 15 Best Games Like Slime Rancher (2026): Cute Creature Sims]
-5. @artoflisamorgan.northsky.social (Art of Lisa Morgan) · 21h · likes 5 · replies 2 · question · askCozy
-   https://bsky.app/profile/artoflisamorgan.northsky.social/post/3n5zold3om22c
-   Minor video game complaint: Most of the cozy games I play have weapons/tools that are progressively 'better'...for example, gold is the highest level in this game. But gold is softer than steel, so HOW is a gold pickax supposed to be stronger? It's prettier, yes. But stronger? No
-6. @anjichigo.bsky.social (anji) · 24h · likes 7 · replies 1 · question · askCozy
-   https://bsky.app/profile/anjichigo.bsky.social/post/3n5zgscvmt225
-   new year, new moots? (⁠⁠ꈍ⁠ᴗ⁠ꈍ⁠) hey there, i'm anji and let's be moots if you like any of the following! ♡ anime ♡ manga ♡ art ♡ cozy games ♡ journaling ♡ alnst ♡ ppop ♡ kpop ♡ jpop ♡︎/⟳ appreciated~ (⁠≧⁠▽⁠≦⁠)
-   [link card: Sleepy Sonico]
-7. @minisyphnx.bsky.social (MiniSyphnx (Evansss)) · 47m · likes 0 · replies 1 · question · evening
-   https://bsky.app/profile/minisyphnx.bsky.social/post/3n63trqwstc2p
-   SYPHNX 2027 BEGINS💜YEAR OF THE GLITCH💜SHORT STREAM💜SONIC GENERATIONS💜WATCHING OLD SONIC GAME COMMERCIALS?💜LOCK IN💜YAPPING💜 COME SPEND A LITTLE BIT OF THE START OF YOUR 2027 WITH MEEEEEEE FUN LITTLE COZY STREAM!!!!!!! 2027 BEGINS! LIVE TWITCH/YOUTUBE MINISYPHNX
-   [video, no description]
-8. @ambientmmm.bsky.social (Ambient) · 1h · likes 0 · replies 0 · question · evening
-   https://bsky.app/profile/ambientmmm.bsky.social/post/3n63szu5xxsie
-   Meet Hoardling, our new cozy merge game. A chubby baby dragon is fast asleep on its hoard. Feed it treasures, fuse the ones that match, and try not to wake it up. Free on the App Store: https://apps.apple.com/us/app/hoardling-dragon-merge/id6848324409?ct=bluesky-01a2cd93&mt=8
-   [image: A chubby purple baby dragon asleep on a pile of teacups, crowns and gems under a night sky. Text: Don't wake the baby. Hoardling. Cozy merge game. Free on the …]
-9. @lavkian.bsky.social (lavkian) · 2h · likes 0 · replies 0 · question · evening
+1. @lavkian.bsky.social (lavkian) · 3h · likes 0 · replies 0 · question · stardew
    https://bsky.app/profile/lavkian.bsky.social/post/3n63qso55q22x
    my suggestions: action: nioh 2. it is very difficult but *not* like dark souls. i have 600 hours on it, it is my comfort game. puzzle: outer wilds, a sandbox of a solar system with myriad mysteris to uncover cozy: fields of mistria, a fantastic dating/farming sim
-10. @cjevelyn.myatproto.social (CJ Evelyn) · 2h · likes 0 · replies 0 · question · evening
+2. @emmettthecat.bsky.social (Emmett) · 3h · likes 0 · replies 1 · question · stardew
+   https://bsky.app/profile/emmettthecat.bsky.social/post/3n63pqpsmec2s
+   Are you my husband? Lol we own Stardew on 4 platforms now
+3. @cjevelyn.myatproto.social (CJ Evelyn) · 4h · likes 0 · replies 0 · question · evening
    https://bsky.app/profile/cjevelyn.myatproto.social/post/3n63oaptigc2y
    Hi!! I’d be interested! What kind of gaming theme were you imagining ? and do you already have a specific pose, scene, or elements you’d like included? Also, would you want it more cute and cozy or something more energetic?
-11. @shynieke.nl (ShyNieke) · 4h · likes 0 · replies 2 · question · stardew
+4. @shynieke.nl (ShyNieke) · 5h · likes 0 · replies 2 · question · stardew
    https://bsky.app/profile/shynieke.nl/post/3n63ivmclyk2y
    Ooh I just discovered that @lionbum.bsky.social the creator of one of my favourite farming (and much more) games is on BlueSky! I always wanted to ask but never knew where, is the soundtrack from the game anywhere available? Poppyhill is my all time favourite one!
-12. @keeganpeter.bsky.social (Keegan Peter 🏳️‍⚧️) · 11h · likes 3 · replies 4 · question · askCozy
-   https://bsky.app/profile/keeganpeter.bsky.social/post/3n62syeyfos2p
-   Happy 2027 everyone. I feel like I was running myself a little thin last year so I'ma try to give myself more breaks this year. That being said, anyone have any cozy game recommendations?
+5. @sq99gamerslife.bsky.social (SQ99GamersLife) · 13h · likes 3 · replies 1 · question · evening
+   https://bsky.app/profile/sq99gamerslife.bsky.social/post/3n62pima72k23
+   Haii! SQ99 here! I'm into anime and games! Especially cozy games!! What is your favorite anime, game and movie?? Would love to be moots!!
+6. @maotenno.bsky.social (Mao Mao) · 15h · likes 0 · replies 1 · question · askCozy
+   https://bsky.app/profile/maotenno.bsky.social/post/3n62jcx2gok2w
+   Big reason I think I prefer survival games like subnautica or abiotic..I can kick it and relax in my cozy eating sandwich madebfrim skoen meats after I've braved some forgotten trench or alien dimension
+7. @sq99gamerslife.bsky.social (SQ99GamersLife) · 15h · likes 0 · replies 0 · question · askCozy
+   https://bsky.app/profile/sq99gamerslife.bsky.social/post/3n62j27b7qs2o
+   Hii Nadin!! SQ99 here (28), and you seem really great and love the cozy games!! And I haven't touched chess for awhile, but I do enjoy it every now and then! Wanna be friends?
+8. @michele-ess.bsky.social (Michele Ess) · 15h · likes 19 · replies 1 · question · stardew
+   https://bsky.app/profile/michele-ess.bsky.social/post/3n62gjn6oms22
+   I need to think of my world like Stardew Valley. Who are the people in my community? What can I do to make Pelican Town a better place? Say hello, run errands, help with projects, go to the tavern on a regular basis, commune with the forest spirits, kill slimes, bring people thou
+9. @mapleporchgames.bsky.social (Maple Porch Games) · 19h · likes 0 · replies 0 · question · askCozy
+   https://bsky.app/profile/mapleporchgames.bsky.social/post/3n6232pe5ss2u
+   Welcome to Maple Porch Games! 🍁 Our new website is live, with free games you can play right in your browser: Starlight Prom, Porchlight Tea & Bakery and High School Prom. Have a game idea you'd love to see? Send it to us through the site! maple-porch-games.pages.dev
+   [link card: Maple Porch Games | Cozy games by Avery Lane]
+10. @mapleflakes.bsky.social (flakes) · 24h · likes 2 · replies 0 · question · evening
+   https://bsky.app/profile/mapleflakes.bsky.social/post/3n5zitlcbgc2o
+   And OMG after Metaphor, which felt endless and unnecessarily long, I really appreciated the play time in OOT, such a good pacing. The difficulty level also made the game feel so cozy! I don't need a punishing, excruciating difficulty level. That's my end of the year gaming rant X
+11. @ofertasxjuegos.com (ofertasxjuegos.com) · 25h · likes 1 · replies 0 · question · stardew
+   https://bsky.app/profile/ofertasxjuegos.com/post/3n5zfekwqlz2j
+   👾 Stardew Valley NSW #Amazon 🔴 www.amazon.es/dp/B08F8KRRGL?tag=amzlnk1-21 👍🏻 Baja a 34,99 € (-13%) ❌ Antes: 39,99 €
+   [image, no description]
+12. @cas.distracted.is (Cas 🐈) · 26h · likes 1 · replies 0 · question · stardew
+   https://bsky.app/profile/cas.distracted.is/post/3n5zeaqu6cc2t
+   Uh uh uh uh hm I wanna say Stardew???
 
 ## Heated topics (AI debates etc.): reply only neutrally, with facts
-1. @aifullsteamgames.bsky.social (AI-Full Steam Games!) · 2h · likes 0 · replies 0 · askCozy
-   https://bsky.app/profile/aifullsteamgames.bsky.social/post/3n63p2qqfo32m
-   HEXUNA by Quantum Quiver Games $1.79 AI disclosure: “Girls pictures are pre-rendered AI art”
-   [link card: HEXUNA]
-2. @aifullsteamgames.bsky.social (AI-Full Steam Games!) · 2h · likes 0 · replies 0 · evening
-   https://bsky.app/profile/aifullsteamgames.bsky.social/post/3n63p4nmdbl23
-   A Cat's Fishing Journey by 莉丝洛特 $3.59 AI disclosure: “Some of the art , some of the music, and the translations into other languages were made with the help of generative AI tools, then selected, edited and assembled by hand. The store page images and trailers use the same game a
-   [link card: A Cat's Fishing Journey]
+1. @aifullsteamgames.bsky.social (AI-Full Steam Games!) · 3h · likes 0 · replies 0 · evening
+   https://bsky.app/profile/aifullsteamgames.bsky.social/post/3n63p3zpbd22n
+   Crunchy Squishy Factory by Yagni Lab $8.09 AI disclosure: “This game uses generative AI tools during development, and all AI-generated content was reviewed, selected, and edited by the developer before being included in the game. Some 3D models and textures, such as the machines,
+   [link card: Crunchy Squishy Factory]
+2. @spacegoblingames.com (John Ayliff (Space Goblin Games)) · 4h · likes 3 · replies 0 · wholesome
+   https://bsky.app/profile/spacegoblingames.com/post/3n63l5zufq22h
+   Just started Star Trek Voyager: Across the Unknown (my brother got it for me for Christmas) and so far it's great. I think this might be my new sci-fi comfort game now I've broken up with Stellaris for using AI.
